@@ -1,0 +1,311 @@
+import { emptyCharge, tickCharge } from './charge'
+import { trialClear } from './coach'
+import { pushHistory } from './history'
+import { LENIENCY } from './leniency'
+import { evaluateHold, evaluateStep } from './recognizer'
+import { cleanSocd, dirsToNumpad, type SocdMemory } from './socd'
+import type {
+  ChargeState,
+  CoachEvent,
+  FrameSnap,
+  GameDef,
+  HistoryEntry,
+  Leniency,
+  SocdMode,
+  TrialDef,
+  TrialRuntime,
+} from './types'
+
+export const FRAME_MS = 1000 / 60
+
+export interface RawInput {
+  left: boolean
+  right: boolean
+  up: boolean
+  down: boolean
+  buttons: string[]
+}
+
+export interface TrainerSnapshot {
+  frame: number
+  fps: number
+  dir: FrameSnap['dir']
+  held: string[]
+  raw: RawInput
+  socdX: boolean
+  socdY: boolean
+  history: HistoryEntry[]
+  charge: ChargeState
+  trial: TrialRuntime
+  holdCount: number
+  cancelElapsed: number | null
+  cancelMax: number
+  lastSnap: FrameSnap | null
+}
+
+export class TrainerEngine {
+  frame = 0
+  fps = 60
+  snaps: FrameSnap[] = []
+  history: HistoryEntry[] = []
+  historyId = 1
+  charge: ChargeState = emptyCharge()
+  trial: TrialRuntime = {
+    status: 'idle',
+    stepIndex: 0,
+    lastSuccessFrame: null,
+    startedAt: null,
+    coach: null,
+    lastDrop: null,
+  }
+  holdCount = 0
+  socdMemory: SocdMemory = { lastX: null, lastY: null }
+  prevButtons = new Set<string>()
+  lastSnap: FrameSnap | null = null
+  raw: RawInput = {
+    left: false,
+    right: false,
+    up: false,
+    down: false,
+    buttons: [],
+  }
+  game: GameDef
+  activeTrial: TrialDef | null = null
+  socdMode: SocdMode = 'neutral'
+  leniency: Leniency = 'standard'
+  onCoach: ((event: CoachEvent) => void) | null = null
+  onTrialEnd: ((ok: boolean, justFrame: boolean) => void) | null = null
+  lastJustFrame = false
+  fpsFrames = 0
+  fpsStamp = 0
+
+  constructor(game: GameDef) {
+    this.game = game
+  }
+
+  setGame(game: GameDef) {
+    this.game = game
+    this.resetTrial(true)
+  }
+
+  armTrial(trial: TrialDef | null) {
+    this.activeTrial = trial
+    this.resetTrial(false)
+    if (trial) {
+      this.trial.status = 'running'
+      this.trial.startedAt = this.frame
+    }
+  }
+
+  resetTrial(idle: boolean) {
+    this.trial = {
+      status: idle || !this.activeTrial ? 'idle' : 'running',
+      stepIndex: 0,
+      lastSuccessFrame: null,
+      startedAt: idle ? null : this.frame,
+      coach: null,
+      lastDrop: null,
+    }
+    this.holdCount = 0
+    this.lastJustFrame = false
+  }
+
+  tick(input: RawInput, nowMs: number): TrainerSnapshot {
+    this.frame += 1
+    this.raw = input
+    this.updateFps(nowMs)
+
+    if (input.left && !this.rawWas('left')) this.socdMemory.lastX = 'left'
+    if (input.right && !this.rawWas('right')) this.socdMemory.lastX = 'right'
+    if (input.up && !this.rawWas('up')) this.socdMemory.lastY = 'up'
+    if (input.down && !this.rawWas('down')) this.socdMemory.lastY = 'down'
+
+    const cleaned = cleanSocd(input, this.socdMode, this.socdMemory)
+    const dir = dirsToNumpad(cleaned)
+    const held = [...input.buttons].sort()
+    const pressed = held.filter((b) => !this.prevButtons.has(b))
+    const released = [...this.prevButtons].filter((b) => !held.includes(b))
+    this.prevButtons = new Set(held)
+
+    const snap: FrameSnap = {
+      frame: this.frame,
+      dir,
+      left: cleaned.left,
+      right: cleaned.right,
+      up: cleaned.up,
+      down: cleaned.down,
+      rawLeft: input.left,
+      rawRight: input.right,
+      rawUp: input.up,
+      rawDown: input.down,
+      socdX: cleaned.socdX,
+      socdY: cleaned.socdY,
+      held,
+      pressed,
+      released,
+    }
+    this.lastSnap = snap
+    this.snaps.push(snap)
+    if (this.snaps.length > 120) this.snaps.shift()
+
+    this.charge = tickCharge(
+      this.charge,
+      dir,
+      LENIENCY[this.leniency].chargeBuffer,
+    )
+
+    const hist = pushHistory(this.history, snap, this.historyId)
+    this.history = hist.entries
+    this.historyId = hist.nextId
+
+    this.advanceTrial(snap)
+    this.prevRaw = { ...input, buttons: [...input.buttons] }
+
+    return this.snapshot()
+  }
+
+  private prevRaw: RawInput = {
+    left: false,
+    right: false,
+    up: false,
+    down: false,
+    buttons: [],
+  }
+
+  private rawWas(dir: 'left' | 'right' | 'up' | 'down'): boolean {
+    return this.prevRaw[dir]
+  }
+
+  private updateFps(nowMs: number) {
+    if (this.fpsStamp === 0) this.fpsStamp = nowMs
+    this.fpsFrames += 1
+    const dt = nowMs - this.fpsStamp
+    if (dt >= 500) {
+      this.fps = Math.round((this.fpsFrames * 1000) / dt)
+      this.fpsFrames = 0
+      this.fpsStamp = nowMs
+    }
+  }
+
+  private emit(event: CoachEvent) {
+    this.trial.coach = event
+    this.onCoach?.(event)
+  }
+
+  private advanceTrial(snap: FrameSnap) {
+    const trial = this.activeTrial
+    if (!trial || this.trial.status !== 'running') return
+    const step = trial.steps[this.trial.stepIndex]
+    if (!step) return
+
+    if (step.kind === 'hold') {
+      const hold = evaluateHold(step, snap, this.holdCount)
+      this.holdCount = hold.nextHold
+      if (hold.done) {
+        this.succeedStep(step.name, snap.frame, false)
+      } else if (
+        this.trial.lastSuccessFrame !== null &&
+        snap.frame - this.trial.lastSuccessFrame >
+          (step.windowMax ?? LENIENCY[this.leniency].cancelMax)
+      ) {
+        this.failTrial(
+          `Too late — hold ${step.holdDir ?? 'forward'} for the follow-up`,
+          snap.frame,
+        )
+      }
+      return
+    }
+
+    const result = evaluateStep({
+      step,
+      prev: trial.steps[this.trial.stepIndex - 1],
+      game: this.game,
+      snaps: this.snaps,
+      charge: this.charge,
+      lastSuccessFrame: this.trial.lastSuccessFrame,
+      leniency: this.leniency,
+    })
+
+    if (result.type === 'pending') return
+    if (result.type === 'fail') {
+      this.failTrial(result.message, snap.frame)
+      return
+    }
+    this.succeedStep(result.message, snap.frame, Boolean(result.justFrame))
+  }
+
+  private succeedStep(message: string, frame: number, justFrame: boolean) {
+    const trial = this.activeTrial
+    if (!trial) return
+    this.lastJustFrame = this.lastJustFrame || justFrame
+    this.trial.lastSuccessFrame = frame
+    this.trial.stepIndex += 1
+    this.holdCount = 0
+    this.emit({
+      kind: justFrame ? 'electric' : 'success',
+      text: message,
+      frame,
+    })
+    if (this.trial.stepIndex >= trial.steps.length) {
+      this.trial.status = 'success'
+      this.emit({ kind: 'success', text: trialClear(trial.name), frame })
+      this.onTrialEnd?.(true, this.lastJustFrame)
+    }
+  }
+
+  private failTrial(message: string, frame: number) {
+    this.trial.status = 'fail'
+    this.trial.lastDrop = message
+    this.emit({ kind: 'fail', text: message, frame })
+    this.onTrialEnd?.(false, false)
+  }
+
+  snapshot(): TrainerSnapshot {
+    const step = this.activeTrial?.steps[this.trial.stepIndex]
+    const prev = this.activeTrial?.steps[this.trial.stepIndex - 1]
+    const w = LENIENCY[this.leniency]
+    const cancelMax =
+      step?.windowMax ??
+      (prev && step && step.motion !== 'none' ? w.cancelMax : w.linkMax)
+    const cancelElapsed =
+      this.trial.lastSuccessFrame !== null && this.trial.status === 'running'
+        ? this.frame - this.trial.lastSuccessFrame
+        : null
+    return {
+      frame: this.frame,
+      fps: this.fps,
+      dir: this.lastSnap?.dir ?? 5,
+      held: this.lastSnap?.held ?? [],
+      raw: this.raw,
+      socdX: this.lastSnap?.socdX ?? false,
+      socdY: this.lastSnap?.socdY ?? false,
+      history: this.history,
+      charge: this.charge,
+      trial: this.trial,
+      holdCount: this.holdCount,
+      cancelElapsed,
+      cancelMax,
+      lastSnap: this.lastSnap,
+    }
+  }
+}
+
+export function startFixedLoop(
+  onFrame: (now: number) => void,
+): () => void {
+  let raf = 0
+  let last = performance.now()
+  let acc = 0
+  const loop = (now: number) => {
+    acc += now - last
+    last = now
+    if (acc > 100) acc = 100
+    while (acc >= FRAME_MS) {
+      onFrame(now)
+      acc -= FRAME_MS
+    }
+    raf = requestAnimationFrame(loop)
+  }
+  raf = requestAnimationFrame(loop)
+  return () => cancelAnimationFrame(raf)
+}

@@ -1,0 +1,76 @@
+import type { KeyboardBinds } from './presets'
+import type { RawInput } from '../engine/trainer'
+
+export class KeyboardState {
+  down = new Set<string>()
+  binds: KeyboardBinds
+  capture: ((code: string) => void) | null = null
+
+  constructor(binds: KeyboardBinds) {
+    this.binds = binds
+  }
+
+  attach() {
+    window.addEventListener('keydown', this.onDown)
+    window.addEventListener('keyup', this.onUp)
+    window.addEventListener('blur', this.onBlur)
+  }
+
+  detach() {
+    window.removeEventListener('keydown', this.onDown)
+    window.removeEventListener('keyup', this.onUp)
+    window.removeEventListener('blur', this.onBlur)
+  }
+
+  private onDown = (e: KeyboardEvent) => {
+    if (this.capture) {
+      e.preventDefault()
+      this.capture(e.code)
+      this.capture = null
+      return
+    }
+    if (this.isBound(e.code)) e.preventDefault()
+    this.down.add(e.code)
+  }
+
+  private onUp = (e: KeyboardEvent) => {
+    this.down.delete(e.code)
+  }
+
+  private onBlur = () => {
+    this.down.clear()
+  }
+
+  private isBound(code: string): boolean {
+    const b = this.binds
+    if ([b.left, b.right, b.down, b.up, b.upAlt].includes(code)) return true
+    return Object.values(b.buttons).includes(code)
+  }
+
+  sample(): RawInput {
+    const b = this.binds
+    const buttons: string[] = []
+    for (const [id, code] of Object.entries(b.buttons)) {
+      if (code && this.down.has(code)) buttons.push(id)
+    }
+    return {
+      left: this.down.has(b.left),
+      right: this.down.has(b.right),
+      down: this.down.has(b.down),
+      up: this.down.has(b.up) || (b.upAlt !== '' && this.down.has(b.upAlt)),
+      buttons,
+    }
+  }
+}
+
+export function prettyCode(code: string): string {
+  if (!code) return '—'
+  if (code.startsWith('Key')) return code.slice(3)
+  if (code.startsWith('Digit')) return code.slice(5)
+  if (code.startsWith('Numpad')) return `Num ${code.slice(6)}`
+  if (code === 'Space') return 'Space'
+  if (code === 'ShiftLeft') return 'L Shift'
+  if (code === 'ShiftRight') return 'R Shift'
+  if (code === 'Semicolon') return ';'
+  return code
+}

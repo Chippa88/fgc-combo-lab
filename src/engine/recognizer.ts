@@ -1,0 +1,169 @@
+import { buttonsMatch } from './buttons'
+import { chargeAvailable } from './charge'
+import {
+  chargeShort,
+  cleanCancel,
+  cleanLink,
+  electric,
+  socdOverlap,
+  stepOk,
+  tooEarly,
+  tooLate,
+} from './coach'
+import { LENIENCY } from './leniency'
+import { chargeFinishOk, matchDirNeed, matchMotion, matchStance } from './motions'
+import type {
+  ChargeState,
+  FrameSnap,
+  GameDef,
+  Leniency,
+  TrialStep,
+} from './types'
+
+export type StepResult =
+  | { type: 'pending' }
+  | { type: 'success'; message: string; justFrame?: boolean; frames: number }
+  | { type: 'fail'; message: string }
+
+function windowFor(
+  step: TrialStep,
+  prev: TrialStep | undefined,
+  leniency: Leniency,
+): { min: number; max: number } {
+  const w = LENIENCY[leniency]
+  const isCancel = Boolean(prev && (step.motion !== 'none' || prev.motion === 'none'))
+  const max = step.windowMax ?? (isCancel ? w.cancelMax : w.linkMax)
+  const min = step.windowMin ?? w.earlyMin
+  return { min, max }
+}
+
+function recentSocd(snaps: FrameSnap[]): boolean {
+  return snaps.slice(-8).some((s) => s.socdX || s.socdY)
+}
+
+export function evaluateHold(
+  step: TrialStep,
+  snap: FrameSnap,
+  holdCount: number,
+): { done: boolean; nextHold: number } {
+  if (step.kind !== 'hold') return { done: false, nextHold: 0 }
+  const need = step.holdFrames ?? 8
+  if (matchDirNeed(snap.dir, step.holdDir ?? 'forward')) {
+    const next = holdCount + 1
+    return { done: next >= need, nextHold: next }
+  }
+  return { done: false, nextHold: 0 }
+}
+
+export function evaluateStep(args: {
+  step: TrialStep
+  prev?: TrialStep
+  game: GameDef
+  snaps: FrameSnap[]
+  charge: ChargeState
+  lastSuccessFrame: number | null
+  leniency: Leniency
+}): StepResult {
+  const { step, prev, game, snaps, charge, lastSuccessFrame, leniency } = args
+  const snap = snaps[snaps.length - 1]
+  if (!snap) return { type: 'pending' }
+
+  if (step.kind === 'hold') return { type: 'pending' }
+
+  const timed = lastSuccessFrame !== null
+  const elapsed = timed ? snap.frame - lastSuccessFrame : 0
+  const win = windowFor(step, prev, leniency)
+
+  if (timed && elapsed > win.max) {
+    return {
+      type: 'fail',
+      message: tooLate(elapsed, prev?.name ?? 'the last move', step.name),
+    }
+  }
+
+  const btn = buttonsMatch(game, step.buttons, snap, snaps, leniency)
+  if (!btn.ok) {
+    if (btn.reason && step.buttons.length > 1 && snap.pressed.length > 0) {
+      return { type: 'fail', message: btn.reason }
+    }
+    return { type: 'pending' }
+  }
+
+  if (timed && elapsed < win.min) {
+    return { type: 'fail', message: tooEarly(elapsed, step.name) }
+  }
+
+  if (!matchStance(snap.dir, step.stance) && step.motion === 'none') {
+    const want = step.stance === 'crouch' ? 'crouch (hold ↓)' : 'stand'
+    return { type: 'fail', message: `${step.name} needs ${want}` }
+  }
+
+  if (step.dirNeed && step.dirNeed !== 'none' && step.motion === 'none') {
+    if (!matchDirNeed(snap.dir, step.dirNeed)) {
+      return {
+        type: 'fail',
+        message: `${step.name} needs ${step.dirNeed} held with the button`,
+      }
+    }
+  }
+
+  if (step.chargeDir && step.chargeFrames) {
+    const have = chargeAvailable(charge, step.chargeDir)
+    if (have < step.chargeFrames) {
+      return {
+        type: 'fail',
+        message: chargeShort(have, step.chargeFrames, step.chargeDir),
+      }
+    }
+  }
+
+  if (step.motion === 'chargeBack' || step.motion === 'chargeDown') {
+    const fin = chargeFinishOk(step.motion, snaps, leniency)
+    if (!fin.ok) {
+      const msg = fin.reason ?? 'Charge release direction missed'
+      if (recentSocd(snaps) && snap.dir === 5) {
+        return { type: 'fail', message: socdOverlap() }
+      }
+      return { type: 'fail', message: msg }
+    }
+  } else if (step.motion !== 'none') {
+    const motion = matchMotion(step.motion, snaps, leniency)
+    if (!motion.ok) {
+      if (recentSocd(snaps) && snap.dir === 5) {
+        return { type: 'fail', message: socdOverlap() }
+      }
+      return { type: 'fail', message: motion.reason ?? 'Motion missed' }
+    }
+    if (step.justFrame) {
+      if (!motion.justFrame) {
+        return {
+          type: 'fail',
+          message:
+            motion.reason ??
+            'Not electric — press 2 on the same frame as ↘',
+        }
+      }
+      return {
+        type: 'success',
+        message: electric(),
+        justFrame: true,
+        frames: elapsed,
+      }
+    }
+    if (step.motion === 'ewgf' && motion.justFrame) {
+      return {
+        type: 'success',
+        message: electric(),
+        justFrame: true,
+        frames: elapsed,
+      }
+    }
+  }
+
+  const frames = elapsed
+  let message = stepOk(step.name)
+  if (timed) {
+    message = step.motion !== 'none' ? cleanCancel(frames) : cleanLink(frames)
+  }
+  return { type: 'success', message, frames }
+}
