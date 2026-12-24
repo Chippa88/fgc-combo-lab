@@ -49,6 +49,8 @@ export type MotionId =
   | 'ewgf'
   | 'qcf2'
   | 'hcfK'
+  | 'bf'
+  | 'fb'
 
 export type Stance = 'stand' | 'crouch' | 'any'
 
@@ -88,6 +90,7 @@ export interface TrialStep {
   notation: string
   motion: MotionId
   buttons: string[]
+  anyButtons?: string[]
   stance?: Stance
   dirNeed?: DirNeed
   chargeDir?: ChargeDir

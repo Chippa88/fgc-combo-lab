@@ -64,7 +64,7 @@ export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart 
   return (
     <div className="boss-lobby" data-testid="boss-lobby">
       <section>
-        <h2>{stealth ? "Today's set" : 'Daily Boss Rush'}</h2>
+        <h2>{stealth ? "Today's set" : 'Daily sequence run'}</h2>
         <p className="summary">
           {stealth
             ? `Seed ${date}. Same sequence for every player today.`
@@ -94,17 +94,17 @@ export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart 
             })
           }
         >
-          {stealth ? 'Start today' : 'Start Daily Boss Rush'}
+          {stealth ? 'Start today' : 'Start Daily sequence run'}
         </button>
         <LeaderboardPanel boardId={`daily:${date}`} stealth={stealth} refreshKey={refreshKey} />
       </section>
 
       <section>
-        <h2>{stealth ? 'Set runs' : 'Per-Game Boss Rush'}</h2>
+        <h2>{stealth ? 'Set runs' : 'Per-game sequence runs'}</h2>
         <div className="rush-grid">
           {GAMES.map((g) => (
             <div key={g.id} className="rush-card">
-              <strong>{stealth ? g.shortName : g.name}</strong>
+              <strong>{stealth ? `Set ${String.fromCharCode(65 + GAMES.indexOf(g))}` : g.name}</strong>
               <button
                 type="button"
                 data-testid={`start-bnb-rush-${g.id}`}
@@ -135,7 +135,7 @@ export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart 
                   })
                 }
               >
-                {stealth ? 'Hard rush' : 'Legendary Boss Rush'}
+                {stealth ? 'Hard rush' : 'Advanced sequence run'}
               </button>
             </div>
           ))}
@@ -153,7 +153,7 @@ export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart 
             })
           }
         >
-          {stealth ? 'All sets' : 'Cross-Game Ultimate Boss Rush'}
+          {stealth ? 'All sets' : 'Cross-game ultimate run'}
         </button>
       </section>
 

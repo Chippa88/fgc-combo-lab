@@ -1,6 +1,15 @@
-import { emptyCharge, tickCharge } from './charge'
+import { expandButtons } from './buttons'
+import { chargeAvailable, emptyCharge, liveChargeFrames, tickCharge } from './charge'
 import { trialClear } from './coach'
+import {
+  emptyGradeTelemetry,
+  gradeExecution,
+  isLooseTiming,
+  type GradeResult,
+  type GradeTelemetry,
+} from './grading'
 import { pushHistory } from './history'
+import { emptyIntegrity, measureIntegrity, type IntegrityTelemetry } from './integrity'
 import { LENIENCY } from './leniency'
 import { evaluateHold, evaluateStep } from './recognizer'
 import { cleanSocd, dirsToNumpad, type SocdMemory } from './socd'
@@ -14,6 +23,7 @@ import type {
   SocdMode,
   TrialDef,
   TrialRuntime,
+  TrialStep,
 } from './types'
 
 export const FRAME_MS = 1000 / 60
@@ -43,6 +53,8 @@ export interface TrainerSnapshot {
   lastSnap: FrameSnap | null
   airborne: boolean
   airTimer: number
+  lastGrade: GradeResult | null
+  lastIntegrity: IntegrityTelemetry
 }
 
 export class TrainerEngine {
@@ -81,6 +93,10 @@ export class TrainerEngine {
   onCoach: ((event: CoachEvent) => void) | null = null
   onTrialEnd: ((ok: boolean, justFrame: boolean) => void) | null = null
   lastJustFrame = false
+  lastGrade: GradeResult | null = null
+  lastIntegrity: IntegrityTelemetry = emptyIntegrity('neutral')
+  gradeTelemetry: GradeTelemetry = emptyGradeTelemetry()
+  runSnaps: FrameSnap[] = []
   fpsFrames = 0
   fpsStamp = 0
 
@@ -102,11 +118,14 @@ export class TrainerEngine {
     }
   }
 
-  forceClear() {
+  forceClear(options?: { extraInputs?: number; loose?: boolean }) {
     const trial = this.activeTrial
     if (!trial || this.trial.status !== 'running') return
     this.trial.stepIndex = trial.steps.length
     this.trial.status = 'success'
+    if (options?.extraInputs) this.gradeTelemetry.extraInputs += options.extraInputs
+    if (options?.loose) this.gradeTelemetry.looseSteps += 1
+    this.finishGrade(true)
     this.emit({ kind: 'success', text: trialClear(trial.name), frame: this.frame })
     this.onTrialEnd?.(true, this.lastJustFrame)
   }
@@ -127,6 +146,9 @@ export class TrainerEngine {
     }
     this.holdCount = 0
     this.lastJustFrame = false
+    this.lastGrade = null
+    this.gradeTelemetry = emptyGradeTelemetry()
+    this.runSnaps = []
     this.airborne = false
     this.airTimer = 0
     this.launchReady = false
@@ -169,6 +191,10 @@ export class TrainerEngine {
     this.lastSnap = snap
     this.snaps.push(snap)
     if (this.snaps.length > 120) this.snaps.shift()
+    if (this.trial.status === 'running') {
+      this.runSnaps.push(snap)
+      this.collectLiveTelemetry(snap)
+    }
 
     this.charge = tickCharge(
       this.charge,
@@ -299,6 +325,7 @@ export class TrainerEngine {
       this.failTrial(result.message, snap.frame)
       return
     }
+    this.noteStepQuality(step, trial.steps[this.trial.stepIndex - 1], result.frames)
     this.succeedStep(result.message, snap.frame, Boolean(result.justFrame))
     if (step.kind === 'jump' || step.launch) {
       this.launchReady = Boolean(step.launch)
@@ -327,6 +354,7 @@ export class TrainerEngine {
     })
     if (this.trial.stepIndex >= trial.steps.length) {
       this.trial.status = 'success'
+      this.finishGrade(true)
       this.emit({ kind: 'success', text: trialClear(trial.name), frame })
       this.onTrialEnd?.(true, this.lastJustFrame)
     }
@@ -335,8 +363,53 @@ export class TrainerEngine {
   private failTrial(message: string, frame: number) {
     this.trial.status = 'fail'
     this.trial.lastDrop = message
+    this.lastGrade = null
+    this.lastIntegrity = measureIntegrity(this.runSnaps, this.socdMode)
     this.emit({ kind: 'fail', text: message, frame })
     this.onTrialEnd?.(false, false)
+  }
+
+  private collectLiveTelemetry(snap: FrameSnap) {
+    const trial = this.activeTrial
+    const step = trial?.steps[this.trial.stepIndex]
+    if (!trial || !step) return
+    if ((snap.left && snap.right) || (snap.up && snap.down)) {
+      this.gradeTelemetry.dirtySocd += 1
+    }
+    if (snap.pressed.length === 0) return
+    const allowed = new Set([
+      ...step.buttons,
+      ...(step.anyButtons ?? []),
+      ...expandButtons(this.game, [...step.buttons, ...(step.anyButtons ?? [])]),
+    ])
+    for (const btn of snap.pressed) {
+      if (step.buttons.length === 0) {
+        this.gradeTelemetry.extraInputs += 1
+        continue
+      }
+      if (!allowed.has(btn)) this.gradeTelemetry.extraInputs += 1
+    }
+  }
+
+  private noteStepQuality(step: TrialStep, prev: TrialStep | undefined, frames: number) {
+    const timed = this.trial.lastSuccessFrame !== null
+    if (timed) {
+      this.gradeTelemetry.timedSteps += 1
+      if (isLooseTiming(frames, step, prev, true)) this.gradeTelemetry.looseSteps += 1
+      else this.gradeTelemetry.tightCancels += 1
+    }
+    if (step.chargeDir && step.chargeFrames) {
+      const live = liveChargeFrames(this.charge, step.chargeDir)
+      const available = chargeAvailable(this.charge, step.chargeDir)
+      if (live < step.chargeFrames && available >= step.chargeFrames) {
+        this.gradeTelemetry.dirtyCharge += 1
+      }
+    }
+  }
+
+  private finishGrade(ok: boolean) {
+    this.lastIntegrity = measureIntegrity(this.runSnaps, this.socdMode)
+    this.lastGrade = gradeExecution(ok, this.gradeTelemetry)
   }
 
   snapshot(): TrainerSnapshot {
@@ -367,6 +440,8 @@ export class TrainerEngine {
       lastSnap: this.lastSnap,
       airborne: this.airborne,
       airTimer: this.airTimer,
+      lastGrade: this.lastGrade,
+      lastIntegrity: this.lastIntegrity,
     }
   }
 }

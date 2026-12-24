@@ -21,6 +21,13 @@ export interface LeaderboardEntry {
   stages: number
   consistency: number
   rules: string
+  perfectPct?: number
+  socdMode?: string
+  integrityVerified?: boolean
+  integritySummary?: string
+  minHoldFrames?: number
+  impossibleSimultaneousOpposites?: number
+  humanTimingVarianceMs?: number
 }
 
 export interface LeaderboardQuery {
@@ -50,6 +57,10 @@ export function loadProfile(): PlayerProfile {
 
 export function saveProfile(profile: PlayerProfile) {
   localStorage.setItem(PROFILE_KEY, JSON.stringify(profile))
+}
+
+export function loadAllLocalRuns(): LeaderboardEntry[] {
+  return readBoard()
 }
 
 function readBoard(): LeaderboardEntry[] {
@@ -88,7 +99,13 @@ export class LocalLeaderboardAdapter implements LeaderboardAdapter {
   }
 }
 
-export const leaderboardAdapter: LeaderboardAdapter = new LocalLeaderboardAdapter()
+export const localLeaderboardAdapter: LeaderboardAdapter = new LocalLeaderboardAdapter()
+
+export let leaderboardAdapter: LeaderboardAdapter = localLeaderboardAdapter
+
+export function setLeaderboardAdapter(adapter: LeaderboardAdapter) {
+  leaderboardAdapter = adapter
+}
 
 export function formatTime(ms: number): string {
   const clamped = Math.max(0, ms)
@@ -108,6 +125,8 @@ export function runReceipt(entry: LeaderboardEntry): string {
     `Clean clears: ${entry.cleanClears}/${entry.stages}`,
     `Attempts: ${entry.attempts}`,
     `Consistency: ${entry.consistency}%`,
+    `Perfect: ${entry.perfectPct ?? 0}%`,
+    `Integrity: ${entry.integritySummary ?? (entry.integrityVerified ? 'SOCD Verified' : 'Unverified')}`,
     `Rules: ${entry.rules}`,
   ].join('\n')
 }

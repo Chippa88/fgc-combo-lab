@@ -76,11 +76,11 @@ export function LeaderboardPanel({ boardId, stealth, refreshKey }: Props) {
             value={profile.controller}
             onChange={(e) => updateProfile({ ...profile, controller: e.target.value })}
           >
-            <option>Hitbox</option>
-            <option>Leverless</option>
-            <option>Fightstick</option>
-            <option>Pad</option>
-            <option>Keyboard</option>
+            <option value="Hitbox">{stealth ? 'Device A' : 'Hitbox'}</option>
+            <option value="Leverless">{stealth ? 'Device B' : 'Leverless'}</option>
+            <option value="Fightstick">{stealth ? 'Device C' : 'Fightstick'}</option>
+            <option value="Pad">{stealth ? 'Device D' : 'Pad'}</option>
+            <option value="Keyboard">{stealth ? 'Device E' : 'Keyboard'}</option>
           </select>
         </label>
       </div>
@@ -92,11 +92,16 @@ export function LeaderboardPanel({ boardId, stealth, refreshKey }: Props) {
               {i + 1}. {row.tag}
             </b>
             <span>
-              {row.controller} · {row.date}
+              {stealth ? 'Device' : row.controller} · {row.date}
             </span>
             <em>
               {metric === 'time' ? formatTime(row.timeMs) : `${row.consistency}% · ${row.attempts} att`}
             </em>
+            {row.integrityVerified === true && (
+              <span className="socd-badge" data-testid={`socd-verified-${i}`}>
+                {stealth ? 'Clean scan' : row.integritySummary || 'SOCD Verified'}
+              </span>
+            )}
             <button
               type="button"
               data-testid={`copy-receipt-${i}`}

@@ -9,9 +9,11 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "sync-data": "node scripts/sync-roster-data.mjs",
-    "validate-tracks": "node scripts/validate-tracks.mjs"
+    "validate-tracks": "node scripts/validate-tracks.mjs",
+    "test": "vitest run"
   },
   "dependencies": {
+    "@supabase/supabase-js": "2.89.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -21,7 +23,9 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "oxlint": "^1.98.0",
+    "puppeteer-core": "^24.15.0",
     "typescript": "~7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.5",
+    "vitest": "^3.2.4"
   }
 }

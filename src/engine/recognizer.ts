@@ -102,6 +102,9 @@ export function evaluateStep(args: {
   } else if (!step.dash && step.buttons.length === 0 && step.motion !== 'none') {
     const motion = matchMotion(step.motion, snaps, leniency)
     if (!motion.ok) return { type: 'pending' }
+  } else if (step.anyButtons?.length) {
+    const hit = step.anyButtons.some((id) => snap.pressed.includes(id) || snap.held.includes(id))
+    if (!hit) return { type: 'pending' }
   } else {
     const btn = buttonsMatch(game, step.buttons, snap, snaps, leniency)
     if (!btn.ok) {
