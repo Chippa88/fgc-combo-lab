@@ -170,6 +170,8 @@ npm run build
 
 `npm run dev` starts the local trainer. `npm run build` typechecks the project and writes a production build. `npm run sync-data` refreshes wiki-backed roster files.
 
+GitHub Pages serves the production build from `https://chippa88.github.io/fgc-combo-lab/`. Pushes to `main` run `.github/workflows/deploy-pages.yml`, which builds with `VITE_BASE_PATH=/fgc-combo-lab/` so roster JSON, the favicon, and share links stay under that subpath. In the repository settings, set Pages to deploy from GitHub Actions.
+
 Progress, settings, display toggles, keybinds, Move-Dex mastery, and custom trials stay in `localStorage` unless cloud sync is configured. Confirm audio is muted by default.
 
 ```bash

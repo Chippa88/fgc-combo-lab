@@ -1,5 +1,6 @@
 import type { GameId } from '../engine/types'
 import { GAME_IDS } from '../engine/types'
+import { appBaseHref } from '../data/publicUrl'
 
 export type KudosBadgeId =
   | 'ggs'
@@ -276,8 +277,12 @@ export function readProfileFromLocation(search = window.location.search): string
   return handle?.trim() || null
 }
 
-export function profileShareUrl(handle: string, origin = window.location.origin): string {
-  const url = new URL(origin)
+export function profileShareUrl(
+  handle: string,
+  origin = window.location.origin,
+  pathname = window.location.pathname,
+): string {
+  const url = new URL(appBaseHref(origin, pathname))
   url.searchParams.set('profile', handle)
   return url.toString()
 }

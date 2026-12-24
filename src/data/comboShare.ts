@@ -1,4 +1,5 @@
 import { parseMoveStep } from './notation'
+import { appBaseHref } from './publicUrl'
 import type { GameDef, GameId, TrialDef, TrialStep } from '../engine/types'
 import { GAME_IDS } from '../engine/types'
 
@@ -90,8 +91,12 @@ export function readComboFromLocation(search = window.location.search): ComboSha
   return decodeComboShare(raw)
 }
 
-export function comboShareUrl(payload: ComboSharePayload, origin = window.location.origin): string {
-  const url = new URL(origin)
+export function comboShareUrl(
+  payload: ComboSharePayload,
+  origin = window.location.origin,
+  pathname = window.location.pathname,
+): string {
+  const url = new URL(appBaseHref(origin, pathname))
   url.searchParams.set('combo', encodeComboShare(payload))
   return url.toString()
 }

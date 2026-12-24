@@ -1,4 +1,5 @@
 import type { Session, SupabaseClient, User } from '@supabase/supabase-js'
+import { appBaseHref } from '../data/publicUrl'
 import type { GameId } from '../engine/types'
 import {
   loadMastery,
@@ -65,7 +66,7 @@ export async function signInWithProvider(provider: 'google' | 'github' | 'discor
   if (!supabase) throw new Error('Supabase is not configured')
   const { error } = await supabase.auth.signInWithOAuth({
     provider,
-    options: { redirectTo: window.location.origin },
+    options: { redirectTo: appBaseHref() },
   })
   if (error) throw error
 }
@@ -75,7 +76,7 @@ export async function signInWithMagicLink(email: string) {
   if (!supabase) throw new Error('Supabase is not configured')
   const { error } = await supabase.auth.signInWithOtp({
     email,
-    options: { emailRedirectTo: window.location.origin },
+    options: { emailRedirectTo: appBaseHref() },
   })
   if (error) throw error
 }
