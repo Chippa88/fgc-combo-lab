@@ -872,7 +872,15 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   border-radius: var(--radius);
 }
 .frame-data-cells { display: flex; flex-wrap: wrap; gap: 8px 12px; }
-.frame-data-cells span { display: block; color: var(--muted); font-size: 10px; text-transform: uppercase; }
+.frame-data-cells span,
+.frame-data-cells .frame-tip.stacked {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.frame-data-bar b { font-family: var(--mono); }
 .frame-data-bar b.plus, .plus { color: #4ADE80; }
 .frame-data-bar b.minus, .minus { color: #F87171; }
 .training-stage {
@@ -931,7 +939,22 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   height: 100%;
   background: #fff;
 }
-.meter-adv { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+.meter-adv { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 6px; font-size: 12px; color: var(--muted); }
+.meter-legend { display: inline-flex; align-items: center; gap: 5px; }
+.meter-legend .swatch { width: 8px; height: 8px; border-radius: 1px; display: inline-block; }
+.meter-legend .swatch.startup { background: #22C55E; }
+.meter-legend .swatch.active { background: #EC4899; }
+.meter-legend .swatch.recovery { background: #3B82F6; }
+.meter-legend .swatch.stun { background: #EAB308; }
+.meter-adv-pill {
+  display: inline-flex;
+  gap: 8px;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #0E1016;
+  font-family: var(--mono);
+}
 .meter-derived, .meter-flash { color: #9CA3AF; }
 .app.is-stealth .training-stage { display: none; }
 .history { min-width: 0; }

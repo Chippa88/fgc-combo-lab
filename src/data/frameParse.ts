@@ -35,6 +35,8 @@ export interface ParsedMoveFrames {
   cells: FrameCell[]
   stunCells: FrameCell[]
   onHitLabel: string
+  onHitDerived: boolean
+  onHitTooltip: string | null
   onBlockLabel: string
   cancelTags: string[]
   cancelLabel: string
@@ -100,7 +102,7 @@ function stripFlash(startup: string): string {
   return startup.replace(/\(\d+\s*Flash\)/gi, '').replace(/\d+\s*Flash/gi, '')
 }
 
-function parseStartup(startup: string | null): {
+function parseStartup(startup: string | null, gameId?: GameId): {
   listed: number | null
   cells: FrameCell[]
   flashTag: string | null
@@ -126,7 +128,7 @@ function parseStartup(startup: string | null): {
   const cells = repeat(startupCells, 'startup', false, String(startupCells))
   const range = cleaned.match(/(\d+)\s*[~～-]\s*(\d+)/)
   const rangeMax = range ? Number(range[2]) : null
-  if (rangeMax !== null && rangeMax > listed) {
+  if (gameId !== 'tekken8' && rangeMax !== null && rangeMax > listed) {
     cells.push(...repeat(rangeMax - listed, 'startup', true, `${listed}~${rangeMax}`, 'startup range'))
   }
   const plus = cleaned.match(/(\d+)\s*\+\s*(\d+)/)
@@ -141,8 +143,68 @@ function isUnknownActiveToken(active: string): boolean {
   return /until\s*(land|landing|hit|l)\b|^p$|^projectile$/i.test(active.trim())
 }
 
-function parseActive(active: string | null): { cells: FrameCell[]; exact: number | null; unknown: boolean } {
+function tekkenActiveFromStartup(startup: string | null): { cells: FrameCell[]; exact: number } | null {
+  if (!startup) return null
+  const match = startup.match(/i\s*(\d+)(?:\s*[~～]\s*(\d+))?/i)
+  if (!match) return null
+  const start = Number(match[1])
+  const end = match[2] ? Number(match[2]) : start
+  if (!Number.isFinite(start) || !Number.isFinite(end) || end < start) return null
+  const count = end - start + 1
+  return {
+    cells: repeat(count, 'active', false, undefined, 'from iN~M'),
+    exact: count,
+  }
+}
+
+function parseAttackLevel(move: MoveData, gameId?: GameId): number | null {
+  if (gameId !== 'bbcf' && gameId !== 'dbfz') return null
+  const blob = `${move.notes ?? ''} ${move.guard ?? ''} ${move.cancel ?? ''} ${move.name ?? ''}`
+  const match =
+    blob.match(/\battack\s*level\s*[:.]?\s*(?:lv\.?\s*)?([0-5])\b/i) ??
+    blob.match(/\blv\.?\s*([0-5])\b/i)
+  if (!match) return null
+  const level = Number(match[1])
+  if (gameId === 'bbcf' && level >= 0 && level <= 5) return level
+  if (gameId === 'dbfz' && level >= 0 && level <= 4) return level
+  return null
+}
+
+function formatAdvantage(n: number): string {
+  if (n > 0) return `+${n}`
+  return String(n)
+}
+
+function deriveOnHit(move: MoveData, gameId?: GameId): { label: string; derived: boolean; tooltip: string | null } {
+  const listed = listedAdvantage(move.onHit)
+  if (listed !== '—') return { label: listed, derived: false, tooltip: null }
+  const level = parseAttackLevel(move, gameId)
+  const block = advantageNumber(move.onBlock)
+  if (level === null || block === null) return { label: '—', derived: false, tooltip: null }
+  if (gameId === 'bbcf') {
+    return { label: formatAdvantage(block + 1), derived: true, tooltip: 'derived from Attack Level' }
+  }
+  if (gameId === 'dbfz') {
+    const deltas = [3, 5, 3, 5, 7]
+    return {
+      label: formatAdvantage(block + (deltas[level] ?? 0)),
+      derived: true,
+      tooltip: 'derived from Attack Level',
+    }
+  }
+  return { label: '—', derived: false, tooltip: null }
+}
+
+function parseActive(
+  active: string | null,
+  gameId?: GameId,
+  startup?: string | null,
+): { cells: FrameCell[]; exact: number | null; unknown: boolean } {
   if (active == null || !String(active).trim() || String(active).trim() === '-') {
+    if (gameId === 'tekken8') {
+      const derived = tekkenActiveFromStartup(startup ?? null)
+      if (derived) return { cells: derived.cells, exact: derived.exact, unknown: false }
+    }
     return {
       cells: repeat(2, 'unknown', true, '?', 'active frames not listed'),
       exact: null,
@@ -345,7 +407,6 @@ function buildStunCells(
 }
 
 export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedMoveFrames {
-  void gameId
   if (!move) {
     return {
       startupListed: null,
@@ -360,6 +421,8 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
       cells: [cell('unknown', true, '—')],
       stunCells: [],
       onHitLabel: '—',
+      onHitDerived: false,
+      onHitTooltip: null,
       onBlockLabel: '—',
       cancelTags: [],
       cancelLabel: '',
@@ -370,22 +433,23 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
     }
   }
 
-  const startup = parseStartup(move.startup)
-  const active = parseActive(move.active)
+  const startup = parseStartup(move.startup, gameId)
+  const active = parseActive(move.active, gameId, move.startup)
   const recovery = parseRecovery(move.recovery, move.total, startup.listed, active.exact)
   const cells = [...startup.cells, ...active.cells, ...recovery.cells]
   const firstActiveIndex = startup.cells.length
   const cancelTags = parseCancelTags(move.cancel)
-  const onHitLabel = listedAdvantage(move.onHit)
+  const derivedHit = deriveOnHit(move, gameId)
+  const onHitLabel = derivedHit.label
   const onBlockLabel = listedAdvantage(move.onBlock)
   const stunCells =
-    move.onHit == null
+    onHitLabel === '—'
       ? []
       : buildStunCells(
           firstActiveIndex,
           recovery.exact,
           active.exact,
-          move.onHit,
+          onHitLabel,
           move.onBlock,
         )
 
@@ -402,6 +466,8 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
     cells,
     stunCells,
     onHitLabel,
+    onHitDerived: derivedHit.derived,
+    onHitTooltip: derivedHit.tooltip,
     onBlockLabel,
     cancelTags,
     cancelLabel: cancelTags.length ? `Cancelable: ${cancelTags.join(' / ')}` : '',

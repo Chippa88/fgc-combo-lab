@@ -48,48 +48,67 @@ function posePath(pose: PoseId): Path2D {
   const down = pose === 'knockdown'
   const hit = pose === 'hitstun'
   const block = pose === 'blockstun'
-  const y = down ? 22 : crouch ? 16 : air ? -18 : 0
-  const lean = hit ? -8 : block ? -4 : pose === 'rush_dash_special' ? 8 : 0
-  p.moveTo(-11 + lean, -28 + y)
-  p.lineTo(10 + lean, -28 + y)
-  p.lineTo(13, -4 + y)
-  p.lineTo(-12, -4 + y)
+  const y = down ? 12 : crouch ? 14 : air ? -10 : 0
+  const lean = hit ? -7 : block ? -3 : pose === 'rush_dash_special' ? 6 : 2
+
+  p.ellipse(4 + lean, -62 + y, 7.4, 8.6, -0.18, 0, Math.PI * 2)
+  p.moveTo(-8 + lean, -52 + y)
+  p.lineTo(12 + lean, -54 + y)
+  p.lineTo(15, -30 + y)
+  p.lineTo(9, -20 + y)
+  p.lineTo(-11, -19 + y)
+  p.lineTo(-14 + lean, -32 + y)
   p.closePath()
+
   if (down) {
-    limb(p, -8, 8, -28, 16, 4)
-    limb(p, 6, 8, 30, 14, 4)
+    limb(p, -6, -2, -28, 0, 3.6)
+    limb(p, 8, -2, 30, 0, 3.6)
   } else {
-    limb(p, -6, -2 + y, -10, 28 + y, 4.2)
-    limb(p, 6, -2 + y, pose === 'crouch_low_sweep' ? 26 : 12, 28 + y, 4.2)
+    limb(p, -6, -18 + y, -14, crouch ? -8 + y : -10, 4)
+    limb(p, -14, crouch ? -8 + y : -10, -9, 0, 3.3)
+    if (pose === 'crouch_low_sweep') {
+      limb(p, 6, -12 + y, 34, -10 + y, 4)
+      limb(p, 34, -10 + y, 68, -8 + y, 3.3)
+    } else {
+      limb(p, 6, -18 + y, 12, crouch ? -9 + y : -11, 4)
+      limb(p, 12, crouch ? -9 + y : -11, 18, 0, 3.3)
+    }
   }
-  const armY = crouch ? 2 : -16
+
+  const guardY = crouch ? -28 : -38
   if (pose === 'stand_light' || pose === 'crouch_light') {
-    limb(p, 8 + lean, armY + y, 34, armY - 4 + y, 3.2)
-    limb(p, -8 + lean, armY + 4 + y, -16, 6 + y, 3)
+    limb(p, 10 + lean, guardY + y, 30, guardY - 2 + y, 3)
+    limb(p, -2 + lean, guardY + 4 + y, 12, guardY - 8 + y, 2.8)
   } else if (pose === 'stand_medium' || pose === 'crouch_heavy' || pose === 'overhead') {
-    limb(p, 8 + lean, armY + y, 40, pose === 'overhead' ? armY - 16 + y : armY - 2 + y, 3.6)
-    limb(p, -8 + lean, armY + 4 + y, -18, 8 + y, 3)
-  } else if (pose === 'stand_heavy' || pose === 'crouch_low_sweep' || pose === 'rush_dash_special') {
-    limb(p, 8 + lean, armY + 2 + y, 44, pose === 'crouch_low_sweep' ? 18 + y : armY + 4 + y, 4)
-    limb(p, -8 + lean, armY + 4 + y, -20, 10 + y, 3.2)
+    limb(p, 10 + lean, guardY + y, 34, pose === 'overhead' ? guardY - 14 + y : guardY + y, 3.3)
+    limb(p, -2 + lean, guardY + 4 + y, 12, guardY - 8 + y, 2.8)
+  } else if (pose === 'stand_heavy' || pose === 'rush_dash_special') {
+    limb(p, 10 + lean, guardY + 2 + y, 36, guardY + 4 + y, 3.6)
+    limb(p, -2 + lean, guardY + 4 + y, 10, guardY - 6 + y, 2.8)
+  } else if (pose === 'crouch_low_sweep') {
+    limb(p, 8, guardY + y, 18, guardY - 6 + y, 3)
+    limb(p, -2, guardY + 4 + y, 10, guardY - 4 + y, 2.8)
   } else if (pose === 'fireball_proj') {
-    limb(p, 8, armY + y, 28, armY + 2 + y, 3.4)
-    limb(p, -6, armY + 2 + y, 18, armY + 8 + y, 3.2)
+    limb(p, 10, guardY + y, 26, guardY + 2 + y, 3.1)
+    limb(p, -2, guardY + 3 + y, 18, guardY + 8 + y, 2.9)
   } else if (pose === 'dp_rising_aa') {
-    limb(p, 4, armY + y, 16, armY - 28 + y, 3.6)
-    limb(p, -8, armY + 4 + y, -14, 4 + y, 3)
+    limb(p, 6, guardY + y, 14, guardY - 22 + y, 3.3)
+    limb(p, -2, guardY + 4 + y, 10, guardY - 6 + y, 2.8)
   } else if (pose === 'command_grab_throw') {
-    limb(p, 8, armY + 2 + y, 30, armY + 6 + y, 3.6)
-    limb(p, -8, armY + 2 + y, 26, armY + 12 + y, 3.6)
+    limb(p, 10, guardY + 2 + y, 28, guardY + 6 + y, 3.3)
+    limb(p, -2, guardY + 2 + y, 24, guardY + 10 + y, 3.1)
   } else if (pose === 'jump_air') {
-    limb(p, 8, armY + y, 22, armY + 10 + y, 3.2)
-    limb(p, -8, armY + y, -20, armY + 8 + y, 3.2)
+    limb(p, 8, guardY + y, 20, guardY + 8 + y, 3)
+    limb(p, -4, guardY + y, -16, guardY + 6 + y, 3)
   } else if (block) {
-    limb(p, 6, armY + y, 16, armY - 10 + y, 3.4)
-    limb(p, -4, armY + 2 + y, 14, armY - 2 + y, 3.4)
+    limb(p, 8, guardY + y, 16, guardY - 10 + y, 3.2)
+    limb(p, -2, guardY + 2 + y, 14, guardY - 4 + y, 3.1)
+  } else if (hit) {
+    limb(p, 6, guardY + 2 + y, -8, guardY + 10 + y, 3)
+    limb(p, -4, guardY + 4 + y, -14, guardY + 12 + y, 2.8)
   } else {
-    limb(p, 8 + lean, armY + y, 16, 4 + y, 3.2)
-    limb(p, -8 + lean, armY + y, -16, 6 + y, 3.2)
+    limb(p, 10 + lean, guardY + y, 18, guardY - 10 + y, 3.1)
+    limb(p, -2 + lean, guardY + 3 + y, 12, guardY - 8 + y, 2.9)
   }
   return p
 }
@@ -110,6 +129,7 @@ export function TrainingStageCanvas({
 
   const clockRef = useRef<StageClock>(createStageClock())
   const healthRef = useRef(100)
+  const healthTrailRef = useRef(100)
   const lastStepRef = useRef(0)
   const lastStatusRef = useRef('idle')
   const sparkRef = useRef(0)
@@ -147,6 +167,7 @@ export function TrainingStageCanvas({
       const view = viewRef.current
       if (snap.trial.status === 'running' && lastStatusRef.current !== 'running') {
         healthRef.current = 100
+        healthTrailRef.current = 100
         sparkKindRef.current = null
         recoilRef.current = 0
       }
@@ -198,33 +219,51 @@ export function TrainingStageCanvas({
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       const W = cssW
       const H = cssH
-      const groundY = H * 0.78
+      const groundY = H * 0.86
       const side = snap?.side ?? 'p1'
       const facing = facingSign(side)
-      const attackerX = side === 'p2' ? W * 0.65 : W * 0.35
-      const dummyX = W - attackerX
+      const attackerX = side === 'p2' ? W * 0.6 : W * 0.4
+      const dummyX = side === 'p2' ? W * 0.4 : W * 0.6
 
       ctx.fillStyle = '#0B0E14'
       ctx.fillRect(0, 0, W, H)
-      ctx.strokeStyle = 'rgba(90, 110, 140, 0.28)'
+      const vanishX = W * 0.5
+      const vanishY = groundY - Math.max(28, H * 0.18)
+      ctx.strokeStyle = 'rgba(90, 110, 140, 0.22)'
       ctx.lineWidth = 1
-      for (let i = 0; i < 8; i += 1) {
-        const y = groundY + i * 8
+      for (let i = -7; i <= 7; i += 1) {
+        ctx.beginPath()
+        ctx.moveTo(vanishX, vanishY)
+        ctx.lineTo(vanishX + i * (W / 8), H)
+        ctx.stroke()
+      }
+      for (let i = 0; i < 5; i += 1) {
+        const y = groundY + i * ((H - groundY) / 4)
         ctx.beginPath()
         ctx.moveTo(0, y)
         ctx.lineTo(W, y)
         ctx.stroke()
       }
-      for (let t = 0.5; t <= 2.0; t += 0.5) {
-        const x = W * 0.5 + facing * t * 36
-        ctx.fillStyle = 'rgba(168, 176, 194, 0.7)'
-        ctx.font = '10px sans-serif'
-        ctx.fillText(t.toFixed(1), x, groundY + 16)
+      const bodyPx = Math.max(36, W * 0.055)
+      ctx.fillStyle = 'rgba(168, 176, 194, 0.78)'
+      ctx.font = '11px sans-serif'
+      for (const t of [0.5, 1, 1.5, 2]) {
+        const x = attackerX + facing * t * bodyPx
+        ctx.fillRect(x, groundY + 2, 1, 5)
+        ctx.fillText(t.toFixed(1), x - 8, Math.min(H - 3, groundY + 14))
       }
+      ctx.fillStyle = 'rgba(168, 176, 194, 0.7)'
+      ctx.fillText(side === 'p2' ? 'P2' : 'P1', 10, 16)
+      ctx.fillText('DUMMY', W - 52, 16)
 
       const frozen = clock.visualFrozen
       if (!frozen && recoilRef.current > 0) recoilRef.current *= 0.82
       if (!frozen && sparkRef.current > 0) sparkRef.current -= 1
+      if (healthTrailRef.current > healthRef.current) {
+        healthTrailRef.current = Math.max(healthRef.current, healthTrailRef.current - 1.4)
+      } else {
+        healthTrailRef.current = healthRef.current
+      }
 
       const stepIndex = snap?.trial.stepIndex ?? 0
       const lastSuccess = snap?.trial.lastSuccessFrame ?? null
@@ -243,10 +282,10 @@ export function TrainingStageCanvas({
       const drawFighter = (x: number, pose: PoseId, fill: string, rim: string, face: number) => {
         ctx.save()
         ctx.translate(x, groundY)
-        ctx.scale(face * 1.55, 1.55)
+        ctx.scale(face * 1.62, 1.62)
         ctx.fillStyle = 'rgba(0,0,0,0.35)'
         ctx.beginPath()
-        ctx.ellipse(0, 4, 22, 6, 0, 0, Math.PI * 2)
+        ctx.ellipse(2, 3, 20, 5, 0, 0, Math.PI * 2)
         ctx.fill()
         let path = paths.current.get(pose)
         if (!path) {
@@ -256,33 +295,39 @@ export function TrainingStageCanvas({
         ctx.fillStyle = fill
         ctx.fill(path)
         ctx.strokeStyle = rim
-        ctx.lineWidth = 1.4
+        ctx.lineWidth = 1.35
         ctx.stroke(path)
-        const headY = pose === 'knockdown' ? -8 : pose.startsWith('crouch') ? -22 : pose === 'jump_air' || pose === 'dp_rising_aa' ? -52 : -38
-        ctx.beginPath()
-        ctx.arc(pose === 'hitstun' ? -6 : 0, headY, 8, 0, Math.PI * 2)
-        ctx.fillStyle = fill
-        ctx.fill()
+        const visorY = pose === 'knockdown' ? -50 : pose.startsWith('crouch') ? -48 : pose === 'jump_air' || pose === 'dp_rising_aa' ? -72 : -62
         ctx.strokeStyle = rim
+        ctx.lineWidth = 1.6
+        ctx.beginPath()
+        ctx.moveTo(6, visorY)
+        ctx.lineTo(12, visorY - 1)
         ctx.stroke()
         ctx.restore()
       }
 
-      drawFighter(attackerX, attackerPose, '#2A3344', view.accent, facing)
-      const dummyShift = facing * recoilRef.current
-      drawFighter(dummyX + dummyShift, defender, '#303848', '#9AA6BA', -facing)
+      drawFighter(attackerX, attackerPose, '#1D2433', view.accent, facing)
+      const dummyShift = facing * recoilRef.current * 0.45
+      drawFighter(dummyX + dummyShift, defender, '#232936', '#8B97AB', -facing)
       ctx.fillStyle = defender === 'blockstun' ? '#7DD3FC' : defender === 'hitstun' ? '#F59E0B' : '#64748B'
       ctx.beginPath()
-      ctx.arc(dummyX + dummyShift, groundY - 58, 3.5, 0, Math.PI * 2)
+      ctx.arc(dummyX + dummyShift - facing * 12, groundY - 86, 3.2, 0, Math.PI * 2)
       ctx.fill()
 
-      ctx.fillStyle = '#1F2937'
-      ctx.fillRect(dummyX - 28, 12, 56, 6)
+      const barW = 78
+      const barX = dummyX - barW / 2
+      ctx.fillStyle = '#0E121A'
+      ctx.fillRect(barX, 22, barW, 8)
+      ctx.strokeStyle = '#3A4356'
+      ctx.strokeRect(barX + 0.5, 22.5, barW - 1, 7)
+      ctx.fillStyle = 'rgba(255,255,255,0.55)'
+      ctx.fillRect(barX + 1, 23, (barW - 2) * (healthTrailRef.current / 100), 6)
       ctx.fillStyle = '#F59E0B'
-      ctx.fillRect(dummyX - 28, 12, 56 * (healthRef.current / 100), 6)
+      ctx.fillRect(barX + 1, 23, (barW - 2) * (healthRef.current / 100), 6)
 
-      const sparkX = (attackerX + dummyX) / 2
-      const sparkY = groundY - 28
+      const sparkX = dummyX + dummyShift - facing * 14
+      const sparkY = groundY - 58
       if (sparkKindRef.current === 'hit' && sparkRef.current > 0) {
         const g = ctx.createRadialGradient(sparkX, sparkY, 2, sparkX, sparkY, 22)
         g.addColorStop(0, 'rgba(251, 191, 36, 0.95)')

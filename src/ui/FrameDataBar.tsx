@@ -131,18 +131,24 @@ export function FrameDataBar({
           </div>
           <div>
             <span>{stealth ? 'Hit' : 'On Hit'}</span>
-            <b data-testid="strip-onhit">{parsed.onHitLabel}</b>
+            <b
+              data-testid="strip-onhit"
+              className={blockClass(parsed.onHitLabel)}
+              title={parsed.onHitTooltip ?? undefined}
+            >
+              {parsed.onHitLabel}
+            </b>
           </div>
           <div>
             <button
               type="button"
-              className="frame-tip"
+              className="frame-tip stacked"
               data-testid="tip-onBlock"
               onClick={() => setTip('onBlock')}
             >
               {stealth ? 'Block' : 'On Block'}
             </button>
-            <b data-testid="strip-onblock" className={blockClass(liveMove?.onBlock)}>
+            <b data-testid="strip-onblock" className={blockClass(parsed.onBlockLabel)}>
               {parsed.onBlockLabel}
             </b>
           </div>
@@ -226,11 +232,25 @@ export function FrameDataBar({
             </div>
           </div>
           <div className="meter-adv">
-            <span data-testid="frame-adv-hit" className={blockClass(liveMove?.onHit)}>
-              {stealth ? 'Hit' : 'On Hit'} {parsed.onHitLabel}
+            <span className="meter-legend">
+              <i className="swatch startup" /> {stealth ? 'Wind-up' : 'Startup (S-1)'}
             </span>
-            <span data-testid="frame-adv-block" className={blockClass(liveMove?.onBlock)}>
-              {stealth ? 'Guard' : 'On Block'} {parsed.onBlockLabel}
+            <span className="meter-legend">
+              <i className="swatch active" /> {stealth ? 'Hit window' : 'Active'}
+            </span>
+            <span className="meter-legend">
+              <i className="swatch recovery" /> {stealth ? 'Recover' : 'Recovery'}
+            </span>
+            <span className="meter-legend">
+              <i className="swatch stun" /> {stealth ? 'Stun' : 'Stun'}
+            </span>
+            <span className="meter-adv-pill">
+              <b data-testid="frame-adv-hit" className={blockClass(parsed.onHitLabel)} title={parsed.onHitTooltip ?? undefined}>
+                {p1Label} {parsed.onHitLabel}
+              </b>
+              <b data-testid="frame-adv-block" className={blockClass(parsed.onBlockLabel)}>
+                {p2Label} {parsed.onBlockLabel}
+              </b>
             </span>
             {parsed.recoveryDerived && (
               <span className="meter-derived" title="derived from Total">

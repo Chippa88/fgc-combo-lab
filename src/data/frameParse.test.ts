@@ -146,14 +146,71 @@ describe('honest frame parser', () => {
     expect(projectileTotal.recoveryDerived).toBe(false)
   })
 
-  it('never fabricates Tekken 8 active frames or BBCF/MBTL/DBFZ on-hit stun', () => {
-    const jin = loadMove('tekken8', 'jin', (m) => m.notation === '1')
-    const t8 = parseMoveFrames(jin, 'tekken8')
-    expect(jin.active).toBeNull()
-    expect(jin.startup).toBe('i10')
-    expect(t8.startupCells).toBe(9)
-    expect(t8.cells.filter((c) => c.kind === 'unknown' && c.hatched)).toHaveLength(2)
-    expect(t8.unknownActive).toBe(true)
+  it('reads Tekken 8 active frames from iN and iN~M startup when active is unlisted', () => {
+    const jab = loadMove('tekken8', 'jin', (m) => m.notation === '1')
+    const jabParsed = parseMoveFrames(jab, 'tekken8')
+    expect(jab.active).toBeNull()
+    expect(jab.startup).toBe('i10')
+    expect(jabParsed.startupListed).toBe(10)
+    expect(jabParsed.startupCells).toBe(9)
+    expect(jabParsed.activeCells).toBe(1)
+    expect(jabParsed.unknownActive).toBe(false)
+    expect(jabParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(1)
+    expect(jabParsed.cells.find((c) => c.kind === 'active')?.tooltip).toMatch(/from iN~M/)
+
+    const electric = loadMove('tekken8', 'jin', (m) => m.startup === 'i16~17' && m.active == null)
+    const electricParsed = parseMoveFrames(electric, 'tekken8')
+    expect(electricParsed.startupListed).toBe(16)
+    expect(electricParsed.activeCells).toBe(2)
+    expect(electricParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(2)
+    expect(electricParsed.cells.some((c) => c.kind === 'startup' && c.hatched)).toBe(false)
+
+    const ranged = loadMove('tekken8', 'shaheen', (m) => m.startup === 'i18~20' && m.active == null)
+    const rangedParsed = parseMoveFrames(ranged, 'tekken8')
+    expect(rangedParsed.startupListed).toBe(18)
+    expect(rangedParsed.activeCells).toBe(3)
+
+    const missing = parseMoveFrames(stub({ startup: null, active: null, recovery: 'r19' }), 'tekken8')
+    expect(missing.unknownActive).toBe(true)
+    expect(missing.cells.some((c) => c.kind === 'unknown' && c.hatched)).toBe(true)
+  })
+
+  it('derives BBCF/DBFZ grounded onHit from Attack Level and keeps MBTL / unlisted levels as —', () => {
+    const bbcf = parseMoveFrames(
+      stub({
+        startup: '7',
+        active: '2',
+        recovery: '10',
+        onHit: null,
+        onBlock: '-3',
+        notes: 'Attack Level Lv 2',
+      }),
+      'bbcf',
+    )
+    expect(bbcf.onHitLabel).toBe('-2')
+    expect(bbcf.onHitDerived).toBe(true)
+    expect(bbcf.onHitTooltip).toBe('derived from Attack Level')
+
+    const dbfz = parseMoveFrames(
+      stub({
+        startup: '6',
+        active: '3',
+        recovery: '13',
+        onHit: null,
+        onBlock: '-4',
+        notes: 'Lv 0',
+      }),
+      'dbfz',
+    )
+    expect(dbfz.onHitLabel).toBe('-1')
+    expect(dbfz.onHitDerived).toBe(true)
+    expect(dbfz.onHitTooltip).toBe('derived from Attack Level')
+
+    const dbfzLv4 = parseMoveFrames(
+      stub({ startup: '12', active: '4', recovery: '17', onHit: null, onBlock: '-5', notes: 'Lv 4' }),
+      'dbfz',
+    )
+    expect(dbfzLv4.onHitLabel).toBe('+2')
 
     for (const [game, character, notation] of [
       ['bbcf', 'ragna-the-bloodedge', '2A'],
@@ -164,7 +221,7 @@ describe('honest frame parser', () => {
       const parsed = parseMoveFrames(move, game)
       expect(move.onHit).toBeNull()
       expect(parsed.onHitLabel).toBe('—')
-      expect(parsed.stunCells).toHaveLength(0)
+      expect(parsed.onHitDerived).toBe(false)
     }
   })
 
@@ -195,8 +252,9 @@ describe('honest frame parser', () => {
       const move = loadMove(fixture.game, fixture.character, (m) => m.notation === fixture.notation)
       const parsed = parseMoveFrames(move, fixture.game)
       expect(parsed.cells.length).toBeGreaterThan(0)
-      if (move.onHit == null) expect(parsed.onHitLabel).toBe('—')
-      if (move.active == null) expect(parsed.unknownActive).toBe(true)
+      if (move.onHit == null && !parsed.onHitDerived) expect(parsed.onHitLabel).toBe('—')
+      if (move.active == null && fixture.game !== 'tekken8') expect(parsed.unknownActive).toBe(true)
+      if (fixture.game === 'tekken8' && move.startup) expect(parsed.unknownActive).toBe(false)
       const listedStartup = parsed.startupListed
       if (listedStartup !== null) {
         expect(parsed.startupCells).toBe(Math.max(0, listedStartup - 1))
