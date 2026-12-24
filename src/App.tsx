@@ -28,6 +28,7 @@ import { buildRhythmPlan } from './engine/rhythm'
 import { mirrorTrial, nextAlternateSide } from './engine/sides'
 import { publishLiveHud, resetLiveHudInputFlag } from './engine/liveHud'
 import { modeAfterCharacterSwitch, modeAfterGameSwitch } from './engine/modePreserve'
+import { shouldShowE2eControls } from './engine/e2eFlag'
 import { startFixedLoop, TrainerEngine } from './engine/trainer'
 import { gameAccent } from './data/gameAccent'
 import { type CharacterDef, type GameId, type LegendaryTier, type TrialDef } from './engine/types'
@@ -161,9 +162,8 @@ const KudosInbox = lazy(() => import('./ui/KudosInbox').then((m) => ({ default: 
 
 const DAILY_STAMP_KEY = 'combo-lab-daily-stamp'
 const E2E =
-  import.meta.env.DEV &&
   typeof window !== 'undefined' &&
-  new URLSearchParams(window.location.search).get('e2e') === '1'
+  shouldShowE2eControls(window.location.search, import.meta.env.DEV)
 
 
 export default function App() {
@@ -1478,6 +1478,7 @@ export default function App() {
           <div className="hud-layer hud-top">
             <LiveHealthBars stealth={stealth} />
             {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
+            <div className="hud-header-strip">
             <div className="trial-head">
               <div>
                 <p className="kicker">
@@ -1548,6 +1549,7 @@ export default function App() {
               <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
             )}
             <GradeBadge grade={lastGrade} stealth={stealth} hitspark={display.hitspark} />
+            </div>
             </div>
             {activeTrial?.trackKind === 'legendary' && (
               <LegendaryMeta trial={activeTrial} stealth={stealth} />

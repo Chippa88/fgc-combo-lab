@@ -1188,28 +1188,48 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   font-weight: 800;
   color: #F8FAFC;
 }
-.hud-top .trial-head,
-.hud-top .training-hud,
+.hud-header-strip,
 .hud-top .legendary-meta,
 .hud-top .gauntlet-hud {
   background: rgba(10, 14, 22, 0.72);
   border: 1px solid rgba(148, 163, 184, 0.22);
-  padding: 6px 8px;
+  padding: 4px 8px;
 }
+.hud-header-strip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  overflow: hidden;
+}
+.hud-header-strip .trial-head {
+  flex: 0 1 auto;
+  min-width: 0;
+  gap: 8px;
+}
+.hud-header-strip .trial-head .kicker { display: none; }
 .hud-top .stage h1,
-.training-viewport .trial-head h1 { font-size: 16px; }
-.hud-top .training-hud { flex-wrap: nowrap; overflow: hidden; }
+.training-viewport .trial-head h1 { font-size: 15px; }
+.hud-header-strip .statbox { gap: 4px; }
+.hud-header-strip .statbox div { padding: 3px 6px; min-width: 0; }
+.hud-top .training-hud {
+  flex: 1 1 auto;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  min-width: 0;
+}
 .hud-top .status-line { font-size: 11px; }
-.hud-top .pro-lab { padding: 4px 6px; }
+.hud-top .pro-lab { padding: 0; background: transparent; border: 0; }
+.hud-top .grade-badge { padding: 3px 8px; }
 .hud-left {
-  top: 168px;
+  top: 108px;
   bottom: auto;
   left: 8px;
-  width: 168px;
+  width: 236px;
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: calc(100% - 360px);
+  max-height: calc(100% - 300px);
   overflow: hidden;
 }
 .hud-left .history,
@@ -1231,13 +1251,23 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 }
 .hud-left .history li { padding: 2px 2px; font-size: 11px; }
 .hud-left .history h2 { margin: 0 0 4px; font-size: 10px; }
-.viz.compact { padding: 6px; display: block; }
-.viz.compact .pad { gap: 8px; }
+.viz.compact { padding: 6px; display: block; overflow: visible; }
+.viz.compact .pad { gap: 6px; align-items: flex-start; }
 .viz.compact .dirs { grid-template-columns: repeat(3, 22px); gap: 2px; }
-.viz.compact .cell, .viz.compact .atk { height: 22px; min-width: 22px; font-size: 10px; border-radius: 3px; }
-.viz.compact .atk { min-width: 28px; padding: 0 4px; }
+.viz.compact .attacks { gap: 3px; }
+.viz.compact .row { gap: 3px; flex-wrap: nowrap; }
+.viz.compact .cell, .viz.compact .atk {
+  height: 22px;
+  min-width: 22px;
+  font-size: 10px;
+  border-radius: 3px;
+  overflow: visible;
+  white-space: nowrap;
+}
+.viz.compact .atk { min-width: 30px; padding: 0 4px; }
+.viz.compact .macro { min-width: 32px; }
 .hud-bottom {
-  left: 184px;
+  left: 252px;
   right: 10px;
   bottom: 8px;
   transform: none;
@@ -1290,6 +1320,7 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 .charge-micro .bar { margin: 0; height: 6px; }
 .app.is-stealth .stage.training-viewport { background: #f4f4f4; }
 .app.is-stealth .hud-health,
+.app.is-stealth .hud-header-strip,
 .app.is-stealth .hud-top .trial-head,
 .app.is-stealth .hud-top .training-hud,
 .app.is-stealth .hud-left .history,
@@ -1329,7 +1360,8 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
     right: auto;
     pointer-events: auto;
   }
-  .hud-left { width: auto; max-height: none; overflow: visible; }
+  .hud-left { width: auto; max-height: none; overflow: visible; top: auto; }
+  .hud-header-strip { flex-wrap: wrap; }
   .hud-left .history, .hud-left .history ol { max-height: none; }
   .hud-bottom { width: auto; }
 }

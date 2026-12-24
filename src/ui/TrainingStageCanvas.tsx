@@ -295,7 +295,8 @@ export function TrainingStageCanvas({
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       const W = cssW
       const H = cssH
-      const groundY = H * 0.54
+      const shortView = H <= 740
+      const groundY = H * (shortView ? 0.60 : 0.54)
       const side = snap?.side ?? 'p1'
       const facing = facingSign(side)
       const attackerX = side === 'p2' ? W * 0.6 : W * 0.4
@@ -398,7 +399,9 @@ export function TrainingStageCanvas({
         lastPoseRef.current = attackerPoseId
       }
 
-      const scale = Math.max(2.15, Math.min(3.05, H / 188))
+      const scale = shortView
+        ? Math.max(1.72, Math.min(2.15, H / 250))
+        : Math.max(2.15, Math.min(3.05, H / 188))
       const dummyShift = facing * recoilRef.current * 0.45
       const wind = attackerPoseId === 'rush_dash_special' || attackerPoseId === 'dp_rising_aa' ? -facing * 0.55 : -facing * 0.12
       stepScarf(
