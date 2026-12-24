@@ -8,16 +8,20 @@ interface Props {
   open: boolean
   settings: DisplaySettings
   stealth: boolean
+  mascotEnabled: boolean
   onToggleOpen: () => void
   onChange: (next: DisplaySettings) => void
+  onMascotChange: (enabled: boolean) => void
 }
 
 export function DisplaySettingsPanel({
   open,
   settings,
   stealth,
+  mascotEnabled,
   onToggleOpen,
   onChange,
+  onMascotChange,
 }: Props) {
   return (
     <div className="display-wrap">
@@ -58,6 +62,17 @@ export function DisplaySettingsPanel({
               </li>
             ))}
           </ul>
+          {!stealth && (
+            <label className="check-row">
+              <input
+                type="checkbox"
+                data-testid="display-mascot"
+                checked={mascotEnabled}
+                onChange={(e) => onMascotChange(e.target.checked)}
+              />
+              Coach Mascot
+            </label>
+          )}
           <div className="seg" style={{ marginTop: 8 }}>
             <button
               type="button"

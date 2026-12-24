@@ -23,13 +23,14 @@ Each game has its full playable roster, notation, button layout, wiki-backed mov
 
 ## Practice Mode
 
-The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default training view is a full-viewport stage: the canvas sits behind translucent overlays for health bars, input history, the virtual pad, the combo rail, and the SF6 frame meter.
+The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default training view is a full-viewport stage: the canvas sits behind translucent overlays for health bars, input history, the virtual pad, the combo rail, and the SF6 frame meter. Primary navigation is four tabs — **Train**, **Moves / Frame Data**, **Custom Lab**, and **Profile** — with Train sub-modes for Trials, Moves, Motion, Rehearsal, Legendary, and Boss Rush.
 
 ### Display Settings
 
 Open **Display** on the trainer page to toggle every HUD element independently. Choices persist in `localStorage`. **Reset Defaults** restores the compact Practice Mode layout, with the Move List closed until you open it.
 
 - **Training Dummy Stage** — HTML5 canvas training view with original mannequin silhouettes, hit/block confirms, and P1/P2 mirroring
+- **Coach Mascot** — optional corner badge / trial-clear stamp, on by default, stored in `localStorage`, and hidden in Stealth Mode
 - **Frame Meter** — SF6-style cell meter: Startup (green, `S-1` cells), Active (magenta from frame `S`), Recovery (blue), and opponent stun, plus On-Hit / On-Block advantage. Missing wiki fields stay hatched or `—`.
 - **Attack & Frame Data Strip** — move name, notation, guard level, startup, active, recovery, on-hit, on-block, damage, and cancel properties
 - **Input History** — 60 Hz scrolling feed with frame hold counts

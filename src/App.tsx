@@ -129,8 +129,21 @@ import {
 } from './storage/proLab'
 import { AccountModal } from './ui/AccountModal'
 import { CharacterPicker } from './ui/CharacterPicker'
+import { CoachMascot } from './ui/CoachMascot'
 import { CommandPalette } from './ui/CommandPalette'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
+import {
+  PRIMARY_TABS,
+  TRAIN_SUBMODES,
+  isTrainMode,
+  primaryTabForMode,
+} from './ui/navModel'
+import {
+  coachMascotSrc,
+  loadMascotEnabled,
+  mascotVisible,
+  saveMascotEnabled,
+} from './storage/mascot'
 import { FrameDataBar } from './ui/FrameDataBar'
 import { TrainingStageCanvas } from './ui/TrainingStageCanvas'
 import { GamePicker } from './ui/GamePicker'
@@ -203,7 +216,9 @@ export default function App() {
   const [labBasicsOpen, setLabBasicsOpen] = useState(false)
   const [paletteOpen, setPaletteOpen] = useState(false)
   const [accountMenuOpen, setAccountMenuOpen] = useState(false)
-  const [mobileTab, setMobileTab] = useState<'train' | 'moves' | 'dex' | 'profile'>('train')
+  const [mascotEnabled, setMascotEnabled] = useState(() => loadMascotEnabled())
+  const [charDrawerOpen, setCharDrawerOpen] = useState(false)
+  const lastTrainMode = useRef<(typeof TRAIN_SUBMODES)[number]['id']>('trials')
   const trainerHotkeys = useRef(loadTrainerHotkeys())
   const endedAtRef = useRef(0)
   const rearmTimerRef = useRef<number | null>(null)
@@ -328,6 +343,14 @@ export default function App() {
     displayRef.current = display
     saveDisplay(display)
   }, [display])
+
+  useEffect(() => {
+    saveMascotEnabled(mascotEnabled)
+  }, [mascotEnabled])
+
+  useEffect(() => {
+    if (isTrainMode(settings.mode)) lastTrainMode.current = settings.mode
+  }, [settings.mode])
 
   useEffect(() => {
     saveProgress(progress)
@@ -915,6 +938,7 @@ export default function App() {
     const generated = generateTrials(game, id, next?.name ?? id, movesById[id] ?? [])
     const firstTrial = next?.trials[0] ?? generated[0]
     setActiveMove(null)
+    setCharDrawerOpen(false)
     setSettings((s) => ({
       ...s,
       characterId: id,
@@ -1004,10 +1028,74 @@ export default function App() {
     settings.mode !== 'stats' &&
     settings.mode !== 'profile' &&
     (settings.mode !== 'boss' || Boolean(rush && !rush.finished))
+  const mobileTab = primaryTabForMode(settings.mode)
+
+  const openTrainMode = (mode: (typeof TRAIN_SUBMODES)[number]['id']) => {
+    if (mode === 'rehearsal' || mode === 'legendary') setRush(null)
+    if (mode === 'trials') {
+      setSettings((s) => ({ ...s, mode: 'trials', trialId: character.trials[0]?.id ?? '' }))
+      return
+    }
+    if (mode === 'moves') {
+      setDisplay((d) => ({ ...d, moveList: true }))
+      setSettings((s) => ({
+        ...s,
+        mode: 'moves',
+        trialId: moveTrial?.id ?? character.trials[0]?.id ?? '',
+      }))
+      return
+    }
+    if (mode === 'lab') {
+      setSettings((s) => ({ ...s, mode: 'lab', trialId: lab[0].id }))
+      return
+    }
+    if (mode === 'rehearsal') {
+      setSettings((s) => ({
+        ...s,
+        mode: 'rehearsal',
+        characterId: bnbTrials[0]?.characterId ?? s.characterId,
+        trialId: bnbTrials[0]?.id ?? '',
+      }))
+      return
+    }
+    if (mode === 'legendary') {
+      setSettings((s) => ({
+        ...s,
+        mode: 'legendary',
+        characterId: legendaryTrials[0]?.characterId ?? s.characterId,
+        trialId: legendaryTrials[0]?.id ?? '',
+      }))
+      return
+    }
+    setSettings((s) => ({ ...s, mode: 'boss' }))
+  }
+
+  const openPrimaryTab = (tab: (typeof PRIMARY_TABS)[number]['id']) => {
+    if (tab === 'train') {
+      openTrainMode(isTrainMode(settings.mode) ? settings.mode : lastTrainMode.current)
+      return
+    }
+    if (tab === 'moves') {
+      setRush(null)
+      setSettings((s) => ({ ...s, mode: 'movedex' }))
+      return
+    }
+    if (tab === 'custom') {
+      setSettings((s) => ({
+        ...s,
+        mode: 'custom',
+        trialId: custom[0]?.id ?? '',
+      }))
+      return
+    }
+    setRush(null)
+    setProfileHandle(profile.tag)
+    setSettings((s) => ({ ...s, mode: settings.mode === 'stats' ? 'stats' : 'profile' }))
+  }
 
   return (
     <div
-      className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''}`}
+      className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''} ${isTrainMode(settings.mode) ? 'has-train-subnav' : ''}`}
       data-testid="app-root"
       style={{ ['--game-accent' as string]: stealth ? '#6a6a6a' : gameAccent(settings.gameId) }}
     >
@@ -1017,143 +1105,36 @@ export default function App() {
             {stealth ? 'Keystroke Latency & Input Diagnostics' : 'FGC Combo Lab'}
           </strong>
           <GamePicker gameId={settings.gameId} stealth={stealth} onPick={pickGame} />
+          <button
+            type="button"
+            className="character-chip header-char-chip"
+            data-testid="character-chip-header"
+            onClick={() => setCharDrawerOpen(true)}
+          >
+            {stealth ? 'Profile' : character.name}
+          </button>
         </div>
         <div className="top-center">
-          <div className="drill-tabs">
-          <button
-            type="button"
-            data-testid="mode-trials"
-            className={settings.mode === 'trials' ? 'on' : ''}
-            onClick={() =>
-              setSettings((s) => ({
-                ...s,
-                mode: 'trials',
-                trialId: character.trials[0]?.id ?? '',
-              }))
-            }
-          >
-            {stealth ? 'Sequence' : 'Trials'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-moves"
-            className={settings.mode === 'moves' ? 'on' : ''}
-            onClick={() =>
-              setSettings((s) => ({
-                ...s,
-                mode: 'moves',
-                trialId: moveTrial?.id ?? character.trials[0]?.id ?? '',
-              }))
-            }
-          >
-            {stealth ? 'Actions' : 'Moves'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-lab"
-            className={settings.mode === 'lab' ? 'on' : ''}
-            onClick={() =>
-              setSettings((s) => ({ ...s, mode: 'lab', trialId: lab[0].id }))
-            }
-          >
-            {stealth ? 'Primitives' : 'Motion'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-custom"
-            className={settings.mode === 'custom' ? 'on' : ''}
-            onClick={() =>
-              setSettings((s) => ({
-                ...s,
-                mode: 'custom',
-                trialId: custom[0]?.id ?? '',
-              }))
-            }
-          >
-            {stealth ? 'User list' : 'Custom'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-rehearsal"
-            className={settings.mode === 'rehearsal' ? 'on' : ''}
-            onClick={() => {
-              setRush(null)
-              setSettings((s) => ({
-                ...s,
-                mode: 'rehearsal',
-                characterId: bnbTrials[0]?.characterId ?? s.characterId,
-                trialId: bnbTrials[0]?.id ?? '',
-              }))
-            }}
-          >
-            {stealth ? 'Drill set' : 'Rehearsal'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-legendary"
-            className={settings.mode === 'legendary' ? 'on' : ''}
-            onClick={() => {
-              setRush(null)
-              setSettings((s) => ({
-                ...s,
-                mode: 'legendary',
-                characterId: legendaryTrials[0]?.characterId ?? s.characterId,
-                trialId: legendaryTrials[0]?.id ?? '',
-              }))
-            }}
-          >
-            {stealth ? 'Advanced' : 'Legendary'}
-          </button>
-          </div>
-          <button
-            type="button"
-            data-testid="mode-boss"
-            className={settings.mode === 'boss' ? 'on' : ''}
-            onClick={() =>
-              setSettings((s) => ({
-                ...s,
-                mode: 'boss',
-              }))
-            }
-          >
-            {stealth ? 'Sequence run' : 'Boss Rush'}
-          </button>
-          <div className="progress-tabs">
-          <button
-            type="button"
-            data-testid="mode-movedex"
-            className={settings.mode === 'movedex' ? 'on' : ''}
-            onClick={() => {
-              setRush(null)
-              setSettings((s) => ({ ...s, mode: 'movedex' }))
-            }}
-          >
-            {stealth ? 'Catalog' : 'Move-Dex'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-stats"
-            className={settings.mode === 'stats' ? 'on' : ''}
-            onClick={() => {
-              setRush(null)
-              setSettings((s) => ({ ...s, mode: 'stats' }))
-              void leaderboardAdapter.list({ boardId: 'daily', metric: 'time' }).then(setBoardRuns)
-            }}
-          >
-            {stealth ? 'Metrics' : 'Stats'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-profile"
-            className={settings.mode === 'profile' ? 'on' : ''}
-            onClick={() => {
-              setRush(null)
-              setProfileHandle(profile.tag)
-              setSettings((s) => ({ ...s, mode: 'profile' }))
-            }}
-          >
-            {stealth ? 'Card' : 'Profile'}
-          </button>
+          <div className="primary-tabs" data-testid="primary-tabs">
+            {PRIMARY_TABS.map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                data-testid={
+                  tab.id === 'train'
+                    ? 'nav-train'
+                    : tab.id === 'moves'
+                      ? 'mode-movedex'
+                      : tab.id === 'custom'
+                        ? 'mode-custom'
+                        : 'mode-profile'
+                }
+                className={primaryTabForMode(settings.mode) === tab.id ? 'on' : ''}
+                onClick={() => openPrimaryTab(tab.id)}
+              >
+                {stealth ? tab.stealth : tab.label}
+              </button>
+            ))}
           </div>
         </div>
         <div className="tools top-right">
@@ -1182,12 +1163,24 @@ export default function App() {
               </div>
             )}
           </div>
+          {!stealth && (
+            <button
+              type="button"
+              data-testid="mascot-toggle"
+              className={mascotEnabled ? 'on mascot-toggle' : 'mascot-toggle'}
+              onClick={() => setMascotEnabled((on) => !on)}
+            >
+              Coach
+            </button>
+          )}
           <DisplaySettingsPanel
             open={displayOpen}
             settings={display}
             stealth={stealth}
+            mascotEnabled={mascotEnabled}
             onToggleOpen={() => setDisplayOpen((open) => !open)}
             onChange={setDisplay}
+            onMascotChange={setMascotEnabled}
           />
           <button
             type="button"
@@ -1210,8 +1203,66 @@ export default function App() {
         </div>
       </header>
 
+      {isTrainMode(settings.mode) && (
+        <div className="train-subnav" data-testid="train-subnav">
+          {TRAIN_SUBMODES.map((mode) => (
+            <button
+              key={mode.id}
+              type="button"
+              data-testid={mode.testId}
+              className={settings.mode === mode.id ? 'on' : ''}
+              onClick={() => openTrainMode(mode.id)}
+            >
+              {stealth ? mode.stealth : mode.label}
+            </button>
+          ))}
+          <button
+            type="button"
+            data-testid="move-list-toggle"
+            className={display.moveList ? 'on move-list-toggle' : 'move-list-toggle'}
+            onClick={() => setDisplay((d) => ({ ...d, moveList: !d.moveList }))}
+          >
+            {stealth ? 'Action list' : 'Move List'}
+          </button>
+          <button
+            type="button"
+            className="character-chip"
+            data-testid="character-chip"
+            onClick={() => setCharDrawerOpen(true)}
+          >
+            {stealth ? 'Profile' : character.name}
+          </button>
+        </div>
+      )}
+
       {(settings.mode === 'movedex' || settings.mode === 'stats' || settings.mode === 'profile') && (
         <div className="layout dex-layout">
+          {(settings.mode === 'stats' || settings.mode === 'profile') && (
+            <div className="profile-subtabs" data-testid="profile-subtabs">
+              <button
+                type="button"
+                data-testid="profile-card-tab"
+                className={settings.mode === 'profile' ? 'on' : ''}
+                onClick={() => {
+                  setProfileHandle(profile.tag)
+                  setSettings((s) => ({ ...s, mode: 'profile' }))
+                }}
+              >
+                {stealth ? 'Card' : 'Profile'}
+              </button>
+              <button
+                type="button"
+                data-testid="mode-stats"
+                className={settings.mode === 'stats' ? 'on' : ''}
+                onClick={() => {
+                  setSettings((s) => ({ ...s, mode: 'stats' }))
+                  void leaderboardAdapter.list({ boardId: 'daily', metric: 'time' }).then(setBoardRuns)
+                }}
+              >
+                {stealth ? 'Metrics' : 'Stats'}
+              </button>
+            </div>
+          )}
           <Suspense fallback={<p className="hint">Loading…</p>}>
             {settings.mode === 'movedex' && (
               <MoveDexPanel stealth={stealth} mastery={mastery} onDrill={drillDexEntry} />
@@ -1294,7 +1345,7 @@ export default function App() {
             </button>
           </div>
           {(settings.mode === 'trials' || settings.mode === 'moves') && (
-            <>
+            <div className="char-block">
               <h2>{stealth ? 'Profiles' : 'Characters'}</h2>
               <CharacterPicker
                 roster={roster}
@@ -1302,7 +1353,7 @@ export default function App() {
                 stealth={stealth}
                 onPick={pickCharacter}
               />
-            </>
+            </div>
           )}
           {settings.mode === 'legendary' && (
             <div className="seg legendary-filters" data-testid="legendary-filters">
@@ -1605,6 +1656,9 @@ export default function App() {
             }
           />
           </div>
+          {mascotVisible({ enabled: mascotEnabled, stealth }) && (
+            <CoachMascot src={coachMascotSrc()} cleared={Boolean(lastGrade)} />
+          )}
           </div>
           )}
         </main>
@@ -1646,17 +1700,36 @@ export default function App() {
         }
       />
 
+      {charDrawerOpen && (
+        <div className="char-drawer open" data-testid="character-drawer" onClick={() => setCharDrawerOpen(false)}>
+          <div className="char-drawer-card" onClick={(e) => e.stopPropagation()}>
+            <header className="trial-switch">
+              <b>{stealth ? 'Profiles' : 'Characters'}</b>
+              <button type="button" data-testid="character-drawer-close" onClick={() => setCharDrawerOpen(false)}>
+                Close
+              </button>
+            </header>
+            <CharacterPicker
+              roster={roster}
+              activeId={character.id}
+              stealth={stealth}
+              onPick={pickCharacter}
+            />
+          </div>
+        </div>
+      )}
+
       <nav className="mobile-tabs" data-testid="mobile-tabs">
-        <button type="button" className={mobileTab === 'train' ? 'on' : ''} onClick={() => { setMobileTab('train'); setSettings((s) => ({ ...s, mode: 'trials' })) }}>
+        <button type="button" className={mobileTab === 'train' ? 'on' : ''} onClick={() => openPrimaryTab('train')}>
           {stealth ? 'Bench' : 'Train'}
         </button>
-        <button type="button" className={mobileTab === 'moves' ? 'on' : ''} onClick={() => { setMobileTab('moves'); setDisplay((d) => ({ ...d, moveList: true })) }}>
-          {stealth ? 'Actions' : 'Moves'}
+        <button type="button" className={mobileTab === 'moves' ? 'on' : ''} onClick={() => openPrimaryTab('moves')}>
+          {stealth ? 'Catalog' : 'Moves'}
         </button>
-        <button type="button" className={mobileTab === 'dex' ? 'on' : ''} onClick={() => { setMobileTab('dex'); setSettings((s) => ({ ...s, mode: 'movedex' })) }}>
-          {stealth ? 'Catalog' : 'Dex'}
+        <button type="button" className={mobileTab === 'custom' ? 'on' : ''} onClick={() => openPrimaryTab('custom')}>
+          {stealth ? 'User list' : 'Custom'}
         </button>
-        <button type="button" className={mobileTab === 'profile' ? 'on' : ''} onClick={() => { setMobileTab('profile'); setProfileHandle(profile.tag); setSettings((s) => ({ ...s, mode: 'profile' })) }}>
+        <button type="button" className={mobileTab === 'profile' ? 'on' : ''} onClick={() => openPrimaryTab('profile')}>
           {stealth ? 'Card' : 'Profile'}
         </button>
       </nav>
