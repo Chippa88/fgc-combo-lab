@@ -18,6 +18,7 @@ import {
   type PracticeSpeed,
 } from './practiceSpeed'
 import { evaluateHold, evaluateStep, windowFor } from './recognizer'
+import { createFixedTimestepClock, FIXED_DT_MS } from './fixedTimestep'
 import { cleanSocd, dirsToNumpad, type SocdMemory } from './socd'
 import type { PlayerSide } from './sides'
 import { formatTimingDelta, timingDelta, type TimingDelta } from './timingDelta'
@@ -34,7 +35,7 @@ import type {
   TrialStep,
 } from './types'
 
-export const FRAME_MS = 1000 / 60
+export const FRAME_MS = FIXED_DT_MS
 
 export interface RawInput {
   left: boolean
@@ -575,15 +576,11 @@ export function startFixedLoop(
 ): () => void {
   let raf = 0
   let last = performance.now()
-  let acc = 0
+  const clock = createFixedTimestepClock()
   const loop = (now: number) => {
-    acc += now - last
+    const steps = clock.advance(now - last)
     last = now
-    if (acc > 100) acc = 100
-    while (acc >= FRAME_MS) {
-      onFrame(now)
-      acc -= FRAME_MS
-    }
+    for (let i = 0; i < steps; i += 1) onFrame(now)
     raf = requestAnimationFrame(loop)
   }
   raf = requestAnimationFrame(loop)
