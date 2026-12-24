@@ -73,7 +73,7 @@ export function ProLabBar({
       <button
         type="button"
         data-testid="play-rhythm"
-        className={settings.rhythm ? 'on' : ''}
+        className={`arcade-btn ${settings.rhythm ? 'on' : ''}`}
         onClick={() => {
           onChange({ ...settings, rhythm: true })
           onPlayRhythm()
@@ -84,7 +84,7 @@ export function ProLabBar({
       <button
         type="button"
         data-testid="hit-confirm-toggle"
-        className={settings.hitConfirm ? 'on' : ''}
+        className={`arcade-btn ${settings.hitConfirm ? 'on' : ''}`}
         onClick={() => onChange({ ...settings, hitConfirm: !settings.hitConfirm })}
       >
         {stealth ? 'Confirm drill' : 'Hit-Confirm Drill'}

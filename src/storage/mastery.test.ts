@@ -39,6 +39,11 @@ describe('move mastery telemetry', () => {
     expect(recordRates(row).label).toBe('100% Consistent · 50% Perfect')
   })
 
+  it('hides mastery rates until a move has recorded reps', () => {
+    expect(recordRates(undefined).label).toBe('')
+    expect(recordRates(emptyMastery('sf6', 'chun-li', '2MK', 'move')).label).toBe('')
+  })
+
   it('adds unsynced local reps onto the cloud baseline instead of dropping them', () => {
     const baseline = {
       'sf6:chun-li:move:2MK': {

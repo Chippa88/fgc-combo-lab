@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { GAMES } from '../data/games'
 import { loadRoster } from '../data/frameData'
 import type { GameId } from '../engine/types'
@@ -13,7 +13,6 @@ import {
 import {
   computeAbility,
   computeHardWork,
-  flexCardText,
   type AbilityStats,
   type HardWorkStats,
   type StatFilters,
@@ -42,7 +41,6 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport, onOpenPr
   const [characters, setCharacters] = useState<{ id: string; name: string }[]>([])
   const [ability, setAbility] = useState<AbilityStats | null>(null)
   const [hardWork, setHardWork] = useState<HardWorkStats | null>(null)
-  const [copied, setCopied] = useState(false)
   const [backup, setBackup] = useState('')
 
   useEffect(() => {
@@ -60,22 +58,6 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport, onOpenPr
     void computeAbility(mastery, allRuns, filters).then(setAbility)
     void computeHardWork(mastery, filters).then(setHardWork)
   }, [mastery, runs, filters])
-
-  const card = useMemo(() => {
-    if (!ability || !hardWork) return ''
-    if (stealth) {
-      return [
-        `Diagnostics · ${profile.tag}`,
-        `Precision ${ability.perfectRate}% · Volume ${hardWork.lifetimeAttempts} reps`,
-      ].join('\n')
-    }
-    return flexCardText({
-      tag: profile.tag,
-      controller: profile.controller,
-      ability,
-      hardWork,
-    })
-  }, [ability, hardWork, profile, stealth])
 
   return (
     <section className="stats-panel" data-testid="stats-panel">
@@ -117,7 +99,7 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport, onOpenPr
           <option value="all">{stealth ? 'All sets' : 'All games'}</option>
           {GAMES.map((g, i) => (
             <option key={g.id} value={g.id}>
-              {stealth ? `Set ${String.fromCharCode(65 + i)}` : g.shortName}
+              {stealth ? `Set ${String(i + 1).padStart(2, '0')}` : g.shortName}
             </option>
           ))}
         </select>
@@ -204,22 +186,6 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport, onOpenPr
           </article>
         </div>
       )}
-
-      <div className="player-card" data-testid="player-card">
-        <pre data-testid="flex-card">{card}</pre>
-        <button
-          type="button"
-          data-testid="copy-flex-card"
-          onClick={async () => {
-            await navigator.clipboard.writeText(card)
-            setCopied(true)
-            window.setTimeout(() => setCopied(false), 1200)
-          }}
-        >
-          {stealth ? 'Copy summary' : 'Copy Flex Card'}
-        </button>
-        {copied && <span className="hint">Copied.</span>}
-      </div>
 
       <div className="backup-row">
         <button

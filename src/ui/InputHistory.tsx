@@ -1,13 +1,14 @@
-import { DIR_ARROW } from '../engine/socd'
+import { HITBOX_DIR, LEVERLESS_DIR } from '../data/notationChips'
 import type { GameDef, HistoryEntry } from '../engine/types'
 
 interface Props {
   entries: HistoryEntry[]
   game: GameDef
   stealth: boolean
+  leverless?: boolean
 }
 
-export function InputHistory({ entries, game, stealth }: Props) {
+export function InputHistory({ entries, game, stealth, leverless }: Props) {
   const defs = [...game.buttons, ...game.macros]
   return (
     <aside className="history" data-testid="input-history">
@@ -20,7 +21,13 @@ export function InputHistory({ entries, game, stealth }: Props) {
         {entries.map((entry) => (
           <li key={entry.id}>
             <span className="arrow" aria-label={`direction ${entry.dir}`}>
-              {DIR_ARROW[entry.dir]}
+              {leverless
+                ? LEVERLESS_DIR[entry.dir].map((label) => (
+                    <i key={label} className="dir-btn">
+                      {label}
+                    </i>
+                  ))
+                : HITBOX_DIR[entry.dir]}
             </span>
             <span className="btns">
               {entry.buttons.map((id) => {
@@ -28,7 +35,7 @@ export function InputHistory({ entries, game, stealth }: Props) {
                 return (
                   <i
                     key={id}
-                    className="pip"
+                    className="atk-chip"
                     style={stealth ? undefined : { background: def?.color ?? '#888' }}
                   >
                     {def?.short ?? id}

@@ -23,11 +23,11 @@ Each game has its full playable roster, notation, button layout, wiki-backed mov
 
 ## Practice Mode
 
-The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics.
+The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default layout is a compact 48px training-mode bar, a horizontal combo rail, and a live input dock.
 
 ### Display Settings
 
-Open **Display** on the trainer page to toggle every HUD element independently. Choices persist in `localStorage`. **Reset Defaults** restores the full Practice Mode layout.
+Open **Display** on the trainer page to toggle every HUD element independently. Choices persist in `localStorage`. **Reset Defaults** restores the compact Practice Mode layout, with the Move List closed until you open it.
 
 - **Frame Meter** — color-coded bar for Startup (green), Active (red), and Recovery (blue), plus On-Hit / On-Block advantage
 - **Attack & Frame Data Strip** — move name, notation, guard level, startup, active, recovery, on-hit, on-block, damage, and cancel properties
@@ -94,7 +94,7 @@ Use **Account** to edit a local player tag and controller badge. When Supabase i
 5. Copy `.env.example` to `.env.local` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
 6. Restart `npm run dev`.
 
-If those env vars are empty, the app stays fully offline. The Account modal shows local profile editing and the setup steps above.
+If those env vars are empty, the app stays fully offline. The Account modal tells players that progress is saved locally and that cloud accounts are coming soon.
 
 Apply `supabase/migrations/002_hardening.sql` after `001`, then deploy `supabase/functions/submit-boss-rush-run`. Direct client inserts into `boss_rush_runs` are revoked so authenticated runs go through that function.
 

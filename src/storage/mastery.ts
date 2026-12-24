@@ -240,7 +240,7 @@ export function recordRates(record: MasteryRecord | undefined): {
   return {
     consistency,
     perfect,
-    label: `${consistency}% Consistent · ${perfect}% Perfect`,
+    label: attempts <= 0 ? '' : `${consistency}% Consistent · ${perfect}% Perfect`,
   }
 }
 

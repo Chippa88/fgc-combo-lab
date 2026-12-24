@@ -105,25 +105,10 @@ export function ProfilePanel({
       <KudosBar
         stealth={stealth}
         counts={counts}
-        canSend={!isOwn || true}
+        canSend={!isOwn}
         onSend={(badge, note) => onSendKudos(badge, note, comboTarget ? 'combo' : 'profile', comboTarget ?? handle)}
       />
 
-      {isOwn && (
-        <p className="hint">
-          <button
-            type="button"
-            data-testid="open-demo-profile"
-            onClick={() => {
-              const url = new URL(window.location.href)
-              url.searchParams.set('profile', 'LABPARTNER')
-              window.location.assign(url.toString())
-            }}
-          >
-            {stealth ? 'Open sample card' : 'Open demo partner profile'}
-          </button>
-        </p>
-      )}
 
       <h2>{stealth ? 'Shared scripts' : 'Public Custom Combos'}</h2>
       <ul className="profile-combos" data-testid="profile-combos">
@@ -201,7 +186,7 @@ export function ProfilePanel({
           <select data-testid="tourney-game" value={gameId} onChange={(e) => setGameId(e.target.value as GameId)}>
             {GAMES.map((g, i) => (
               <option key={g.id} value={g.id}>
-                {stealth ? `Set ${String.fromCharCode(65 + i)}` : g.shortName}
+                {stealth ? `Set ${String(i + 1).padStart(2, '0')}` : g.shortName}
               </option>
             ))}
           </select>

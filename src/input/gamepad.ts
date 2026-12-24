@@ -21,6 +21,29 @@ export class GamepadState {
   lastAxes: number[] = []
   info: PadInfo | null = null
   live: PadLive = { name: null, pressed: [] }
+  private pressedScratch: boolean[] = []
+  private axesScratch: number[] = []
+  private liveSig = ''
+
+  private fillPressed(pad: Gamepad) {
+    this.pressedScratch.length = pad.buttons.length
+    for (let i = 0; i < pad.buttons.length; i += 1) {
+      const b = pad.buttons[i]!
+      this.pressedScratch[i] = b.pressed || b.value > 0.5
+    }
+  }
+
+  private fillAxes(pad: Gamepad) {
+    this.axesScratch.length = pad.axes.length
+    for (let i = 0; i < pad.axes.length; i += 1) this.axesScratch[i] = pad.axes[i] ?? 0
+  }
+
+  private sameLive(name: string, pressed: boolean[], axes: number[]): boolean {
+    const sig = `${name}|${pressed.map((p) => (p ? 1 : 0)).join('')}|${axes.map((a) => a.toFixed(2)).join(',')}`
+    if (sig === this.liveSig) return true
+    this.liveSig = sig
+    return false
+  }
 
   constructor(binds: GamepadBinds) {
     this.binds = binds
@@ -34,13 +57,18 @@ export class GamepadState {
       this.live = { name: null, pressed: [] }
       this.lastButtons = []
       this.lastAxes = []
+      this.liveSig = ''
       return null
     }
     this.info = { id: pad.id, index: pad.index, connected: true }
 
-    const pressed = pad.buttons.map((b) => b.pressed || b.value > 0.5)
-    const axes = [...pad.axes]
-    this.live = { name: pad.id, pressed: liveLabels(pressed, axes, this.binds.deadzone) }
+    this.fillPressed(pad)
+    this.fillAxes(pad)
+    const pressed = this.pressedScratch
+    const axes = this.axesScratch
+    if (!this.sameLive(pad.id, pressed, axes)) {
+      this.live = { name: pad.id, pressed: liveLabels(pressed, axes, this.binds.deadzone) }
+    }
 
     if (this.capture) {
       const source = firstNewSource(pressed, this.lastButtons, axes, this.lastAxes)
@@ -53,8 +81,8 @@ export class GamepadState {
         return emptyInput()
       }
     }
-    this.lastButtons = pressed
-    this.lastAxes = axes
+    this.lastButtons = pressed.slice()
+    this.lastAxes = axes.slice()
 
     const buttons: string[] = []
     for (const [id, index] of Object.entries(this.binds.buttons)) {

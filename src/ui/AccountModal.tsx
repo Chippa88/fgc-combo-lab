@@ -65,18 +65,8 @@ export function AccountModal({ open, stealth, auth, profile, onClose, onProfile,
             <p>
               {stealth
                 ? 'Local profile only. Cloud sign-in is not configured.'
-                : 'Guest / local mode. Progress stays in this browser. Add Supabase keys to enable Google, GitHub, Discord, magic link, cloud sync, and global leaderboards.'}
+                : 'Progress is saved locally in your browser — cloud accounts & global leaderboards coming soon.'}
             </p>
-            {!stealth && (
-              <ol>
-                <li>Create a Supabase project and enable Google, GitHub, and Discord providers.</li>
-                <li>Run <code>supabase/migrations/001_accounts_movedex_leaderboards.sql</code>.</li>
-                <li>
-                  Copy <code>.env.example</code> to <code>.env.local</code> and set{' '}
-                  <code>VITE_SUPABASE_URL</code> plus <code>VITE_SUPABASE_ANON_KEY</code>.
-                </li>
-              </ol>
-            )}
           </div>
         )}
         {auth.configured && !auth.user && (

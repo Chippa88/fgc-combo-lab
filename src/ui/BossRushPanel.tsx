@@ -110,7 +110,7 @@ export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart,
         <div className="rush-grid">
           {GAMES.map((g) => (
             <div key={g.id} className="rush-card">
-              <strong>{stealth ? `Set ${String.fromCharCode(65 + GAMES.indexOf(g))}` : g.name}</strong>
+              <strong>{stealth ? `Set ${String(GAMES.indexOf(g) + 1).padStart(2, '0')}` : g.name}</strong>
               <button
                 type="button"
                 data-testid={`start-bnb-rush-${g.id}`}

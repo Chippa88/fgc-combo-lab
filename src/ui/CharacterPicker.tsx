@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 import type { CharacterDef } from '../engine/types'
 
 interface Props {
@@ -10,11 +10,6 @@ interface Props {
 
 export function CharacterPicker({ roster, activeId, stealth, onPick }: Props) {
   const [query, setQuery] = useState('')
-  const letters = useMemo(() => {
-    const set = new Set(roster.map((c) => c.name[0]?.toUpperCase() ?? '#'))
-    return [...set].sort()
-  }, [roster])
-
   const filtered = roster.filter((c) =>
     c.name.toLowerCase().includes(query.trim().toLowerCase()),
   )
@@ -27,20 +22,6 @@ export function CharacterPicker({ roster, activeId, stealth, onPick }: Props) {
         onChange={(e) => setQuery(e.target.value)}
         placeholder={stealth ? 'Filter profiles' : 'Search characters'}
       />
-      <div className="jump" data-testid="character-jump">
-        {letters.map((letter) => (
-          <button
-            key={letter}
-            type="button"
-            onClick={() => {
-              const hit = roster.find((c) => c.name.toUpperCase().startsWith(letter))
-              if (hit) onPick(hit.id)
-            }}
-          >
-            {letter}
-          </button>
-        ))}
-      </div>
       <div className="list" data-testid="character-list">
         {filtered.map((c, i) => (
           <button

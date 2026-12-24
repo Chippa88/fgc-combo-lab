@@ -13,7 +13,13 @@ export function LegendaryMeta({ trial, stealth }: Props) {
     <div className="legendary-meta" data-testid="legendary-meta">
       <div className="tier-row">
         <span className={`tier tier-${(trial.legendaryTier ?? 'Master').toLowerCase()}`} data-testid="legendary-tier">
-          {stealth ? 'Tier' : `Difficulty · ${trial.legendaryTier}`}
+          {stealth
+            ? trial.legendaryTier === 'Master'
+              ? 'Tier 1'
+              : trial.legendaryTier === 'Legendary'
+                ? 'Tier 2'
+                : 'Tier 3'
+            : `Difficulty · ${trial.legendaryTier}`}
         </span>
         {trial.wikiSource && <em>{trial.wikiSource}</em>}
       </div>

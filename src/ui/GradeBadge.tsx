@@ -11,13 +11,18 @@ export function GradeBadge({ grade, stealth, hitspark }: Props) {
   const perfect = grade.grade === 'perfect'
   return (
     <div
-      className={`grade-badge ${perfect ? 'perfect' : 'clear'} ${perfect && hitspark && !stealth ? 'hitspark' : ''}`}
+      className={`grade-badge ${perfect ? 'perfect' : 'clear'} ${hitspark && !stealth ? (perfect ? 'hitspark' : 'sweep') : ''}`}
       data-testid="grade-badge"
       data-grade={grade.grade}
     >
       <strong data-testid="grade-label">
         {stealth ? (perfect ? 'Mark 2' : 'Mark 1') : grade.label}
       </strong>
+      {perfect && hitspark && !stealth && (
+        <svg className="electric-burst" viewBox="0 0 64 64" aria-hidden="true">
+          <polygon points="32,2 38,22 60,16 44,32 60,48 38,42 32,62 26,42 4,48 20,32 4,16 26,22" />
+        </svg>
+      )}
       <span data-testid="grade-diagnostic">
         {stealth
           ? perfect

@@ -9,6 +9,7 @@ export interface DisplaySettings {
   audio: boolean
   inputConfig: boolean
   hitspark: boolean
+  notationStyle: 'arrows' | 'leverless'
 }
 
 export const DEFAULT_DISPLAY: DisplaySettings = {
@@ -18,13 +19,14 @@ export const DEFAULT_DISPLAY: DisplaySettings = {
   controller: true,
   cancelBar: true,
   coaching: true,
-  moveList: true,
+  moveList: false,
   audio: true,
   inputConfig: true,
   hitspark: true,
+  notationStyle: 'arrows',
 }
 
-const KEY = 'combo-lab-display'
+const KEY = 'combo-lab-display-v2'
 
 export function loadDisplay(): DisplaySettings {
   try {

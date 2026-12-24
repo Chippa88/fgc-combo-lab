@@ -198,11 +198,16 @@ export function tournamentsFor(state: CommunityState, handle: string): Tournamen
   return state.tournaments.filter((t) => t.ownerHandle.toLowerCase() === needle)
 }
 
+export function canSendKudos(ownHandle: string, targetHandle: string): boolean {
+  return ownHandle.trim().toLowerCase() !== targetHandle.trim().toLowerCase()
+}
+
 export function sendLocalKudos(
   state: CommunityState,
   input: Omit<KudosRecord, 'id' | 'hidden' | 'createdAt' | 'privateNote'> & { privateNote?: string | null },
 ): CommunityState {
   if (!isKudosBadgeId(input.badgeType)) return state
+  if (!canSendKudos(input.senderHandle, input.recipientHandle)) return state
   const note = input.privateNote?.trim() ?? ''
   const row: KudosRecord = {
     ...input,
