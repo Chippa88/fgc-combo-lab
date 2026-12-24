@@ -23,7 +23,7 @@ Each game has its full playable roster, notation, button layout, wiki-backed mov
 
 ## Practice Mode
 
-The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default layout is a compact 48px training-mode bar, a horizontal combo rail, and a live input dock.
+The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default training view is a full-viewport stage: the canvas sits behind translucent overlays for health bars, input history, the virtual pad, the combo rail, and the SF6 frame meter.
 
 ### Display Settings
 

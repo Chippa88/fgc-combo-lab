@@ -3,7 +3,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import type { MoveData } from './frameData'
-import { findMoveForStep, parseMoveFrames, sf6MeterTotal } from './frameParse'
+import { activeHeaderDisplay, findMoveForStep, parseMoveFrames, sf6MeterTotal } from './frameParse'
 import type { GameId } from '../engine/types'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../../public/data')
@@ -173,6 +173,32 @@ describe('honest frame parser', () => {
     const missing = parseMoveFrames(stub({ startup: null, active: null, recovery: 'r19' }), 'tekken8')
     expect(missing.unknownActive).toBe(true)
     expect(missing.cells.some((c) => c.kind === 'unknown' && c.hatched)).toBe(true)
+  })
+
+  it('shows derived Tekken 8 active counts in the ACTIVE header so they match the pink cells', () => {
+    const jab = loadMove('tekken8', 'law', (m) => m.notation === '1')
+    const jabParsed = parseMoveFrames(jab, 'tekken8')
+    expect(jab.name).toBe('Jab')
+    expect(jab.active).toBeNull()
+    expect(jab.startup).toBe('i10')
+    expect(jabParsed.activeCells).toBe(1)
+    expect(jabParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(1)
+    const jabHeader = activeHeaderDisplay(jab, jabParsed)
+    expect(jabHeader.label).toBe('1')
+    expect(jabHeader.tooltip).toBe('Derived from i10')
+
+    const electric = loadMove('tekken8', 'jin', (m) => m.startup === 'i16~17' && m.active == null)
+    const electricParsed = parseMoveFrames(electric, 'tekken8')
+    const electricHeader = activeHeaderDisplay(electric, electricParsed)
+    expect(electricParsed.activeCells).toBe(2)
+    expect(electricHeader.label).toBe('2')
+    expect(electricHeader.tooltip).toBe('Derived from i16~17')
+
+    const listed = loadMove('sf6', 'ryu', (m) => m.notation === '2LP')
+    const listedParsed = parseMoveFrames(listed, 'sf6')
+    const listedHeader = activeHeaderDisplay(listed, listedParsed)
+    expect(listedHeader.label).toBe(listed.active)
+    expect(listedHeader.tooltip).toBeNull()
   })
 
   it('derives BBCF/DBFZ grounded onHit from Attack Level and keeps MBTL / unlisted levels as —', () => {
