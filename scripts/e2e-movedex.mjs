@@ -23,6 +23,7 @@ const browser = await puppeteer.launch({
 })
 
 const page = await browser.newPage()
+await page.setViewport({ width: 1400, height: 900 })
 page.setDefaultTimeout(20000)
 const errors = []
 page.on('pageerror', (err) => errors.push(String(err)))
@@ -58,6 +59,7 @@ try {
   await page.waitForSelector('[data-testid="wiki-badge"]')
   await page.click('[data-testid="tip-onBlock"]')
   await page.waitForSelector('[data-testid="frame-explain"]')
+  await click(page, 'account-menu')
   await click(page, 'step25-open')
   await page.waitForSelector('[data-testid="step25-guide"]')
   await page.waitForSelector('[data-testid="frame-visualizer"]')
@@ -86,6 +88,7 @@ try {
   const drilled = await text(page, 'trial-name')
   assert(drilled && drilled !== 'No trial selected', 'Drill Now should arm a trial')
 
+  await click(page, 'mode-profile')
   await click(page, 'mode-stats')
   await page.waitForSelector('[data-testid="stats-panel"]')
   await click(page, 'lens-ability')
@@ -94,10 +97,11 @@ try {
   await page.waitForSelector('[data-testid="hardwork-stats"]')
   await page.select('[data-testid="filter-game"]', 'sf6')
   await page.select('[data-testid="filter-controller"]', 'Hitbox')
-  const flex = await text(page, 'flex-card')
-  assert(flex.includes('Ability:') && flex.includes('Hard Work:'), `Flex card incomplete: ${flex}`)
-  await click(page, 'copy-flex-card')
+  const hardWork = await text(page, 'hardwork-stats')
+  assert(hardWork.includes('Lifetime reps') && hardWork.includes('Move-Dex completion'), `Hard Work stats incomplete: ${hardWork}`)
+  await click(page, 'export-progress')
 
+  await click(page, 'account-menu')
   await click(page, 'account-open')
   await page.waitForSelector('[data-testid="account-modal"]')
   await page.waitForSelector('[data-testid="account-local-mode"]')
@@ -108,6 +112,7 @@ try {
   await page.type('[data-testid="account-tag"]', 'FLEX')
   await click(page, 'account-close')
 
+  await click(page, 'nav-train')
   await click(page, 'mode-boss')
   await click(page, 'start-daily')
   await page.waitForSelector('[data-testid="e2e-clear"]')
@@ -136,6 +141,7 @@ try {
   for (const leak of ['SF6', 'T8', 'Move-Dex', 'Boss Rush', 'Legendary', 'Godlike', 'Hitbox', 'Just Frame', 'Chun-Li']) {
     assert(!bodyText.includes(leak), `Stealth leaked "${leak}"`)
   }
+  await click(page, 'account-menu')
   await click(page, 'account-open')
   const profile = await page.$eval('[data-testid="account-modal"] strong', (el) => el.textContent ?? '')
   assert(profile.includes('Profile'), `Stealth account label should stay neutral: ${profile}`)

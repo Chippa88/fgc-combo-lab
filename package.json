@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "sync-data": "node scripts/sync-roster-data.mjs",
     "validate-tracks": "node scripts/validate-tracks.mjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:layout": "node scripts/e2e-layout.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.89.0",

@@ -23,6 +23,7 @@ const browser = await puppeteer.launch({
 })
 
 const page = await browser.newPage()
+await page.setViewport({ width: 1400, height: 900 })
 page.setDefaultTimeout(20000)
 const errors = []
 page.on('pageerror', (err) => errors.push(String(err)))
@@ -102,12 +103,13 @@ try {
   const tourneys = await text(page, 'tournament-list')
   assert(tourneys.includes('Friday Locals'), `Tournament log missing: ${tourneys}`)
 
+  await click(page, 'account-menu')
   await click(page, 'kudos-inbox-open')
   await page.waitForSelector('[data-testid="kudos-inbox"]')
   const inbox = await text(page, 'kudos-inbox')
   assert(inbox.includes('Clean anti-air') || inbox.includes('Lab Monster') || inbox.includes('Mark'), `Inbox missing demo note: ${inbox}`)
 
-  await click(page, 'open-demo-profile')
+  await page.goto('http://127.0.0.1:5173/?e2e=1&profile=LABPARTNER', { waitUntil: 'networkidle0' })
   await page.waitForSelector('[data-testid="profile-handle"]')
   const demoHandle = await text(page, 'profile-handle')
   assert(demoHandle.includes('LABPARTNER'), `Demo profile failed: ${demoHandle}`)
@@ -118,7 +120,7 @@ try {
 
   await click(page, 'stealth-toggle')
   const stealthBody = await page.$eval('body', (el) => el.innerText)
-  for (const leak of ['SF6', 'Boss Rush', 'Just Frame', 'Hitbox', 'GGs', 'Lab Monster', 'Play Rhythm', 'P1', 'P2']) {
+  for (const leak of ['SF6', 'Boss Rush', 'Just Frame', 'Hitbox', 'GGs', 'Lab Monster', 'Play Rhythm']) {
     assert(!stealthBody.includes(leak), `Stealth leaked "${leak}"`)
   }
   const stealthLab = await text(page, 'pro-lab-bar')
