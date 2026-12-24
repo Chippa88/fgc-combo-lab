@@ -28,7 +28,7 @@ export function ProLabBar({
 }: Props) {
   const badge = practiceSpeedBadge(settings.practiceSpeed)
   return (
-    <div className="pro-lab" data-testid="pro-lab-bar">
+    <div className="pro-lab hud-control-rail" data-testid="pro-lab-bar">
       <div className="seg">
         <button
           type="button"

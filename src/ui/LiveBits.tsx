@@ -5,6 +5,7 @@ import type { GameDef, TrialDef } from '../engine/types'
 import { ControllerViz } from './ControllerViz'
 import { InputHistory } from './InputHistory'
 import { NotationChips } from './NotationChips'
+import { HUD_ASSET_FILES, hudAssetUrl } from '../stage/assetCatalog'
 import { ProLabBar } from './ProLabBar'
 import { useLiveHud } from './useLiveHud'
 
@@ -224,18 +225,37 @@ export function LiveHealthBars({
   const hits = Math.max(0, snap?.trial.stepIndex ?? 0)
   const damage = Math.round((100 - health) * 24.5)
   return (
-    <div className="hud-health" data-testid="hud-health">
+    <div className="hud-chamfer hud-chamfer--cyan hud-health" data-testid="hud-health">
+      <div className="hud-chamfer-inner hud-health-inner hud-skew-row">
+      {!stealth && (
+        <img
+          className="hud-p1-avatar hud-decorative-asset"
+          data-testid="hud-p1-avatar"
+          src={hudAssetUrl(HUD_ASSET_FILES.p1Avatar)}
+          alt=""
+        />
+      )}
       <div className="health-side p1">
         <span>{stealth ? 'A' : `${p1} // KICKBOXER OC`}</span>
         <div className="health-meta">
           <b>{stealth ? 'FORM' : `${gameLabel ?? 'SF6'} · ${stanceLabel ?? 'FOOTSIES'}`}</b>
           <b>STREAK {String(streak ?? 0).padStart(2, '0')}</b>
         </div>
-        <div className="health-track">
-          <i className="health-fill full" />
+        <div className="health-track hud-skew">
+          <i className="health-fill full hud-unskew" />
         </div>
       </div>
-      <div className={`health-timer${timerPaused ? ' paused' : ''}`}>{stealth ? '99' : timerLabel ?? '∞'}</div>
+      <div className={`health-timer${timerPaused ? ' paused' : ''}`}>
+        {!stealth && (
+          <img
+            className="hud-timer-hex hud-decorative-asset"
+            data-testid="hud-timer-hex"
+            src={hudAssetUrl(HUD_ASSET_FILES.timerHex)}
+            alt=""
+          />
+        )}
+        <span className="hud-mono">{stealth ? '99' : timerLabel ?? '∞'}</span>
+      </div>
       <div className="health-side dummy">
         <span>{stealth ? 'Target' : 'P2 // HEAVY BAG'}</span>
         <div className="health-meta">
@@ -243,10 +263,11 @@ export function LiveHealthBars({
             {hits} HITS · {damage.toLocaleString()} DMG
           </b>
         </div>
-        <div className="health-track">
-          <i className="health-trail" style={{ width: `${trail}%` }} />
+        <div className="health-track hud-skew">
+          <i className="health-trail hud-gauge-trail" style={{ width: `${trail}%` }} />
           <i className="health-fill" style={{ width: `${health}%` }} />
         </div>
+      </div>
       </div>
     </div>
   )

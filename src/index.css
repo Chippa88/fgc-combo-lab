@@ -16,7 +16,7 @@
   --clear: #F59E0B;
   --shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
   --radius: 3px;
-  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --display: "Chakra Petch", "Barlow Condensed", "Arial Narrow", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
   font-family: "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
   background: var(--bg);
@@ -1035,10 +1035,10 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 }
 .super-cutin-petals {
   position: absolute;
-  right: 8%;
-  bottom: 18%;
-  width: 160px;
-  opacity: 0.85;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 .super-cutin-banner {
   position: absolute;
@@ -1189,11 +1189,29 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 }
 
 @media (max-width: 640px) {
+  .top {
+    height: auto;
+    min-height: 48px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 6px 8px;
+    gap: 6px;
+  }
+  .brand { flex: 1 1 auto; min-width: 0; gap: 6px; }
   .top-center { display: none; }
   .mascot-toggle { display: none; }
-  .header-char-chip { max-width: none; }
-  .top-right .desk-only { display: none; }
-  .top-right { gap: 4px; }
+  .header-char-chip { max-width: 92px; }
+  .top-right {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 4px;
+  }
+  .quick-pills { flex-wrap: wrap; }
+  .quick-pill, .game-picker-btn, .top-right button {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
   .stage h1 { font-size: 22px; white-space: normal; }
   .trial-head { flex-direction: column; align-items: stretch; }
 }
@@ -1264,13 +1282,17 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   gap: 4px;
 }
 .hud-health {
+  display: block;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.hud-health-inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 54px minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr) 64px minmax(0, 1fr);
   gap: 10px;
   align-items: center;
   padding: 6px 10px;
-  background: rgba(10, 14, 22, 0.72);
-  border: 1px solid rgba(148, 163, 184, 0.22);
 }
 .health-side { display: flex; flex-direction: column; gap: 3px; }
 .health-side span {
@@ -1298,12 +1320,18 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 .health-fill.full { width: calc(100% - 2px); background: linear-gradient(90deg, var(--game-accent), #86efac); }
 .health-trail { background: rgba(255,255,255,0.7); }
 .health-timer {
+  position: relative;
   text-align: center;
   font-family: var(--display);
   font-size: 22px;
   font-weight: 800;
   color: #F8FAFC;
+  min-width: 54px;
+  min-height: 42px;
+  display: grid;
+  place-items: center;
 }
+.health-timer .hud-mono { position: relative; z-index: 1; }
 .hud-header-strip,
 .hud-top .legendary-meta,
 .hud-top .gauntlet-hud {
@@ -1587,7 +1615,7 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   align-items: center;
   gap: 4px;
 }
-.coach-mascot img {
+.coach-mascot img:not(.hud-clear-stamp) {
   width: 64px;
   height: 64px;
   object-fit: cover;
@@ -1596,6 +1624,13 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   border: 1px solid rgba(148, 163, 184, 0.35);
   background: rgba(10, 14, 22, 0.88);
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+}
+.coach-mascot .hud-clear-stamp {
+  width: 72px;
+  height: auto;
+  border: 0;
+  background: transparent;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.45));
 }
 .coach-mascot.is-clear img {
   animation: coach-stamp 280ms ease-out;
@@ -1616,6 +1651,65 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   100% { transform: scale(1) rotate(0deg); }
 }
 .app.is-stealth .coach-mascot { display: none; }
+
+.hud-bottom .hud-control-rail,
+.hud-bottom .pro-lab,
+.hud-bottom .status-line {
+  pointer-events: auto;
+}
+.hud-bottom .pro-lab {
+  margin: 0;
+  padding: 4px 6px;
+  background: rgba(10, 14, 22, 0.88);
+  border: 1px solid var(--border-cel, #05070c);
+}
+
+@media (max-height: 800px) and (min-width: 1101px) {
+  .hud-bottom { gap: 3px; bottom: 4px; }
+  .hud-bottom .coach { padding: 4px 8px; }
+  .hud-bottom .steps { padding: 2px; }
+  .hud-bottom .steps li { min-width: 72px; padding: 3px 5px; }
+  .hud-bottom .frame-data-bar { padding: 4px; }
+  .hud-bottom .meter-cell { height: 8px; }
+  .hud-bottom .frame-data-cells { gap: 2px 6px; }
+  .hud-left { top: 96px; max-height: calc(100% - 250px); }
+}
+
+@media (max-width: 1100px) {
+  .app.training-lock,
+  .app.training-lock .layout.training-layout,
+  .app.training-lock.has-train-subnav .layout.training-layout {
+    height: auto;
+    overflow: auto;
+  }
+  .stage.training-viewport { height: auto; overflow: visible; }
+  .training-viewport-shell {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    gap: 8px;
+    padding: 8px;
+  }
+  .stage.training-viewport .training-stage {
+    position: relative;
+    height: min(52vh, 420px);
+    order: 1;
+    overflow: hidden;
+  }
+  .hud-layer, .hud-top, .hud-left, .hud-bottom {
+    position: static;
+    transform: none;
+    width: auto;
+    max-height: none;
+    left: auto;
+    right: auto;
+    pointer-events: auto;
+  }
+  .training-viewport-shell .hud-bottom { order: 2; }
+  .training-viewport-shell .hud-top { order: 3; }
+  .training-viewport-shell .hud-left { order: 4; }
+}
 
 @media (max-width: 1100px) {
   .layout,

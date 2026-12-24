@@ -100,3 +100,11 @@ describe('mobile clearance', () => {
     )
   })
 })
+
+describe('HUD theme and narrow layout guards', () => {
+  it('keeps the control rail wrapping and the 1100px trial rail outside the stage', () => {
+    expect(css).toMatch(/\.hud-control-rail/)
+    expect(css).toMatch(/@media \(max-width: 1100px\)[\s\S]*training-viewport-shell[\s\S]*flex-direction:\s*column/)
+    expect(css).toMatch(/@media \(max-width: 640px\)[\s\S]*\.top \{[\s\S]*flex-wrap:\s*wrap/)
+  })
+})

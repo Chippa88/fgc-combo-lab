@@ -13,7 +13,7 @@ export function InputHistory({ entries, game, stealth, leverless }: Props) {
   const defs = [...game.buttons, ...game.macros]
   const rows = visibleHistory(entries)
   return (
-    <aside className="history input-history-glass" data-testid="input-history">
+    <aside className="history input-history-glass hud-input-history" data-testid="input-history">
       <header>
         <h2>{stealth ? 'Event log' : 'Input history'}</h2>
         <span>newest first</span>

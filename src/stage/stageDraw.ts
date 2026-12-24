@@ -178,10 +178,10 @@ export function drawRosePetals(
   if (remaining <= 0) return
   ctx.save()
   for (let i = 0; i < remaining; i += 1) {
-    const a = (Math.PI * 2 * i) / 12 + remaining * 0.08
-    const r = 10 + (12 - remaining) * 1.6 + (i % 3) * 2
+    const a = (Math.PI * 2 * i) / 24 + remaining * 0.08
+    const r = 10 + (24 - remaining) * 1.1 + (i % 3) * 2
     const px = x + Math.cos(a) * r
-    const py = y + Math.sin(a) * r * 0.7 - (12 - remaining)
+    const py = y + Math.sin(a) * r * 0.7 - (24 - remaining) * 0.5
     ctx.fillStyle = i % 2 === 0 ? 'rgba(251, 113, 133, 0.9)' : 'rgba(253, 164, 175, 0.85)'
     ctx.beginPath()
     ctx.ellipse(px, py, 3.2, 1.8, a, 0, Math.PI * 2)

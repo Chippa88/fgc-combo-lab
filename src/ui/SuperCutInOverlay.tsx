@@ -4,7 +4,8 @@ import type { GameId } from '../engine/types'
 import { findMoveForStep } from '../data/frameParse'
 import type { MoveData } from '../data/frameData'
 import { getMoveVisualSpec } from '../stage/moveVisualMapper'
-import { cutInUrl, vfxUrl } from '../stage/assetCatalog'
+import { cutInUrl } from '../stage/assetCatalog'
+import { CutInPetals } from './CutInPetals'
 import {
   cutInBanner,
   cutInDuration,
@@ -22,9 +23,10 @@ interface Props {
   fallbackMove: MoveData | null
   mode: CutInMode
   stealth: boolean
+  onActiveChange?: (active: boolean) => void
 }
 
-export function SuperCutInOverlay({ gameId, moves, trial, fallbackMove, mode, stealth }: Props) {
+export function SuperCutInOverlay({ gameId, moves, trial, fallbackMove, mode, stealth, onActiveChange }: Props) {
   const [frame, setFrame] = useState(-1)
   const [level, setLevel] = useState<1 | 3>(1)
   const effective: CutInMode = stealth ? 'stealth' : mode
@@ -62,6 +64,11 @@ export function SuperCutInOverlay({ gameId, moves, trial, fallbackMove, mode, st
   }, [duration, fallbackMove, gameId, moves, trial])
 
   const stage = cutInStageAt(frame, duration)
+  const cutInActive = Boolean(stage) && effective !== 'stealth'
+  useEffect(() => {
+    onActiveChange?.(cutInActive)
+    return () => onActiveChange?.(false)
+  }, [cutInActive, onActiveChange])
   if (!stage || effective === 'stealth') return null
 
   return (
@@ -78,12 +85,7 @@ export function SuperCutInOverlay({ gameId, moves, trial, fallbackMove, mode, st
         alt=""
         style={{ transform: `translateX(${(1 - stage.slide) * -42}%) rotate(-8deg)` }}
       />
-      <img
-        className="super-cutin-petals"
-        src={vfxUrl('petals_perfect')}
-        alt=""
-        style={{ opacity: stage.petals, transform: `translateX(${stage.petals * 18}px)` }}
-      />
+      <CutInPetals active={stage.petals > 0} opacity={stage.petals} />
       <p className="super-cutin-banner" data-testid="super-cutin-banner" style={{ opacity: stage.banner }}>
         {cutInBanner(gameId, level)}
       </p>

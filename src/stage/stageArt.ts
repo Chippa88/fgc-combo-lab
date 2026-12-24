@@ -20,11 +20,13 @@ import {
 import type { OcSwapSelection } from './ocSwap'
 import type { VisualCadence, VisualStance } from './moveVisualMapper'
 import type { VfxSpriteId } from './vfxSprites'
+import { spriteDrawSize, type OcSpriteId, type SpriteJuice } from './ocSprites'
 
 export interface LoadedArt {
   room: HTMLImageElement | null
   oc: Partial<Record<OcAnyPartId, HTMLImageElement>>
   ocAtlas: HTMLImageElement | null
+  sprites: Partial<Record<OcSpriteId, HTMLImageElement>>
   mascot: Partial<Record<MascotState, HTMLImageElement>>
   vfx: Partial<Record<VfxSpriteId, HTMLImageElement>>
   cutin1: HTMLImageElement | null
@@ -119,6 +121,26 @@ export function drawOcRig(
   drawBone('ribbon')
   drawBone('upper_arm')
   drawBone(forearm)
+  ctx.restore()
+}
+
+export function drawOcSprite(
+  ctx: CanvasRenderingContext2D,
+  image: HTMLImageElement | undefined,
+  x: number,
+  groundY: number,
+  facing: number,
+  juice: SpriteJuice,
+  stageScale: number,
+) {
+  if (!image) return
+  const size = spriteDrawSize(image, stageScale)
+  ctx.save()
+  ctx.imageSmoothingEnabled = true
+  ctx.imageSmoothingQuality = 'high'
+  ctx.translate(x + juice.offsetX + juice.shakeX, groundY - juice.lift)
+  ctx.scale(facing, juice.breath)
+  ctx.drawImage(image, -size.width / 2, -size.height, size.width, size.height)
   ctx.restore()
 }
 

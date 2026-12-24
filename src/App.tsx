@@ -226,6 +226,7 @@ export default function App() {
   const [dailyStamp, setDailyStamp] = useState(() => localStorage.getItem(DAILY_STAMP_KEY) ?? '')
   const [mastery, setMastery] = useState<MasteryState>(() => loadMastery())
   const [lastGrade, setLastGrade] = useState<GradeResult | null>(null)
+  const [superFreeze, setSuperFreeze] = useState(false)
   const [accountOpen, setAccountOpen] = useState(false)
   const [profile, setProfile] = useState<PlayerProfile>(() => loadProfile())
   const [auth, setAuth] = useState<AuthSnapshot>({ configured: false, session: null, user: null })
@@ -348,6 +349,7 @@ export default function App() {
     if (settings.stealth) setAudioModeState(getSfxEngineState().priorMode)
     else setAudioModeState(getSfxEngineState().mode)
     document.body.classList.toggle('stealth', settings.stealth)
+    document.documentElement.dataset.displayMode = settings.stealth ? 'stealth' : displayRef.current.cutInMode
     document.title = settings.stealth
       ? 'Keystroke Latency & Input Diagnostics'
       : 'FGC Combo Lab'
@@ -362,6 +364,9 @@ export default function App() {
   useEffect(() => {
     displayRef.current = display
     saveDisplay(display)
+    document.documentElement.dataset.displayMode = settingsRef.current.stealth
+      ? 'stealth'
+      : display.cutInMode
   }, [display])
 
   useEffect(() => {
@@ -1131,6 +1136,7 @@ export default function App() {
       className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''} ${isTrainMode(settings.mode) ? 'has-train-subnav' : ''}`}
       data-testid="app-root"
       data-game={settings.gameId}
+      data-display-mode={stealth ? 'stealth' : display.cutInMode}
       style={{ ['--game-accent' as string]: stealth ? '#6a6a6a' : gameAccent(settings.gameId) }}
     >
       <header className="top">
@@ -1149,7 +1155,7 @@ export default function App() {
           </button>
         </div>
         <div className="top-center">
-          <div className="primary-tabs" data-testid="primary-tabs">
+          <div className="primary-tabs hud-skew-row" data-testid="primary-tabs">
             {PRIMARY_TABS.map((tab) => (
               <button
                 key={tab.id}
@@ -1628,6 +1634,7 @@ export default function App() {
             fallbackMove={hudMove}
             mode={display.cutInMode}
             stealth={stealth}
+            onActiveChange={setSuperFreeze}
           />
           <div className="hud-layer hud-top">
             <LiveHealthBars
@@ -1636,7 +1643,7 @@ export default function App() {
               stanceLabel={getVisualProfile(settings.gameId).stance.replace('_', ' ').toUpperCase()}
               streak={stats.streak}
               timerLabel={rush && !rush.finished ? formatTime(Math.max(0, rushNow - rush.startedAt)) : '∞'}
-              timerPaused={false}
+              timerPaused={superFreeze}
             />
             {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
             <div className="hud-header-strip">
@@ -1678,34 +1685,6 @@ export default function App() {
               </div>
             </div>
             <div className="training-hud">
-            <LiveProLab
-              stealth={stealth}
-              settings={proLab}
-              rehearsal={settings.mode === 'rehearsal'}
-              hitStats={hitStats}
-              sideStreaks={sideStreaks}
-              onChange={setProLab}
-              onPlayRhythm={() => {
-                rhythmStopRef.current?.()
-                if (stealth || !activeTrial) return
-                const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed, settings.gameId)
-                rhythmStopRef.current = playRhythmTrack(
-                  !stealth,
-                  plan.countInBeats,
-                  plan.beatMs,
-                  plan.stepOffsetsMs,
-                  () => setProLab((p) => ({ ...p, rhythm: false })),
-                )
-              }}
-            />
-            <LiveStatus
-              trial={activeTrial}
-              e2e={E2E}
-              onRetry={() => engineRef.current?.armTrial(activeTrial)}
-              onClear={() => engineRef.current?.forceClear()}
-              onSloppy={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
-              onFail={() => engineRef.current?.forceFail()}
-            />
             {settings.mode === 'rehearsal' && (
               <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
             )}
@@ -1742,6 +1721,36 @@ export default function App() {
             stealth={stealth}
             leverless={display.notationStyle === 'leverless'}
           />
+          <div className="hud-control-rail" data-testid="hud-control-rail">
+            <LiveProLab
+              stealth={stealth}
+              settings={proLab}
+              rehearsal={settings.mode === 'rehearsal'}
+              hitStats={hitStats}
+              sideStreaks={sideStreaks}
+              onChange={setProLab}
+              onPlayRhythm={() => {
+                rhythmStopRef.current?.()
+                if (stealth || !activeTrial) return
+                const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed, settings.gameId)
+                rhythmStopRef.current = playRhythmTrack(
+                  !stealth,
+                  plan.countInBeats,
+                  plan.beatMs,
+                  plan.stepOffsetsMs,
+                  () => setProLab((p) => ({ ...p, rhythm: false })),
+                )
+              }}
+            />
+            <LiveStatus
+              trial={activeTrial}
+              e2e={E2E}
+              onRetry={() => engineRef.current?.armTrial(activeTrial)}
+              onClear={() => engineRef.current?.forceClear()}
+              onSloppy={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
+              onFail={() => engineRef.current?.forceFail()}
+            />
+          </div>
           <FrameDataBar
             move={hudMove}
             moves={characterMoves}

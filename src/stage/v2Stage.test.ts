@@ -24,12 +24,14 @@ import { presentationVfx } from './stageVfx'
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 
 describe('V2 asset pack privacy and completeness', () => {
-  it('ships 40 WebP files and a rig manifest with no EXIF or personal names', () => {
+  it('ships 67 WebP files and a rig manifest with no EXIF or personal names', () => {
     const files = readdirSync(resolve(ROOT, 'public/assets'), { recursive: true })
       .map(String)
       .filter((name) => name.endsWith('.webp'))
-    expect(files).toHaveLength(40)
-    expect(stageAssetUrls()).toHaveLength(40)
+    expect(files).toHaveLength(67)
+    expect(stageAssetUrls()).toHaveLength(67)
+    expect(files.some((name) => name.endsWith('oc/sprites/idle_stance.webp') || name.endsWith('sprites/idle_stance.webp'))).toBe(true)
+    expect(files.some((name) => name.includes('hud/p1-avatar.webp') || name.endsWith('p1-avatar.webp'))).toBe(true)
     expect(OC_PART_IDS).toHaveLength(12)
     expect(files.some((name) => name.endsWith('oc-parts-atlas.webp'))).toBe(true)
     for (const rel of files) {
