@@ -11,6 +11,13 @@ Everything runs locally in the browser. There is no account, and progress stays 
 - Guilty Gear Strive
 - Fatal Fury: City of the Wolves
 - 2XKO
+- BlazBlue: Central Fiction
+- Melty Blood: Type Lumina
+- Dragon Ball FighterZ
+- Ultimate Marvel vs. Capcom 3
+- Ultra Street Fighter IV
+- Mortal Kombat 1
+- MARVEL Tōkon: Fighting Souls
 
 Each game has its full playable roster, notation, button layout, wiki-backed move lists, and starter-to-advanced trials.
 
@@ -46,7 +53,7 @@ Each game has a **Top 10 Characters — Rehearsed Performance (BnB) Track**. The
 
 ### Legendary Trials
 
-**Legendary** lists iconic high-execution routes across all five games. Each trial shows a difficulty tier (`Master`, `Legendary`, or `Godlike`), an origin / pro-tech note, and a **Watch Reference on YouTube** button that opens a targeted search for that combo.
+**Legendary** lists iconic high-execution routes across all twelve games. Each trial shows a difficulty tier (`Master`, `Legendary`, or `Godlike`), an origin / pro-tech note, and a **Watch Reference on YouTube** button that opens a targeted search for that combo.
 
 ### Boss Rush
 
@@ -54,7 +61,7 @@ Each game has a **Top 10 Characters — Rehearsed Performance (BnB) Track**. The
 
 - **Daily Boss Rush** uses a `YYYY-MM-DD` seed so every player gets the same daily gauntlet.
 - **Per-game** rushes run that game's BnB Rehearsal Rush or Legendary Boss Rush.
-- **Cross-Game Ultimate Boss Rush** runs all five games back to back.
+- **Cross-Game Ultimate Boss Rush** runs all twelve games back to back.
 - **Custom Challenge Run Builder** lets you pick trials, set Standard / Sudden Death / Max Attempts, and share a `?challenge=` link.
 
 The live gauntlet HUD shows stage progress, a speedrun stopwatch, attempts, and clean-clear consistency. Local leaderboards rank **Time to 1st Completion** and **Consistency / Clean Clear %**. Entries store a player tag, controller badge, and date, and **Copy Run Receipt** copies a shareable summary. Storage sits behind a `LeaderboardAdapter` so a later global backend can replace `localStorage` without rewriting the UI.
@@ -76,6 +83,13 @@ That writes lazy-loaded files under `public/data/<game>/roster.json` and `public
 | Tekken 8 | TekkenDocs public roster API + Wavu Wiki MediaWiki Cargo (`Move`) |
 | Fatal Fury: City of the Wolves | SuperCombo has no CotW cargo tables and links out to Dream Cancel; sync reads Dream Cancel Wiki Cargo (`MoveData_COTW`) |
 | 2XKO | 2XKO Wiki champion pages (`MoveInfo` templates) |
+| BlazBlue: Central Fiction | Dustloop Wiki MediaWiki Cargo (`MoveData_BBCF`, `bbcfCharacters`) |
+| Melty Blood: Type Lumina | Mizuumi Wiki MediaWiki Cargo (`MBTL_MoveData`) |
+| Dragon Ball FighterZ | Dustloop Wiki MediaWiki Cargo (`MoveData_DBFZ`, `dbfzCharacters`) |
+| Ultimate Marvel vs. Capcom 3 | SuperCombo Wiki character `MoveData` / `AttackData-UMVC3` templates, with `UMVC3_FrameData` cargo fallback |
+| Ultra Street Fighter IV | SuperCombo Wiki character frame-data tables (`USFIVFrameDataRow`) |
+| Mortal Kombat 1 | SuperCombo Wiki MediaWiki Cargo (`MK1_FrameData`, `MK1_CharacterData`) |
+| MARVEL Tōkon: Fighting Souls | Dustloop Wiki MediaWiki Cargo (`MoveData_MTFS`, `mtfsCharacters`) |
 
 If a field is missing on the wiki, the JSON stores `null` and the UI shows `—`. `public/data/coverage.json` records character counts, move counts, and how many moves have real frame data.
 

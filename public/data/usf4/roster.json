@@ -1,0 +1,271 @@
+{
+  "game": "usf4",
+  "source": "SuperCombo Wiki Ultra Street Fighter IV character frame-data tables",
+  "fetchedAt": "2026-12-24T02:12:38.283Z",
+  "characters": [
+    {
+      "id": "abel",
+      "name": "Abel",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "adon",
+      "name": "Adon",
+      "moveCount": 62,
+      "framedMoves": 62
+    },
+    {
+      "id": "akuma",
+      "name": "Akuma",
+      "moveCount": 72,
+      "framedMoves": 72
+    },
+    {
+      "id": "balrog",
+      "name": "Balrog",
+      "moveCount": 78,
+      "framedMoves": 78
+    },
+    {
+      "id": "blanka",
+      "name": "Blanka",
+      "moveCount": 66,
+      "framedMoves": 66
+    },
+    {
+      "id": "c-viper",
+      "name": "C. Viper",
+      "moveCount": 63,
+      "framedMoves": 63
+    },
+    {
+      "id": "cammy",
+      "name": "Cammy",
+      "moveCount": 65,
+      "framedMoves": 65
+    },
+    {
+      "id": "chun-li",
+      "name": "Chun-Li",
+      "moveCount": 72,
+      "framedMoves": 72
+    },
+    {
+      "id": "cody",
+      "name": "Cody",
+      "moveCount": 88,
+      "framedMoves": 88
+    },
+    {
+      "id": "dan",
+      "name": "Dan",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "decapre",
+      "name": "Decapre",
+      "moveCount": 77,
+      "framedMoves": 77
+    },
+    {
+      "id": "dee-jay",
+      "name": "Dee Jay",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "dhalsim",
+      "name": "Dhalsim",
+      "moveCount": 67,
+      "framedMoves": 67
+    },
+    {
+      "id": "dudley",
+      "name": "Dudley",
+      "moveCount": 82,
+      "framedMoves": 82
+    },
+    {
+      "id": "e-honda",
+      "name": "E. Honda",
+      "moveCount": 65,
+      "framedMoves": 65
+    },
+    {
+      "id": "el-fuerte",
+      "name": "El Fuerte",
+      "moveCount": 66,
+      "framedMoves": 66
+    },
+    {
+      "id": "elena",
+      "name": "Elena",
+      "moveCount": 61,
+      "framedMoves": 61
+    },
+    {
+      "id": "evil-ryu",
+      "name": "Evil Ryu",
+      "moveCount": 74,
+      "framedMoves": 74
+    },
+    {
+      "id": "fei-long",
+      "name": "Fei Long",
+      "moveCount": 66,
+      "framedMoves": 66
+    },
+    {
+      "id": "gen",
+      "name": "Gen",
+      "moveCount": 99,
+      "framedMoves": 99
+    },
+    {
+      "id": "gouken",
+      "name": "Gouken",
+      "moveCount": 74,
+      "framedMoves": 74
+    },
+    {
+      "id": "guile",
+      "name": "Guile",
+      "moveCount": 62,
+      "framedMoves": 62
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "moveCount": 75,
+      "framedMoves": 75
+    },
+    {
+      "id": "hakan",
+      "name": "Hakan",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "moveCount": 59,
+      "framedMoves": 59
+    },
+    {
+      "id": "ibuki",
+      "name": "Ibuki",
+      "moveCount": 103,
+      "framedMoves": 103
+    },
+    {
+      "id": "juri",
+      "name": "Juri",
+      "moveCount": 71,
+      "framedMoves": 71
+    },
+    {
+      "id": "ken",
+      "name": "Ken",
+      "moveCount": 60,
+      "framedMoves": 60
+    },
+    {
+      "id": "m-bison",
+      "name": "M. Bison",
+      "moveCount": 62,
+      "framedMoves": 62
+    },
+    {
+      "id": "makoto",
+      "name": "Makoto",
+      "moveCount": 80,
+      "framedMoves": 80
+    },
+    {
+      "id": "oni",
+      "name": "Oni",
+      "moveCount": 81,
+      "framedMoves": 81
+    },
+    {
+      "id": "poison",
+      "name": "Poison",
+      "moveCount": 58,
+      "framedMoves": 58
+    },
+    {
+      "id": "rolento",
+      "name": "Rolento",
+      "moveCount": 68,
+      "framedMoves": 68
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "moveCount": 60,
+      "framedMoves": 60
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "moveCount": 58,
+      "framedMoves": 58
+    },
+    {
+      "id": "sagat",
+      "name": "Sagat",
+      "moveCount": 65,
+      "framedMoves": 65
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "seth",
+      "name": "Seth",
+      "moveCount": 70,
+      "framedMoves": 70
+    },
+    {
+      "id": "t-hawk",
+      "name": "T. Hawk",
+      "moveCount": 59,
+      "framedMoves": 59
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "moveCount": 71,
+      "framedMoves": 71
+    },
+    {
+      "id": "yang",
+      "name": "Yang",
+      "moveCount": 74,
+      "framedMoves": 74
+    },
+    {
+      "id": "yun",
+      "name": "Yun",
+      "moveCount": 117,
+      "framedMoves": 117
+    },
+    {
+      "id": "zangief",
+      "name": "Zangief",
+      "moveCount": 61,
+      "framedMoves": 61
+    }
+  ]
+}

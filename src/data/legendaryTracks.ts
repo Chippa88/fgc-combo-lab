@@ -878,6 +878,188 @@ export const LEGENDARY_TRACKS: Record<GameId, LegendaryTrackEntry[]> = {
       ],
     ),
   ],
+  bbcf: [
+    legend('bbcf', 'leg-bbcf-ragna-fang', 'ragna-the-bloodedge', 'Ragna the Bloodedge', 'Ragna Hell\'s Fang Confirm', 'Master', '5C into Hell\'s Fang.', 'Ragna BnBs live on confirming 5C into 214A before the opponent leaves the ground.', 'BlazBlue Central Fiction Ragna Hell Fang combo', [
+      hint('a', '5C', '5C'), hint('b', '214A', "Hell's Fang"),
+    ]),
+    legend('bbcf', 'leg-bbcf-jin-fubuki', 'jin-kisaragi', 'Jin Kisaragi', 'Jin Fubuki Confirm', 'Legendary', '5C into Fubuki.', 'Jin Fubuki confirms are a Central Fiction tournament staple because the DP timing after 5C is tight.', 'BlazBlue Central Fiction Jin Fubuki combo', [
+      hint('a', '5C', '5C'), hint('b', '623B', 'Fubuki'),
+    ]),
+    legend('bbcf', 'leg-bbcf-carl-vivace', 'carl-clover', 'Carl Clover', 'Carl Vivace Puppet Route', 'Legendary', '5C into Vivace.', 'Carl routes ask for puppet spacing and a clean Vivace cancel after the C normal.', 'BlazBlue Central Fiction Carl Clover combo', [
+      hint('a', '5C', '5C'), hint('b', '236A', 'A Vivace'),
+    ]),
+    legend('bbcf', 'leg-bbcf-rachel-lobelia', 'rachel-alucard', 'Rachel Alucard', 'Rachel Tiny Lobelia Set', 'Master', '5C into Tiny Lobelia.', 'Rachel wind setups start from a grounded C into Tiny Lobelia.', 'BlazBlue Central Fiction Rachel Alucard combo', [
+      hint('a', '5C', '5C'), hint('b', '236A', 'Tiny Lobelia A'),
+    ]),
+    legend('bbcf', 'leg-bbcf-naoto-fang', 'naoto-kurogane', 'Naoto Kurogane', 'Naoto Banishing Fang', 'Master', '5C into Banishing Fang.', 'Naoto rekka confirms start from Banishing Fang after a C normal.', 'BlazBlue Central Fiction Naoto Banishing Fang combo', [
+      hint('a', '5C', '5C'), hint('b', '236B', 'Banishing Fang'),
+    ]),
+    legend('bbcf', 'leg-bbcf-hazama-fangs', 'hazama', 'Hazama', 'Hazama Bloody Fangs', 'Legendary', '5C into Bloody Fangs.', 'Hazama chain routes use Bloody Fangs to keep the opponent locked after 5C.', 'BlazBlue Central Fiction Hazama combo', [
+      hint('a', '5C', '5C'), hint('b', '236C', 'Bloody Fangs'),
+    ]),
+    legend('bbcf', 'leg-bbcf-mai-himeyuri', 'mai-natsume', 'Mai Natsume', 'Mai Himeyuri Confirm', 'Master', '5C into Himeyuri.', 'Mai sword routes convert 5C into Himeyuri for corner carry.', 'BlazBlue Central Fiction Mai Natsume combo', [
+      hint('a', '5C', '5C'), hint('b', '236A', 'A Himeyuri'),
+    ]),
+    legend('bbcf', 'leg-bbcf-hakumen-gurren', 'hakumen', 'Hakumen', 'Hakumen Gurren Counter', 'Godlike', '5C into Gurren.', 'Hakumen punish routes cash out 5C into Gurren when the counter window is open.', 'BlazBlue Central Fiction Hakumen combo', [
+      hint('a', '5C', '5C'), hint('b', '214A', 'Gurren'),
+    ]),
+  ],
+  mbtl: [
+    legend('mbtl', 'leg-mbtl-shiki-236a', 'shiki-tohno', 'Shiki Tohno', 'Shiki 236A Confirm', 'Master', '5C into 236A.', 'Shiki Type Lumina BnBs convert 5C into 236A for knockdown.', 'Melty Blood Type Lumina Shiki combo', [
+      hint('a', '5C', '5C'), hint('b', '236A', '236A'),
+    ]),
+    legend('mbtl', 'leg-mbtl-ciel-214b', 'ciel', 'Ciel', 'Ciel 214B Route', 'Legendary', '2C into 214B.', 'Ciel key routes use 214B after a crouching C for a stable knockdown.', 'Melty Blood Type Lumina Ciel combo', [
+      hint('a', '2C', '2C'), hint('b', '214B', '214B'),
+    ]),
+    legend('mbtl', 'leg-mbtl-aoko-236a', 'aoko-aozaki', 'Aoko Aozaki', 'Aoko 236A Confirm', 'Master', '5C into 236A.', 'Aoko confirms stay compact: 5C into 236A keeps the magic series honest.', 'Melty Blood Type Lumina Aoko combo', [
+      hint('a', '5C', '5C'), hint('b', '236A', '236A'),
+    ]),
+    legend('mbtl', 'leg-mbtl-red-arc-236a', 'red-arcueid', 'Red Arcueid', 'Red Arcueid 236A Confirm', 'Legendary', '2C into 236A.', 'Red Arcueid pressure converts crouch C into 236A.', 'Melty Blood Type Lumina Red Arcueid combo', [
+      hint('a', '2C', '2C'), hint('b', '236A', '236A'),
+    ]),
+    legend('mbtl', 'leg-mbtl-arc-236a', 'arcueid-brunestud', 'Arcueid Brunestud', 'Arcueid 236A Confirm', 'Master', '5A into 236A.', 'Arcueid starters often convert a light into 236A.', 'Melty Blood Type Lumina Arcueid combo', [
+      hint('a', '5A', '5A'), hint('b', '236A', '236A'),
+    ]),
+    legend('mbtl', 'leg-mbtl-hisui-236a', 'hisui', 'Hisui', 'Hisui 236A Confirm', 'Master', '2B into 236A.', 'Hisui furniture routes start from a low into 236A.', 'Melty Blood Type Lumina Hisui combo', [
+      hint('a', '2B', '2B'), hint('b', '236A', '236A'),
+    ]),
+    legend('mbtl', 'leg-mbtl-vlov-214a', 'vlov-arkhangel', 'Vlov Arkhangel', 'Vlov 214A Confirm', 'Legendary', '2C into 214A.', 'Vlov ice routes convert crouch C into 214A.', 'Melty Blood Type Lumina Vlov combo', [
+      hint('a', '2C', '2C'), hint('b', '214A', '214A'),
+    ]),
+    legend('mbtl', 'leg-mbtl-saber-214a', 'saber', 'Saber', 'Saber 214A Confirm', 'Godlike', '236A into 214A.', 'Saber sword routes chain 236A into 214A for a full confirm.', 'Melty Blood Type Lumina Saber combo', [
+      hint('a', '236A', '236A'), hint('b', '214A', '214A'),
+    ]),
+  ],
+  dbfz: [
+    legend('dbfz', 'leg-dbfz-cell-crush', 'cell', 'Cell', 'Cell Rolling Crush Confirm', 'Master', '5M into Rolling Crush.', 'Cell tournament BnBs convert 5M into 236L Rolling Crush.', 'Dragon Ball FighterZ Cell combo', [
+      hint('a', '5M', '5M'), hint('b', '236L', 'L Rolling Crush'),
+    ]),
+    legend('dbfz', 'leg-dbfz-gohan-upper', 'gohan-adult', 'Gohan (Adult)', 'Adult Gohan Jet Uppercut', 'Legendary', '5M into Jet Uppercut.', 'Adult Gohan loops start from a grounded M into 236L Jet Uppercut.', 'Dragon Ball FighterZ Adult Gohan combo', [
+      hint('a', '5M', '5M'), hint('b', '236L Level 0', 'L Jet Uppercut (Level 0)'),
+    ]),
+    legend('dbfz', 'leg-dbfz-vegito-heel', 'vegito-ssgss', 'Vegito (SSGSS)', 'Vegito Spiral Heel Shot', 'Legendary', '5M into Spiral Heel Shot.', 'Vegito sword routes convert 5M into 236L Spiral Heel Shot.', 'Dragon Ball FighterZ Vegito combo', [
+      hint('a', '5M', '5M'), hint('b', '236L', 'L Spiral Heel Shot'),
+    ]),
+    legend('dbfz', 'leg-dbfz-gogeta-soul', 'gogeta-ssgss', 'Gogeta (SSGSS)', 'Gogeta Soul Strike', 'Master', '5M into Soul Strike.', 'Gogeta confirms convert 5M into 236L Soul Strike.', 'Dragon Ball FighterZ Gogeta combo', [
+      hint('a', '5M', '5M'), hint('b', '236L', 'L Soul Strike'),
+    ]),
+    legend('dbfz', 'leg-dbfz-goku-launch', 'goku', 'Goku', 'Goku 2M Launch', 'Master', '2M, 5M, 5H.', 'Universal FighterZ launchers still start from 2M into 5M 5H.', 'Dragon Ball FighterZ Goku combo', [
+      hint('a', '2M', '2M'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+    legend('dbfz', 'leg-dbfz-vegeta-launch', 'vegeta', 'Vegeta', 'Vegeta 2M Launch', 'Master', '2M, 5M, 5H.', 'Vegeta BnBs keep the universal 2M 5M 5H launcher.', 'Dragon Ball FighterZ Vegeta combo', [
+      hint('a', '2M', '2M'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+    legend('dbfz', 'leg-dbfz-buu-launch', 'kid-buu', 'Kid Buu', 'Kid Buu 2M Launch', 'Legendary', '2M, 5M, 5H.', 'Kid Buu mix still cashes out a clean 2M launcher.', 'Dragon Ball FighterZ Kid Buu combo', [
+      hint('a', '2M', '2M'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+    legend('dbfz', 'leg-dbfz-ui-launch', 'goku-ultra-instinct', 'Goku (Ultra Instinct)', 'UI Goku 2M Launch', 'Godlike', '2M, 5M, 5H.', 'UI Goku conversions still need a clean grounded launcher before the air series.', 'Dragon Ball FighterZ Ultra Instinct Goku combo', [
+      hint('a', '2M', '2M'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+  ],
+  umvc3: [
+    legend('umvc3', 'leg-umvc3-magneto-rom', 'magneto', 'Magneto', 'Magneto Disruptor Confirm', 'Legendary', '5H into Disruptor.', 'Magneto ROM routes still start from a grounded heavy into Disruptor.', 'Ultimate Marvel vs Capcom 3 Magneto combo', [
+      hint('a', '5H', 'Stand Heavy'), hint('b', '236X', 'Electromagnetic Disruptor'),
+    ]),
+    legend('umvc3', 'leg-umvc3-dante-crystal', 'dante', 'Dante', 'Dante Crystal Confirm', 'Legendary', '5H into Crystal.', 'Dante Bold Cancel routes often stabilize on Crystal after a heavy.', 'Ultimate Marvel vs Capcom 3 Dante combo', [
+      hint('a', '5H', 'Stand Heavy'), hint('b', '236M', 'Crystal'),
+    ]),
+    legend('umvc3', 'leg-umvc3-zero-ryuenjin', 'zero', 'Zero', 'Zero Ryuenjin Confirm', 'Master', '5H into Ryuenjin.', 'Zero lightning loops still need a clean Ryuenjin after the heavy.', 'Ultimate Marvel vs Capcom 3 Zero combo', [
+      hint('a', '5H', '5H'), hint('b', '623X', 'Ryuenjin'),
+    ]),
+    legend('umvc3', 'leg-umvc3-vergil-jc', 'vergil', 'Vergil', 'Vergil Judgment Cut', 'Legendary', '5H into Judgment Cut.', 'Vergil sword routes convert a heavy into Judgment Cut.', 'Ultimate Marvel vs Capcom 3 Vergil combo', [
+      hint('a', '5H', 'Stand Heavy'), hint('b', '236X', 'Judgment Cut'),
+    ]),
+    legend('umvc3', 'leg-umvc3-doom-beam', 'doctor-doom', 'Doctor Doom', 'Doom Plasma Beam', 'Master', '5M into Plasma Beam.', 'Doom keep-away confirms convert a medium into Plasma Beam.', 'Ultimate Marvel vs Capcom 3 Doctor Doom combo', [
+      hint('a', '5M', 'Stand Medium'), hint('b', '236X', 'Plasma Beam'),
+    ]),
+    legend('umvc3', 'leg-umvc3-morrigan-blade', 'morrigan', 'Morrigan', 'Morrigan Shadow Blade', 'Legendary', 'Soul Fist into Shadow Blade.', 'Morrigan fireball confirms cash out with Shadow Blade.', 'Ultimate Marvel vs Capcom 3 Morrigan combo', [
+      hint('a', '236X', 'Soul Fist'), hint('b', '623X', 'Shadow Blade'),
+    ]),
+    legend('umvc3', 'leg-umvc3-wolverine-claw', 'wolverine', 'Wolverine', 'Wolverine Tornado Claw', 'Master', 'Berserker Barrage into Tornado Claw.', 'Wolverine rushdown converts Barrage into Tornado Claw.', 'Ultimate Marvel vs Capcom 3 Wolverine combo', [
+      hint('a', '236X', 'Berserker Barrage'), hint('b', '623X', 'Tornado Claw'),
+    ]),
+    legend('umvc3', 'leg-umvc3-wesker-ghost', 'wesker', 'Wesker', 'Wesker Ghost Butterfly', 'Godlike', 'Cobra Strike into Ghost Butterfly.', 'Wesker teleport confirms chain Cobra Strike into Ghost Butterfly.', 'Ultimate Marvel vs Capcom 3 Wesker combo', [
+      hint('a', '236L', 'Cobra Strike'), hint('b', '236M', 'Ghost Butterfly'),
+    ]),
+  ],
+  usf4: [
+    legend('usf4', 'leg-usf4-evil-ryu-mk', 'evil-ryu', 'Evil Ryu', 'Evil Ryu cr.MK Hadoken', 'Master', 'Crouch MK into Hadoken.', 'Evil Ryu 1-frame links still start from a crouch MK fireball confirm.', 'Ultra Street Fighter IV Evil Ryu combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Hadoken', 'Hadoken'),
+    ]),
+    legend('usf4', 'leg-usf4-viper-seismo', 'c-viper', 'C. Viper', 'C. Viper Seismo Confirm', 'Legendary', 'Crouch MK into Seismic Hammer.', 'C. Viper burn-kick routes still confirm crouch MK into Seismo.', 'Ultra Street Fighter IV C Viper combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Seismo', 'Seismic Hammer'),
+    ]),
+    legend('usf4', 'leg-usf4-sakura-mk', 'sakura', 'Sakura', 'Sakura cr.MK Hadoken', 'Master', 'Crouch MK into Hadoken.', 'Sakura 1-frame links start from crouch MK into Hadoken.', 'Ultra Street Fighter IV Sakura combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Hadoken (Lv1)', 'Hadoken'),
+    ]),
+    legend('usf4', 'leg-usf4-yun-mk', 'yun', 'Yun', 'Yun cr.MK Confirm', 'Legendary', 'Crouch MK into Close MP.', 'Yun dive-kick routes still need a clean crouch MK confirm.', 'Ultra Street Fighter IV Yun combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Close MP', 'Close MP'),
+    ]),
+    legend('usf4', 'leg-usf4-yang-mk', 'yang', 'Yang', 'Yang cr.MK Confirm', 'Master', 'Crouch MK into Close MP.', 'Yang rekka routes start from crouch MK.', 'Ultra Street Fighter IV Yang combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Close MP', 'Close MP'),
+    ]),
+    legend('usf4', 'leg-usf4-akuma-mk', 'akuma', 'Akuma', 'Akuma cr.MK Confirm', 'Legendary', 'Crouch MK into Close MP.', 'Akuma vortex confirms still start from crouch MK.', 'Ultra Street Fighter IV Akuma combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Close MP', 'Close MP'),
+    ]),
+    legend('usf4', 'leg-usf4-elena-mk', 'elena', 'Elena', 'Elena cr.MK Confirm', 'Master', 'Crouch MK into Stand MP.', 'Elena link routes start from crouch MK.', 'Ultra Street Fighter IV Elena combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Stand MP', 'Stand MP'),
+    ]),
+    legend('usf4', 'leg-usf4-makoto-mk', 'makoto', 'Makoto', 'Makoto cr.MK Confirm', 'Godlike', 'Crouch MK into Stand MP.', 'Makoto hayate confirms still start from a crouch MK link.', 'Ultra Street Fighter IV Makoto combo', [
+      hint('a', 'Crouch MK', 'Crouch MK'), hint('b', 'Stand MP', 'Stand MP'),
+    ]),
+  ],
+  mk1: [
+    legend('mk1', 'leg-mk1-johnny-shadow', 'johnny-cage', 'Johnny Cage', 'Johnny Shadow Kick Confirm', 'Master', '1 into Shadow Kick.', 'Johnny Cage kameo routes still convert a jab into BF4 Shadow Kick.', 'Mortal Kombat 1 Johnny Cage combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF4', 'Shadow Kick'),
+    ]),
+    legend('mk1', 'leg-mk1-kenshi-soul', 'kenshi', 'Kenshi', 'Kenshi Soul Charge Confirm', 'Legendary', '1 into Soul Charge.', 'Kenshi sento routes convert a jab into BF2 Soul Charge.', 'Mortal Kombat 1 Kenshi combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF2', 'Soul Charge'),
+    ]),
+    legend('mk1', 'leg-mk1-scorpion-spear', 'scorpion', 'Scorpion', 'Scorpion Spear Confirm', 'Master', '1 into Spear.', 'Scorpion tournament confirms still cash a jab into Spear.', 'Mortal Kombat 1 Scorpion combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'bf1', 'Spear'),
+    ]),
+    legend('mk1', 'leg-mk1-smoke-vapors', 'smoke', 'Smoke', 'Smoke Vicious Vapors', 'Legendary', '1 into Vicious Vapors.', 'Smoke kameo routes convert a jab into BF3 Vicious Vapors.', 'Mortal Kombat 1 Smoke combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF3', 'Vicious Vapors'),
+    ]),
+    legend('mk1', 'leg-mk1-raiden-fly', 'raiden', 'Raiden', 'Raiden Electric Fly', 'Master', '1 into Electric Fly.', 'Raiden confirms convert a jab into BF3 Electric Fly.', 'Mortal Kombat 1 Raiden combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF3', 'Electric Fly'),
+    ]),
+    legend('mk1', 'leg-mk1-liu-flame', 'liu-kang', 'Liu Kang', 'Liu Kang Cosmic Flame', 'Master', '1 into Cosmic Flame.', 'Liu Kang bicycle routes start from a jab into Cosmic Flame.', 'Mortal Kombat 1 Liu Kang combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF1', 'Cosmic Flame'),
+    ]),
+    legend('mk1', 'leg-mk1-sub-ice', 'sub-zero', 'Sub-Zero', 'Sub-Zero Ice Confirm', 'Legendary', '1 into BF2.', 'Sub-Zero ice confirms convert a jab into the BF2 special.', 'Mortal Kombat 1 Sub-Zero combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF2', 'Back, Forward + Back Punch'),
+    ]),
+    legend('mk1', 'leg-mk1-mileena-sai', 'mileena', 'Mileena', 'Mileena Straight Sai', 'Godlike', '1 into Straight Sai.', 'Mileena roll confirms convert a jab into BF1 Straight Sai.', 'Mortal Kombat 1 Mileena combo', [
+      hint('a', '1', 'Standing Front Punch'), hint('b', 'BF1', 'Straight Sai'),
+    ]),
+  ],
+  tokon: [
+    legend('tokon', 'leg-tokon-storm-strike', 'storm', 'Storm', 'Storm Lightning Strike', 'Master', '5H into Lightning Strike.', 'Storm Tokon routes convert 5H into 236L Lightning Strike.', 'Marvel Tokon Storm combo', [
+      hint('a', '5H', '5H'), hint('b', '236L', 'L Lightning Strike'),
+    ]),
+    legend('tokon', 'leg-tokon-spidey-web', 'spider-man', 'Spider-Man', 'Spider-Man Web Shot', 'Master', '5H into Web Shot.', 'Spider-Man confirms convert 5H into 236L Web Shot.', 'Marvel Tokon Spider-Man combo', [
+      hint('a', '5H', '5H'), hint('b', '236L', 'L Web Shot'),
+    ]),
+    legend('tokon', 'leg-tokon-magneto-blast', 'magneto', 'Magneto', 'Magneto Magnetic Blast', 'Legendary', '5H into Magnetic Blast.', 'Tokon Magneto routes convert 5H into 236L Magnetic Blast.', 'Marvel Tokon Magneto combo', [
+      hint('a', '5H', '5H'), hint('b', '236L', 'L Magnetic Blast'),
+    ]),
+    legend('tokon', 'leg-tokon-wolverine-xforce', 'wolverine', 'Wolverine', 'Wolverine X-Force', 'Master', '5H into X-Force.', 'Wolverine rushdown converts 5H into 236L X-Force.', 'Marvel Tokon Wolverine combo', [
+      hint('a', '5H', '5H'), hint('b', '236L', 'L X-Force'),
+    ]),
+    legend('tokon', 'leg-tokon-iron-gatling', 'iron-man', 'Iron Man', 'Iron Man Gatling', 'Master', '5L, 5M, 5H.', 'Tokon gatlings still start from L into M into H.', 'Marvel Tokon Iron Man combo', [
+      hint('a', '5L', '5L'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+    legend('tokon', 'leg-tokon-cap-launch', 'captain-america', 'Captain America', 'Captain America Launch', 'Legendary', '5M into 2H.', 'Captain America launchers convert 5M into 2H.', 'Marvel Tokon Captain America combo', [
+      hint('a', '5M', '5M'), hint('b', '2H', '2H'),
+    ]),
+    legend('tokon', 'leg-tokon-doom-gatling', 'doctor-doom', 'Doctor Doom', 'Doctor Doom Gatling', 'Master', '5L, 5M, 5H.', 'Doom Tokon confirms keep the universal gatling.', 'Marvel Tokon Doctor Doom combo', [
+      hint('a', '5L', '5L'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+    legend('tokon', 'leg-tokon-hulk-gatling', 'hulk', 'Hulk', 'Hulk Gatling', 'Godlike', '5L, 5M, 5H.', 'Hulk conversions still need a clean L M H gatling before the unique.', 'Marvel Tokon Hulk combo', [
+      hint('a', '5L', '5L'), hint('b', '5M', '5M'), hint('c', '5H', '5H'),
+    ]),
+  ],
 }
 
 export function legendaryTracksFor(gameId: GameId): LegendaryTrackEntry[] {

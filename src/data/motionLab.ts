@@ -70,9 +70,35 @@ function twoxkoLab(): TrialDef[] {
 
 export function motionLabTrials(game: GameId): TrialDef[] {
   if (game === '2xko') return twoxkoLab()
-  const punch = game === 'tekken8' ? '2' : game === 'strive' ? 'P' : game === 'cotw' ? 'HP' : 'MP'
-  const kick = game === 'tekken8' ? '4' : game === 'strive' ? 'K' : game === 'cotw' ? 'HK' : 'MK'
-  const ewgfBtn = game === 'tekken8' ? '2' : punch
+  const punch =
+    game === 'tekken8' || game === 'mk1'
+      ? '2'
+      : game === 'strive'
+        ? 'P'
+        : game === 'cotw' || game === 'usf4'
+          ? game === 'usf4'
+            ? 'MP'
+            : 'HP'
+          : game === 'bbcf' || game === 'mbtl'
+            ? 'B'
+            : game === 'dbfz' || game === 'umvc3' || game === 'tokon'
+              ? 'M'
+              : 'MP'
+  const kick =
+    game === 'tekken8' || game === 'mk1'
+      ? '4'
+      : game === 'strive'
+        ? 'K'
+        : game === 'cotw'
+          ? 'HK'
+          : game === 'usf4'
+            ? 'MK'
+            : game === 'bbcf' || game === 'mbtl'
+              ? 'C'
+              : game === 'dbfz' || game === 'umvc3' || game === 'tokon'
+                ? 'H'
+                : 'MK'
+  const ewgfBtn = game === 'tekken8' || game === 'mk1' ? '2' : punch
 
   return [
     drill('lab-qcf', 'Quarter-circle forward', '↓↘→ + button, 10 clean reps.', [

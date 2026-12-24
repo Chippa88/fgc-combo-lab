@@ -92,6 +92,121 @@ export const GAMES: GameDef[] = [
     ],
   },
   TWOXKO_GAME,
+  {
+    id: 'bbcf',
+    name: 'BlazBlue: Central Fiction',
+    shortName: 'BBCF',
+    buttons: [
+      { id: 'A', label: 'A', short: 'A', color: '#f2c14e' },
+      { id: 'B', label: 'B', short: 'B', color: '#f08a24' },
+      { id: 'C', label: 'C', short: 'C', color: '#e23d3d' },
+      { id: 'D', label: 'D', short: 'D', color: '#7b6cff' },
+    ],
+    macros: [
+      { id: 'OD', label: 'Overdrive', short: 'OD', color: '#ff7a3d', chord: ['A', 'B', 'C', 'D'] },
+      { id: 'RC', label: 'Rapid Cancel', short: 'RC', color: '#5ad0c8', chord: ['A', 'B', 'C'] },
+    ],
+  },
+  {
+    id: 'mbtl',
+    name: 'Melty Blood: Type Lumina',
+    shortName: 'MBTL',
+    buttons: [
+      { id: 'A', label: 'A', short: 'A', color: '#f2c14e' },
+      { id: 'B', label: 'B', short: 'B', color: '#f08a24' },
+      { id: 'C', label: 'C', short: 'C', color: '#e23d3d' },
+      { id: 'D', label: 'D', short: 'D', color: '#7b6cff' },
+    ],
+    macros: [
+      { id: 'SHIELD', label: 'Shield', short: 'SH', color: '#5ad0c8' },
+      { id: 'MOON', label: 'Moon Skill', short: 'MS', color: '#9ad0ff', chord: ['B', 'C'] },
+      { id: 'RAPID', label: 'Rapid Beat', short: 'RB', color: '#d7c27a' },
+    ],
+  },
+  {
+    id: 'dbfz',
+    name: 'Dragon Ball FighterZ',
+    shortName: 'DBFZ',
+    buttons: [
+      { id: 'L', label: 'Light', short: 'L', color: '#f2c14e' },
+      { id: 'M', label: 'Medium', short: 'M', color: '#f08a24' },
+      { id: 'H', label: 'Heavy', short: 'H', color: '#e23d3d' },
+      { id: 'S', label: 'Special', short: 'S', color: '#3aa0e8' },
+    ],
+    macros: [
+      { id: 'A1', label: 'Assist 1', short: 'A1', color: '#7dce6a' },
+      { id: 'A2', label: 'Assist 2', short: 'A2', color: '#7b6cff' },
+      { id: 'SD', label: 'Super Dash', short: 'SD', color: '#5ad0c8' },
+      { id: 'VANISH', label: 'Vanish', short: 'VAN', color: '#ff7a3d', chord: ['M', 'H'] },
+    ],
+  },
+  {
+    id: 'umvc3',
+    name: 'Ultimate Marvel vs. Capcom 3',
+    shortName: 'UMVC3',
+    buttons: [
+      { id: 'L', label: 'Light', short: 'L', color: '#f2c14e' },
+      { id: 'M', label: 'Medium', short: 'M', color: '#f08a24' },
+      { id: 'H', label: 'Heavy', short: 'H', color: '#e23d3d' },
+      { id: 'S', label: 'Special', short: 'S', color: '#3aa0e8' },
+    ],
+    macros: [
+      { id: 'A1', label: 'Assist 1', short: 'A1', color: '#7dce6a' },
+      { id: 'A2', label: 'Assist 2', short: 'A2', color: '#7b6cff' },
+    ],
+  },
+  {
+    id: 'usf4',
+    name: 'Ultra Street Fighter IV',
+    shortName: 'USF4',
+    buttons: [
+      { id: 'LP', label: 'Light Punch', short: 'LP', color: '#f2c14e' },
+      { id: 'MP', label: 'Medium Punch', short: 'MP', color: '#f08a24' },
+      { id: 'HP', label: 'Heavy Punch', short: 'HP', color: '#e23d3d' },
+      { id: 'LK', label: 'Light Kick', short: 'LK', color: '#7dce6a' },
+      { id: 'MK', label: 'Medium Kick', short: 'MK', color: '#3aa0e8' },
+      { id: 'HK', label: 'Heavy Kick', short: 'HK', color: '#7b6cff' },
+    ],
+    macros: [
+      { id: 'FA', label: 'Focus Attack', short: 'FA', color: '#5ad0c8', chord: ['MP', 'MK'] },
+      { id: 'THROW', label: 'Throw', short: 'TH', color: '#d7c27a', chord: ['LP', 'LK'] },
+    ],
+  },
+  {
+    id: 'mk1',
+    name: 'Mortal Kombat 1',
+    shortName: 'MK1',
+    buttons: [
+      { id: '1', label: 'Front Punch', short: '1', color: '#f2c14e' },
+      { id: '2', label: 'Back Punch', short: '2', color: '#e23d3d' },
+      { id: '3', label: 'Front Kick', short: '3', color: '#3aa0e8' },
+      { id: '4', label: 'Back Kick', short: '4', color: '#7b6cff' },
+    ],
+    macros: [
+      { id: 'BLOCK', label: 'Block', short: 'BL', color: '#5ad0c8' },
+      { id: 'KAMEO', label: 'Kameo', short: 'KAM', color: '#ff7a3d' },
+      { id: 'STANCE', label: 'Flip Stance', short: 'FS', color: '#9ad0ff' },
+      { id: 'THROW', label: 'Throw', short: 'TH', color: '#d7c27a', chord: ['1', '3'] },
+    ],
+  },
+  {
+    id: 'tokon',
+    name: 'MARVEL Tōkon: Fighting Souls',
+    shortName: 'TOKON',
+    buttons: [
+      { id: 'L', label: 'Light', short: 'L', color: '#f2c14e' },
+      { id: 'M', label: 'Medium', short: 'M', color: '#f08a24' },
+      { id: 'H', label: 'Heavy', short: 'H', color: '#e23d3d' },
+      { id: 'U', label: 'Unique', short: 'U', color: '#7b6cff' },
+      { id: 'A', label: 'Assist', short: 'A', color: '#7dce6a' },
+      { id: 'S', label: 'Skill', short: 'S', color: '#3aa0e8' },
+      { id: 'T', label: 'Tag', short: 'T', color: '#d7c27a' },
+    ],
+    macros: [
+      { id: 'DASH', label: 'Dash', short: 'DASH', color: '#5ad0c8', chord: ['L', 'M'] },
+      { id: 'THROW', label: 'Throw', short: 'TH', color: '#ff7a3d', chord: ['M', 'H'] },
+    ],
+  },
 ]
 
 export function getGame(id: GameId): GameDef {
@@ -657,8 +772,18 @@ export const ROSTER: Record<GameId, CharacterDef[]> = {
   strive: [ggSol, ggKy, ggBridget, ggRam],
   cotw: [cotwPreecha, cotwMai, cotwTerry],
   '2xko': TWOXKO_ROSTER,
+  bbcf: [],
+  mbtl: [],
+  dbfz: [],
+  umvc3: [],
+  usf4: [],
+  mk1: [],
+  tokon: [],
 }
 
 export function getCharacter(game: GameId, id: string): CharacterDef {
-  return ROSTER[game].find((c) => c.id === id) ?? ROSTER[game][0]
+  return (
+    ROSTER[game].find((c) => c.id === id) ??
+    ROSTER[game][0] ?? { id, name: id, trials: [] }
+  )
 }

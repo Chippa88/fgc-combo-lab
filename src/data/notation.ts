@@ -71,6 +71,22 @@ function tekkenButtons(raw: string): string[] {
   return last ? [last[0]] : []
 }
 
+function mk1Buttons(raw: string): string[] {
+  const plus = raw.match(/[1-4](?:\+[1-4]| \+ [1-4])+/i)
+  if (plus?.length) return plus[plus.length - 1].split(/\s*\+\s*/)
+  const first = raw.match(/[1-4]/)
+  return first ? [first[0]] : []
+}
+
+function mk1Motion(raw: string): MotionId {
+  const compact = raw.toUpperCase().replace(/[^A-Z0-9]/g, '')
+  if (compact.includes('BFBF') || compact.includes('DBDB')) return 'qcf2'
+  if (compact.startsWith('BF') || compact.includes('BF')) return 'chargeBack'
+  if (compact.startsWith('DB') || compact.includes('DB')) return 'qcb'
+  if (compact.startsWith('DF') || compact.includes('DF')) return 'dp'
+  return 'none'
+}
+
 export function parseMoveStep(
   game: GameDef,
   notation: string,
@@ -86,7 +102,23 @@ export function parseMoveStep(
   let stance: Stance | undefined
   let justFrame = false
 
-  if (game.id === 'tekken8') {
+  if (game.id === 'mk1') {
+    buttons = mk1Buttons(raw)
+    motion = mk1Motion(raw)
+    const upper = raw.toUpperCase()
+    if (upper.startsWith('D') || lower.startsWith('d')) {
+      stance = 'crouch'
+      dirNeed = 'down'
+    }
+    if (upper.startsWith('F+') || upper.startsWith('F ')) dirNeed = 'forward'
+    if (upper.startsWith('B+') || upper.startsWith('B ')) dirNeed = 'back'
+    if (upper.startsWith('J') || lower.startsWith('j')) {
+      /* air */
+    }
+    if (motion === 'chargeBack') {
+      dirNeed = undefined
+    }
+  } else if (game.id === 'tekken8') {
     buttons = tekkenButtons(compact)
     if (/f,f|ff\+|f,F/i.test(raw) || lower.startsWith('ff')) motion = 'ff'
     if (/f,n,d,df|ewgf|wind god/i.test(raw) || /f,n,d,df/i.test(compact)) {
@@ -133,7 +165,7 @@ export function parseMoveStep(
     if (compact.includes('[2]') || compact.includes('[D]')) motion = 'chargeDown'
     if (motion === 'none') {
       stance = stanceFromToken(compact)
-      if (compact.startsWith('2')) {
+      if (compact.startsWith('2') || lower.startsWith('crouch') || lower.startsWith('cr')) {
         stance = 'crouch'
         dirNeed = 'down'
       }
@@ -141,6 +173,7 @@ export function parseMoveStep(
       if (compact.startsWith('6')) dirNeed = 'forward'
       if (compact.startsWith('3')) dirNeed = 'df'
       if (compact.startsWith('1')) dirNeed = 'db'
+      if (lower.startsWith('close') || lower.startsWith('far') || lower.startsWith('stand')) stance = 'stand'
     }
   }
 
@@ -159,7 +192,8 @@ export function parseMoveStep(
     justFrame: justFrame || undefined,
     air: air ? 'air' : 'any',
     chargeDir: motion === 'chargeDown' ? 'down' : motion === 'chargeBack' ? 'back' : undefined,
-    chargeFrames: motion === 'chargeDown' ? 30 : motion === 'chargeBack' ? 50 : undefined,
+    chargeFrames:
+      motion === 'chargeDown' ? 30 : motion === 'chargeBack' ? (game.id === 'mk1' ? 8 : 50) : undefined,
   }
 }
 

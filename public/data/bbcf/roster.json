@@ -1,0 +1,235 @@
+{
+  "game": "bbcf",
+  "source": "Dustloop Wiki MoveData_BBCF / bbcfCharacters",
+  "fetchedAt": "2026-12-24T02:12:38.283Z",
+  "characters": [
+    {
+      "id": "amane-nishiki",
+      "name": "Amane Nishiki",
+      "moveCount": 60,
+      "framedMoves": 59
+    },
+    {
+      "id": "arakune",
+      "name": "Arakune",
+      "moveCount": 58,
+      "framedMoves": 58
+    },
+    {
+      "id": "azrael",
+      "name": "Azrael",
+      "moveCount": 46,
+      "framedMoves": 46
+    },
+    {
+      "id": "bang-shishigami",
+      "name": "Bang Shishigami",
+      "moveCount": 50,
+      "framedMoves": 50
+    },
+    {
+      "id": "bullet",
+      "name": "Bullet",
+      "moveCount": 57,
+      "framedMoves": 56
+    },
+    {
+      "id": "carl-clover",
+      "name": "Carl Clover",
+      "moveCount": 45,
+      "framedMoves": 45
+    },
+    {
+      "id": "celica-a-mercury",
+      "name": "Celica A. Mercury",
+      "moveCount": 46,
+      "framedMoves": 46
+    },
+    {
+      "id": "es",
+      "name": "Es",
+      "moveCount": 61,
+      "framedMoves": 61
+    },
+    {
+      "id": "hakumen",
+      "name": "Hakumen",
+      "moveCount": 54,
+      "framedMoves": 54
+    },
+    {
+      "id": "hazama",
+      "name": "Hazama",
+      "moveCount": 63,
+      "framedMoves": 63
+    },
+    {
+      "id": "hibiki-kohaku",
+      "name": "Hibiki Kohaku",
+      "moveCount": 52,
+      "framedMoves": 52
+    },
+    {
+      "id": "iron-tager",
+      "name": "Iron Tager",
+      "moveCount": 46,
+      "framedMoves": 46
+    },
+    {
+      "id": "izanami",
+      "name": "Izanami",
+      "moveCount": 43,
+      "framedMoves": 43
+    },
+    {
+      "id": "izayoi",
+      "name": "Izayoi",
+      "moveCount": 54,
+      "framedMoves": 54
+    },
+    {
+      "id": "jin-kisaragi",
+      "name": "Jin Kisaragi",
+      "moveCount": 47,
+      "framedMoves": 46
+    },
+    {
+      "id": "jubei",
+      "name": "Jubei",
+      "moveCount": 62,
+      "framedMoves": 62
+    },
+    {
+      "id": "kagura-mutsuki",
+      "name": "Kagura Mutsuki",
+      "moveCount": 46,
+      "framedMoves": 46
+    },
+    {
+      "id": "kokonoe",
+      "name": "Kokonoe",
+      "moveCount": 48,
+      "framedMoves": 44
+    },
+    {
+      "id": "lambda-11",
+      "name": "Lambda-11",
+      "moveCount": 48,
+      "framedMoves": 48
+    },
+    {
+      "id": "litchi-faye-ling",
+      "name": "Litchi Faye Ling",
+      "moveCount": 80,
+      "framedMoves": 77
+    },
+    {
+      "id": "mai-natsume",
+      "name": "Mai Natsume",
+      "moveCount": 58,
+      "framedMoves": 58
+    },
+    {
+      "id": "makoto-nanaya",
+      "name": "Makoto Nanaya",
+      "moveCount": 89,
+      "framedMoves": 89
+    },
+    {
+      "id": "mode-change-nu",
+      "name": "Mode Change Nu",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "mu-12",
+      "name": "Mu-12",
+      "moveCount": 42,
+      "framedMoves": 42
+    },
+    {
+      "id": "naoto-kurogane",
+      "name": "Naoto Kurogane",
+      "moveCount": 50,
+      "framedMoves": 50
+    },
+    {
+      "id": "nine-the-phantom",
+      "name": "Nine the Phantom",
+      "moveCount": 63,
+      "framedMoves": 63
+    },
+    {
+      "id": "noel-vermillion",
+      "name": "Noel Vermillion",
+      "moveCount": 54,
+      "framedMoves": 54
+    },
+    {
+      "id": "nu-13",
+      "name": "Nu-13",
+      "moveCount": 56,
+      "framedMoves": 56
+    },
+    {
+      "id": "platinum-the-trinity",
+      "name": "Platinum the Trinity",
+      "moveCount": 81,
+      "framedMoves": 80
+    },
+    {
+      "id": "rachel-alucard",
+      "name": "Rachel Alucard",
+      "moveCount": 53,
+      "framedMoves": 49
+    },
+    {
+      "id": "ragna-the-bloodedge",
+      "name": "Ragna the Bloodedge",
+      "moveCount": 48,
+      "framedMoves": 48
+    },
+    {
+      "id": "relius-clover",
+      "name": "Relius Clover",
+      "moveCount": 59,
+      "framedMoves": 59
+    },
+    {
+      "id": "susanoo",
+      "name": "Susano'o",
+      "moveCount": 45,
+      "framedMoves": 45
+    },
+    {
+      "id": "taokaka",
+      "name": "Taokaka",
+      "moveCount": 60,
+      "framedMoves": 58
+    },
+    {
+      "id": "trinity-glassfille",
+      "name": "Trinity Glassfille",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "tsubaki-yayoi",
+      "name": "Tsubaki Yayoi",
+      "moveCount": 66,
+      "framedMoves": 66
+    },
+    {
+      "id": "valkenhayn-r-hellsing",
+      "name": "Valkenhayn R. Hellsing",
+      "moveCount": 65,
+      "framedMoves": 53
+    },
+    {
+      "id": "yuuki-terumi",
+      "name": "Yuuki Terumi",
+      "moveCount": 53,
+      "framedMoves": 50
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import type { GameId, TrialDef } from '../engine/types'
+import { GAME_IDS, type GameId, type TrialDef } from '../engine/types'
 import { allBnbTracks, bnbTracksFor } from './bnbTracks'
 import { allLegendaryTracks, legendaryTracksFor } from './legendaryTracks'
 
@@ -44,7 +44,7 @@ export interface RushRunState {
   date?: string
 }
 
-const GAMES: GameId[] = ['sf6', 'tekken8', 'strive', 'cotw', '2xko']
+const GAMES: GameId[] = GAME_IDS
 
 export function todayStamp(now = new Date()): string {
   const y = now.getFullYear()
@@ -80,7 +80,7 @@ function pick<T>(rng: () => number, items: T[]): T {
 export function dailyStages(date = todayStamp()): RushStage[] {
   const rng = mulberry32(hashSeed(`fgc-daily-${date}`))
   const stages: RushStage[] = []
-  for (let i = 0; i < 10; i += 1) {
+  for (let i = 0; i < GAMES.length; i += 1) {
     const gameId = GAMES[i % GAMES.length]
     const useLegendary = i % 2 === 1
     if (useLegendary) {

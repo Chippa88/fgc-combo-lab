@@ -1,0 +1,343 @@
+{
+  "game": "mk1",
+  "source": "SuperCombo Wiki MK1_FrameData / MK1_CharacterData",
+  "fetchedAt": "2026-12-24T02:17:53.661Z",
+  "characters": [
+    {
+      "id": "ashrah",
+      "name": "Ashrah",
+      "moveCount": 71,
+      "framedMoves": 62
+    },
+    {
+      "id": "baraka",
+      "name": "Baraka",
+      "moveCount": 59,
+      "framedMoves": 52
+    },
+    {
+      "id": "conan",
+      "name": "Conan",
+      "moveCount": 67,
+      "framedMoves": 60
+    },
+    {
+      "id": "cyrax",
+      "name": "Cyrax",
+      "moveCount": 84,
+      "framedMoves": 74
+    },
+    {
+      "id": "cyrax-kameo",
+      "name": "Cyrax (Kameo)",
+      "moveCount": 0,
+      "framedMoves": 0
+    },
+    {
+      "id": "darrius-kameo",
+      "name": "Darrius (Kameo)",
+      "moveCount": 24,
+      "framedMoves": 17
+    },
+    {
+      "id": "ermac",
+      "name": "Ermac",
+      "moveCount": 74,
+      "framedMoves": 67
+    },
+    {
+      "id": "ferra-kameo",
+      "name": "Ferra (Kameo)",
+      "moveCount": 21,
+      "framedMoves": 19
+    },
+    {
+      "id": "frost-kameo",
+      "name": "Frost (Kameo)",
+      "moveCount": 10,
+      "framedMoves": 8
+    },
+    {
+      "id": "general-shao",
+      "name": "General Shao",
+      "moveCount": 63,
+      "framedMoves": 45
+    },
+    {
+      "id": "geras",
+      "name": "Geras",
+      "moveCount": 68,
+      "framedMoves": 60
+    },
+    {
+      "id": "ghostface",
+      "name": "Ghostface",
+      "moveCount": 94,
+      "framedMoves": 83
+    },
+    {
+      "id": "goro-kameo",
+      "name": "Goro (Kameo)",
+      "moveCount": 13,
+      "framedMoves": 11
+    },
+    {
+      "id": "havik",
+      "name": "Havik",
+      "moveCount": 58,
+      "framedMoves": 51
+    },
+    {
+      "id": "homelander",
+      "name": "Homelander",
+      "moveCount": 74,
+      "framedMoves": 67
+    },
+    {
+      "id": "janet-cage-kameo",
+      "name": "Janet Cage (Kameo)",
+      "moveCount": 19,
+      "framedMoves": 16
+    },
+    {
+      "id": "jax-kameo",
+      "name": "Jax (Kameo)",
+      "moveCount": 13,
+      "framedMoves": 8
+    },
+    {
+      "id": "johnny-cage",
+      "name": "Johnny Cage",
+      "moveCount": 69,
+      "framedMoves": 54
+    },
+    {
+      "id": "kano-kameo",
+      "name": "Kano (Kameo)",
+      "moveCount": 8,
+      "framedMoves": 5
+    },
+    {
+      "id": "kenshi",
+      "name": "Kenshi",
+      "moveCount": 98,
+      "framedMoves": 86
+    },
+    {
+      "id": "khameleon-kameo",
+      "name": "Khameleon (Kameo)",
+      "moveCount": 16,
+      "framedMoves": 7
+    },
+    {
+      "id": "kitana",
+      "name": "Kitana",
+      "moveCount": 75,
+      "framedMoves": 68
+    },
+    {
+      "id": "kung-lao",
+      "name": "Kung Lao",
+      "moveCount": 76,
+      "framedMoves": 63
+    },
+    {
+      "id": "kung-lao-kameo",
+      "name": "Kung Lao (Kameo)",
+      "moveCount": 0,
+      "framedMoves": 0
+    },
+    {
+      "id": "li-mei",
+      "name": "Li Mei",
+      "moveCount": 55,
+      "framedMoves": 48
+    },
+    {
+      "id": "liu-kang",
+      "name": "Liu Kang",
+      "moveCount": 57,
+      "framedMoves": 48
+    },
+    {
+      "id": "madam-bo-kameo",
+      "name": "Madam Bo (Kameo)",
+      "moveCount": 18,
+      "framedMoves": 15
+    },
+    {
+      "id": "mavado-kameo",
+      "name": "Mavado (Kameo)",
+      "moveCount": 9,
+      "framedMoves": 7
+    },
+    {
+      "id": "mileena",
+      "name": "Mileena",
+      "moveCount": 58,
+      "framedMoves": 50
+    },
+    {
+      "id": "motaro-kameo",
+      "name": "Motaro (Kameo)",
+      "moveCount": 12,
+      "framedMoves": 9
+    },
+    {
+      "id": "nitara",
+      "name": "Nitara",
+      "moveCount": 65,
+      "framedMoves": 58
+    },
+    {
+      "id": "noob-saibot",
+      "name": "Noob Saibot",
+      "moveCount": 85,
+      "framedMoves": 78
+    },
+    {
+      "id": "omni-man",
+      "name": "Omni-Man",
+      "moveCount": 67,
+      "framedMoves": 60
+    },
+    {
+      "id": "peacemaker",
+      "name": "Peacemaker",
+      "moveCount": 61,
+      "framedMoves": 49
+    },
+    {
+      "id": "quan-chi",
+      "name": "Quan Chi",
+      "moveCount": 102,
+      "framedMoves": 87
+    },
+    {
+      "id": "raiden",
+      "name": "Raiden",
+      "moveCount": 63,
+      "framedMoves": 53
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "moveCount": 74,
+      "framedMoves": 66
+    },
+    {
+      "id": "reiko",
+      "name": "Reiko",
+      "moveCount": 60,
+      "framedMoves": 50
+    },
+    {
+      "id": "reptile",
+      "name": "Reptile",
+      "moveCount": 83,
+      "framedMoves": 76
+    },
+    {
+      "id": "sareena-kameo",
+      "name": "Sareena (Kameo)",
+      "moveCount": 8,
+      "framedMoves": 6
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "moveCount": 66,
+      "framedMoves": 57
+    },
+    {
+      "id": "scorpion-kameo",
+      "name": "Scorpion (Kameo)",
+      "moveCount": 0,
+      "framedMoves": 0
+    },
+    {
+      "id": "sektor",
+      "name": "Sektor",
+      "moveCount": 96,
+      "framedMoves": 86
+    },
+    {
+      "id": "sektor-kameo",
+      "name": "Sektor (Kameo)",
+      "moveCount": 0,
+      "framedMoves": 0
+    },
+    {
+      "id": "shang-tsung",
+      "name": "Shang Tsung",
+      "moveCount": 80,
+      "framedMoves": 70
+    },
+    {
+      "id": "shujinko-kameo",
+      "name": "Shujinko (Kameo)",
+      "moveCount": 15,
+      "framedMoves": 5
+    },
+    {
+      "id": "sindel",
+      "name": "Sindel",
+      "moveCount": 58,
+      "framedMoves": 50
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke",
+      "moveCount": 66,
+      "framedMoves": 59
+    },
+    {
+      "id": "sonya-kameo",
+      "name": "Sonya (Kameo)",
+      "moveCount": 12,
+      "framedMoves": 9
+    },
+    {
+      "id": "stryker-kameo",
+      "name": "Stryker (Kameo)",
+      "moveCount": 9,
+      "framedMoves": 7
+    },
+    {
+      "id": "sub-zero",
+      "name": "Sub-Zero",
+      "moveCount": 72,
+      "framedMoves": 62
+    },
+    {
+      "id": "sub-zero-kameo",
+      "name": "Sub-Zero (Kameo)",
+      "moveCount": 0,
+      "framedMoves": 0
+    },
+    {
+      "id": "t-1000",
+      "name": "T-1000",
+      "moveCount": 74,
+      "framedMoves": 74
+    },
+    {
+      "id": "takeda",
+      "name": "Takeda",
+      "moveCount": 94,
+      "framedMoves": 86
+    },
+    {
+      "id": "tanya",
+      "name": "Tanya",
+      "moveCount": 64,
+      "framedMoves": 55
+    },
+    {
+      "id": "tremor-kameo",
+      "name": "Tremor (Kameo)",
+      "moveCount": 16,
+      "framedMoves": 15
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "game": "umvc3",
+  "source": "SuperCombo Wiki UMVC3 character MoveData / AttackData-UMVC3 templates",
+  "fetchedAt": "2026-12-24T02:16:00.769Z",
+  "characters": [
+    {
+      "id": "akuma",
+      "name": "Akuma",
+      "moveCount": 37,
+      "framedMoves": 37
+    },
+    {
+      "id": "amaterasu",
+      "name": "Amaterasu",
+      "moveCount": 50,
+      "framedMoves": 50
+    },
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "moveCount": 33,
+      "framedMoves": 33
+    },
+    {
+      "id": "c-viper",
+      "name": "C. Viper",
+      "moveCount": 45,
+      "framedMoves": 45
+    },
+    {
+      "id": "captain-america",
+      "name": "Captain America",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "chris",
+      "name": "Chris",
+      "moveCount": 38,
+      "framedMoves": 38
+    },
+    {
+      "id": "chun-li",
+      "name": "Chun-Li",
+      "moveCount": 33,
+      "framedMoves": 33
+    },
+    {
+      "id": "dante",
+      "name": "Dante",
+      "moveCount": 56,
+      "framedMoves": 56
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "moveCount": 33,
+      "framedMoves": 33
+    },
+    {
+      "id": "doctor-doom",
+      "name": "Doctor Doom",
+      "moveCount": 31,
+      "framedMoves": 31
+    },
+    {
+      "id": "doctor-strange",
+      "name": "Doctor Strange",
+      "moveCount": 35,
+      "framedMoves": 35
+    },
+    {
+      "id": "dormammu",
+      "name": "Dormammu",
+      "moveCount": 38,
+      "framedMoves": 38
+    },
+    {
+      "id": "felicia",
+      "name": "Felicia",
+      "moveCount": 34,
+      "framedMoves": 34
+    },
+    {
+      "id": "firebrand",
+      "name": "Firebrand",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "frank-west",
+      "name": "Frank West",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "ghost-rider",
+      "name": "Ghost Rider",
+      "moveCount": 29,
+      "framedMoves": 29
+    },
+    {
+      "id": "haggar",
+      "name": "Haggar",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "hawkeye",
+      "name": "Hawkeye",
+      "moveCount": 34,
+      "framedMoves": 34
+    },
+    {
+      "id": "hsien-ko",
+      "name": "Hsien-Ko",
+      "moveCount": 27,
+      "framedMoves": 27
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "moveCount": 29,
+      "framedMoves": 29
+    },
+    {
+      "id": "iron-fist",
+      "name": "Iron Fist",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "moveCount": 28,
+      "framedMoves": 28
+    },
+    {
+      "id": "jill",
+      "name": "Jill",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "modok",
+      "name": "M.O.D.O.K.",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "magneto",
+      "name": "Magneto",
+      "moveCount": 28,
+      "framedMoves": 28
+    },
+    {
+      "id": "morrigan",
+      "name": "Morrigan",
+      "moveCount": 31,
+      "framedMoves": 31
+    },
+    {
+      "id": "nemesis-t-type",
+      "name": "Nemesis T-Type",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "moveCount": 31,
+      "framedMoves": 31
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "moveCount": 31,
+      "framedMoves": 31
+    },
+    {
+      "id": "phoenix-wright",
+      "name": "Phoenix Wright",
+      "moveCount": 71,
+      "framedMoves": 71
+    },
+    {
+      "id": "rocket-raccoon",
+      "name": "Rocket Raccoon",
+      "moveCount": 35,
+      "framedMoves": 35
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "moveCount": 35,
+      "framedMoves": 35
+    },
+    {
+      "id": "sentinel",
+      "name": "Sentinel",
+      "moveCount": 27,
+      "framedMoves": 27
+    },
+    {
+      "id": "she-hulk",
+      "name": "She-Hulk",
+      "moveCount": 39,
+      "framedMoves": 39
+    },
+    {
+      "id": "shuma-gorath",
+      "name": "Shuma-Gorath",
+      "moveCount": 29,
+      "framedMoves": 29
+    },
+    {
+      "id": "spencer",
+      "name": "Spencer",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "moveCount": 28,
+      "framedMoves": 28
+    },
+    {
+      "id": "strider-hiryu",
+      "name": "Strider Hiryu",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "super-skrull",
+      "name": "Super-Skrull",
+      "moveCount": 34,
+      "framedMoves": 34
+    },
+    {
+      "id": "taskmaster",
+      "name": "Taskmaster",
+      "moveCount": 29,
+      "framedMoves": 29
+    },
+    {
+      "id": "thor",
+      "name": "Thor",
+      "moveCount": 29,
+      "framedMoves": 29
+    },
+    {
+      "id": "trish",
+      "name": "Trish",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "tron",
+      "name": "Tron",
+      "moveCount": 28,
+      "framedMoves": 28
+    },
+    {
+      "id": "vergil",
+      "name": "Vergil",
+      "moveCount": 37,
+      "framedMoves": 37
+    },
+    {
+      "id": "viewtiful-joe",
+      "name": "Viewtiful Joe",
+      "moveCount": 30,
+      "framedMoves": 30
+    },
+    {
+      "id": "wesker",
+      "name": "Wesker",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "moveCount": 32,
+      "framedMoves": 32
+    },
+    {
+      "id": "x-23",
+      "name": "X-23",
+      "moveCount": 31,
+      "framedMoves": 31
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "moveCount": 31,
+      "framedMoves": 31
+    }
+  ]
+}
