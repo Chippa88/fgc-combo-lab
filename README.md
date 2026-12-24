@@ -1,8 +1,10 @@
 # FGC Combo Lab
 
-Browser-based fighting game combo trial and bread-and-butter input trainer. Drill motion inputs, directional specials, charge timing, cancel windows, jump-cancels, and step-by-step trials on keyboard or controller at a fixed 60 Hz frame loop.
+Open-source, browser-based fighting game combo trial and muscle-memory trainer. Drill bread-and-butter routes, motion inputs, and cancel timing on a Hitbox, leverless controller, arcade fightstick, gamepad, or keyboard.
 
-## Games
+Everything runs locally in the browser. There is no account, and progress stays on your machine.
+
+## Supported games
 
 - Street Fighter 6
 - Tekken 8
@@ -10,23 +12,21 @@ Browser-based fighting game combo trial and bread-and-butter input trainer. Dril
 - Fatal Fury: City of the Wolves
 - 2XKO
 
-## Modes
+Each game has its own roster, notation, button layout, and starter-to-advanced trials.
 
-- Combo Trials and BnB drills
-- Motion Lab (motions, directional specials, dash, jump-cancel, supers, 10x streaks)
-- Custom trial builder (saved in the browser)
+## Features
 
-## Controls
+- **60 Hz input engine** with real SOCD cleaning: CPT Neutral (`L+R=N`, `U+D=N`), Up Priority (`U+D=U`), and Last Input Wins.
+- **Controller & Input Config** on the trainer page. Click any direction, attack, or macro, then press a key or a Gamepad API button, D-pad direction, or stick axis. Keyboard and fightstick/leverless binds are saved separately for each game.
+- **Presets as starting points:** Hitbox + Numpad, WASD + Numpad, Home Row, and Standard Fightstick/Pad. Customize any bind afterward.
+- **Motion Lab** for quarter-circles, dragon punches, charges, just-frames, and 2XKO directional specials, with 10-rep streaks.
+- **Custom Combo Builder** for your own routes, saved in the browser.
+- **Charge and cancel diagnostics** with frame counts, cancel windows, and input history.
+- **Stealth Mode** (`F2` or `\`) switches the page to a muted input-diagnostics view.
 
-Open **Controller & Input Config** on the trainer page to remap every direction, attack, and macro. Click an action, then press a key or a controller button, D-pad direction, or stick axis. Esc cancels. Each game stores its own keyboard and gamepad binds in `localStorage`.
+Default Hitbox directions are `A` left, `S` down, `D` right, and `Space` up. USB and Bluetooth controllers show up through the Web Gamepad API, and the device bar reports the connected controller plus live presses.
 
-Presets are starting points only: Hitbox + Numpad, WASD + Numpad, Home Row, and Standard Fightstick/Pad. After applying one, customize any bind. Default Hitbox directions are `A` left, `S` down, `D` right, and `Space` up, with numpad attacks. USB and Bluetooth controllers are detected through the Web Gamepad API, and the device bar shows the connected controller plus live presses.
-
-2XKO uses `L` `M` `H` `S1` `S2` `T`, plus Dash and Parry. Hitbox + Numpad maps `L/M/H` to Numpad `2/5/8` and `S1/S2/T` to `3/6/9`. Home Row maps `L/M/H` to `J/K/L` and `S1/S2/T` to `U/I/O`.
-
-Stealth Mode (`F2` or `\`) switches the page to a muted input-diagnostics view.
-
-## Scripts
+## Quick start
 
 ```bash
 npm install
@@ -34,4 +34,6 @@ npm run dev
 npm run build
 ```
 
-Progress, settings, keybinds, and custom trials stay in `localStorage`. Audio is muted by default.
+`npm run dev` starts the local trainer. `npm run build` typechecks the project and writes a production build.
+
+Progress, settings, keybinds, and custom trials stay in `localStorage`. Confirm audio is muted by default.
