@@ -20,8 +20,10 @@ import {
   resolveGameLegendary,
   trackCharacterIds,
 } from './data/resolveTracks'
+import { formatMasteryRates, type GradeResult } from './engine/grading'
 import { startFixedLoop, TrainerEngine, type TrainerSnapshot } from './engine/trainer'
 import { GAME_IDS, type CharacterDef, type GameId, type LegendaryTier, type TrialDef } from './engine/types'
+import type { MoveDexEntry } from './data/movedex'
 import { GamepadState, mergeInputs, type PadLive } from './input/gamepad'
 import { KeyboardState } from './input/keyboard'
 import {
@@ -55,9 +57,28 @@ import {
   type Settings,
 } from './storage/persist'
 import {
+  cloudProgressSync,
+  getAuthSnapshot,
+  getSupabase,
+  type AuthSnapshot,
+} from './storage/cloud'
+import {
   leaderboardAdapter,
   loadProfile,
+  saveProfile,
+  setLeaderboardAdapter,
+  type PlayerProfile,
 } from './storage/leaderboard'
+import {
+  bumpDailyStreak,
+  loadMastery,
+  normalizeController,
+  recordMastery,
+  saveMastery,
+  type MasteryEntryType,
+  type MasteryState,
+} from './storage/mastery'
+import { createLeaderboardAdapter } from './storage/supabaseLeaderboard'
 import {
   emptyRehearsal,
   loadRehearsal,
@@ -66,6 +87,7 @@ import {
   saveRehearsal,
   type RehearsalState,
 } from './storage/rehearsal'
+import { AccountModal } from './ui/AccountModal'
 import { AttackStrip } from './ui/AttackStrip'
 import { BossRushPanel } from './ui/BossRushPanel'
 import { CharacterPicker } from './ui/CharacterPicker'
@@ -74,12 +96,15 @@ import { CustomBuilder } from './ui/CustomBuilder'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
 import { FrameMeter } from './ui/FrameMeter'
 import { GauntletHud } from './ui/GauntletHud'
+import { GradeBadge } from './ui/GradeBadge'
 import { InputConfigPanel } from './ui/InputConfigPanel'
 import { InputHistory } from './ui/InputHistory'
 import { LeaderboardPanel } from './ui/LeaderboardPanel'
 import { LegendaryMeta } from './ui/LegendaryMeta'
+import { MoveDexPanel } from './ui/MoveDexPanel'
 import { MoveList } from './ui/MoveList'
 import { RehearsalTracker } from './ui/RehearsalTracker'
+import { StatsPanel } from './ui/StatsPanel'
 
 const DAILY_STAMP_KEY = 'combo-lab-daily-stamp'
 const E2E = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('e2e') === '1'
@@ -116,8 +141,16 @@ export default function App() {
   const [rushNow, setRushNow] = useState(() => Date.now())
   const [lbTick, setLbTick] = useState(0)
   const [dailyStamp, setDailyStamp] = useState(() => localStorage.getItem(DAILY_STAMP_KEY) ?? '')
+  const [mastery, setMastery] = useState<MasteryState>(() => loadMastery())
+  const [lastGrade, setLastGrade] = useState<GradeResult | null>(null)
+  const [accountOpen, setAccountOpen] = useState(false)
+  const [profile, setProfile] = useState<PlayerProfile>(() => loadProfile())
+  const [auth, setAuth] = useState<AuthSnapshot>({ configured: false, session: null, user: null })
+  const [boardRuns, setBoardRuns] = useState<import('./storage/leaderboard').LeaderboardEntry[]>([])
   const bindsGameRef = useRef(settings.gameId)
   const rushRef = useRef<RushRunState | null>(null)
+  const masteryRef = useRef(mastery)
+  const profileRef = useRef(profile)
 
   const game = getGame(settings.gameId)
   const tuned = ROSTER[settings.gameId]
@@ -225,6 +258,34 @@ export default function App() {
   useEffect(() => {
     saveRehearsal(rehearsal)
   }, [rehearsal])
+
+  useEffect(() => {
+    masteryRef.current = mastery
+    saveMastery(mastery)
+  }, [mastery])
+
+  useEffect(() => {
+    profileRef.current = profile
+    saveProfile(profile)
+  }, [profile])
+
+  useEffect(() => {
+    setLeaderboardAdapter(createLeaderboardAdapter())
+    void getAuthSnapshot().then(setAuth)
+    const supabase = getSupabase()
+    if (!supabase) return
+    const { data } = supabase.auth.onAuthStateChange(() => {
+      void getAuthSnapshot().then(async (snap) => {
+        setAuth(snap)
+        if (snap.user) {
+          const merged = await cloudProgressSync.mergeAndSync()
+          setMastery(merged)
+          setProfile(loadProfile())
+        }
+      })
+    })
+    return () => data.subscription.unsubscribe()
+  }, [])
 
   useEffect(() => {
     rushRef.current = rush
@@ -351,6 +412,32 @@ export default function App() {
         s.mode === 'trials' || s.mode === 'moves' ? s.characterId : s.mode,
         trial.id,
       )
+      const grade = engine.lastGrade
+      const perfect = Boolean(ok && grade?.grade === 'perfect')
+      setLastGrade(ok ? grade : null)
+      const characterId =
+        s.mode === 'trials' || s.mode === 'moves' ? s.characterId : trial.characterId ?? s.characterId
+      const entryType: MasteryEntryType =
+        s.mode === 'moves'
+          ? 'move'
+          : s.mode === 'rehearsal' || trial.trackKind === 'bnb'
+            ? 'bnb'
+            : s.mode === 'legendary' || trial.trackKind === 'legendary'
+              ? 'legendary'
+              : 'trial'
+      const entryId =
+        s.mode === 'moves' && trial.id.startsWith('move-') ? trial.id.slice(5) : trial.id
+      setMastery((prev) =>
+        recordMastery(prev, {
+          gameId: s.gameId,
+          characterId,
+          entryId,
+          entryType,
+          ok,
+          perfect,
+          controllerType: normalizeController(profileRef.current.controller),
+        }),
+      )
       setProgress((prev) => {
         const cur = prev.trials[key] ?? emptyTrialProgress()
         const streak = ok ? cur.streak + 1 : 0
@@ -361,8 +448,10 @@ export default function App() {
               cleared: cur.cleared || ok,
               attempts: cur.attempts + 1,
               successes: cur.successes + (ok ? 1 : 0),
+              perfectClears: (cur.perfectClears ?? 0) + (perfect ? 1 : 0),
               streak,
               bestStreak: Math.max(cur.bestStreak, streak),
+              lastClearedAt: ok ? new Date().toISOString() : cur.lastClearedAt ?? null,
             },
           },
           ewgf: { ...prev.ewgf },
@@ -387,9 +476,18 @@ export default function App() {
         rushRef.current = nextRush
         setRush(nextRush)
         if (nextRush.finished && !nextRush.failed) {
-          const profile = loadProfile()
+          const profile = profileRef.current
           const timeMs = Date.now() - nextRush.startedAt
           const consistency = runConsistency(nextRush)
+          const integrity = engine.lastIntegrity
+          const perfectPct =
+            nextRush.cleanClears > 0
+              ? Math.round(
+                  (Object.values(masteryRef.current).filter((r) => r.perfectClears > 0).length /
+                    Math.max(1, nextRush.cleanClears)) *
+                    100,
+                )
+              : 0
           const base = {
             boardId: nextRush.boardId,
             tag: profile.tag,
@@ -401,12 +499,23 @@ export default function App() {
             stages: nextRush.stages.length,
             consistency,
             rules: nextRush.rules,
+            perfectPct: Math.min(100, perfectPct),
+            socdMode: integrity.socdMode,
+            integrityVerified: integrity.integrityVerified,
+            integritySummary: integrity.integritySummary,
+            minHoldFrames: integrity.minHoldFrames,
+            impossibleSimultaneousOpposites: integrity.impossibleSimultaneousOpposites,
+            humanTimingVarianceMs: integrity.humanTimingVarianceMs,
           }
-          void leaderboardAdapter.submit({
-            ...base,
-            id: `${Date.now()}-time`,
-            metric: 'time',
-          })
+          if (nextRush.kind === 'daily') bumpDailyStreak(todayStamp())
+          void leaderboardAdapter
+            .submit({
+              ...base,
+              id: `${Date.now()}-time`,
+              metric: 'time',
+            })
+            .then(() => leaderboardAdapter.list({ boardId: nextRush.boardId, metric: 'time' }))
+            .then(setBoardRuns)
           void leaderboardAdapter.submit({
             ...base,
             id: `${Date.now()}-con`,
@@ -492,6 +601,11 @@ export default function App() {
     ewgf && ewgf.attempts > 0 ? Math.round((ewgf.electrics / ewgf.attempts) * 100) : null
   const rate =
     stats.attempts > 0 ? Math.round((stats.successes / stats.attempts) * 100) : 0
+  const masteryRateLabel = formatMasteryRates(
+    stats.successes,
+    stats.attempts,
+    stats.perfectClears ?? 0,
+  )
   const step = activeTrial?.steps[snap?.trial.stepIndex ?? 0]
   const chargeNeed = activeTrial?.steps.find((s) => s.chargeFrames)
     ? {
@@ -595,10 +709,34 @@ export default function App() {
 
   const drillMove = (move: MoveData) => {
     setActiveMove(move)
+    setLastGrade(null)
     setSettings((s) => ({
       ...s,
       mode: 'moves',
       trialId: `move-${move.id}`,
+    }))
+  }
+
+  const drillDexEntry = (entry: MoveDexEntry) => {
+    setLastGrade(null)
+    if (entry.entryType === 'move' && entry.move) {
+      setActiveMove(entry.move)
+      setSettings((s) => ({
+        ...s,
+        gameId: entry.gameId,
+        characterId: entry.characterId,
+        mode: 'moves',
+        trialId: `move-${entry.move!.id}`,
+      }))
+      return
+    }
+    setActiveMove(null)
+    setSettings((s) => ({
+      ...s,
+      gameId: entry.gameId,
+      characterId: entry.characterId,
+      mode: entry.entryType === 'legendary' ? 'legendary' : 'rehearsal',
+      trialId: entry.entryId,
     }))
   }
 
@@ -770,6 +908,37 @@ export default function App() {
           >
             {stealth ? 'Sequence run' : 'Boss Rush'}
           </button>
+          <button
+            type="button"
+            data-testid="mode-movedex"
+            className={settings.mode === 'movedex' ? 'on' : ''}
+            onClick={() => {
+              setRush(null)
+              setSettings((s) => ({ ...s, mode: 'movedex' }))
+            }}
+          >
+            {stealth ? 'Catalog' : 'Move-Dex'}
+          </button>
+          <button
+            type="button"
+            data-testid="mode-stats"
+            className={settings.mode === 'stats' ? 'on' : ''}
+            onClick={() => {
+              setRush(null)
+              setSettings((s) => ({ ...s, mode: 'stats' }))
+              void leaderboardAdapter.list({ boardId: 'daily', metric: 'time' }).then(setBoardRuns)
+            }}
+          >
+            {stealth ? 'Metrics' : 'Stats'}
+          </button>
+          <button
+            type="button"
+            data-testid="account-open"
+            className={accountOpen ? 'on' : ''}
+            onClick={() => setAccountOpen(true)}
+          >
+            {stealth ? 'Profile' : 'Account'}
+          </button>
           <DisplaySettingsPanel
             open={displayOpen}
             settings={display}
@@ -798,6 +967,24 @@ export default function App() {
         </div>
       </header>
 
+      {(settings.mode === 'movedex' || settings.mode === 'stats') && (
+        <div className="layout dex-layout">
+          {settings.mode === 'movedex' && (
+            <MoveDexPanel stealth={stealth} mastery={mastery} onDrill={drillDexEntry} />
+          )}
+          {settings.mode === 'stats' && (
+            <StatsPanel
+              stealth={stealth}
+              mastery={mastery}
+              runs={boardRuns}
+              profile={profile}
+              onImport={(next) => setMastery(next)}
+            />
+          )}
+        </div>
+      )}
+
+      {settings.mode !== 'movedex' && settings.mode !== 'stats' && (
       <div className={`layout ${display.moveList ? 'with-moves' : ''}`}>
         <aside className="side">
           {(settings.mode === 'trials' || settings.mode === 'moves') && (
@@ -857,7 +1044,9 @@ export default function App() {
                   : t.characterId ?? settings.mode,
                 t.id,
               )
-              const cleared = progress.trials[key]?.cleared
+              const row = progress.trials[key]
+              const cleared = row?.cleared
+              const perfect = (row?.perfectClears ?? 0) > 0
               return (
                 <button
                   key={t.id}
@@ -873,11 +1062,15 @@ export default function App() {
                   }
                 >
                   <span>
-                    {cleared ? '✓ ' : ''}
+                    {perfect ? '★★ ' : cleared ? '★ ' : ''}
                     {t.characterName ? `${t.characterName}: ` : ''}
                     {t.name}
                   </span>
-                  <em>{t.difficulty}</em>
+                  <em>
+                    {row
+                      ? formatMasteryRates(row.successes, row.attempts, row.perfectClears ?? 0)
+                      : t.difficulty}
+                  </em>
                 </button>
               )
             })}
@@ -953,6 +1146,10 @@ export default function App() {
                 <span>Success</span>
                 <b data-testid="success-rate">{rate}%</b>
               </div>
+              <div>
+                <span>{stealth ? 'Marks' : 'Mastery'}</span>
+                <b data-testid="mastery-rates">{masteryRateLabel}</b>
+              </div>
               {ewgfPct !== null && (
                 <div>
                   <span>Just-frame</span>
@@ -969,6 +1166,7 @@ export default function App() {
           {settings.mode === 'rehearsal' && (
             <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
           )}
+          <GradeBadge grade={lastGrade} stealth={stealth} />
           {activeTrial?.trackKind === 'legendary' && (
             <LegendaryMeta trial={activeTrial} stealth={stealth} />
           )}
@@ -1030,6 +1228,13 @@ export default function App() {
                 </button>
                 <button
                   type="button"
+                  data-testid="e2e-clear-sloppy"
+                  onClick={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
+                >
+                  E2E sloppy clear
+                </button>
+                <button
+                  type="button"
                   data-testid="e2e-fail"
                   onClick={() => engineRef.current?.forceFail()}
                 >
@@ -1082,12 +1287,25 @@ export default function App() {
             loading={movesLoading}
             stealth={stealth}
             source={moveSource}
+            gameId={settings.gameId}
+            characterId={character.id}
+            mastery={mastery}
             onPick={drillMove}
           />
         )}
       </div>
+      )}
 
-      {display.inputConfig && (
+      <AccountModal
+        open={accountOpen}
+        stealth={stealth}
+        auth={auth}
+        profile={profile}
+        onClose={() => setAccountOpen(false)}
+        onProfile={setProfile}
+      />
+
+      {display.inputConfig && settings.mode !== 'movedex' && settings.mode !== 'stats' && (
         <InputConfigPanel
           open={configOpen}
           game={game}

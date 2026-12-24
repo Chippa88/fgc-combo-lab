@@ -2,7 +2,7 @@
 
 Open-source, browser-based fighting game combo trial and muscle-memory trainer. Drill bread-and-butter routes, motion inputs, listed moves, and cancel timing on a Hitbox, leverless controller, arcade fightstick, gamepad, or keyboard.
 
-Everything runs locally in the browser. There is no account, and progress stays on your machine.
+The trainer is local-first. Progress stays in `localStorage` unless you plug in optional Supabase accounts for cloud sync and global leaderboards.
 
 ## Supported games
 
@@ -64,7 +64,36 @@ Each game has a **Top 10 Characters — Rehearsed Performance (BnB) Track**. The
 - **Cross-Game Ultimate Boss Rush** runs all twelve games back to back.
 - **Custom Challenge Run Builder** lets you pick trials, set Standard / Sudden Death / Max Attempts, and share a `?challenge=` link.
 
-The live gauntlet HUD shows stage progress, a speedrun stopwatch, attempts, and clean-clear consistency. Local leaderboards rank **Time to 1st Completion** and **Consistency / Clean Clear %**. Entries store a player tag, controller badge, and date, and **Copy Run Receipt** copies a shareable summary. Storage sits behind a `LeaderboardAdapter` so a later global backend can replace `localStorage` without rewriting the UI.
+The live gauntlet HUD shows stage progress, a speedrun stopwatch, attempts, and clean-clear consistency. Leaderboards rank **Time to 1st Completion** and **Consistency / Clean Clear %**. Entries store a player tag, controller badge, date, and a **SOCD Verified** integrity badge, and **Copy Run Receipt** copies a shareable summary. Storage sits behind a `LeaderboardAdapter`. Local runs stay on the machine; `SupabaseLeaderboardAdapter` publishes signed-in runs when cloud keys are configured.
+
+### Two-star execution grading
+
+Every move drill and combo trial grades a successful clear as **★ Clear** or **★★ Frame-Clean Perfect**.
+
+- **★ Clear** — the required inputs landed inside the clear window, even with extra buttons, loose cancel timing, or a buffered charge.
+- **★★ Frame-Clean** — zero extra inputs, tight cancel/link timing, clean charge hold, and clean SOCD.
+
+After a clear, the trainer shows the badge and a short diagnostic such as `★ Clear · 2 extra inputs` or `★★ Frame-Clean · 0 extra inputs, tight cancel`. Each move and trial tracks attempts, clears, perfect clears, best streak, and last clear time, then shows **Consistency %** (`clears / attempts`) and **Perfect %** (`perfectClears / clears`).
+
+### Move-Dex
+
+**Move-Dex** is the master checklist across all 12 games. Game cards show `★ Cleared / Total` and `★★ Frame-Clean / Total`. Drill into a character for every listed move plus BnBs and Legendary trials, with category and status filters and **Drill Now**.
+
+### Stats / Profile
+
+**Stats** splits the same telemetry into **Ability** (Frame-Clean rate, Legendary / Godlike clears, fastest Boss Rush, clean-input precision) and **Hard Work** (lifetime reps, Move-Dex completion, Daily streak, characters at 100% ★ Clear). Filter by game, character, category, and controller, then **Copy Flex Card** or export / import a JSON backup.
+
+## Accounts, cloud sync, and global leaderboards
+
+Use **Account** to edit a local player tag and controller badge. When Supabase is configured, the same modal offers Google, GitHub, Discord, and email magic-link sign-in. On sign-in, local Move-Dex progress merges into Postgres.
+
+1. Create a Supabase project.
+2. Enable Google, GitHub, and Discord under Authentication → Providers, and keep Email magic links on.
+3. Run `supabase/migrations/001_accounts_movedex_leaderboards.sql` in the SQL editor.
+4. Copy `.env.example` to `.env.local` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
+5. Restart `npm run dev`.
+
+If those env vars are empty, the app stays fully offline. The Account modal shows local profile editing and the setup steps above.
 
 ## Data sync
 
@@ -117,4 +146,8 @@ npm run build
 
 `npm run dev` starts the local trainer. `npm run build` typechecks the project and writes a production build. `npm run sync-data` refreshes wiki-backed roster files.
 
-Progress, settings, display toggles, keybinds, and custom trials stay in `localStorage`. Confirm audio is muted by default.
+Progress, settings, display toggles, keybinds, Move-Dex mastery, and custom trials stay in `localStorage` unless cloud sync is configured. Confirm audio is muted by default.
+
+```bash
+npm test
+```

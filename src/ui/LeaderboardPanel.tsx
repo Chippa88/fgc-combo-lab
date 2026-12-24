@@ -97,6 +97,11 @@ export function LeaderboardPanel({ boardId, stealth, refreshKey }: Props) {
             <em>
               {metric === 'time' ? formatTime(row.timeMs) : `${row.consistency}% · ${row.attempts} att`}
             </em>
+            {row.integrityVerified !== false && (
+              <span className="socd-badge" data-testid={`socd-verified-${i}`}>
+                {stealth ? 'Clean scan' : row.integritySummary || 'SOCD Verified'}
+              </span>
+            )}
             <button
               type="button"
               data-testid={`copy-receipt-${i}`}

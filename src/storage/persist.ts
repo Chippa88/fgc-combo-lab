@@ -20,7 +20,7 @@ export interface Settings {
   gameId: GameId
   characterId: string
   trialId: string
-  mode: 'trials' | 'lab' | 'custom' | 'moves' | 'rehearsal' | 'legendary' | 'boss'
+  mode: 'trials' | 'lab' | 'custom' | 'moves' | 'rehearsal' | 'legendary' | 'boss' | 'movedex' | 'stats'
   preset: PresetId
   wasdUp: boolean
   socd: SocdMode
@@ -34,8 +34,10 @@ export interface TrialProgress {
   cleared: boolean
   attempts: number
   successes: number
+  perfectClears: number
   streak: number
   bestStreak: number
+  lastClearedAt: string | null
 }
 
 export interface EwgfStats {
@@ -75,7 +77,7 @@ function read<T>(key: string, fallback: T): T {
 export function loadSettings(): Settings {
   const settings = read(SETTINGS_KEY, DEFAULT_SETTINGS)
   if (!GAME_IDS.includes(settings.gameId)) return DEFAULT_SETTINGS
-  const modes = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss']
+  const modes = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss', 'movedex', 'stats']
   if (!modes.includes(settings.mode)) settings.mode = 'trials'
   return settings
 }
@@ -160,7 +162,12 @@ export function loadProgress(): ProgressState {
   try {
     const raw = localStorage.getItem(PROGRESS_KEY)
     if (!raw) return { trials: {}, ewgf: {} }
-    return JSON.parse(raw) as ProgressState
+    const parsed = JSON.parse(raw) as ProgressState
+    const trials: Record<string, TrialProgress> = {}
+    for (const [key, row] of Object.entries(parsed.trials ?? {})) {
+      trials[key] = { ...emptyTrialProgress(), ...row }
+    }
+    return { trials, ewgf: parsed.ewgf ?? {} }
   } catch {
     return { trials: {}, ewgf: {} }
   }
@@ -175,7 +182,15 @@ export function progressKey(game: GameId, characterId: string, trialId: string):
 }
 
 export function emptyTrialProgress(): TrialProgress {
-  return { cleared: false, attempts: 0, successes: 0, streak: 0, bestStreak: 0 }
+  return {
+    cleared: false,
+    attempts: 0,
+    successes: 0,
+    perfectClears: 0,
+    streak: 0,
+    bestStreak: 0,
+    lastClearedAt: null,
+  }
 }
 
 export function loadCustom(): TrialDef[] {

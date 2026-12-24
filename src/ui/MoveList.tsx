@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react'
 import { dash, MOVE_CATEGORIES, type MoveData } from '../data/frameData'
+import { masteryKey, recordRates, type MasteryState } from '../storage/mastery'
+import type { GameId } from '../engine/types'
 
 interface Props {
   moves: MoveData[]
@@ -7,10 +9,23 @@ interface Props {
   loading: boolean
   stealth: boolean
   source: string | null
+  gameId: GameId
+  characterId: string
+  mastery: MasteryState
   onPick: (move: MoveData) => void
 }
 
-export function MoveList({ moves, activeId, loading, stealth, source, onPick }: Props) {
+export function MoveList({
+  moves,
+  activeId,
+  loading,
+  stealth,
+  source,
+  gameId,
+  characterId,
+  mastery,
+  onPick,
+}: Props) {
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState<string>('all')
 
@@ -67,6 +82,9 @@ export function MoveList({ moves, activeId, loading, stealth, source, onPick }: 
             <em>{move.notation}</em>
             <span>
               {dash(move.startup)} / {dash(move.onBlock)}
+            </span>
+            <span data-testid={`move-rates-${move.id}`}>
+              {recordRates(mastery[masteryKey(gameId, characterId, 'move', move.id)]).label}
             </span>
           </button>
         ))}
