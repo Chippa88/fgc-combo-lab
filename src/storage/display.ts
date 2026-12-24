@@ -9,6 +9,7 @@ export interface DisplaySettings {
   audio: boolean
   inputConfig: boolean
   hitspark: boolean
+  trainingStage: boolean
   notationStyle: 'arrows' | 'leverless'
 }
 
@@ -23,6 +24,7 @@ export const DEFAULT_DISPLAY: DisplaySettings = {
   audio: true,
   inputConfig: true,
   hitspark: true,
+  trainingStage: true,
   notationStyle: 'arrows',
 }
 
@@ -57,4 +59,5 @@ export const DISPLAY_TOGGLES: {
   { key: 'audio', label: 'Audio / Metronome', stealth: 'Cues' },
   { key: 'inputConfig', label: 'Controller & Input Config', stealth: 'Device map' },
   { key: 'hitspark', label: 'Just Frame hitspark', stealth: 'Clear flash' },
+  { key: 'trainingStage', label: 'Training Dummy Stage', stealth: 'Stage view' },
 ]

@@ -29,7 +29,8 @@ The trainer is a Practice Mode without the game engine: you still perform the re
 
 Open **Display** on the trainer page to toggle every HUD element independently. Choices persist in `localStorage`. **Reset Defaults** restores the compact Practice Mode layout, with the Move List closed until you open it.
 
-- **Frame Meter** — color-coded bar for Startup (green), Active (red), and Recovery (blue), plus On-Hit / On-Block advantage
+- **Training Dummy Stage** — HTML5 canvas training view with original mannequin silhouettes, hit/block confirms, and P1/P2 mirroring
+- **Frame Meter** — SF6-style cell meter: Startup (green, `S-1` cells), Active (magenta from frame `S`), Recovery (blue), and opponent stun, plus On-Hit / On-Block advantage. Missing wiki fields stay hatched or `—`.
 - **Attack & Frame Data Strip** — move name, notation, guard level, startup, active, recovery, on-hit, on-block, damage, and cancel properties
 - **Input History** — 60 Hz scrolling feed with frame hold counts
 - **Virtual Controller / Hitbox** — live directions and buttons
