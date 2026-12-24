@@ -131,7 +131,7 @@ export function flexCardText(args: {
 }): string {
   return [
     `FGC Combo Lab · ${args.tag} · ${args.controller}`,
-    `Ability: ${args.ability.perfectRate}% Frame-Clean · ${args.ability.legendaryClears} Legendary · ${args.ability.godlikeClears} Godlike`,
+    `Ability: ${args.ability.perfectRate}% Just Frame · ${args.ability.legendaryClears} Legendary · ${args.ability.godlikeClears} Godlike`,
     `Hard Work: ${args.hardWork.lifetimeAttempts} reps · Move-Dex ${args.hardWork.moveDexCleared}/${args.hardWork.moveDexTotal} · Daily streak ${args.hardWork.dailyStreak}`,
     `Characters at 100% ★ Clear: ${args.hardWork.charactersFullyCleared}`,
   ].join('\n')

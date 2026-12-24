@@ -30,7 +30,7 @@ describe('two-star execution grading', () => {
     const result = gradeExecution(true, emptyGradeTelemetry())
     expect(result?.grade).toBe('perfect')
     expect(result?.stars).toBe(2)
-    expect(result?.diagnostic).toBe('★★ Frame-Clean · 0 extra inputs, tight cancel')
+    expect(result?.diagnostic).toBe('★★ JUST FRAME · 0 extra inputs, tight cancel')
   })
 
   it('awards Clear when extra inputs landed inside the clear window', () => {
@@ -39,7 +39,7 @@ describe('two-star execution grading', () => {
     const result = gradeExecution(true, telemetry)
     expect(result?.grade).toBe('clear')
     expect(result?.stars).toBe(1)
-    expect(result?.diagnostic).toBe('★ Clear · 2 extra inputs')
+    expect(result?.diagnostic).toBe('★ CONNECTED · 2 extra inputs')
   })
 
   it('treats timing past the strict cancel window as a sloppy Clear', () => {
@@ -49,7 +49,7 @@ describe('two-star execution grading', () => {
     telemetry.looseSteps = 1
     telemetry.timedSteps = 1
     const result = gradeExecution(true, telemetry)
-    expect(result?.diagnostic).toBe('★ Clear · loose cancel timing')
+    expect(result?.diagnostic).toBe('★ CONNECTED · loose cancel timing')
   })
 
   it('does not grade a failed attempt', () => {

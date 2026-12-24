@@ -2,6 +2,19 @@ import type { DirNeed, GameDef, MotionId, Stance, TrialStep } from '../engine/ty
 
 const COTW_MAP: Record<string, string> = { A: 'LP', B: 'LK', C: 'HP', D: 'HK', P: 'HP', K: 'HK' }
 
+const USF4_SPECIALS: Record<string, { motion: MotionId; any: 'P' | 'K' | 'PP' | 'KK' }> = {
+  hadoken: { motion: 'qcf', any: 'P' },
+  'ex hadoken': { motion: 'qcf', any: 'PP' },
+  shoryuken: { motion: 'dp', any: 'P' },
+  'ex shoryuken': { motion: 'dp', any: 'PP' },
+  tatsumaki: { motion: 'qcb', any: 'K' },
+  'ex tatsumaki': { motion: 'qcb', any: 'KK' },
+  'sonic boom': { motion: 'chargeBack', any: 'P' },
+  'ex sonic boom': { motion: 'chargeBack', any: 'PP' },
+  'shinku hadoken': { motion: 'qcf2', any: 'P' },
+  'metsu hadoken': { motion: 'qcf2', any: 'P' },
+}
+
 function motionFromDigits(digits: string): MotionId {
   if (digits.includes('236236') || digits.includes('214214')) return 'qcf2'
   if (digits.includes('623') || digits.includes('421')) return 'dp'
@@ -51,6 +64,44 @@ function extractButtons(game: GameDef, raw: string): string[] {
   return found
 }
 
+function punchIds(game: GameDef): string[] {
+  if (game.id === 'sf6' || game.id === 'usf4') return ['LP', 'MP', 'HP']
+  if (game.id === 'cotw') return ['LP', 'HP']
+  return game.buttons.filter((b) => /punch|^p$|lp|mp|hp/i.test(`${b.id} ${b.label}`)).map((b) => b.id)
+}
+
+function kickIds(game: GameDef): string[] {
+  if (game.id === 'sf6' || game.id === 'usf4') return ['LK', 'MK', 'HK']
+  if (game.id === 'cotw') return ['LK', 'HK']
+  if (game.id === 'mk1') return ['3', '4']
+  return game.buttons.filter((b) => /kick|^k$|lk|mk|hk/i.test(`${b.id} ${b.label}`)).map((b) => b.id)
+}
+
+function attackIds(game: GameDef): string[] {
+  return game.buttons.map((b) => b.id)
+}
+
+function genericAny(game: GameDef, compact: string): string[] | undefined {
+  const text = compact.toUpperCase()
+  if (game.id === 'sf6' || game.id === 'usf4') {
+    if (/(^|[^A-Z])PP([^A-Z]|$)/.test(text) || text.endsWith('PP')) return punchIds(game)
+    if (/(^|[^A-Z])KK([^A-Z]|$)/.test(text) || text.endsWith('KK')) return kickIds(game)
+    if (/[0-9\]D.]P$/.test(text) || text === 'P' || /[^LMH]P$/.test(text) && !/(LP|MP|HP)$/.test(text)) {
+      return punchIds(game)
+    }
+    if (/[0-9\]D.]K$/.test(text) || text === 'K' || (/[^LMH]K$/.test(text) && !/(LK|MK|HK)$/.test(text))) {
+      return kickIds(game)
+    }
+  }
+  if (game.id === 'umvc3' && /X/.test(text) && !/[LMHS]/.test(text.replace(/X/g, ''))) {
+    return attackIds(game)
+  }
+  if (game.id === 'mk1' && (text === 'K' || text.endsWith('+K') || text.endsWith(',K'))) {
+    return kickIds(game)
+  }
+  return undefined
+}
+
 function cotwButtons(raw: string): string[] {
   const text = raw.toUpperCase()
   const out: string[] = []
@@ -72,7 +123,7 @@ function tekkenButtons(raw: string): string[] {
 }
 
 function mk1Buttons(raw: string): string[] {
-  const plus = raw.match(/[1-4](?:\+[1-4]| \+ [1-4])+/i)
+  const plus = raw.match(/[1-4](?:\+[1-4]| \+ [1-4])+/)
   if (plus?.length) return plus[plus.length - 1].split(/\s*\+\s*/)
   const first = raw.match(/[1-4]/)
   return first ? [first[0]] : []
@@ -81,10 +132,32 @@ function mk1Buttons(raw: string): string[] {
 function mk1Motion(raw: string): MotionId {
   const compact = raw.toUpperCase().replace(/[^A-Z0-9]/g, '')
   if (compact.includes('BFBF') || compact.includes('DBDB')) return 'qcf2'
-  if (compact.startsWith('BF') || compact.includes('BF')) return 'chargeBack'
+  if (compact.startsWith('BF') || /(^|[^A-Z])BF/.test(raw.toUpperCase()) || compact.includes('BF')) return 'bf'
+  if (compact.startsWith('FB') || compact.includes('FB')) return 'fb'
   if (compact.startsWith('DB') || compact.includes('DB')) return 'qcb'
-  if (compact.startsWith('DF') || compact.includes('DF')) return 'dp'
+  if (compact.startsWith('DF') || compact.includes('DFD')) return 'dp'
   return 'none'
+}
+
+function usf4Named(game: GameDef, raw: string, name: string): Partial<TrialStep> | null {
+  if (game.id !== 'usf4') return null
+  const blob = `${raw} ${name}`.toLowerCase()
+  const hit = Object.entries(USF4_SPECIALS).find(([key]) => blob.includes(key))
+  if (!hit) return null
+  const spec = hit[1]
+  const strength = raw.toUpperCase().match(/\b(LP|MP|HP|LK|MK|HK|EX)\b/)
+  const any =
+    spec.any === 'P' || spec.any === 'PP'
+      ? punchIds(game)
+      : kickIds(game)
+  const buttons = strength && strength[1] !== 'EX' ? [strength[1]] : []
+  return {
+    motion: spec.motion,
+    buttons,
+    anyButtons: buttons.length ? undefined : any,
+    chargeDir: spec.motion === 'chargeBack' ? 'back' : spec.motion === 'chargeDown' ? 'down' : undefined,
+    chargeFrames: spec.motion === 'chargeBack' ? 50 : spec.motion === 'chargeDown' ? 30 : undefined,
+  }
 }
 
 export function parseMoveStep(
@@ -98,26 +171,33 @@ export function parseMoveStep(
   const air = lower.startsWith('j.') || lower.startsWith('jump') || lower.includes('j.')
   let motion: MotionId = 'none'
   let buttons: string[] = []
+  let anyButtons: string[] | undefined
   let dirNeed: DirNeed | undefined
   let stance: Stance | undefined
   let justFrame = false
+  let chargeDir: TrialStep['chargeDir']
+  let chargeFrames: number | undefined
 
-  if (game.id === 'mk1') {
+  const named = usf4Named(game, raw, name)
+  if (named) {
+    motion = named.motion ?? 'none'
+    buttons = named.buttons ?? []
+    anyButtons = named.anyButtons
+    chargeDir = named.chargeDir
+    chargeFrames = named.chargeFrames
+  } else if (game.id === 'mk1') {
     buttons = mk1Buttons(raw)
+    anyButtons = genericAny(game, compact)
     motion = mk1Motion(raw)
     const upper = raw.toUpperCase()
-    if (upper.startsWith('D') || lower.startsWith('d')) {
+    if (/^D\+|D\+K|^D,/.test(upper) || lower.startsWith('d+')) {
       stance = 'crouch'
       dirNeed = 'down'
     }
     if (upper.startsWith('F+') || upper.startsWith('F ')) dirNeed = 'forward'
     if (upper.startsWith('B+') || upper.startsWith('B ')) dirNeed = 'back'
-    if (upper.startsWith('J') || lower.startsWith('j')) {
-      /* air */
-    }
-    if (motion === 'chargeBack') {
-      dirNeed = undefined
-    }
+    if (upper.startsWith('DF') && !upper.startsWith('DFD')) dirNeed = 'df'
+    if (upper.startsWith('DB') && motion === 'none') dirNeed = 'db'
   } else if (game.id === 'tekken8') {
     buttons = tekkenButtons(compact)
     if (/f,f|ff\+|f,F/i.test(raw) || lower.startsWith('ff')) motion = 'ff'
@@ -136,7 +216,7 @@ export function parseMoveStep(
     buttons = cotwButtons(compact)
     const digits = compact.replace(/[^0-9]/g, '')
     motion = motionFromDigits(digits)
-    if (lower.startsWith('2') || lower.startsWith('cr')) {
+    if (/^2([^0-9]|$)/.test(compact) || lower.startsWith('cr')) {
       stance = 'crouch'
       dirNeed = 'down'
     }
@@ -153,19 +233,15 @@ export function parseMoveStep(
     if (lower.startsWith('5')) stance = 'stand'
   } else {
     buttons = extractButtons(game, compact)
-    if (game.id === 'sf6' && buttons.length === 0) {
-      const punch = compact.match(/P{1,2}/i)
-      const kick = compact.match(/K{1,2}/i)
-      if (punch) buttons = ['MP']
-      else if (kick) buttons = ['MK']
-    }
+    anyButtons = genericAny(game, compact)
+    if (anyButtons?.length) buttons = []
     const digits = compact.replace(/[^0-9]/g, '')
     motion = motionFromDigits(digits)
     if (compact.includes('[4]') || compact.includes('[B]')) motion = 'chargeBack'
     if (compact.includes('[2]') || compact.includes('[D]')) motion = 'chargeDown'
     if (motion === 'none') {
       stance = stanceFromToken(compact)
-      if (compact.startsWith('2') || lower.startsWith('crouch') || lower.startsWith('cr')) {
+      if (/^2([^0-9]|$)/.test(compact) || lower.startsWith('crouch') || lower.startsWith('cr')) {
         stance = 'crouch'
         dirNeed = 'down'
       }
@@ -177,7 +253,7 @@ export function parseMoveStep(
     }
   }
 
-  if (buttons.length === 0 && game.buttons[0]) {
+  if (!anyButtons?.length && buttons.length === 0 && game.buttons[0]) {
     buttons = [game.buttons[0].id]
   }
 
@@ -187,13 +263,15 @@ export function parseMoveStep(
     notation: raw,
     motion,
     buttons,
+    anyButtons,
     stance,
     dirNeed,
     justFrame: justFrame || undefined,
     air: air ? 'air' : 'any',
-    chargeDir: motion === 'chargeDown' ? 'down' : motion === 'chargeBack' ? 'back' : undefined,
+    chargeDir: chargeDir ?? (motion === 'chargeDown' ? 'down' : motion === 'chargeBack' ? 'back' : undefined),
     chargeFrames:
-      motion === 'chargeDown' ? 30 : motion === 'chargeBack' ? (game.id === 'mk1' ? 8 : 50) : undefined,
+      chargeFrames ??
+      (motion === 'chargeDown' ? 30 : motion === 'chargeBack' ? 50 : undefined),
   }
 }
 

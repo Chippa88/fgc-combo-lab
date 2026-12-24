@@ -8,6 +8,7 @@ export interface DisplaySettings {
   moveList: boolean
   audio: boolean
   inputConfig: boolean
+  hitspark: boolean
 }
 
 export const DEFAULT_DISPLAY: DisplaySettings = {
@@ -20,6 +21,7 @@ export const DEFAULT_DISPLAY: DisplaySettings = {
   moveList: true,
   audio: true,
   inputConfig: true,
+  hitspark: true,
 }
 
 const KEY = 'combo-lab-display'
@@ -52,4 +54,5 @@ export const DISPLAY_TOGGLES: {
   { key: 'moveList', label: 'Move List Panel', stealth: 'Action list' },
   { key: 'audio', label: 'Audio / Metronome', stealth: 'Cues' },
   { key: 'inputConfig', label: 'Controller & Input Config', stealth: 'Device map' },
+  { key: 'hitspark', label: 'Just Frame hitspark', stealth: 'Clear flash' },
 ]

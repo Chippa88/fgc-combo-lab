@@ -16,6 +16,9 @@ import {
 } from '../data/movedex'
 import { loadCoverage } from '../data/frameData'
 import type { MasteryState, MasteryStatus } from '../storage/mastery'
+import { masteryTier } from '../data/masteryTier'
+import { characterWikiUrl, gameWikiUrl, moveClipSearchUrl } from '../data/wiki'
+import { GAMES } from '../data/games'
 
 interface Props {
   stealth: boolean
@@ -82,8 +85,15 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
           <p className="kicker">{stealth ? 'Catalog' : 'Move-Dex'}</p>
           <h1>{stealth ? 'Completion catalog' : 'Master checklist'}</h1>
           <p className="summary" data-testid="movedex-totals">
-            {totals.characters} characters · {totals.moves} moves · {totals.bnbs} BnBs · {totals.legendary} Legendary
+            {stealth
+              ? `${totals.characters} profiles · ${totals.moves} actions`
+              : `${totals.characters} characters · ${totals.moves} moves · ${totals.bnbs} BnBs · ${totals.legendary} Legendary`}
           </p>
+          {!stealth && gameId && (
+            <a data-testid="movedex-game-wiki" href={gameWikiUrl(gameId).href} target="_blank" rel="noreferrer">
+              {gameWikiUrl(gameId).label}
+            </a>
+          )}
         </div>
         {gameId && (
           <button
@@ -109,15 +119,17 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
               data-testid={`movedex-game-${game.gameId}`}
               onClick={() => setGameId(game.gameId)}
             >
-              <strong>{stealth ? game.shortName : game.name}</strong>
+              <strong>{stealth ? `Set ${String.fromCharCode(65 + games.indexOf(game))}` : game.name}</strong>
               <span>
                 ★ {game.cleared} / {game.total} · ★★ {game.perfect} / {game.total}
               </span>
-              <i className="bar">
+              <i className={`bar heat ${masteryTier(pct(game.cleared, game.total), pct(game.perfect, game.total)).id}`}>
                 <b style={{ width: `${pct(game.cleared, game.total)}%` }} />
               </i>
               <em>
-                {pct(game.cleared, game.total)}% Clear · {pct(game.perfect, game.total)}% Frame-Clean
+                {pct(game.cleared, game.total)}% · {stealth
+                  ? masteryTier(pct(game.cleared, game.total), pct(game.perfect, game.total)).stealth
+                  : masteryTier(pct(game.cleared, game.total), pct(game.perfect, game.total)).label}
               </em>
             </button>
           ))}
@@ -156,12 +168,17 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
                 data-testid={`movedex-char-${character.characterId}`}
                 onClick={() => setCharacterId(character.characterId)}
               >
-                <strong>{character.characterName}</strong>
+                <strong>{stealth ? `Profile ${visibleCharacters.indexOf(character) + 1}` : character.characterName}</strong>
                 <span>
                   ★ {character.cleared}/{character.total} · ★★ {character.perfect}/{character.total}
                 </span>
-                <em>
-                  {pct(character.cleared, character.total)}% · {character.perfectRate}% Perfect
+                <i className={`bar heat ${masteryTier(pct(character.cleared, character.total), character.perfectRate).id}`}>
+                  <b style={{ width: `${pct(character.cleared, character.total)}%` }} />
+                </i>
+                <em data-testid={`tier-${character.characterId}`}>
+                  {stealth
+                    ? masteryTier(pct(character.cleared, character.total), character.perfectRate).stealth
+                    : masteryTier(pct(character.cleared, character.total), character.perfectRate).label}
                 </em>
               </button>
             ))}
@@ -190,7 +207,7 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
                 ['all', 'All'],
                 ['unstarted', 'Unstarted'],
                 ['clear-only', '★ Clear Only'],
-                ['perfect', '★★ Frame-Clean'],
+                ['perfect', stealth ? 'Mark 2' : '★★ Just Frame'],
               ] as const
             ).map(([id, label]) => (
               <button
@@ -217,6 +234,28 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
                     </strong>
                     <span>{entry.notation}</span>
                     <em data-testid={`movedex-rates-${entry.entryId}`}>{rates.label}</em>
+                    {!stealth && (
+                      <span className="wiki-row">
+                        <a
+                          href={characterWikiUrl(entry.gameId, entry.characterName).href}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {characterWikiUrl(entry.gameId, entry.characterName).label}
+                        </a>
+                        <a
+                          href={moveClipSearchUrl(
+                            GAMES.find((g) => g.id === entry.gameId)?.name ?? entry.gameId,
+                            entry.characterName,
+                            entry.name,
+                          )}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          Watch Move / Tech Clips
+                        </a>
+                      </span>
+                    )}
                   </div>
                   <button
                     type="button"

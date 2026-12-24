@@ -1,6 +1,6 @@
 import puppeteer from 'puppeteer-core'
 
-const BASE = process.env.E2E_URL ?? 'http://127.0.0.1:4173/?e2e=1'
+const BASE = process.env.E2E_URL ?? 'http://127.0.0.1:5173/?e2e=1'
 const chrome = process.env.CHROME_PATH ?? '/usr/bin/google-chrome-stable'
 
 function assert(cond, message) {
@@ -48,13 +48,20 @@ try {
   await page.waitForSelector('[data-testid="grade-badge"]')
   assert((await page.$eval('[data-testid="grade-badge"]', (el) => el.getAttribute('data-grade'))) === 'clear', 'Sloppy clear should grade ★ Clear')
   const sloppyDiag = await text(page, 'grade-diagnostic')
-  assert(sloppyDiag.includes('★ Clear') && sloppyDiag.includes('extra input'), `Unexpected sloppy diagnostic: ${sloppyDiag}`)
+  assert(sloppyDiag.includes('★ CONNECTED') && sloppyDiag.includes('extra input'), `Unexpected sloppy diagnostic: ${sloppyDiag}`)
 
   await click(page, 'retry-trial')
   await click(page, 'e2e-clear')
   await page.waitForFunction(() => document.querySelector('[data-testid="grade-badge"]')?.getAttribute('data-grade') === 'perfect')
   const perfectDiag = await text(page, 'grade-diagnostic')
-  assert(perfectDiag.includes('★★ Frame-Clean'), `Unexpected perfect diagnostic: ${perfectDiag}`)
+  assert(perfectDiag.includes('★★ JUST FRAME'), `Unexpected perfect diagnostic: ${perfectDiag}`)
+  await page.waitForSelector('[data-testid="wiki-badge"]')
+  await page.click('[data-testid="tip-onBlock"]')
+  await page.waitForSelector('[data-testid="frame-explain"]')
+  await click(page, 'step25-open')
+  await page.waitForSelector('[data-testid="step25-guide"]')
+  await page.waitForSelector('[data-testid="frame-visualizer"]')
+  await click(page, 'step25-close')
   const rates = await text(page, 'mastery-rates')
   assert(/\d+% Consistent · \d+% Perfect/.test(rates), `Mastery rates missing: ${rates}`)
 
@@ -125,6 +132,10 @@ try {
   await click(page, 'mode-movedex')
   const catalog = await page.$eval('[data-testid="mode-movedex"]', (el) => el.textContent ?? '')
   assert(catalog.includes('Catalog'), `Stealth Move-Dex label should stay neutral: ${catalog}`)
+  const bodyText = await page.$eval('body', (el) => el.innerText)
+  for (const leak of ['SF6', 'T8', 'Move-Dex', 'Boss Rush', 'Legendary', 'Godlike', 'Hitbox', 'Just Frame', 'Chun-Li']) {
+    assert(!bodyText.includes(leak), `Stealth leaked "${leak}"`)
+  }
   await click(page, 'account-open')
   const profile = await page.$eval('[data-testid="account-modal"] strong', (el) => el.textContent ?? '')
   assert(profile.includes('Profile'), `Stealth account label should stay neutral: ${profile}`)

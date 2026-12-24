@@ -3,14 +3,15 @@ import type { GradeResult } from '../engine/grading'
 interface Props {
   grade: GradeResult | null
   stealth: boolean
+  hitspark: boolean
 }
 
-export function GradeBadge({ grade, stealth }: Props) {
+export function GradeBadge({ grade, stealth, hitspark }: Props) {
   if (!grade) return null
   const perfect = grade.grade === 'perfect'
   return (
     <div
-      className={`grade-badge ${perfect ? 'perfect' : 'clear'}`}
+      className={`grade-badge ${perfect ? 'perfect' : 'clear'} ${perfect && hitspark && !stealth ? 'hitspark' : ''}`}
       data-testid="grade-badge"
       data-grade={grade.grade}
     >
@@ -21,7 +22,7 @@ export function GradeBadge({ grade, stealth }: Props) {
         {stealth
           ? perfect
             ? 'Clean sequence'
-            : grade.diagnostic.replace('★ Clear', 'Mark 1').replace('★★ Frame-Clean', 'Mark 2')
+            : grade.diagnostic.replace('★ CONNECTED', 'Mark 1').replace('★★ JUST FRAME', 'Mark 2')
           : grade.diagnostic}
       </span>
     </div>

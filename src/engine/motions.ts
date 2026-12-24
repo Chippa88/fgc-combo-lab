@@ -327,6 +327,30 @@ export function matchEwgf(snaps: FrameSnap[], leniency: Leniency): MotionMatch {
   return { ok: true, justFrame: true }
 }
 
+function matchBackForward(
+  snaps: FrameSnap[],
+  leniency: Leniency,
+  finish: 'forward' | 'back',
+): MotionMatch {
+  const w = LENIENCY[leniency]
+  const window = recent(snaps, w.motionWindow)
+  const start = finish === 'forward' ? isBack : isForward
+  const end = finish === 'forward' ? isForward : isBack
+  const first = sawDir(window, start)
+  if (!first) {
+    return { ok: false, reason: finish === 'forward' ? 'BF needs Back then Forward' : 'FB needs Forward then Back' }
+  }
+  const second = firstAfter(window, end, first.frame)
+  if (!second) {
+    return { ok: false, reason: finish === 'forward' ? 'BF missed Forward' : 'FB missed Back' }
+  }
+  const cur = current(window)
+  if (!cur || !end(cur.dir)) {
+    return { ok: false, reason: finish === 'forward' ? 'Keep Forward held for BF' : 'Keep Back held for FB' }
+  }
+  return { ok: true }
+}
+
 export function matchMotion(
   motion: MotionId,
   snaps: FrameSnap[],
@@ -354,6 +378,10 @@ export function matchMotion(
       return matchDash(snaps, 'forward', leniency)
     case 'bb':
       return matchDash(snaps, 'back', leniency)
+    case 'bf':
+      return matchBackForward(snaps, leniency, 'forward')
+    case 'fb':
+      return matchBackForward(snaps, leniency, 'back')
     case 'qcf2':
       return matchQcf2(snaps, leniency)
     case 'ewgf':

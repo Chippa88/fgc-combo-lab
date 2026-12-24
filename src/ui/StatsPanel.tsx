@@ -62,13 +62,19 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
 
   const card = useMemo(() => {
     if (!ability || !hardWork) return ''
+    if (stealth) {
+      return [
+        `Diagnostics · ${profile.tag}`,
+        `Precision ${ability.perfectRate}% · Volume ${hardWork.lifetimeAttempts} reps`,
+      ].join('\n')
+    }
     return flexCardText({
       tag: profile.tag,
       controller: profile.controller,
       ability,
       hardWork,
     })
-  }, [ability, hardWork, profile])
+  }, [ability, hardWork, profile, stealth])
 
   return (
     <section className="stats-panel" data-testid="stats-panel">
@@ -102,10 +108,10 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
             setFilters((f) => ({ ...f, gameId: e.target.value as GameId | 'all', characterId: 'all' }))
           }
         >
-          <option value="all">All games</option>
-          {GAMES.map((g) => (
+          <option value="all">{stealth ? 'All sets' : 'All games'}</option>
+          {GAMES.map((g, i) => (
             <option key={g.id} value={g.id}>
-              {g.shortName}
+              {stealth ? `Set ${String.fromCharCode(65 + i)}` : g.shortName}
             </option>
           ))}
         </select>
@@ -114,10 +120,10 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
           value={filters.characterId}
           onChange={(e) => setFilters((f) => ({ ...f, characterId: e.target.value }))}
         >
-          <option value="all">All characters</option>
-          {characters.map((c) => (
+          <option value="all">{stealth ? 'All profiles' : 'All characters'}</option>
+          {characters.map((c, i) => (
             <option key={c.id} value={c.id}>
-              {c.name}
+              {stealth ? `Profile ${i + 1}` : c.name}
             </option>
           ))}
         </select>
@@ -137,9 +143,9 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
           value={filters.controller}
           onChange={(e) => setFilters((f) => ({ ...f, controller: e.target.value as ControllerType | 'all' }))}
         >
-          {CONTROLLERS.map((c) => (
+              {CONTROLLERS.map((c) => (
             <option key={c} value={c}>
-              {c}
+              {stealth && c !== 'all' ? 'Device' : c}
             </option>
           ))}
         </select>
@@ -148,19 +154,19 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
       {lens === 'ability' && ability && (
         <div className="stat-grid" data-testid="ability-stats">
           <article>
-            <span>Frame-Clean Perfect Rate</span>
+            <span>{stealth ? 'Clean rate' : 'Just Frame Perfect Rate'}</span>
             <b>{ability.perfectRate}%</b>
           </article>
           <article>
-            <span>Legendary clears</span>
+            <span>{stealth ? 'Advanced clears' : 'Legendary clears'}</span>
             <b>{ability.legendaryClears}</b>
           </article>
           <article>
-            <span>Godlike clears</span>
+            <span>{stealth ? 'Peak clears' : 'Godlike clears'}</span>
             <b>{ability.godlikeClears}</b>
           </article>
           <article>
-            <span>Fastest Boss Rush</span>
+            <span>{stealth ? 'Fastest run' : 'Fastest Boss Rush'}</span>
             <b>{ability.fastestBossRushMs === null ? '—' : formatTime(ability.fastestBossRushMs)}</b>
           </article>
           <article>
@@ -177,13 +183,13 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
             <b>{hardWork.lifetimeAttempts}</b>
           </article>
           <article>
-            <span>Move-Dex completion</span>
+            <span>{stealth ? 'Catalog completion' : 'Move-Dex completion'}</span>
             <b>
               {hardWork.moveDexCleared} / {hardWork.moveDexTotal}
             </b>
           </article>
           <article>
-            <span>Daily Boss Rush streak</span>
+            <span>{stealth ? 'Daily streak' : 'Daily Boss Rush streak'}</span>
             <b>{hardWork.dailyStreak}</b>
           </article>
           <article>

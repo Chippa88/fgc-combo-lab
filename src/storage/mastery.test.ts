@@ -39,8 +39,8 @@ describe('move mastery telemetry', () => {
     expect(recordRates(row).label).toBe('100% Consistent · 50% Perfect')
   })
 
-  it('merges local and cloud rows by taking the stronger counters', () => {
-    const local = {
+  it('adds unsynced local reps onto the cloud baseline instead of dropping them', () => {
+    const baseline = {
       'sf6:chun-li:move:2MK': {
         ...emptyMastery('sf6', 'chun-li', '2MK', 'move'),
         attempts: 4,
@@ -49,19 +49,28 @@ describe('move mastery telemetry', () => {
         bestStreak: 2,
       },
     }
+    const local = {
+      'sf6:chun-li:move:2MK': {
+        ...emptyMastery('sf6', 'chun-li', '2MK', 'move'),
+        attempts: 7,
+        clears: 5,
+        perfectClears: 2,
+        bestStreak: 3,
+      },
+    }
     const remote = {
       'sf6:chun-li:move:2MK': {
         ...emptyMastery('sf6', 'chun-li', '2MK', 'move'),
         attempts: 6,
-        clears: 2,
+        clears: 4,
         perfectClears: 2,
-        bestStreak: 1,
+        bestStreak: 2,
       },
     }
-    const merged = mergeMastery(local, remote)['sf6:chun-li:move:2MK']
-    expect(merged.attempts).toBe(6)
-    expect(merged.clears).toBe(3)
-    expect(merged.perfectClears).toBe(2)
-    expect(merged.bestStreak).toBe(2)
+    const merged = mergeMastery(local, remote, baseline)['sf6:chun-li:move:2MK']
+    expect(merged.attempts).toBe(9)
+    expect(merged.clears).toBe(6)
+    expect(merged.perfectClears).toBe(3)
+    expect(merged.bestStreak).toBe(3)
   })
 })

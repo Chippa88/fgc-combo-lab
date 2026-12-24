@@ -60,18 +60,134 @@ export function emptyMastery(
   }
 }
 
-export function loadMastery(): MasteryState {
+const BASELINE_KEY = 'combo-lab-mastery-baseline'
+const IDB_NAME = 'combo-lab-mastery'
+const IDB_STORE = 'state'
+
+type CompactRow = [number, number, number, number, number, string | null, ControllerType]
+
+function compactState(state: MasteryState): Record<string, CompactRow> {
+  const out: Record<string, CompactRow> = {}
+  for (const [key, row] of Object.entries(state)) {
+    if (row.attempts <= 0 && row.clears <= 0) continue
+    out[key] = [
+      row.attempts,
+      row.clears,
+      row.perfectClears,
+      row.bestStreak,
+      row.streak,
+      row.lastClearedAt,
+      row.controllerType,
+    ]
+  }
+  return out
+}
+
+function expandCompact(raw: Record<string, CompactRow | MasteryRecord>): MasteryState {
+  const out: MasteryState = {}
+  for (const [key, value] of Object.entries(raw)) {
+    if (Array.isArray(value)) {
+      const [gameId, characterId, entryType, ...rest] = key.split(':')
+      const entryId = rest.join(':')
+      out[key] = {
+        gameId: gameId as GameId,
+        characterId,
+        entryType: entryType as MasteryEntryType,
+        entryId,
+        attempts: value[0] ?? 0,
+        clears: value[1] ?? 0,
+        perfectClears: value[2] ?? 0,
+        bestStreak: value[3] ?? 0,
+        streak: value[4] ?? 0,
+        lastClearedAt: value[5] ?? null,
+        controllerType: value[6] ?? 'Hitbox',
+      }
+    } else {
+      out[key] = value
+    }
+  }
+  return out
+}
+
+function readLocalMastery(): MasteryState {
   try {
     const raw = localStorage.getItem(KEY)
     if (!raw) return {}
-    return JSON.parse(raw) as MasteryState
+    return expandCompact(JSON.parse(raw) as Record<string, CompactRow | MasteryRecord>)
   } catch {
     return {}
   }
 }
 
+function writeLocalMastery(state: MasteryState) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(compactState(state)))
+  } catch (err) {
+    if (!(err instanceof DOMException && err.name === 'QuotaExceededError')) throw err
+  }
+}
+
+function openMasteryDb(): Promise<IDBDatabase | null> {
+  if (typeof indexedDB === 'undefined') return Promise.resolve(null)
+  return new Promise((resolve) => {
+    try {
+      const req = indexedDB.open(IDB_NAME, 1)
+      req.onupgradeneeded = () => {
+        if (!req.result.objectStoreNames.contains(IDB_STORE)) req.result.createObjectStore(IDB_STORE)
+      }
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => resolve(null)
+    } catch {
+      resolve(null)
+    }
+  })
+}
+
+export function loadMastery(): MasteryState {
+  return readLocalMastery()
+}
+
+export async function hydrateMastery(): Promise<MasteryState> {
+  const local = readLocalMastery()
+  const db = await openMasteryDb()
+  if (!db) return local
+  const stored = await new Promise<MasteryState | null>((resolve) => {
+    const tx = db.transaction(IDB_STORE, 'readonly')
+    const req = tx.objectStore(IDB_STORE).get('mastery')
+    req.onsuccess = () => resolve((req.result as MasteryState | undefined) ?? null)
+    req.onerror = () => resolve(null)
+  })
+  db.close()
+  if (!stored) return local
+  return mergeMastery(local, stored)
+}
+
 export function saveMastery(state: MasteryState) {
-  localStorage.setItem(KEY, JSON.stringify(state))
+  writeLocalMastery(state)
+  void openMasteryDb().then((db) => {
+    if (!db) return
+    const tx = db.transaction(IDB_STORE, 'readwrite')
+    tx.objectStore(IDB_STORE).put(state, 'mastery')
+    tx.oncomplete = () => db.close()
+  })
+}
+
+export function loadMasteryBaseline(): MasteryState {
+  try {
+    const raw = localStorage.getItem(BASELINE_KEY)
+    if (!raw) return {}
+    return expandCompact(JSON.parse(raw) as Record<string, CompactRow | MasteryRecord>)
+  } catch {
+    return {}
+  }
+}
+
+export function saveMasteryBaseline(state: MasteryState) {
+  try {
+    localStorage.setItem(BASELINE_KEY, JSON.stringify(compactState(state)))
+  } catch {
+    // Baseline is a sync helper; IndexedDB still holds the full mastery map.
+  }
 }
 
 export function recordMastery(
@@ -128,19 +244,34 @@ export function recordRates(record: MasteryRecord | undefined): {
   }
 }
 
-export function mergeMastery(local: MasteryState, remote: MasteryState): MasteryState {
-  const next: MasteryState = { ...local }
-  for (const [key, remoteRow] of Object.entries(remote)) {
-    const localRow = next[key]
-    if (!localRow) {
+export function mergeMastery(
+  local: MasteryState,
+  remote: MasteryState,
+  baseline: MasteryState = {},
+): MasteryState {
+  const keys = new Set([...Object.keys(local), ...Object.keys(remote)])
+  const next: MasteryState = {}
+  for (const key of keys) {
+    const localRow = local[key]
+    const remoteRow = remote[key]
+    const base = baseline[key]
+    if (!localRow && remoteRow) {
       next[key] = remoteRow
       continue
     }
+    if (localRow && !remoteRow) {
+      next[key] = localRow
+      continue
+    }
+    if (!localRow || !remoteRow) continue
+    const unsyncedAttempts = Math.max(0, localRow.attempts - (base?.attempts ?? 0))
+    const unsyncedClears = Math.max(0, localRow.clears - (base?.clears ?? 0))
+    const unsyncedPerfect = Math.max(0, localRow.perfectClears - (base?.perfectClears ?? 0))
     next[key] = {
       ...localRow,
-      attempts: Math.max(localRow.attempts, remoteRow.attempts),
-      clears: Math.max(localRow.clears, remoteRow.clears),
-      perfectClears: Math.max(localRow.perfectClears, remoteRow.perfectClears),
+      attempts: remoteRow.attempts + unsyncedAttempts,
+      clears: remoteRow.clears + unsyncedClears,
+      perfectClears: remoteRow.perfectClears + unsyncedPerfect,
       bestStreak: Math.max(localRow.bestStreak, remoteRow.bestStreak),
       streak: Math.max(localRow.streak, remoteRow.streak),
       lastClearedAt:

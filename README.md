@@ -95,6 +95,12 @@ Use **Account** to edit a local player tag and controller badge. When Supabase i
 
 If those env vars are empty, the app stays fully offline. The Account modal shows local profile editing and the setup steps above.
 
+Apply `supabase/migrations/002_hardening.sql` after `001`, then deploy `supabase/functions/submit-boss-rush-run`. Direct client inserts into `boss_rush_runs` are revoked so authenticated runs go through that function.
+
+### Step 2.5 Lab Basics
+
+Training Mode includes clickable frame-data explanations and a **Lab Basics** drawer covering turns, startup/recovery, links vs cancels, footsies, hit confirms, and links to Infil's glossary plus the community wikis.
+
 ## Data sync
 
 Roster, move-list, and frame data are fetched from public community sources. The sync script never invents frame numbers.

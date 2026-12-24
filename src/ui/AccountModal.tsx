@@ -51,12 +51,12 @@ export function AccountModal({ open, stealth, auth, profile, onClose, onProfile 
             value={profile.controller}
             onChange={(e) => update({ ...profile, controller: e.target.value })}
           >
-            <option>Hitbox</option>
-            <option>Fightstick</option>
-            <option>Gamepad</option>
-            <option>Keyboard</option>
-            <option>Leverless</option>
-            <option>Pad</option>
+            <option value="Hitbox">{stealth ? 'Device A' : 'Hitbox'}</option>
+            <option value="Fightstick">{stealth ? 'Device C' : 'Fightstick'}</option>
+            <option value="Gamepad">{stealth ? 'Device D' : 'Gamepad'}</option>
+            <option value="Keyboard">{stealth ? 'Device E' : 'Keyboard'}</option>
+            <option value="Leverless">{stealth ? 'Device B' : 'Leverless'}</option>
+            <option value="Pad">{stealth ? 'Device D' : 'Pad'}</option>
           </select>
         </label>
         {!auth.configured && (
@@ -121,7 +121,9 @@ export function AccountModal({ open, stealth, auth, profile, onClose, onProfile 
         )}
         <p className="hint">
           {isSupabaseConfigured()
-            ? 'Cloud sync merges local Move-Dex progress after sign-in.'
+            ? stealth
+              ? 'Cloud sync merges local catalog progress after sign-in.'
+              : 'Cloud sync merges local Move-Dex progress after sign-in.'
             : 'Local-first mode is active.'}
         </p>
       </div>

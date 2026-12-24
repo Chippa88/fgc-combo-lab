@@ -379,7 +379,8 @@ export class TrainerEngine {
     if (snap.pressed.length === 0) return
     const allowed = new Set([
       ...step.buttons,
-      ...expandButtons(this.game, step.buttons),
+      ...(step.anyButtons ?? []),
+      ...expandButtons(this.game, [...step.buttons, ...(step.anyButtons ?? [])]),
     ])
     for (const btn of snap.pressed) {
       if (step.buttons.length === 0) {

@@ -1,9 +1,11 @@
-import { createClient, type Session, type SupabaseClient, type User } from '@supabase/supabase-js'
+import type { Session, SupabaseClient, User } from '@supabase/supabase-js'
 import type { GameId } from '../engine/types'
 import {
   loadMastery,
+  loadMasteryBaseline,
   mergeMastery,
   saveMastery,
+  saveMasteryBaseline,
   type ControllerType,
   type MasteryEntryType,
   type MasteryRecord,
@@ -36,9 +38,10 @@ export function isSupabaseConfigured(): boolean {
 
 let client: SupabaseClient | null = null
 
-export function getSupabase(): SupabaseClient | null {
+export async function getSupabase(): Promise<SupabaseClient | null> {
   if (!isSupabaseConfigured()) return null
   if (!client) {
+    const { createClient } = await import('@supabase/supabase-js')
     client = createClient(url, anon, {
       auth: {
         persistSession: true,
@@ -51,14 +54,14 @@ export function getSupabase(): SupabaseClient | null {
 }
 
 export async function getAuthSnapshot(): Promise<AuthSnapshot> {
-  const supabase = getSupabase()
+  const supabase = await getSupabase()
   if (!supabase) return { configured: false, session: null, user: null }
   const { data } = await supabase.auth.getSession()
   return { configured: true, session: data.session, user: data.session?.user ?? null }
 }
 
 export async function signInWithProvider(provider: 'google' | 'github' | 'discord') {
-  const supabase = getSupabase()
+  const supabase = await getSupabase()
   if (!supabase) throw new Error('Supabase is not configured')
   const { error } = await supabase.auth.signInWithOAuth({
     provider,
@@ -68,7 +71,7 @@ export async function signInWithProvider(provider: 'google' | 'github' | 'discor
 }
 
 export async function signInWithMagicLink(email: string) {
-  const supabase = getSupabase()
+  const supabase = await getSupabase()
   if (!supabase) throw new Error('Supabase is not configured')
   const { error } = await supabase.auth.signInWithOtp({
     email,
@@ -78,13 +81,13 @@ export async function signInWithMagicLink(email: string) {
 }
 
 export async function signOutCloud() {
-  const supabase = getSupabase()
+  const supabase = await getSupabase()
   if (!supabase) return
   await supabase.auth.signOut()
 }
 
 export async function ensureCloudProfile(user: User, profile: PlayerProfile): Promise<void> {
-  const supabase = getSupabase()
+  const supabase = await getSupabase()
   if (!supabase) return
   const handle = profile.tag || user.email?.split('@')[0] || 'PLAYER'
   await supabase.from('profiles').upsert({
@@ -97,7 +100,7 @@ export async function ensureCloudProfile(user: User, profile: PlayerProfile): Pr
 }
 
 export async function pullCloudProfile(userId: string): Promise<CloudProfile | null> {
-  const supabase = getSupabase()
+  const supabase = await getSupabase()
   if (!supabase) return null
   const { data } = await supabase.from('profiles').select('*').eq('id', userId).maybeSingle()
   return (data as CloudProfile | null) ?? null
@@ -135,7 +138,7 @@ function rowToRecord(row: MasteryRow): MasteryRecord {
 
 export class CloudProgressSync {
   async pull(): Promise<MasteryState> {
-    const supabase = getSupabase()
+    const supabase = await getSupabase()
     if (!supabase) return {}
     const { data: auth } = await supabase.auth.getUser()
     if (!auth.user) return {}
@@ -150,7 +153,7 @@ export class CloudProgressSync {
   }
 
   async push(state: MasteryState): Promise<void> {
-    const supabase = getSupabase()
+    const supabase = await getSupabase()
     if (!supabase) return
     const { data: auth } = await supabase.auth.getUser()
     if (!auth.user) return
@@ -178,10 +181,11 @@ export class CloudProgressSync {
     if (!isSupabaseConfigured()) return local
     try {
       const remote = await this.pull()
-      const merged = mergeMastery(local, remote)
+      const merged = mergeMastery(local, remote, loadMasteryBaseline())
       saveMastery(merged)
       await this.push(merged)
-      const supabase = getSupabase()
+      saveMasteryBaseline(merged)
+      const supabase = await getSupabase()
       const user = (await supabase?.auth.getUser())?.data.user
       if (user) {
         const profile = loadProfile()

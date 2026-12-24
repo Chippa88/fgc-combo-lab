@@ -96,6 +96,12 @@ export async function loadCharacterMoves(
     const res = await fetch(`/data/${game}/${characterId}.json`)
     if (!res.ok) return null
     const data = (await res.json()) as CharacterMovesFile
+    const seen = new Map<string, number>()
+    data.moves = data.moves.map((move) => {
+      const count = (seen.get(move.id) ?? 0) + 1
+      seen.set(move.id, count)
+      return count === 1 ? move : { ...move, id: `${move.id}~${count}` }
+    })
     moveCache.set(key, data)
     return data
   } catch {

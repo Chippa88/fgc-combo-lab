@@ -47,7 +47,7 @@ function toEntry(row: RunRow, metric: LeaderboardQuery['metric']): LeaderboardEn
 export class SupabaseLeaderboardAdapter implements LeaderboardAdapter {
   async list(query: LeaderboardQuery): Promise<LeaderboardEntry[]> {
     const local = await localLeaderboardAdapter.list(query)
-    const supabase = getSupabase()
+    const supabase = await getSupabase()
     if (!supabase || !isSupabaseConfigured()) return local
     try {
       const order = query.metric === 'time' ? 'completion_ms' : 'consistency_pct'
@@ -77,25 +77,30 @@ export class SupabaseLeaderboardAdapter implements LeaderboardAdapter {
 
   async submit(entry: LeaderboardEntry): Promise<LeaderboardEntry[]> {
     await localLeaderboardAdapter.submit(entry)
-    const supabase = getSupabase()
+    const supabase = await getSupabase()
     if (!supabase) return this.list({ boardId: entry.boardId, metric: entry.metric })
     try {
       const { data: auth } = await supabase.auth.getUser()
       if (auth.user && entry.metric === 'time') {
-        await supabase.from('boss_rush_runs').insert({
-          user_id: auth.user.id,
-          handle: entry.tag,
-          gauntlet_id: entry.boardId,
-          run_date: entry.date,
-          completion_ms: entry.timeMs,
-          consistency_pct: entry.consistency,
-          perfect_pct: entry.perfectPct ?? 0,
-          attempts: entry.attempts,
-          controller_type: entry.controller,
-          socd_mode: entry.socdMode ?? 'neutral',
-          integrity_verified: Boolean(entry.integrityVerified),
-          integrity_summary: entry.integritySummary ?? 'SOCD Verified',
+        const { error } = await supabase.functions.invoke('submit-boss-rush-run', {
+          body: {
+            handle: entry.tag,
+            gauntlet_id: entry.boardId,
+            run_date: entry.date,
+            completion_ms: entry.timeMs,
+            consistency_pct: entry.consistency,
+            perfect_pct: entry.perfectPct ?? 0,
+            attempts: entry.attempts,
+            stages: entry.stages,
+            controller_type: entry.controller,
+            socd_mode: entry.socdMode ?? 'neutral',
+            integrity_verified: Boolean(entry.integrityVerified),
+            integrity_summary: entry.integritySummary ?? '',
+          },
         })
+        if (error) {
+          // Direct insert is revoked after 002_hardening.sql; keep the local run.
+        }
       }
     } catch {
       // Local-first: a cloud miss still keeps the run on this machine.

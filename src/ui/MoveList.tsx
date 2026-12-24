@@ -79,7 +79,7 @@ export function MoveList({
             onClick={() => onPick(move)}
           >
             <strong>{move.name}</strong>
-            <em>{move.notation}</em>
+            <em className={stealth ? undefined : 'note-pills'}>{move.notation}</em>
             <span>
               {dash(move.startup)} / {dash(move.onBlock)}
             </span>

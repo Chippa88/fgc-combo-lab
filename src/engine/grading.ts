@@ -65,8 +65,8 @@ export function gradeExecution(ok: boolean, telemetry: GradeTelemetry): GradeRes
     return {
       grade: 'perfect',
       stars: 2,
-      label: '★★ Frame-Clean',
-      diagnostic: `★★ Frame-Clean · ${tight}`,
+      label: '★★ JUST FRAME',
+      diagnostic: `★★ JUST FRAME · ${tight}`,
       extraInputs: 0,
       looseSteps: 0,
       dirtyCharge: 0,
@@ -90,8 +90,8 @@ export function gradeExecution(ok: boolean, telemetry: GradeTelemetry): GradeRes
   return {
     grade: 'clear',
     stars: 1,
-    label: '★ Clear',
-    diagnostic: `★ Clear · ${reasons.join(', ') || 'passed the clear window'}`,
+    label: '★ CONNECTED',
+    diagnostic: `★ CONNECTED · ${reasons.join(', ') || 'passed the clear window'}`,
     extraInputs: telemetry.extraInputs,
     looseSteps: telemetry.looseSteps,
     dirtyCharge: telemetry.dirtyCharge,
