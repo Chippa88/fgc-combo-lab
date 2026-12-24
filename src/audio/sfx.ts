@@ -133,6 +133,37 @@ export function playJustFrame(enabled: boolean) {
   playSine(ac, now + 0.12, 1318.51, 0.14, 0.055)
 }
 
+export function playGuardBlock(enabled: boolean) {
+  if (!enabled) return
+  const ac = audio()
+  if (!ac) return
+  resume(ac)
+  const now = ac.currentTime
+  playNoiseBurst(ac, now, 0.028, 420, 0.07)
+  playSine(ac, now, 90, 0.05, 0.06, 'triangle')
+}
+
+export function playWhiff(enabled: boolean) {
+  if (!enabled) return
+  const ac = audio()
+  if (!ac) return
+  resume(ac)
+  const now = ac.currentTime
+  playNoiseBurst(ac, now, 0.045, 1800, 0.035)
+  playSine(ac, now, 620, 0.04, 0.02)
+}
+
+export function playSuperFlash(enabled: boolean) {
+  if (!enabled) return
+  const ac = audio()
+  if (!ac) return
+  resume(ac)
+  const now = ac.currentTime
+  playSine(ac, now, 392, 0.09, 0.05)
+  playSine(ac, now + 0.05, 587.33, 0.12, 0.05)
+  playSine(ac, now + 0.11, 784, 0.16, 0.045)
+}
+
 export function playDrop(enabled: boolean) {
   if (!enabled) return
   const ac = audio()

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { playDrop, playJustFrame, playConnected, playRhythmTrack, playStepHit } from './audio/sfx'
+import { playDrop, playJustFrame, playConnected, playRhythmTrack, playStepHit, playGuardBlock, playWhiff, playSuperFlash } from './audio/sfx'
 import {
   applyStageResult,
   findStageTrial,
@@ -131,6 +131,7 @@ import { CharacterPicker } from './ui/CharacterPicker'
 import { CommandPalette } from './ui/CommandPalette'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
 import { FrameDataBar } from './ui/FrameDataBar'
+import { TrainingStageCanvas } from './ui/TrainingStageCanvas'
 import { GamePicker } from './ui/GamePicker'
 import { GauntletHud } from './ui/GauntletHud'
 import { GradeBadge } from './ui/GradeBadge'
@@ -516,9 +517,18 @@ export default function App() {
     const engine = engineRef.current
     engine.onCoach = (event) => {
       const audioOn = settingsRef.current.audio && displayRef.current.audio
-      if (event.kind === 'fail') playDrop(audioOn)
-      else if (event.kind === 'electric') playJustFrame(audioOn)
-      else playStepHit(audioOn)
+      if (event.kind === 'fail') {
+        playDrop(audioOn)
+        playWhiff(audioOn)
+      } else if (event.kind === 'electric') playJustFrame(audioOn)
+      else if (engine.hitFlash === 'block') playGuardBlock(audioOn)
+      else {
+        playStepHit(audioOn)
+        const step = engine.activeTrial?.steps[Math.max(0, engine.trial.stepIndex - 1)]
+        if (step && /236236|214214|super/i.test(`${step.notation} ${step.name}`)) {
+          playSuperFlash(audioOn)
+        }
+      }
     }
     engine.onTrialEnd = (ok, justFrame) => {
       const s = settingsRef.current
@@ -759,7 +769,8 @@ export default function App() {
         engine.armTrial(engine.activeTrial)
       }
       const next = engine.tick(input, now)
-      if (meterPlayheadRef.current !== null) meterPlayheadRef.current += 1
+      meterPlayheadRef.current =
+        next.trial.lastSuccessFrame !== null ? next.frame - next.trial.lastSuccessFrame : null
       publishLiveHud({
         snap: next,
         padLive: padRef.current.live,
@@ -1516,8 +1527,19 @@ export default function App() {
           {activeTrial?.trackKind === 'legendary' && (
             <LegendaryMeta trial={activeTrial} stealth={stealth} />
           )}
+          <TrainingStageCanvas
+            enabled={display.trainingStage}
+            stealth={stealth}
+            gameId={settings.gameId}
+            accent={gameAccent(settings.gameId)}
+            moves={characterMoves}
+            trial={activeTrial}
+            fallbackMove={hudMove}
+          />
           <FrameDataBar
             move={hudMove}
+            moves={characterMoves}
+            trial={activeTrial}
             game={game}
             stealth={stealth}
             gameId={settings.gameId}
