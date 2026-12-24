@@ -23,7 +23,7 @@ Each game has its full playable roster, notation, button layout, wiki-backed mov
 
 ## Practice Mode
 
-The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default training view is a full-viewport stage: the canvas sits behind translucent overlays for health bars, input history, the virtual pad, the combo rail, and the SF6 frame meter. Primary navigation is four tabs — **Train**, **Moves / Frame Data**, **Custom Lab**, and **Profile** — with Train sub-modes for Trials, Moves, Motion, Rehearsal, Legendary, and Boss Rush.
+The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics. The default training view is a full-viewport stage: the canvas sits behind translucent overlays for health bars, input history, the virtual pad, the combo rail, and the SF6 frame meter. When you drill a listed move, a toggleable archetype pill on the stage shows the universal pose mapping for that wiki entry. Primary navigation is four tabs — **Train**, **Moves / Frame Data**, **Custom Lab**, and **Profile** — with Train sub-modes for Trials, Moves, Motion, Rehearsal, Legendary, and Boss Rush.
 
 ### Display Settings
 
@@ -150,7 +150,8 @@ If a field is missing on the wiki, the JSON stores `null` and the UI shows `—`
 
 ## Features
 
-- **60 Hz input engine** with real SOCD cleaning: CPT Neutral (`L+R=N`, `U+D=N`), Up Priority (`U+D=U`), and Last Input Wins.
+- **60 Hz input engine** with real SOCD cleaning: CPT Neutral (`L+R=N`, `U+D=N`), Up Priority (`U+D=U`), and Last Input Wins. Simulation ticks on a locked `1/60s` accumulator, so 90 Hz and 120 Hz displays still advance exactly 60 integer frames per second. The training canvas is a presentation puppet and never grades inputs.
+- **Offline-first PWA.** After the first visit, the app shell and wiki roster JSON stay available offline. The service worker and manifest respect the GitHub Pages subpath `/fgc-combo-lab/`.
 - **Controller & Input Config** on the trainer page. Click any direction, attack, or macro, then press a key or a Gamepad API button, D-pad direction, or stick axis. Keyboard and fightstick/leverless binds are saved separately for each game.
 - **Presets as starting points:** Hitbox + Numpad, WASD + Numpad, Home Row, and Standard Fightstick/Pad. Customize any bind afterward.
 - **Motion Lab** for quarter-circles, dragon punches, charges, just-frames, and 2XKO directional specials, with 10-rep streaks.

@@ -1,9 +1,10 @@
-import { useLayoutEffect, useRef } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { findMoveForStep, parseMoveFrames } from '../data/frameParse'
 import type { MoveData } from '../data/frameData'
 import { classifyPose, contactStrength, defenderPose, facingSign, type PoseId } from '../data/movePose'
 import { getLiveHud, subscribeLiveHud } from '../engine/liveHud'
 import type { GameId, TrialDef } from '../engine/types'
+import { formatMoveVisualDebug, getMoveVisualSpec } from '../stage/moveVisualMapper'
 import {
   attackPhase,
   createScarf,
@@ -602,6 +603,39 @@ export function TrainingStageCanvas({
       aria-hidden={stealth}
     >
       <canvas ref={canvasRef} data-testid="training-stage-canvas" />
+    </div>
+  )
+}
+
+export function MoveVisualDebugPill({
+  move,
+  gameId,
+  stealth,
+  enabled,
+}: {
+  move: MoveData | null
+  gameId: GameId
+  stealth: boolean
+  enabled: boolean
+}) {
+  const [debugOpen, setDebugOpen] = useState(true)
+  if (!move || stealth || !enabled) return null
+  const spec = getMoveVisualSpec(move, gameId)
+  return (
+    <div className="move-visual-debug" data-testid="move-visual-debug">
+      <button
+        type="button"
+        className="move-visual-debug-toggle"
+        data-testid="move-visual-debug-toggle"
+        onClick={() => setDebugOpen((open) => !open)}
+      >
+        {debugOpen ? 'Hide archetype' : 'Show archetype'}
+      </button>
+      {debugOpen && (
+        <p className="move-visual-debug-pill" data-testid="move-visual-debug-pill">
+          {formatMoveVisualDebug(spec)}
+        </p>
+      )}
     </div>
   )
 }

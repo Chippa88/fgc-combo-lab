@@ -145,7 +145,7 @@ import {
   saveMascotEnabled,
 } from './storage/mascot'
 import { FrameDataBar } from './ui/FrameDataBar'
-import { TrainingStageCanvas } from './ui/TrainingStageCanvas'
+import { MoveVisualDebugPill, TrainingStageCanvas } from './ui/TrainingStageCanvas'
 import { GamePicker } from './ui/GamePicker'
 import { GauntletHud } from './ui/GauntletHud'
 import { GradeBadge } from './ui/GradeBadge'
@@ -1525,6 +1525,12 @@ export default function App() {
             moves={characterMoves}
             trial={activeTrial}
             fallbackMove={hudMove}
+          />
+          <MoveVisualDebugPill
+            move={settings.mode === 'moves' ? activeMove : null}
+            gameId={settings.gameId}
+            stealth={stealth}
+            enabled={display.trainingStage}
           />
           <div className="hud-layer hud-top">
             <LiveHealthBars stealth={stealth} />
