@@ -11,8 +11,16 @@ import {
 import { pushHistory } from './history'
 import { emptyIntegrity, measureIntegrity, type IntegrityTelemetry } from './integrity'
 import { LENIENCY } from './leniency'
-import { evaluateHold, evaluateStep } from './recognizer'
+import { evaluateHitConfirm, rollHitConfirm, type HitConfirmFlash } from './hitConfirm'
+import {
+  applyPracticeGrade,
+  scaleWindow,
+  type PracticeSpeed,
+} from './practiceSpeed'
+import { evaluateHold, evaluateStep, windowFor } from './recognizer'
 import { cleanSocd, dirsToNumpad, type SocdMemory } from './socd'
+import type { PlayerSide } from './sides'
+import { formatTimingDelta, timingDelta, type TimingDelta } from './timingDelta'
 import type {
   ChargeState,
   CoachEvent,
@@ -55,6 +63,11 @@ export interface TrainerSnapshot {
   airTimer: number
   lastGrade: GradeResult | null
   lastIntegrity: IntegrityTelemetry
+  timingDelta: TimingDelta | null
+  timingDeltaLabel: string | null
+  hitFlash: HitConfirmFlash | null
+  practiceSpeed: PracticeSpeed
+  side: PlayerSide
 }
 
 export class TrainerEngine {
@@ -97,6 +110,12 @@ export class TrainerEngine {
   lastIntegrity: IntegrityTelemetry = emptyIntegrity('neutral')
   gradeTelemetry: GradeTelemetry = emptyGradeTelemetry()
   runSnaps: FrameSnap[] = []
+  practiceSpeed: PracticeSpeed = 100
+  side: PlayerSide = 'p1'
+  hitConfirmEnabled = false
+  hitFlash: HitConfirmFlash | null = null
+  lastTimingDelta: TimingDelta | null = null
+  blockWaitFrom: number | null = null
   fpsFrames = 0
   fpsStamp = 0
 
@@ -115,6 +134,7 @@ export class TrainerEngine {
     if (trial) {
       this.trial.status = 'running'
       this.trial.startedAt = this.frame
+      this.hitFlash = this.hitConfirmEnabled ? rollHitConfirm() : null
     }
   }
 
@@ -152,21 +172,28 @@ export class TrainerEngine {
     this.airborne = false
     this.airTimer = 0
     this.launchReady = false
+    this.lastTimingDelta = null
+    this.blockWaitFrom = null
+    this.hitFlash = null
   }
 
   tick(input: RawInput, nowMs: number): TrainerSnapshot {
     this.frame += 1
-    this.raw = input
+    const sided =
+      this.side === 'p2'
+        ? { ...input, left: input.right, right: input.left }
+        : input
+    this.raw = sided
     this.updateFps(nowMs)
 
-    if (input.left && !this.rawWas('left')) this.socdMemory.lastX = 'left'
-    if (input.right && !this.rawWas('right')) this.socdMemory.lastX = 'right'
-    if (input.up && !this.rawWas('up')) this.socdMemory.lastY = 'up'
-    if (input.down && !this.rawWas('down')) this.socdMemory.lastY = 'down'
+    if (sided.left && !this.rawWas('left')) this.socdMemory.lastX = 'left'
+    if (sided.right && !this.rawWas('right')) this.socdMemory.lastX = 'right'
+    if (sided.up && !this.rawWas('up')) this.socdMemory.lastY = 'up'
+    if (sided.down && !this.rawWas('down')) this.socdMemory.lastY = 'down'
 
-    const cleaned = cleanSocd(input, this.socdMode, this.socdMemory)
+    const cleaned = cleanSocd(sided, this.socdMode, this.socdMemory)
     const dir = dirsToNumpad(cleaned)
-    const held = [...input.buttons].sort()
+    const held = [...sided.buttons].sort()
     const pressed = held.filter((b) => !this.prevButtons.has(b))
     const released = [...this.prevButtons].filter((b) => !held.includes(b))
     this.prevButtons = new Set(held)
@@ -178,10 +205,10 @@ export class TrainerEngine {
       right: cleaned.right,
       up: cleaned.up,
       down: cleaned.down,
-      rawLeft: input.left,
-      rawRight: input.right,
-      rawUp: input.up,
-      rawDown: input.down,
+      rawLeft: sided.left,
+      rawRight: sided.right,
+      rawUp: sided.up,
+      rawDown: sided.down,
       socdX: cleaned.socdX,
       socdY: cleaned.socdY,
       held,
@@ -208,7 +235,7 @@ export class TrainerEngine {
     this.historyId = hist.nextId
 
     this.advanceTrial(snap)
-    this.prevRaw = { ...input, buttons: [...input.buttons] }
+    this.prevRaw = { ...sided, buttons: [...sided.buttons] }
 
     return this.snapshot()
   }
@@ -262,6 +289,36 @@ export class TrainerEngine {
     if (!trial || this.trial.status !== 'running') return
     const step = trial.steps[this.trial.stepIndex]
     if (!step) return
+
+    if (
+      this.hitConfirmEnabled &&
+      this.hitFlash === 'block' &&
+      this.trial.stepIndex >= 1 &&
+      this.blockWaitFrom !== null
+    ) {
+      const win = windowFor(step, trial.steps[this.trial.stepIndex - 1], this.leniency, this.practiceSpeed)
+      const elapsed = snap.frame - this.blockWaitFrom
+      const attempted = snap.pressed.length > 0
+      const verdict = evaluateHitConfirm({
+        flash: 'block',
+        starterDone: true,
+        followUpAttempted: attempted,
+        comboComplete: false,
+        blockWindowExpired: elapsed > win.max,
+      })
+      if (verdict.status === 'fail') {
+        this.failTrial(verdict.message ?? 'Punished on Block!', snap.frame)
+        return
+      }
+      if (verdict.status === 'success') {
+        this.trial.status = 'success'
+        this.finishGrade(true)
+        this.emit({ kind: 'success', text: 'Safe stop on block', frame: snap.frame })
+        this.onTrialEnd?.(true, false)
+        return
+      }
+      return
+    }
 
     if (step.air === 'ground' && this.airborne && snap.pressed.length > 0) {
       this.airborne = false
@@ -318,15 +375,25 @@ export class TrainerEngine {
       lastSuccessFrame: this.trial.lastSuccessFrame,
       leniency: this.leniency,
       airborne: this.airborne,
+      practiceSpeed: this.practiceSpeed,
     })
 
     if (result.type === 'pending') return
     if (result.type === 'fail') {
+      const prev = trial.steps[this.trial.stepIndex - 1]
+      if (this.trial.lastSuccessFrame !== null) {
+        const win = windowFor(step, prev, this.leniency, this.practiceSpeed)
+        this.lastTimingDelta = timingDelta(snap.frame - this.trial.lastSuccessFrame, win.min, win.max)
+      }
       this.failTrial(result.message, snap.frame)
       return
     }
+    this.lastTimingDelta = null
     this.noteStepQuality(step, trial.steps[this.trial.stepIndex - 1], result.frames)
     this.succeedStep(result.message, snap.frame, Boolean(result.justFrame))
+    if (this.hitConfirmEnabled && this.hitFlash === 'block' && this.trial.stepIndex === 1) {
+      this.blockWaitFrom = snap.frame
+    }
     if (step.kind === 'jump' || step.launch) {
       this.launchReady = Boolean(step.launch)
       if (step.kind === 'jump') {
@@ -409,16 +476,18 @@ export class TrainerEngine {
 
   private finishGrade(ok: boolean) {
     this.lastIntegrity = measureIntegrity(this.runSnaps, this.socdMode)
-    this.lastGrade = gradeExecution(ok, this.gradeTelemetry)
+    this.lastGrade = applyPracticeGrade(gradeExecution(ok, this.gradeTelemetry), this.practiceSpeed)
   }
 
   snapshot(): TrainerSnapshot {
     const step = this.activeTrial?.steps[this.trial.stepIndex]
     const prev = this.activeTrial?.steps[this.trial.stepIndex - 1]
     const w = LENIENCY[this.leniency]
-    const cancelMax =
+    const cancelMax = scaleWindow(
       step?.windowMax ??
-      (prev && step && step.motion !== 'none' ? w.cancelMax : w.linkMax)
+        (prev && step && step.motion !== 'none' ? w.cancelMax : w.linkMax),
+      this.practiceSpeed,
+    )
     const cancelElapsed =
       this.trial.lastSuccessFrame !== null && this.trial.status === 'running'
         ? this.frame - this.trial.lastSuccessFrame
@@ -442,6 +511,11 @@ export class TrainerEngine {
       airTimer: this.airTimer,
       lastGrade: this.lastGrade,
       lastIntegrity: this.lastIntegrity,
+      timingDelta: this.lastTimingDelta,
+      timingDeltaLabel: this.lastTimingDelta ? formatTimingDelta(this.lastTimingDelta) : null,
+      hitFlash: this.hitFlash,
+      practiceSpeed: this.practiceSpeed,
+      side: this.side,
     }
   }
 }

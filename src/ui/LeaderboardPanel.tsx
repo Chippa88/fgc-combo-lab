@@ -14,9 +14,10 @@ interface Props {
   boardId: string
   stealth: boolean
   refreshKey: number
+  onOpenProfile?: (handle: string) => void
 }
 
-export function LeaderboardPanel({ boardId, stealth, refreshKey }: Props) {
+export function LeaderboardPanel({ boardId, stealth, refreshKey, onOpenProfile }: Props) {
   const [metric, setMetric] = useState<LeaderboardMetric>('time')
   const [rows, setRows] = useState<LeaderboardEntry[]>([])
   const [profile, setProfile] = useState<PlayerProfile>(() => loadProfile())
@@ -89,7 +90,14 @@ export function LeaderboardPanel({ boardId, stealth, refreshKey }: Props) {
         {rows.slice(0, 10).map((row, i) => (
           <li key={row.id} data-testid={`lb-row-${i}`}>
             <b>
-              {i + 1}. {row.tag}
+              {i + 1}.{' '}
+              {onOpenProfile ? (
+                <button type="button" data-testid={`lb-profile-${i}`} onClick={() => onOpenProfile(row.tag)}>
+                  {row.tag}
+                </button>
+              ) : (
+                row.tag
+              )}
             </b>
             <span>
               {stealth ? 'Device' : row.controller} · {row.date}

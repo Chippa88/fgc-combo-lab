@@ -608,8 +608,73 @@ body.stealth, .app.is-stealth {
 .app.is-stealth .backup-row textarea,
 .app.is-stealth .modal-card input,
 .app.is-stealth .modal-card select,
-.app.is-stealth .auth-actions input {
+.app.is-stealth .auth-actions input,
+.app.is-stealth .tourney-form input,
+.app.is-stealth .tourney-form select,
+.app.is-stealth .builder textarea,
+.app.is-stealth .builder input,
+.app.is-stealth .kudos-send input,
+.app.is-stealth .kudos-send select {
   background: #fff;
+  color: #222;
+}
+
+.pro-lab, .kudos-bar, .kudos-counts, .kudos-send, .profile-head, .tourney-form, .profile-combos li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.pro-lab, .profile-panel, .kudos-inbox {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+}
+.pro-lab { margin: 0 0 12px; }
+.practice-badge, .timing-delta, .hit-flash, .kudos-badge, .tier-badge, .controller-badge {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.practice-badge { color: var(--warn); }
+.timing-delta { color: #7dd3fc; }
+.hit-flash.hit { color: #67e8f9; border-color: #22d3ee; }
+.hit-flash.block { color: #fbbf24; border-color: #f59e0b; }
+.kudos-badge { display: inline-flex; gap: 6px; align-items: center; background: #1b1730; }
+.kudos-ggs { box-shadow: inset 0 0 0 1px #f59e0b; }
+.kudos-lab-monster { box-shadow: inset 0 0 0 1px #a78bfa; }
+.kudos-clean-execution { box-shadow: inset 0 0 0 1px #34d399; }
+.kudos-optimal-tech { box-shadow: inset 0 0 0 1px #38bdf8; }
+.kudos-helpful-coach { box-shadow: inset 0 0 0 1px #f472b6; }
+.kudos-tournament-grinder { box-shadow: inset 0 0 0 1px #fb7185; }
+.kudos-clutch { box-shadow: inset 0 0 0 1px #facc15; }
+.kudos-respect { box-shadow: inset 0 0 0 1px #e2e8f0; }
+.kudos-inbox {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: min(360px, calc(100vw - 32px));
+  max-height: 50vh;
+  overflow: auto;
+  z-index: 19;
+}
+.profile-panel { display: flex; flex-direction: column; gap: 12px; }
+.profile-combos, .profile-panel ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.tourney-form input, .tourney-form select, .builder textarea, .kudos-send input, .kudos-send select {
+  background: #15131c;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+.builder textarea { min-height: 64px; width: 100%; }
+.check-row { flex-direction: row !important; align-items: center; }
+.app.is-stealth .pro-lab,
+.app.is-stealth .profile-panel,
+.app.is-stealth .kudos-inbox,
+.app.is-stealth .kudos-badge {
+  background: #f6f6f6;
   color: #222;
 }
 

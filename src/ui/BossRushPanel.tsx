@@ -22,9 +22,10 @@ interface Props {
   dailyDone: boolean
   refreshKey: number
   onStart: (payload: ChallengePayload) => void
+  onOpenProfile?: (handle: string) => void
 }
 
-export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart }: Props) {
+export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart, onOpenProfile }: Props) {
   const date = todayStamp()
   const [custom, setCustom] = useState<RushStage[]>([])
   const [rules, setRules] = useState<RushRules>('standard')
@@ -96,7 +97,12 @@ export function BossRushPanel({ stealth, gameId, dailyDone, refreshKey, onStart 
         >
           {stealth ? 'Start today' : 'Start Daily sequence run'}
         </button>
-        <LeaderboardPanel boardId={`daily:${date}`} stealth={stealth} refreshKey={refreshKey} />
+        <LeaderboardPanel
+          boardId={`daily:${date}`}
+          stealth={stealth}
+          refreshKey={refreshKey}
+          onOpenProfile={onOpenProfile}
+        />
       </section>
 
       <section>

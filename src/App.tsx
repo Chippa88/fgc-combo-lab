@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { playTone } from './audio/sfx'
+import { playRhythmTrack, playTone } from './audio/sfx'
 import {
   applyStageResult,
   findStageTrial,
@@ -15,12 +15,17 @@ import { GAMES, ROSTER, getGame } from './data/games'
 import { generateTrials, mergeRoster } from './data/generateTrials'
 import { motionLabTrials } from './data/motionLab'
 import { parseMoveStep } from './data/notation'
+import { readComboFromLocation, trialFromNotation } from './data/comboShare'
 import {
   resolveGameBnb,
   resolveGameLegendary,
   trackCharacterIds,
 } from './data/resolveTracks'
 import { formatMasteryRates, type GradeResult } from './engine/grading'
+import { recordHitConfirm, type HitConfirmStats } from './engine/hitConfirm'
+import { canSubmitBossRush } from './engine/practiceSpeed'
+import { buildRhythmPlan } from './engine/rhythm'
+import { mirrorTrial, nextAlternateSide } from './engine/sides'
 import { startFixedLoop, TrainerEngine, type TrainerSnapshot } from './engine/trainer'
 import { type CharacterDef, type GameId, type LegendaryTier, type TrialDef } from './engine/types'
 import type { MoveDexEntry } from './data/movedex'
@@ -88,12 +93,37 @@ import {
   saveRehearsal,
   type RehearsalState,
 } from './storage/rehearsal'
+import {
+  DEMO_PEER_HANDLE,
+  DEMO_PEER_ID,
+  hideKudosNote,
+  loadCommunity,
+  muteSender,
+  readProfileFromLocation,
+  saveCommunity,
+  sendLocalKudos,
+  upsertCombo,
+  visibleInbox,
+  type CommunityState,
+  type CustomComboRecord,
+  type KudosBadgeId,
+} from './storage/community'
+import {
+  loadHitConfirmStats,
+  loadProLab,
+  loadSideStreaks,
+  saveHitConfirmStats,
+  saveProLab,
+  saveSideStreaks,
+  type ProLabSettings,
+  type SideStreaks,
+} from './storage/proLab'
 import { AccountModal } from './ui/AccountModal'
 import { AttackStrip } from './ui/AttackStrip'
 import { CharacterPicker } from './ui/CharacterPicker'
 import { ControllerViz } from './ui/ControllerViz'
-import { CustomBuilder } from './ui/CustomBuilder'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
+import { ProLabBar } from './ui/ProLabBar'
 import { FrameMeter } from './ui/FrameMeter'
 import { GauntletHud } from './ui/GauntletHud'
 import { GradeBadge } from './ui/GradeBadge'
@@ -108,6 +138,9 @@ const BossRushPanel = lazy(() => import('./ui/BossRushPanel').then((m) => ({ def
 const MoveDexPanel = lazy(() => import('./ui/MoveDexPanel').then((m) => ({ default: m.MoveDexPanel })))
 const StatsPanel = lazy(() => import('./ui/StatsPanel').then((m) => ({ default: m.StatsPanel })))
 const Step25Guide = lazy(() => import('./ui/Step25Guide').then((m) => ({ default: m.Step25Guide })))
+const CustomBuilder = lazy(() => import('./ui/CustomBuilder').then((m) => ({ default: m.CustomBuilder })))
+const ProfilePanel = lazy(() => import('./ui/ProfilePanel').then((m) => ({ default: m.ProfilePanel })))
+const KudosInbox = lazy(() => import('./ui/KudosInbox').then((m) => ({ default: m.KudosInbox })))
 
 const DAILY_STAMP_KEY = 'combo-lab-daily-stamp'
 const E2E =
@@ -154,10 +187,19 @@ export default function App() {
   const [auth, setAuth] = useState<AuthSnapshot>({ configured: false, session: null, user: null })
   const [boardRuns, setBoardRuns] = useState<import('./storage/leaderboard').LeaderboardEntry[]>([])
   const [labBasicsOpen, setLabBasicsOpen] = useState(false)
+  const [proLab, setProLab] = useState<ProLabSettings>(() => loadProLab())
+  const [hitStats, setHitStats] = useState<HitConfirmStats>(() => loadHitConfirmStats())
+  const [sideStreaks, setSideStreaks] = useState<SideStreaks>(() => loadSideStreaks())
+  const [community, setCommunity] = useState<CommunityState>(() => loadCommunity())
+  const [profileHandle, setProfileHandle] = useState(() => readProfileFromLocation() ?? '')
+  const [inboxOpen, setInboxOpen] = useState(false)
+  const [sharedTrial, setSharedTrial] = useState<import('./engine/types').TrialDef | null>(null)
   const bindsGameRef = useRef(settings.gameId)
   const rushRef = useRef<RushRunState | null>(null)
   const masteryRef = useRef(mastery)
   const profileRef = useRef(profile)
+  const proLabRef = useRef(proLab)
+  const rhythmStopRef = useRef<(() => void) | null>(null)
 
   const game = getGame(settings.gameId)
   const tuned = ROSTER[settings.gameId]
@@ -219,7 +261,9 @@ export default function App() {
     settings.mode === 'lab'
       ? lab
       : settings.mode === 'custom'
-        ? custom
+        ? sharedTrial
+          ? [sharedTrial, ...custom.filter((t) => t.id !== sharedTrial.id)]
+          : custom
         : settings.mode === 'moves'
           ? moveTrial
             ? [moveTrial]
@@ -233,10 +277,11 @@ export default function App() {
                   ? [rushTrial]
                   : []
                 : character?.trials ?? []
-  const activeTrial =
+  const rawTrial =
     settings.mode === 'boss'
       ? rushTrial
       : trials.find((t) => t.id === settings.trialId) ?? trials[0] ?? null
+  const activeTrial = rawTrial ? mirrorTrial(rawTrial, proLab.side) : null
 
   const engineRef = useRef(new TrainerEngine(game))
   const keyRef = useRef(new KeyboardState(keyboard))
@@ -275,6 +320,27 @@ export default function App() {
     profileRef.current = profile
     saveProfile(profile)
   }, [profile])
+
+  useEffect(() => {
+    proLabRef.current = proLab
+    saveProLab(proLab)
+    const engine = engineRef.current
+    engine.side = proLab.side
+    engine.practiceSpeed = proLab.practiceSpeed
+    engine.hitConfirmEnabled = proLab.hitConfirm
+  }, [proLab])
+
+  useEffect(() => {
+    saveHitConfirmStats(hitStats)
+  }, [hitStats])
+
+  useEffect(() => {
+    saveSideStreaks(sideStreaks)
+  }, [sideStreaks])
+
+  useEffect(() => {
+    saveCommunity(community)
+  }, [community])
 
   useEffect(() => {
     setLeaderboardAdapter(createLeaderboardAdapter())
@@ -415,9 +481,12 @@ export default function App() {
 
   useEffect(() => {
     const engine = engineRef.current
+    engine.side = proLab.side
+    engine.practiceSpeed = proLab.practiceSpeed
+    engine.hitConfirmEnabled = proLab.hitConfirm
     engine.armTrial(activeTrial)
     setMeterPlayhead(null)
-  }, [activeTrial?.id, rush?.stageIndex, rush?.finished])
+  }, [activeTrial?.id, rush?.stageIndex, rush?.finished, proLab.side, proLab.practiceSpeed, proLab.hitConfirm])
 
   useEffect(() => {
     const engine = engineRef.current
@@ -437,6 +506,19 @@ export default function App() {
       const grade = engine.lastGrade
       const perfect = Boolean(ok && grade?.grade === 'perfect')
       setLastGrade(ok ? grade : null)
+      if (proLabRef.current.hitConfirm) {
+        setHitStats((prev) => recordHitConfirm(prev, ok))
+      }
+      if (s.mode === 'rehearsal' && proLabRef.current.alternateSides) {
+        const side = proLabRef.current.side
+        setSideStreaks((prev) => ({
+          ...prev,
+          [side]: ok ? prev[side] + 1 : 0,
+        }))
+        if (ok) {
+          setProLab((prev) => ({ ...prev, side: nextAlternateSide(prev.side) }))
+        }
+      }
       const characterId =
         s.mode === 'trials' || s.mode === 'moves' ? s.characterId : trial.characterId ?? s.characterId
       const entryType: MasteryEntryType =
@@ -530,6 +612,14 @@ export default function App() {
             humanTimingVarianceMs: integrity.humanTimingVarianceMs,
           }
           if (nextRush.kind === 'daily') bumpDailyStreak(todayStamp())
+          if (!canSubmitBossRush(proLabRef.current.practiceSpeed)) {
+            playTone(ok ? 'clear' : 'fail', s.audio && displayRef.current.audio)
+            if (ok) setMeterPlayhead(0)
+            window.setTimeout(() => {
+              if (!nextRush.finished) engineRef.current.armTrial(engineRef.current.activeTrial)
+            }, ok ? 700 : 1100)
+            return
+          }
           void leaderboardAdapter
             .submit({
               ...base,
@@ -674,7 +764,28 @@ export default function App() {
   useEffect(() => {
     const payload = readChallengeFromLocation()
     if (payload) beginRush(payload)
-    // Challenge links should start once on first load.
+    const shared = readComboFromLocation()
+    if (shared) {
+      const trial = trialFromNotation(getGame(shared.gameId), shared.name, shared.notation, {
+        id: `shared-${Date.now()}`,
+        gameId: shared.gameId,
+        characterId: shared.characterId,
+      })
+      setSharedTrial(trial)
+      setSettings((s) => ({
+        ...s,
+        gameId: shared.gameId,
+        characterId: shared.characterId,
+        mode: 'custom',
+        trialId: trial.id,
+      }))
+    }
+    const handle = readProfileFromLocation()
+    if (handle) {
+      setProfileHandle(handle)
+      setSettings((s) => ({ ...s, mode: 'profile' }))
+    }
+    // Challenge, combo, and profile links should start once on first load.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -816,7 +927,7 @@ export default function App() {
           <span>
             {stealth
               ? '60 Hz sample · local only'
-              : 'Practice Mode · 60 FPS · facing right'}
+              : `Practice Mode · 60 FPS · facing ${proLab.side === 'p2' ? 'left' : 'right'}`}
           </span>
         </div>
         <nav className="games" data-testid="game-tabs">
@@ -955,6 +1066,26 @@ export default function App() {
           </button>
           <button
             type="button"
+            data-testid="mode-profile"
+            className={settings.mode === 'profile' ? 'on' : ''}
+            onClick={() => {
+              setRush(null)
+              setProfileHandle(profile.tag)
+              setSettings((s) => ({ ...s, mode: 'profile' }))
+            }}
+          >
+            {stealth ? 'Card' : 'Profile'}
+          </button>
+          <button
+            type="button"
+            data-testid="kudos-inbox-open"
+            className={inboxOpen ? 'on' : ''}
+            onClick={() => setInboxOpen(true)}
+          >
+            {stealth ? 'Notes' : 'Inbox'}
+          </button>
+          <button
+            type="button"
             data-testid="account-open"
             className={accountOpen ? 'on' : ''}
             onClick={() => setAccountOpen(true)}
@@ -999,7 +1130,7 @@ export default function App() {
         </div>
       </header>
 
-      {(settings.mode === 'movedex' || settings.mode === 'stats') && (
+      {(settings.mode === 'movedex' || settings.mode === 'stats' || settings.mode === 'profile') && (
         <div className="layout dex-layout">
           <Suspense fallback={<p className="hint">Loading…</p>}>
             {settings.mode === 'movedex' && (
@@ -1012,13 +1143,66 @@ export default function App() {
                 runs={boardRuns}
                 profile={profile}
                 onImport={(next) => setMastery(next)}
+                onOpenProfile={() => {
+                  setProfileHandle(profile.tag)
+                  setSettings((s) => ({ ...s, mode: 'profile' }))
+                }}
+              />
+            )}
+            {settings.mode === 'profile' && (
+              <ProfilePanel
+                stealth={stealth}
+                handle={profileHandle || profile.tag}
+                ownHandle={profile.tag}
+                profile={profile}
+                community={community}
+                mastery={mastery}
+                runs={boardRuns}
+                onCommunity={setCommunity}
+                onDrillCombo={(combo: CustomComboRecord) => {
+                  const trial = trialFromNotation(getGame(combo.gameId), combo.name, combo.notation, {
+                    id: combo.id,
+                    gameId: combo.gameId,
+                    characterId: combo.characterId,
+                  })
+                  setSharedTrial(trial)
+                  setCustom((prev) => (prev.some((t) => t.id === trial.id) ? prev : [...prev, trial]))
+                  setSettings((s) => ({
+                    ...s,
+                    gameId: combo.gameId,
+                    characterId: combo.characterId,
+                    mode: 'custom',
+                    trialId: trial.id,
+                  }))
+                }}
+                onSendKudos={(badge: KudosBadgeId, note: string, targetKind, targetId) => {
+                  const recipientHandle = profileHandle || profile.tag
+                  const recipientId =
+                    recipientHandle.toLowerCase() === profile.tag.toLowerCase()
+                      ? community.localUserId
+                      : recipientHandle.toLowerCase() === DEMO_PEER_HANDLE.toLowerCase()
+                        ? DEMO_PEER_ID
+                        : recipientHandle
+                  setCommunity((prev) =>
+                    sendLocalKudos(prev, {
+                      senderId: prev.localUserId,
+                      senderHandle: profile.tag,
+                      recipientId,
+                      recipientHandle,
+                      targetKind,
+                      targetId,
+                      badgeType: badge,
+                      privateNote: note,
+                    }),
+                  )
+                }}
               />
             )}
           </Suspense>
         </div>
       )}
 
-      {settings.mode !== 'movedex' && settings.mode !== 'stats' && (
+      {settings.mode !== 'movedex' && settings.mode !== 'stats' && settings.mode !== 'profile' && (
       <div className={`layout ${display.moveList ? 'with-moves' : ''}`}>
         <aside className="side">
           {(settings.mode === 'trials' || settings.mode === 'moves') && (
@@ -1110,17 +1294,35 @@ export default function App() {
             })}
           </div>
           {settings.mode === 'custom' && (
-            <CustomBuilder
-              game={game}
-              trials={custom}
-              activeId={activeTrial?.id ?? ''}
-              onPick={(id) => setSettings((s) => ({ ...s, trialId: id }))}
-              onSave={(trial) => {
-                setCustom((prev) => [...prev, trial])
-                setSettings((s) => ({ ...s, trialId: trial.id, mode: 'custom' }))
-              }}
-              onDelete={(id) => setCustom((prev) => prev.filter((t) => t.id !== id))}
-            />
+            <Suspense fallback={<p className="hint">Loading…</p>}>
+              <CustomBuilder
+                game={game}
+                gameId={settings.gameId}
+                characterId={settings.characterId}
+                trials={custom}
+                stealth={stealth}
+                activeId={activeTrial?.id ?? ''}
+                onPick={(id) => setSettings((s) => ({ ...s, trialId: id }))}
+                onSave={(trial, meta) => {
+                  setCustom((prev) => [...prev, trial])
+                  setCommunity((prev) =>
+                    upsertCombo(prev, {
+                      id: trial.id,
+                      ownerId: prev.localUserId,
+                      ownerHandle: profile.tag,
+                      gameId: settings.gameId,
+                      characterId: settings.characterId,
+                      name: trial.name,
+                      notation: meta.notation,
+                      isPublic: meta.isPublic,
+                      createdAt: new Date().toISOString(),
+                    }),
+                  )
+                  setSettings((s) => ({ ...s, trialId: trial.id, mode: 'custom' }))
+                }}
+                onDelete={(id) => setCustom((prev) => prev.filter((t) => t.id !== id))}
+              />
+            </Suspense>
           )}
         </aside>
 
@@ -1133,7 +1335,15 @@ export default function App() {
                   <p>
                     {rush.stages.length} stages · {rush.attempts} attempts · {runConsistency(rush)}% consistency
                   </p>
-                  <LeaderboardPanel boardId={rush.boardId} stealth={stealth} refreshKey={lbTick} />
+                  <LeaderboardPanel
+                    boardId={rush.boardId}
+                    stealth={stealth}
+                    refreshKey={lbTick}
+                    onOpenProfile={(handle) => {
+                      setProfileHandle(handle)
+                      setSettings((s) => ({ ...s, mode: 'profile' }))
+                    }}
+                  />
                   <button type="button" data-testid="rush-again" onClick={() => setRush(null)}>
                     {stealth ? 'Back' : 'Back to sequence lobby'}
                   </button>
@@ -1147,6 +1357,10 @@ export default function App() {
                     dailyDone={dailyStamp === todayStamp()}
                     refreshKey={lbTick}
                     onStart={beginRush}
+                    onOpenProfile={(handle) => {
+                      setProfileHandle(handle)
+                      setSettings((s) => ({ ...s, mode: 'profile' }))
+                    }}
                   />
                 </Suspense>
               )}
@@ -1199,6 +1413,27 @@ export default function App() {
             </div>
           </div>
 
+          <ProLabBar
+            stealth={stealth}
+            settings={proLab}
+            rehearsal={settings.mode === 'rehearsal'}
+            hitFlash={snap?.hitFlash ?? null}
+            hitStats={hitStats}
+            sideStreaks={sideStreaks}
+            timingDeltaLabel={snap?.timingDeltaLabel ?? null}
+            onChange={setProLab}
+            onPlayRhythm={() => {
+              rhythmStopRef.current?.()
+              if (stealth || !activeTrial) return
+              const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed)
+              rhythmStopRef.current = playRhythmTrack(
+                true,
+                plan.countInBeats,
+                plan.beatMs,
+                plan.stepOffsetsMs,
+              )
+            }}
+          />
           {settings.mode === 'rehearsal' && (
             <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
           )}
@@ -1236,6 +1471,9 @@ export default function App() {
                 <li key={st.id} className={state} data-testid={`step-${i}`}>
                   <b>{st.name}</b>
                   <span>{st.notation}</span>
+                  {state === 'now' && snap?.timingDeltaLabel && (
+                    <em data-testid="step-timing-delta">{snap.timingDeltaLabel}</em>
+                  )}
                 </li>
               )
             })}
@@ -1355,9 +1593,25 @@ export default function App() {
         profile={profile}
         onClose={() => setAccountOpen(false)}
         onProfile={setProfile}
+        onOpenPublicProfile={() => {
+          setAccountOpen(false)
+          setProfileHandle(profile.tag)
+          setSettings((s) => ({ ...s, mode: 'profile' }))
+        }}
       />
 
-      {display.inputConfig && settings.mode !== 'movedex' && settings.mode !== 'stats' && (
+      <Suspense fallback={null}>
+        <KudosInbox
+          stealth={stealth}
+          open={inboxOpen}
+          rows={visibleInbox(community, community.localUserId)}
+          onClose={() => setInboxOpen(false)}
+          onHide={(id) => setCommunity((prev) => hideKudosNote(prev, prev.localUserId, id))}
+          onMute={(senderId) => setCommunity((prev) => muteSender(prev, prev.localUserId, senderId))}
+        />
+      </Suspense>
+
+      {display.inputConfig && settings.mode !== 'movedex' && settings.mode !== 'stats' && settings.mode !== 'profile' && (
         <InputConfigPanel
           open={configOpen}
           game={game}

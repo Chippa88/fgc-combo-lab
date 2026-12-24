@@ -23,7 +23,15 @@ export class KeyboardState {
     window.removeEventListener('blur', this.onBlur)
   }
 
+  private isTypingTarget(e: KeyboardEvent): boolean {
+    const target = e.target
+    if (!(target instanceof HTMLElement)) return false
+    const tag = target.tagName
+    return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target.isContentEditable
+  }
+
   private onDown = (e: KeyboardEvent) => {
+    if (this.isTypingTarget(e) && !this.capture) return
     if (this.capture) {
       e.preventDefault()
       if (e.code === 'Escape') {
@@ -44,6 +52,7 @@ export class KeyboardState {
   }
 
   private onUp = (e: KeyboardEvent) => {
+    if (this.isTypingTarget(e) && !this.capture) return
     this.down.delete(e.code)
   }
 
