@@ -11,7 +11,8 @@ import {
   pendulumAmplitude,
   selectMascotState,
 } from './dummyMascot'
-import { assembleOcRig, createHairSpring, OC_PART_IDS } from './ocRig'
+import { assembleOcRig, createHairSpring, OC_ALL_PART_IDS, OC_ATLAS, OC_PART_IDS } from './ocRig'
+import { selectOcSwaps } from './ocSwap'
 import { sampleFighterPose } from '../ui/fighterRig'
 import { mascotPixelScale } from './dummyMascot'
 import { stageAssetUrls } from './assetCatalog'
@@ -23,13 +24,14 @@ import { presentationVfx } from './stageVfx'
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 
 describe('V2 asset pack privacy and completeness', () => {
-  it('ships 31 WebP files and a rig manifest with no EXIF or personal names', () => {
+  it('ships 40 WebP files and a rig manifest with no EXIF or personal names', () => {
     const files = readdirSync(resolve(ROOT, 'public/assets'), { recursive: true })
       .map(String)
       .filter((name) => name.endsWith('.webp'))
-    expect(files).toHaveLength(31)
-    expect(stageAssetUrls()).toHaveLength(31)
+    expect(files).toHaveLength(40)
+    expect(stageAssetUrls()).toHaveLength(40)
     expect(OC_PART_IDS).toHaveLength(12)
+    expect(files.some((name) => name.endsWith('oc-parts-atlas.webp'))).toBe(true)
     for (const rel of files) {
       const buf = readFileSync(resolve(ROOT, 'public/assets', rel))
       expect(buf.includes(Buffer.from('Exif'))).toBe(false)
@@ -88,6 +90,35 @@ describe('P1 12-part OC rig assembly', () => {
     expect(head && torso && gap(head.origin, assembly.joints.neck)).toBeLessThan(0.001)
     expect(assembly.joints.ankleFront.y).toBeGreaterThan(-2)
     expect(assembly.joints.ankleFront.y).toBeLessThan(2)
+  })
+
+  it('maps atlas frames for all 20 parts and swaps limbs from the 32-move taxonomy', () => {
+    expect(OC_ALL_PART_IDS).toHaveLength(20)
+    expect(OC_ATLAS?.file).toBe('assets/oc/oc-parts-atlas.webp')
+    expect(Object.keys(OC_ATLAS?.frames ?? {})).toHaveLength(20)
+    const pose = sampleFighterPose('dp_rising_aa', { phase: 'active', t: 1, bob: 0 })
+    const swaps = selectOcSwaps({
+      poseId: 'dp_rising_aa',
+      archetypeId: 'rising_dp',
+      phase: 'active',
+    })
+    expect(swaps.forearm).toBe('uppercut_forearm')
+    expect(swaps.head).toBe('head_shout')
+    expect(swaps.backArm).toBe('back_guard_arm')
+    const assembly = assembleOcRig(pose, createHairSpring(), createHairSpring(), swaps)
+    expect(assembly.bones.some((bone) => bone.part === 'uppercut_forearm')).toBe(true)
+    expect(assembly.bones.some((bone) => bone.part === 'head_shout')).toBe(true)
+    expect(assembly.bones.some((bone) => bone.part === 'back_guard_arm')).toBe(true)
+    const kick = selectOcSwaps({ poseId: 'crouch_low_sweep', archetypeId: 'crouch_sweep', phase: 'active' })
+    expect(kick.shin).toBe('extended_kick_shin')
+    const axe = selectOcSwaps({ poseId: 'overhead', archetypeId: 'overhead', phase: 'active' })
+    expect(axe.shin).toBe('heel_axe_kick_shin')
+    const grab = selectOcSwaps({ poseId: 'command_grab_throw', archetypeId: 'command_grab', phase: 'active' })
+    expect(grab.forearm).toBe('grab_forearm')
+    const palm = selectOcSwaps({ poseId: 'fireball_proj', archetypeId: 'fireball_projectile', phase: 'active' })
+    expect(palm.forearm).toBe('palm_strike_forearm')
+    const miss = selectOcSwaps({ poseId: 'stand_medium', phase: 'recovery', trialStatus: 'fail' })
+    expect(miss.head).toBe('head_hitstun')
   })
 })
 

@@ -10,18 +10,21 @@ import {
 import {
   assembleOcRig,
   cadencePoseT,
+  OC_ATLAS,
   OC_PARTS,
   partAnchor,
   stanceBias,
   type HairSpring,
-  type OcPartId,
+  type OcAnyPartId,
 } from './ocRig'
+import type { OcSwapSelection } from './ocSwap'
 import type { VisualCadence, VisualStance } from './moveVisualMapper'
 import type { VfxSpriteId } from './vfxSprites'
 
 export interface LoadedArt {
   room: HTMLImageElement | null
-  oc: Partial<Record<OcPartId, HTMLImageElement>>
+  oc: Partial<Record<OcAnyPartId, HTMLImageElement>>
+  ocAtlas: HTMLImageElement | null
   mascot: Partial<Record<MascotState, HTMLImageElement>>
   vfx: Partial<Record<VfxSpriteId, HTMLImageElement>>
   cutin1: HTMLImageElement | null
@@ -60,41 +63,62 @@ export function drawOcRig(
   phaseT: number,
   hair: HairSpring,
   ribbon: HairSpring,
+  swaps?: OcSwapSelection,
 ) {
   const bias = stanceBias(stance)
   const t = cadencePoseT(phaseT, cadence)
-  const assembly = assembleOcRig(pose, hair, ribbon)
+  const assembly = assembleOcRig(pose, hair, ribbon, swaps)
   ctx.save()
   ctx.translate(x, groundY)
   ctx.scale(facing * scale * bias.stanceWidth, scale)
   ctx.rotate(facing * bias.lean * (0.4 + t * 0.2))
 
-  const drawBone = (partId: OcPartId) => {
+  const drawBone = (partId: OcAnyPartId) => {
     const bone = assembly.bones.find((item) => item.part === partId)
-    const image = art.oc[partId]
-    if (!bone || !image) return
+    if (!bone) return
     const part = OC_PARTS[partId]
     const anchor = partAnchor(part, bone.fromJoint)
+    const frame = OC_ATLAS?.frames[partId]
     ctx.save()
     ctx.translate(bone.origin.x, bone.origin.y)
     ctx.rotate(bone.rotation)
     ctx.scale(bone.scale, bone.scale)
-    ctx.drawImage(image, -anchor.x, -anchor.y, part.width, part.height)
+    if (art.ocAtlas && frame) {
+      ctx.drawImage(
+        art.ocAtlas,
+        frame.x,
+        frame.y,
+        frame.w,
+        frame.h,
+        -anchor.x,
+        -anchor.y,
+        part.width,
+        part.height,
+      )
+    } else {
+      const image = art.oc[partId]
+      if (image) ctx.drawImage(image, -anchor.x, -anchor.y, part.width, part.height)
+    }
     ctx.restore()
   }
+
+  const shin = swaps?.shin ?? 'shin_front'
+  const head = swaps?.head ?? 'head'
+  const forearm = swaps?.forearm ?? 'forearm_punch'
+  const backArm = swaps?.backArm ?? 'arm_guard'
 
   drawBone('ponytail')
   drawBone('thigh_back')
   drawBone('shin_back')
-  drawBone('arm_guard')
+  drawBone(backArm)
   drawBone('shorts')
   drawBone('torso')
   drawBone('thigh_front')
-  drawBone('shin_front')
-  drawBone('head')
+  drawBone(shin)
+  drawBone(head)
   drawBone('ribbon')
   drawBone('upper_arm')
-  drawBone('forearm_punch')
+  drawBone(forearm)
   ctx.restore()
 }
 

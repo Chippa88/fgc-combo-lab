@@ -40,19 +40,65 @@ function extractHints(source) {
   return hints
 }
 
+const TRIAL_TIERS = new Set(['bronze', 'silver', 'gold', 'master'])
+
+function extractOptionalMeta(block) {
+  const meta = {}
+  const tier = block.match(/\btier:\s*'([^']+)'/)
+  const role = block.match(/\brole:\s*'([^']+)'/)
+  const patchVersion = block.match(/\bpatchVersion:\s*'([^']+)'/)
+  const sourceUrl = block.match(/\bsourceUrl:\s*'([^']+)'/)
+  if (tier) meta.tier = tier[1]
+  if (role) meta.role = role[1]
+  if (patchVersion) meta.patchVersion = patchVersion[1]
+  if (sourceUrl) meta.sourceUrl = sourceUrl[1]
+  return meta
+}
+
+function validateOptionalMeta(meta, label) {
+  let issues = 0
+  if (meta.tier && !TRIAL_TIERS.has(meta.tier)) {
+    console.error(`INVALID TIER ${label}: ${meta.tier}`)
+    issues += 1
+  }
+  if (meta.role !== undefined && !String(meta.role).trim()) {
+    console.error(`INVALID ROLE ${label}`)
+    issues += 1
+  }
+  if (meta.patchVersion !== undefined && !String(meta.patchVersion).trim()) {
+    console.error(`INVALID PATCH ${label}`)
+    issues += 1
+  }
+  if (meta.sourceUrl !== undefined && !/^https?:\/\//.test(meta.sourceUrl)) {
+    console.error(`INVALID SOURCE ${label}: ${meta.sourceUrl}`)
+    issues += 1
+  }
+  return issues
+}
+
 function extractEntries(source, kind) {
   const entries = []
   if (kind === 'bnb') {
-    const re = /track\(\s*'([^']+)'\s*,\s*\d+\s*,\s*'([^']+)'[\s\S]*?\[([\s\S]*?)\]\s*,?\s*\)/g
+    const re = /track\(\s*'([^']+)'\s*,\s*\d+\s*,\s*'([^']+)'[\s\S]*?\[([\s\S]*?)\]\s*(?:,\s*(\{[\s\S]*?\}))?\s*,?\s*\)/g
     let match
     while ((match = re.exec(source))) {
-      entries.push({ gameId: match[1], characterId: match[2], hints: extractHints(match[3]) })
+      entries.push({
+        gameId: match[1],
+        characterId: match[2],
+        hints: extractHints(match[3]),
+        meta: extractOptionalMeta(match[4] ?? ''),
+      })
     }
   } else {
     const re = /legend\(\s*'([^']+)'\s*,\s*'[^']+'\s*,\s*'([^']+)'[\s\S]*?\[([\s\S]*?)\]\s*,?\s*\)/g
     let match
     while ((match = re.exec(source))) {
-      entries.push({ gameId: match[1], characterId: match[2], hints: extractHints(match[3]) })
+      entries.push({
+        gameId: match[1],
+        characterId: match[2],
+        hints: extractHints(match[3]),
+        meta: extractOptionalMeta(match[0] ?? ''),
+      })
     }
   }
   return entries
@@ -70,6 +116,7 @@ for (const entry of [...bnb, ...legendary]) {
     missing += 1
     continue
   }
+  missing += validateOptionalMeta(entry.meta ?? {}, `${entry.gameId}/${entry.characterId}`)
   for (const hint of entry.hints) {
     checked += 1
     if (!findMove(moves, hint)) {

@@ -9,6 +9,7 @@ function track(
   name: string,
   summary: string,
   steps: BnbTrackEntry['steps'],
+  meta: Pick<BnbTrackEntry, 'tier' | 'role' | 'patchVersion' | 'sourceUrl'> = {},
 ): BnbTrackEntry {
   return {
     rank,
@@ -19,6 +20,7 @@ function track(
     name,
     summary,
     steps,
+    ...meta,
   }
 }
 

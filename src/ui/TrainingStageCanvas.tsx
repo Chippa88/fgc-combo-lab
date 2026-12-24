@@ -5,9 +5,10 @@ import { defenderPose, facingSign, poseIdFromSpec, type PoseId } from '../data/m
 import { getLiveHud, subscribeLiveHud } from '../engine/liveHud'
 import type { GameId, TrialDef } from '../engine/types'
 import { formatMoveVisualDebug, getMoveVisualSpec, getVisualProfile } from '../stage/moveVisualMapper'
-import { mascotUrl, ocPartUrl, trainingRoomUrl, vfxUrl, cutInUrl } from '../stage/assetCatalog'
+import { mascotUrl, ocAtlasUrl, ocPartUrl, trainingRoomUrl, vfxUrl, cutInUrl } from '../stage/assetCatalog'
 import { MASCOT_STATES } from '../stage/dummyMascot'
-import { OC_PART_IDS, createHairSpring, stepHairSpring } from '../stage/ocRig'
+import { OC_ALL_PART_IDS, createHairSpring, stepHairSpring } from '../stage/ocRig'
+import { selectOcSwaps } from '../stage/ocSwap'
 import { drawHeavyBag, drawOcRig, drawTrainingRoom, drawVfxSprite, type LoadedArt } from '../stage/stageArt'
 import { eventSprite, slashSpriteForStyle } from '../stage/vfxSprites'
 import { VFX_SPRITE_IDS } from '../stage/vfxSprites'
@@ -248,6 +249,7 @@ export function TrainingStageCanvas({
   const artRef = useRef<LoadedArt>({
     room: null,
     oc: {},
+    ocAtlas: null,
     mascot: {},
     vfx: {},
     cutin1: null,
@@ -269,7 +271,17 @@ export function TrainingStageCanvas({
     const run = async () => {
       try {
         const room = await load(trainingRoomUrl())
-        const ocEntries = await Promise.all(OC_PART_IDS.map(async (id) => [id, await load(ocPartUrl(id))] as const))
+        const atlasSrc = ocAtlasUrl()
+        const ocAtlas = atlasSrc ? await load(atlasSrc).catch(() => null) : null
+        const ocEntries = await Promise.all(
+          OC_ALL_PART_IDS.map(async (id) => {
+            try {
+              return [id, await load(ocPartUrl(id))] as const
+            } catch {
+              return [id, null] as const
+            }
+          }),
+        )
         const mascotEntries = await Promise.all(MASCOT_STATES.map(async (id) => [id, await load(mascotUrl(id))] as const))
         const vfxEntries = await Promise.all(VFX_SPRITE_IDS.map(async (id) => [id, await load(vfxUrl(id))] as const))
         const cutin1 = await load(cutInUrl(1))
@@ -277,7 +289,8 @@ export function TrainingStageCanvas({
         if (cancelled) return
         artRef.current = {
           room,
-          oc: Object.fromEntries(ocEntries),
+          oc: Object.fromEntries(ocEntries.filter((entry) => entry[1])),
+          ocAtlas,
           mascot: Object.fromEntries(mascotEntries),
           vfx: Object.fromEntries(vfxEntries),
           cutin1,
@@ -509,8 +522,17 @@ export function TrainingStageCanvas({
         stepHairSpring(ribbonRef.current, (attackerJoints.head.y + 70) * 0.01, frozen || reduced)
         lastHairTick.current = physics.state.tick
       }
-      const artReady = Boolean(artRef.current.oc.torso && artRef.current.mascot.idle)
+      const artReady = Boolean((artRef.current.ocAtlas || artRef.current.oc.torso) && artRef.current.mascot.idle)
       if (!view.stealth && artReady) {
+        const visual = move ? getMoveVisualSpec(move, view.gameId) : null
+        const swaps = selectOcSwaps({
+          poseId: attackerPoseId,
+          archetypeId: visual?.archetypeId ?? null,
+          phase: phase.phase,
+          trialStatus: snap?.trial.status ?? null,
+          hitFlash: snap?.hitFlash ?? null,
+          airborne: Boolean(snap?.airborne),
+        })
         drawOcRig(
           ctx,
           artRef.current,
@@ -524,6 +546,7 @@ export function TrainingStageCanvas({
           poseT,
           hairRef.current,
           ribbonRef.current,
+          swaps,
         )
         drawHeavyBag(
           ctx,

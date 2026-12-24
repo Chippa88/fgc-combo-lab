@@ -121,6 +121,8 @@ export type LegendaryTier = 'Master' | 'Legendary' | 'Godlike'
 
 export type TrackKind = 'bnb' | 'legendary'
 
+export type TrialTier = 'bronze' | 'silver' | 'gold' | 'master'
+
 export interface TrialDef {
   id: string
   name: string
@@ -136,6 +138,10 @@ export interface TrialDef {
   originNote?: string
   youtubeQuery?: string
   wikiSource?: string
+  tier?: TrialTier
+  role?: string
+  patchVersion?: string
+  sourceUrl?: string
 }
 
 export interface CharacterDef {

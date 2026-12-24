@@ -167,12 +167,27 @@ export function LiveHistory({
   return <InputHistory entries={snap.history} game={game} stealth={stealth} leverless={leverless} />
 }
 
-export function LiveHealthBars({ stealth }: { stealth: boolean }) {
+export function LiveHealthBars({
+  stealth,
+  gameLabel,
+  stanceLabel,
+  streak,
+  timerLabel,
+  timerPaused,
+}: {
+  stealth: boolean
+  gameLabel?: string
+  stanceLabel?: string
+  streak?: number
+  timerLabel?: string
+  timerPaused?: boolean
+}) {
   const { snap } = useLiveHud()
   const [health, setHealth] = useState(100)
   const [trail, setTrail] = useState(100)
   const lastStep = useRef(0)
   const lastStatus = useRef('idle')
+  const trailHold = useRef(0)
 
   useEffect(() => {
     if (!snap) return
@@ -183,6 +198,7 @@ export function LiveHealthBars({ stealth }: { stealth: boolean }) {
     if (snap.trial.stepIndex > lastStep.current && snap.trial.lastSuccessFrame !== null) {
       if (snap.hitFlash !== 'block') {
         setHealth((h) => Math.max(0, h - 8))
+        trailHold.current = 18
       }
     }
     lastStep.current = snap.trial.stepIndex
@@ -194,22 +210,39 @@ export function LiveHealthBars({ stealth }: { stealth: boolean }) {
       setTrail(health)
       return
     }
-    const id = window.setTimeout(() => setTrail((t) => Math.max(health, t - 2.4)), 40)
+    const id = window.setTimeout(() => {
+      if (trailHold.current > 0) {
+        trailHold.current -= 1
+        return
+      }
+      setTrail((t) => Math.max(health, t - 100 / 18))
+    }, 1000 / 60)
     return () => window.clearTimeout(id)
   }, [trail, health])
 
   const p1 = snap?.side === 'p2' ? 'P2' : 'P1'
+  const hits = Math.max(0, snap?.trial.stepIndex ?? 0)
+  const damage = Math.round((100 - health) * 24.5)
   return (
     <div className="hud-health" data-testid="hud-health">
       <div className="health-side p1">
-        <span>{stealth ? 'A' : p1}</span>
+        <span>{stealth ? 'A' : `${p1} // KICKBOXER OC`}</span>
+        <div className="health-meta">
+          <b>{stealth ? 'FORM' : `${gameLabel ?? 'SF6'} · ${stanceLabel ?? 'FOOTSIES'}`}</b>
+          <b>STREAK {String(streak ?? 0).padStart(2, '0')}</b>
+        </div>
         <div className="health-track">
           <i className="health-fill full" />
         </div>
       </div>
-      <div className="health-timer">{stealth ? '99' : '∞'}</div>
+      <div className={`health-timer${timerPaused ? ' paused' : ''}`}>{stealth ? '99' : timerLabel ?? '∞'}</div>
       <div className="health-side dummy">
-        <span>{stealth ? 'Target' : 'DUMMY'}</span>
+        <span>{stealth ? 'Target' : 'P2 // HEAVY BAG'}</span>
+        <div className="health-meta">
+          <b>
+            {hits} HITS · {damage.toLocaleString()} DMG
+          </b>
+        </div>
         <div className="health-track">
           <i className="health-trail" style={{ width: `${trail}%` }} />
           <i className="health-fill" style={{ width: `${health}%` }} />
@@ -263,6 +296,11 @@ export function LiveChargeCancel({
           </label>
           <div className="bar window" data-testid="cancel-bar">
             <i style={{ width: `${cancelPct}%` }} />
+            <b
+              className="cancel-needle"
+              data-testid="cancel-needle"
+              style={{ left: `${cancelPct}%` }}
+            />
           </div>
         </>
       )}

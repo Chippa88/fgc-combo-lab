@@ -4,7 +4,8 @@
     "coordinates": "Joint and anchor values are normalized [x,y] within the trimmed sprite, origin top-left.",
     "dummyAnchor": "anchorBottomCenter is the bottom center of the leather bag body (chain stub excluded), used as the FLOOR_Y simulation anchor.",
     "dummyPendulum": "Grounded sway pivots near the top brass ring at y = pendulumPivotY * height; airborne/knockdown use centerPivot.",
-    "ocJoints": "Joint anchors are estimated from the art and can be tuned in the rig editor."
+    "ocJoints": "Joint anchors are estimated from the art and can be tuned in the rig editor.",
+    "ocSwapParts": "Swap-part pivot is the normalized bone pivot from bridge doc Section 4.4; the three forearm swaps inherit the punch_forearm bone pivot [0.18,0.50] because Section 4.4 gives no swap-specific pivot. joints are estimates from the art."
   },
   "oc": {
     "parts": {
@@ -246,6 +247,377 @@
             0.55,
             0.86
           ]
+        }
+      },
+      "palm_strike_forearm": {
+        "file": "assets/oc/parts/palm_strike_forearm.webp",
+        "width": 242,
+        "height": 190,
+        "sheetCell": {
+          "row": 0,
+          "col": 0
+        },
+        "swapPart": true,
+        "swapsFor": "forearm_punch",
+        "bone": "punch_forearm",
+        "pivot": [
+          0.18,
+          0.5
+        ],
+        "pivotSource": "inherited from punch_forearm bone pivot (Section 4.4 lists no swap-specific pivot)",
+        "joints": {
+          "elbow": [
+            0.05,
+            0.7
+          ],
+          "wrist": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "grab_forearm": {
+        "file": "assets/oc/parts/grab_forearm.webp",
+        "width": 253,
+        "height": 118,
+        "sheetCell": {
+          "row": 0,
+          "col": 1
+        },
+        "swapPart": true,
+        "swapsFor": "forearm_punch",
+        "bone": "punch_forearm",
+        "pivot": [
+          0.18,
+          0.5
+        ],
+        "pivotSource": "inherited from punch_forearm bone pivot (Section 4.4 lists no swap-specific pivot)",
+        "joints": {
+          "elbow": [
+            0.04,
+            0.45
+          ],
+          "wrist": [
+            0.6,
+            0.45
+          ]
+        }
+      },
+      "uppercut_forearm": {
+        "file": "assets/oc/parts/uppercut_forearm.webp",
+        "width": 175,
+        "height": 248,
+        "sheetCell": {
+          "row": 0,
+          "col": 2
+        },
+        "swapPart": true,
+        "swapsFor": "forearm_punch",
+        "bone": "punch_forearm",
+        "pivot": [
+          0.18,
+          0.5
+        ],
+        "pivotSource": "inherited from punch_forearm bone pivot (Section 4.4 lists no swap-specific pivot)",
+        "joints": {
+          "elbow": [
+            0.3,
+            0.95
+          ],
+          "wrist": [
+            0.55,
+            0.4
+          ]
+        }
+      },
+      "back_guard_arm": {
+        "file": "assets/oc/parts/back_guard_arm.webp",
+        "width": 217,
+        "height": 173,
+        "sheetCell": {
+          "row": 0,
+          "col": 3
+        },
+        "swapPart": true,
+        "swapsFor": "upper_arm+arm_guard",
+        "bone": "back_upper_arm",
+        "pivot": [
+          0.32,
+          0.18
+        ],
+        "pivotSource": "Section 4.4",
+        "zIndex": 22,
+        "joints": {
+          "shoulder": [
+            0.34,
+            0.08
+          ],
+          "elbow": [
+            0.8,
+            0.55
+          ],
+          "wrist": [
+            0.3,
+            0.75
+          ]
+        }
+      },
+      "extended_kick_shin": {
+        "file": "assets/oc/parts/extended_kick_shin.webp",
+        "width": 251,
+        "height": 281,
+        "sheetCell": {
+          "row": 1,
+          "col": 0
+        },
+        "swapPart": true,
+        "swapsFor": "shin_front",
+        "bone": "front_shin",
+        "pivot": [
+          0.78,
+          0.14
+        ],
+        "pivotSource": "Section 4.4",
+        "joints": {
+          "knee": [
+            0.8,
+            0.06
+          ],
+          "ankle": [
+            0.18,
+            0.82
+          ]
+        }
+      },
+      "heel_axe_kick_shin": {
+        "file": "assets/oc/parts/heel_axe_kick_shin.webp",
+        "width": 210,
+        "height": 293,
+        "sheetCell": {
+          "row": 1,
+          "col": 1
+        },
+        "swapPart": true,
+        "swapsFor": "shin_front",
+        "bone": "front_shin",
+        "pivot": [
+          0.68,
+          0.14
+        ],
+        "pivotSource": "Section 4.4",
+        "joints": {
+          "knee": [
+            0.64,
+            0.06
+          ],
+          "ankle": [
+            0.3,
+            0.78
+          ]
+        }
+      },
+      "head_shout": {
+        "file": "assets/oc/parts/head_shout.webp",
+        "width": 203,
+        "height": 244,
+        "sheetCell": {
+          "row": 1,
+          "col": 2
+        },
+        "swapPart": true,
+        "swapsFor": "head",
+        "bone": "head",
+        "pivot": [
+          0.46,
+          0.86
+        ],
+        "pivotSource": "Section 4.4",
+        "joints": {
+          "neck": [
+            0.46,
+            0.86
+          ],
+          "ponytailAttach": [
+            0.24,
+            0.3
+          ],
+          "ribbonAttach": [
+            0.14,
+            0.26
+          ]
+        }
+      },
+      "head_hitstun": {
+        "file": "assets/oc/parts/head_hitstun.webp",
+        "width": 203,
+        "height": 244,
+        "sheetCell": {
+          "row": 1,
+          "col": 3
+        },
+        "swapPart": true,
+        "swapsFor": "head",
+        "bone": "head",
+        "pivot": [
+          0.46,
+          0.86
+        ],
+        "pivotSource": "Section 4.4",
+        "joints": {
+          "neck": [
+            0.46,
+            0.86
+          ],
+          "ponytailAttach": [
+            0.24,
+            0.3
+          ],
+          "ribbonAttach": [
+            0.14,
+            0.26
+          ]
+        }
+      }
+    },
+    "swapPartsSheet": {
+      "source": "oc_rig_swap_parts.jpg",
+      "grid": "4x2 fixed equal cells (288x432 of 1152x864), split before alpha keying",
+      "parts": [
+        "palm_strike_forearm",
+        "grab_forearm",
+        "uppercut_forearm",
+        "back_guard_arm",
+        "extended_kick_shin",
+        "heel_axe_kick_shin",
+        "head_shout",
+        "head_hitstun"
+      ]
+    },
+    "atlas": {
+      "file": "assets/oc/oc-parts-atlas.webp",
+      "width": 1024,
+      "height": 937,
+      "padding": 2,
+      "frames": {
+        "head": {
+          "x": 146,
+          "y": 547,
+          "w": 218,
+          "h": 207
+        },
+        "ponytail": {
+          "x": 590,
+          "y": 2,
+          "w": 242,
+          "h": 259
+        },
+        "ribbon": {
+          "x": 318,
+          "y": 762,
+          "w": 142,
+          "h": 138
+        },
+        "torso": {
+          "x": 720,
+          "y": 297,
+          "w": 224,
+          "h": 220
+        },
+        "shorts": {
+          "x": 610,
+          "y": 547,
+          "w": 214,
+          "h": 181
+        },
+        "upper_arm": {
+          "x": 221,
+          "y": 762,
+          "w": 95,
+          "h": 153
+        },
+        "forearm_punch": {
+          "x": 462,
+          "y": 762,
+          "w": 156,
+          "h": 128
+        },
+        "arm_guard": {
+          "x": 826,
+          "y": 547,
+          "w": 128,
+          "h": 175
+        },
+        "thigh_front": {
+          "x": 589,
+          "y": 297,
+          "w": 129,
+          "h": 222
+        },
+        "shin_front": {
+          "x": 467,
+          "y": 2,
+          "w": 121,
+          "h": 268
+        },
+        "thigh_back": {
+          "x": 2,
+          "y": 547,
+          "w": 142,
+          "h": 213
+        },
+        "shin_back": {
+          "x": 834,
+          "y": 2,
+          "w": 109,
+          "h": 251
+        },
+        "palm_strike_forearm": {
+          "x": 366,
+          "y": 547,
+          "w": 242,
+          "h": 190
+        },
+        "grab_forearm": {
+          "x": 620,
+          "y": 762,
+          "w": 253,
+          "h": 118
+        },
+        "uppercut_forearm": {
+          "x": 2,
+          "y": 297,
+          "w": 175,
+          "h": 248
+        },
+        "back_guard_arm": {
+          "x": 2,
+          "y": 762,
+          "w": 217,
+          "h": 173
+        },
+        "extended_kick_shin": {
+          "x": 214,
+          "y": 2,
+          "w": 251,
+          "h": 281
+        },
+        "heel_axe_kick_shin": {
+          "x": 2,
+          "y": 2,
+          "w": 210,
+          "h": 293
+        },
+        "head_shout": {
+          "x": 384,
+          "y": 297,
+          "w": 203,
+          "h": 244
+        },
+        "head_hitstun": {
+          "x": 179,
+          "y": 297,
+          "w": 203,
+          "h": 244
         }
       }
     }

@@ -17,16 +17,51 @@ export const OC_PART_IDS = [
   'forearm_punch',
 ] as const
 
+export const OC_SWAP_PART_IDS = [
+  'palm_strike_forearm',
+  'grab_forearm',
+  'uppercut_forearm',
+  'back_guard_arm',
+  'extended_kick_shin',
+  'heel_axe_kick_shin',
+  'head_shout',
+  'head_hitstun',
+] as const
+
+export const OC_ALL_PART_IDS = [...OC_PART_IDS, ...OC_SWAP_PART_IDS] as const
+
 export type OcPartId = (typeof OC_PART_IDS)[number]
+export type OcAnyPartId = (typeof OC_ALL_PART_IDS)[number]
 
 export interface OcPart {
   file: string
   width: number
   height: number
   joints: Record<string, [number, number]>
+  swapPart?: boolean
+  swapsFor?: string
+  bone?: string
+  pivot?: [number, number]
+  zIndex?: number
 }
 
-export const OC_PARTS = rigManifest.oc.parts as unknown as Record<OcPartId, OcPart>
+export interface OcAtlasFrame {
+  x: number
+  y: number
+  w: number
+  h: number
+}
+
+export interface OcAtlas {
+  file: string
+  width: number
+  height: number
+  padding: number
+  frames: Record<OcAnyPartId, OcAtlasFrame>
+}
+
+export const OC_PARTS = rigManifest.oc.parts as unknown as Record<OcAnyPartId, OcPart>
+export const OC_ATLAS = (rigManifest.oc as { atlas?: OcAtlas }).atlas
 
 export interface HairSpring {
   angle: number
@@ -34,7 +69,7 @@ export interface HairSpring {
 }
 
 export interface OcBonePose {
-  part: OcPartId
+  part: OcAnyPartId
   fromJoint: string
   origin: Joint
   rotation: number
@@ -76,7 +111,7 @@ export function partAnchor(part: OcPart, joint: string): Joint {
   return { x: point[0] * part.width, y: point[1] * part.height }
 }
 
-export function boneLength(partId: OcPartId, fromJoint: string, toJoint: string): number {
+export function boneLength(partId: OcAnyPartId, fromJoint: string, toJoint: string): number {
   const part = OC_PARTS[partId]
   const from = partAnchor(part, fromJoint)
   const to = partAnchor(part, toJoint)
@@ -123,7 +158,7 @@ function angleOf(from: Joint, to: Joint): number {
   return Math.atan2(to.y - from.y, to.x - from.x)
 }
 
-function restAngle(partId: OcPartId, fromJoint: string, toJoint: string): number {
+function restAngle(partId: OcAnyPartId, fromJoint: string, toJoint: string): number {
   const part = OC_PARTS[partId]
   return angleOf(partAnchor(part, fromJoint), partAnchor(part, toJoint))
 }
@@ -135,7 +170,7 @@ function rotateOffset(dx: number, dy: number, rotation: number): Joint {
 }
 
 export function childJoint(
-  partId: OcPartId,
+  partId: OcAnyPartId,
   fromJoint: string,
   toJoint: string,
   origin: Joint,
@@ -150,7 +185,7 @@ export function childJoint(
 }
 
 export function jointOnPart(
-  partId: OcPartId,
+  partId: OcAnyPartId,
   fromJoint: string,
   joint: string,
   origin: Joint,
@@ -168,7 +203,7 @@ function pullToward(child: Joint, parent: Joint, amount: number): Joint {
 }
 
 function alignBone(
-  partId: OcPartId,
+  partId: OcAnyPartId,
   fromJoint: string,
   toJoint: string,
   origin: Joint,
@@ -197,7 +232,17 @@ function shoulderPair(waist: Joint, rotation: number, scale: number): { back: Jo
   return a.x <= b.x ? { back: a, front: b } : { back: b, front: a }
 }
 
-export function assembleOcRig(pose: FighterPose, hair: HairSpring, ribbon: HairSpring): OcAssembly {
+export function assembleOcRig(
+  pose: FighterPose,
+  hair: HairSpring,
+  ribbon: HairSpring,
+  swaps: {
+    forearm?: OcAnyPartId
+    shin?: OcAnyPartId
+    head?: OcAnyPartId
+    backArm?: OcAnyPartId
+  } = {},
+): OcAssembly {
   const poseHeight = Math.abs(pose.lFoot.y - pose.head.y) || 72
   const unit = poseHeight / ocRestHeight()
   const legLen =
@@ -229,23 +274,26 @@ export function assembleOcRig(pose: FighterPose, hair: HairSpring, ribbon: HairS
   joints.shoulderBack = shoulders.back
   joints.shoulderFront = shoulders.front
 
-  const guard = alignBone('arm_guard', 'shoulder', 'wrist', shoulders.back, pose.lShoulder, pose.lHand, unit)
+  const backArm = swaps.backArm ?? 'arm_guard'
+  const guard = alignBone(backArm, 'shoulder', 'wrist', shoulders.back, pose.lShoulder, pose.lHand, unit)
   bones.push(guard)
-  joints.guardWrist = childJoint('arm_guard', 'shoulder', 'wrist', shoulders.back, guard.rotation, unit)
+  joints.guardWrist = childJoint(backArm, 'shoulder', 'wrist', shoulders.back, guard.rotation, unit)
 
   const frontThigh = alignBone('thigh_front', 'hip', 'knee', hips.front, pose.hip, pose.rKnee, unit)
   bones.push(frontThigh)
   const kneeFront = childJoint('thigh_front', 'hip', 'knee', hips.front, frontThigh.rotation, unit)
   joints.kneeFront = kneeFront
   const frontShinOrigin = pullToward(kneeFront, hips.front, 1.6)
-  const frontShin = alignBone('shin_front', 'knee', 'ankle', frontShinOrigin, pose.rKnee, pose.rFoot, unit)
+  const shinPart = swaps.shin ?? 'shin_front'
+  const frontShin = alignBone(shinPart, 'knee', 'ankle', frontShinOrigin, pose.rKnee, pose.rFoot, unit)
   bones.push(frontShin)
-  joints.ankleFront = childJoint('shin_front', 'knee', 'ankle', kneeFront, frontShin.rotation, unit)
+  joints.ankleFront = childJoint(shinPart, 'knee', 'ankle', kneeFront, frontShin.rotation, unit)
 
+  const headPart = swaps.head ?? 'head'
   const headRot = angleOf(pose.chest, pose.head) - -Math.PI / 2
-  bones.push({ part: 'head', fromJoint: 'neck', origin: neck, rotation: headRot * 0.35, scale: unit })
-  const pony = jointOnPart('head', 'neck', 'ponytailAttach', neck, headRot * 0.35, unit)
-  const knot = jointOnPart('head', 'neck', 'ribbonAttach', neck, headRot * 0.35, unit)
+  bones.push({ part: headPart, fromJoint: 'neck', origin: neck, rotation: headRot * 0.35, scale: unit })
+  const pony = jointOnPart(headPart, 'neck', 'ponytailAttach', neck, headRot * 0.35, unit)
+  const knot = jointOnPart(headPart, 'neck', 'ribbonAttach', neck, headRot * 0.35, unit)
   joints.ponytail = pony
   joints.ribbon = knot
   bones.push({
@@ -268,9 +316,10 @@ export function assembleOcRig(pose: FighterPose, hair: HairSpring, ribbon: HairS
   const elbow = childJoint('upper_arm', 'shoulder', 'elbow', shoulders.front, upper.rotation, unit)
   joints.elbowFront = elbow
   const forearmOrigin = pullToward(elbow, shoulders.front, 1.2)
-  const forearm = alignBone('forearm_punch', 'elbow', 'wrist', forearmOrigin, pose.rElbow, pose.rHand, unit)
+  const forearmPart = swaps.forearm ?? 'forearm_punch'
+  const forearm = alignBone(forearmPart, 'elbow', 'wrist', forearmOrigin, pose.rElbow, pose.rHand, unit)
   bones.push(forearm)
-  joints.wristFront = childJoint('forearm_punch', 'elbow', 'wrist', elbow, forearm.rotation, unit)
+  joints.wristFront = childJoint(forearmPart, 'elbow', 'wrist', elbow, forearm.rotation, unit)
 
   const lowest = Math.max(joints.ankleBack.y, joints.ankleFront.y)
   if (pose.lFoot.y >= -0.5 && pose.rFoot.y >= -0.5 && Math.abs(lowest) > 0.4) {

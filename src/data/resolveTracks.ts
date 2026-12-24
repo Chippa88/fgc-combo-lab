@@ -77,6 +77,10 @@ export function resolveBnbTrial(
       characterId: entry.characterId,
       characterName: entry.characterName,
       wikiSource: GAME_WIKI_SOURCE[entry.gameId],
+      tier: entry.tier,
+      role: entry.role,
+      patchVersion: entry.patchVersion,
+      sourceUrl: entry.sourceUrl,
     },
   }
 }
@@ -104,6 +108,10 @@ export function resolveLegendaryTrial(
       originNote: entry.originNote,
       youtubeQuery: entry.youtubeQuery,
       wikiSource: GAME_WIKI_SOURCE[entry.gameId],
+      tier: entry.trialTier,
+      role: entry.role,
+      patchVersion: entry.patchVersion,
+      sourceUrl: entry.sourceUrl,
     },
   }
 }
