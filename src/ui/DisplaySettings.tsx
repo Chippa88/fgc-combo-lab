@@ -73,6 +73,32 @@ export function DisplaySettingsPanel({
               Coach Mascot
             </label>
           )}
+          <div className="seg" style={{ marginTop: 8 }} data-testid="cutin-mode">
+            <button
+              type="button"
+              data-testid="cutin-full"
+              className={settings.cutInMode === 'full' ? 'on' : ''}
+              onClick={() => onChange({ ...settings, cutInMode: 'full' })}
+            >
+              {stealth ? 'Full flash' : 'Full Cut-In'}
+            </button>
+            <button
+              type="button"
+              data-testid="cutin-fast"
+              className={settings.cutInMode === 'fast' ? 'on' : ''}
+              onClick={() => onChange({ ...settings, cutInMode: 'fast' })}
+            >
+              {stealth ? 'Short flash' : 'Fast 12f Flash'}
+            </button>
+            <button
+              type="button"
+              data-testid="cutin-stealth"
+              className={settings.cutInMode === 'stealth' ? 'on' : ''}
+              onClick={() => onChange({ ...settings, cutInMode: 'stealth' })}
+            >
+              {stealth ? 'No portrait' : 'Stealth Mode'}
+            </button>
+          </div>
           <div className="seg" style={{ marginTop: 8 }}>
             <button
               type="button"

@@ -1005,7 +1005,52 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   text-transform: uppercase;
   vertical-align: middle;
 }
-.app.is-stealth .training-stage { display: none; }
+.app.is-stealth .training-stage { filter: grayscale(1) contrast(0.92); }
+.support-tier {
+  margin: 0 0 8px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9ad0ff;
+}
+.support-tier-beta { color: #f0b35a; }
+.super-cutin {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  overflow: hidden;
+}
+.super-cutin-art {
+  position: absolute;
+  left: 4%;
+  top: 8%;
+  width: min(72%, 720px);
+  height: auto;
+}
+.super-cutin-lvl3 .super-cutin-art {
+  left: 0;
+  top: 28%;
+  width: 100%;
+}
+.super-cutin-petals {
+  position: absolute;
+  right: 8%;
+  bottom: 18%;
+  width: 160px;
+  opacity: 0.85;
+}
+.super-cutin-banner {
+  position: absolute;
+  left: 8%;
+  bottom: 12%;
+  margin: 0;
+  font-size: clamp(22px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #fff4d6;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
 .history { min-width: 0; }
 .input-dock { display: grid; grid-template-columns: minmax(0, 1.2fr) 210px; gap: 8px; }
 .move-drawer {
@@ -1424,8 +1469,31 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   }
   .stage.training-viewport .training-stage {
     position: relative;
-    height: 180px;
+    height: 220px;
     order: 1;
+  }
+  .training-viewport-shell .super-cutin {
+    inset: 8px 8px auto 8px;
+    height: 220px;
+  }
+  .training-viewport-shell .super-cutin-art {
+    left: 2%;
+    top: 4%;
+    width: 96%;
+  }
+  .training-viewport-shell .super-cutin-lvl3 .super-cutin-art {
+    top: 18%;
+    width: 100%;
+  }
+  .training-viewport-shell .super-cutin-petals {
+    width: 72px;
+    right: 6%;
+    bottom: 22%;
+  }
+  .training-viewport-shell .super-cutin-banner {
+    left: 6%;
+    bottom: 8%;
+    font-size: 18px;
   }
   .training-viewport-shell .hud-bottom { order: 2; }
   .training-viewport-shell .hud-top { order: 3; }

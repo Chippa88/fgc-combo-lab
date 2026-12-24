@@ -14,7 +14,14 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'favicon-sheet.svg', 'mascot-coach.webp', 'pwa-192.png', 'pwa-512.png'],
+      includeAssets: [
+        'favicon.svg',
+        'favicon-sheet.svg',
+        'mascot-coach.webp',
+        'pwa-192.png',
+        'pwa-512.png',
+        'assets/**/*.webp',
+      ],
       manifest: {
         name: 'FGC Combo Lab',
         short_name: 'Combo Lab',

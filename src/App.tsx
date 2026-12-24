@@ -12,7 +12,8 @@ import {
 } from './data/bossRush'
 import { loadCharacterMoves, loadRoster, type MoveData } from './data/frameData'
 import { ROSTER, getGame } from './data/games'
-import { generateTrials, mergeRoster } from './data/generateTrials'
+import { mergeRoster } from './data/generateTrials'
+import { gameSupportBadge, gameSupportTier } from './data/gameTier'
 import { motionLabTrials } from './data/motionLab'
 import { parseMoveStep } from './data/notation'
 import { readComboFromLocation, trialFromNotation } from './data/comboShare'
@@ -146,6 +147,7 @@ import {
 } from './storage/mascot'
 import { FrameDataBar } from './ui/FrameDataBar'
 import { MoveVisualDebugPill, TrainingStageCanvas } from './ui/TrainingStageCanvas'
+import { SuperCutInOverlay } from './ui/SuperCutInOverlay'
 import { GamePicker } from './ui/GamePicker'
 import { GauntletHud } from './ui/GauntletHud'
 import { GradeBadge } from './ui/GradeBadge'
@@ -935,8 +937,7 @@ export default function App() {
 
   const pickCharacter = (id: string) => {
     const next = roster.find((c) => c.id === id)
-    const generated = generateTrials(game, id, next?.name ?? id, movesById[id] ?? [])
-    const firstTrial = next?.trials[0] ?? generated[0]
+    const firstTrial = next?.trials[0]
     setActiveMove(null)
     setCharDrawerOpen(false)
     setSettings((s) => ({
@@ -1395,6 +1396,21 @@ export default function App() {
                         ? 'Boss Rush'
                         : 'Trials'}
           </h2>
+          {settings.mode === 'trials' && (
+            <p
+              className={`support-tier support-tier-${gameSupportTier(settings.gameId)}`}
+              data-testid="game-support-tier"
+            >
+              {gameSupportBadge(settings.gameId, stealth)}
+            </p>
+          )}
+          {settings.mode === 'trials' && gameSupportTier(settings.gameId) === 'beta' && trials.length === 0 && (
+            <p className="hint" data-testid="beta-trials-note">
+              {stealth
+                ? 'Use the catalog or custom scripts for this profile.'
+                : 'Tier 2 Beta: Move-Dex and Custom Lab stay fully usable. Hand-verified BnB trials are reserved for Tier 1 Flagship games.'}
+            </p>
+          )}
           {settings.mode === 'rehearsal' && (
             <p className="hint" data-testid="rehearsal-track-label">
               {stealth
@@ -1532,6 +1548,14 @@ export default function App() {
             stealth={stealth}
             enabled={display.trainingStage}
           />
+          <SuperCutInOverlay
+            gameId={settings.gameId}
+            moves={characterMoves}
+            trial={activeTrial}
+            fallbackMove={hudMove}
+            mode={display.cutInMode}
+            stealth={stealth}
+          />
           <div className="hud-layer hud-top">
             <LiveHealthBars stealth={stealth} />
             {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
@@ -1584,7 +1608,7 @@ export default function App() {
               onPlayRhythm={() => {
                 rhythmStopRef.current?.()
                 if (stealth || !activeTrial) return
-                const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed)
+                const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed, settings.gameId)
                 rhythmStopRef.current = playRhythmTrack(
                   !stealth,
                   plan.countInBeats,

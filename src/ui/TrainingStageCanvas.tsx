@@ -1,10 +1,26 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { findMoveForStep, parseMoveFrames } from '../data/frameParse'
 import type { MoveData } from '../data/frameData'
-import { classifyPose, contactStrength, defenderPose, facingSign, type PoseId } from '../data/movePose'
+import { defenderPose, facingSign, poseIdFromSpec, type PoseId } from '../data/movePose'
 import { getLiveHud, subscribeLiveHud } from '../engine/liveHud'
 import type { GameId, TrialDef } from '../engine/types'
-import { formatMoveVisualDebug, getMoveVisualSpec } from '../stage/moveVisualMapper'
+import { formatMoveVisualDebug, getMoveVisualSpec, getVisualProfile } from '../stage/moveVisualMapper'
+import { mascotUrl, ocPartUrl, trainingRoomUrl, vfxUrl, cutInUrl } from '../stage/assetCatalog'
+import { MASCOT_STATES } from '../stage/dummyMascot'
+import { OC_PART_IDS, createHairSpring, stepHairSpring } from '../stage/ocRig'
+import { drawHeavyBag, drawOcRig, drawTrainingRoom, drawVfxSprite, type LoadedArt } from '../stage/stageArt'
+import { eventSprite, slashSpriteForStyle } from '../stage/vfxSprites'
+import { VFX_SPRITE_IDS } from '../stage/vfxSprites'
+import {
+  drawDropShadow,
+  drawHitzoneFlash,
+  drawHitspark,
+  drawRosePetals,
+  drawSlashTrail,
+  drawStageFloor,
+} from '../stage/stageDraw'
+import { createStagePhysics, type StagePhysics } from '../stage/stagePhysics'
+import { presentationVfx } from '../stage/stageVfx'
 import {
   attackPhase,
   createScarf,
@@ -36,8 +52,27 @@ interface StageView {
   stealth: boolean
 }
 
-const MAX_PARTICLES = 64
 const INK = '#090D16'
+const FALLBACK_MOVE: MoveData = {
+  id: 'fallback-stand-mp',
+  category: 'normal',
+  notation: '5MP',
+  name: 'Stand MP',
+  guard: 'mid',
+  startup: null,
+  active: null,
+  recovery: null,
+  total: null,
+  onHit: null,
+  onBlock: null,
+  damage: null,
+  cancel: null,
+  notes: null,
+}
+
+function prefersReducedMotion(): boolean {
+  return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+}
 
 function hexToRgb(hex: string): [number, number, number] {
   const raw = hex.replace('#', '')
@@ -200,30 +235,75 @@ export function TrainingStageCanvas({
   viewRef.current = { gameId, accent, moves, trial, fallbackMove, stealth }
 
   const clockRef = useRef<StageClock>(createStageClock())
+  const physicsRef = useRef<StagePhysics>(createStagePhysics())
   const lastStepRef = useRef(0)
   const lastStatusRef = useRef('idle')
-  const sparkRef = useRef(0)
+  const lastGameRef = useRef(gameId)
   const sparkKindRef = useRef<'hit' | 'block' | 'just' | null>(null)
-  const recoilRef = useRef(0)
-  const shakeRef = useRef(0)
-  const smearRef = useRef(0)
-  const dustRef = useRef(0)
-  const speedRef = useRef(0)
-  const particles = useRef(new Float32Array(MAX_PARTICLES * 6))
-  const particleCount = useRef(0)
+  const lastSpecRef = useRef(getMoveVisualSpec(FALLBACK_MOVE, gameId))
   const scarfRef = useRef(createScarf(5))
   const lastPoseRef = useRef<PoseId>('idle')
   const idleFrames = useRef(0)
   const lastDrawKey = useRef('')
+  const artRef = useRef<LoadedArt>({
+    room: null,
+    oc: {},
+    mascot: {},
+    vfx: {},
+    cutin1: null,
+    cutin3: null,
+  })
+  const hairRef = useRef(createHairSpring())
+  const ribbonRef = useRef(createHairSpring())
+  const lastHairTick = useRef(-1)
+
+  useEffect(() => {
+    const load = (src: string) =>
+      new Promise<HTMLImageElement>((resolve, reject) => {
+        const img = new Image()
+        img.onload = () => resolve(img)
+        img.onerror = () => reject(new Error(src))
+        img.src = src
+      })
+    let cancelled = false
+    const run = async () => {
+      try {
+        const room = await load(trainingRoomUrl())
+        const ocEntries = await Promise.all(OC_PART_IDS.map(async (id) => [id, await load(ocPartUrl(id))] as const))
+        const mascotEntries = await Promise.all(MASCOT_STATES.map(async (id) => [id, await load(mascotUrl(id))] as const))
+        const vfxEntries = await Promise.all(VFX_SPRITE_IDS.map(async (id) => [id, await load(vfxUrl(id))] as const))
+        const cutin1 = await load(cutInUrl(1))
+        const cutin3 = await load(cutInUrl(3))
+        if (cancelled) return
+        artRef.current = {
+          room,
+          oc: Object.fromEntries(ocEntries),
+          mascot: Object.fromEntries(mascotEntries),
+          vfx: Object.fromEntries(vfxEntries),
+          cutin1,
+          cutin3,
+        }
+      } catch {
+        // Geometric fallback stays available if an asset fails to load.
+      }
+    }
+    void run()
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   useLayoutEffect(() => {
     const wrap = wrapRef.current
     const canvas = canvasRef.current
     if (!wrap || !canvas) return
-    wrap.style.display = !enabled || stealth ? 'none' : ''
-    if (!enabled || stealth) return
+    wrap.style.display = !enabled ? 'none' : ''
+    if (!enabled) return
 
     const clock = clockRef.current
+    const physics = physicsRef.current
+    physics.setPresentationFlags({ stealth, reducedMotion: prefersReducedMotion() })
+
     const copyLive = () => {
       const live = getLiveHud()
       const snap = live.snap
@@ -240,36 +320,53 @@ export function TrainingStageCanvas({
         airborne: snap.airborne,
       })
       const view = viewRef.current
-      if (snap.trial.status === 'running' && lastStatusRef.current !== 'running') {
-        sparkKindRef.current = null
-        recoilRef.current = 0
-        shakeRef.current = 0
+      physics.setPresentationFlags({ stealth: view.stealth, reducedMotion: prefersReducedMotion() })
+      if (view.gameId !== lastGameRef.current) {
+        physics.reset()
+        lastGameRef.current = view.gameId
       }
+      if (snap.frame < physics.state.tick) physics.reset()
+      physics.catchUpTo(snap.frame)
+      physics.notePosePlayhead(clock.meterPlayhead)
+
+      const attemptRestarted =
+        snap.trial.status === 'running' && lastStatusRef.current !== 'running'
+      const hardReset = snap.trial.status === 'idle' || snap.trial.status === 'fail'
+      const dummyBusy =
+        physics.state.hitstopRemaining > 0 ||
+        !physics.state.dummy.grounded ||
+        physics.state.dummy.recoveryRemaining > 0
+      if ((hardReset || (attemptRestarted && !dummyBusy)) && lastStatusRef.current !== snap.trial.status) {
+        physics.reset()
+        physics.catchUpTo(snap.frame)
+        sparkKindRef.current = null
+      }
+      if ((hardReset || attemptRestarted) && lastStatusRef.current !== snap.trial.status) {
+        lastStepRef.current = 0
+      }
+
       if (snap.trial.stepIndex > lastStepRef.current && snap.trial.lastSuccessFrame !== null) {
         const step = view.trial?.steps[Math.max(0, snap.trial.stepIndex - 1)]
         const move =
-          (step && findMoveForStep(view.moves, step.notation, step.name)) ?? view.fallbackMove
-        const pose = move ? classifyPose(move, view.gameId, step) : 'stand_medium'
+          (step && findMoveForStep(view.moves, step.notation, step.name)) ?? view.fallbackMove ?? FALLBACK_MOVE
+        const spec = getMoveVisualSpec(move, view.gameId)
+        lastSpecRef.current = spec
         const outcome = snap.hitFlash === 'block' ? 'block' : 'hit'
-        clock.onContact({ strength: contactStrength(pose), outcome })
-        sparkKindRef.current = snap.trial.coach?.kind === 'electric' ? 'just' : outcome
-        sparkRef.current = sparkKindRef.current === 'just' ? 8 : 10
-        recoilRef.current = outcome === 'block' ? 10 : 14
-        smearRef.current = 8
-        dustRef.current = 10
-        if (contactStrength(pose) === 'heavy' || pose === 'super_flash') shakeRef.current = 6
-        if (pose === 'super_flash') speedRef.current = 10
-        particleCount.current = outcome === 'block' ? 6 : 14
-        const facing = facingSign(snap.side)
-        for (let i = 0; i < particleCount.current; i += 1) {
-          const o = i * 6
-          particles.current[o] = 0
-          particles.current[o + 1] = 0
-          particles.current[o + 2] = facing * (1.2 + (i % 5) * 0.4)
-          particles.current[o + 3] = -1.4 + (i % 4) * 0.5
-          particles.current[o + 4] = 10
-          particles.current[o + 5] = sparkKindRef.current === 'just' ? 1 : outcome === 'block' ? 2 : 0
-        }
+        const frameClean =
+          snap.trial.coach?.kind === 'electric' || snap.lastGrade?.grade === 'perfect'
+        physics.onImpact({
+          spec,
+          outcome,
+          facing: facingSign(snap.side),
+          frameClean,
+          counter: snap.trial.coach?.kind === 'electric',
+          wallBounce: spec.archetypeId === 'lunging_rush' || spec.archetypeId === 'heat_drive_burst',
+        })
+        sparkKindRef.current = frameClean ? 'just' : outcome
+        clock.onContact({
+          strength: spec.hitstopFrames >= 12 ? 'heavy' : spec.hitstopFrames >= 8 ? 'medium' : 'light',
+          outcome,
+        })
       }
       lastStepRef.current = snap.trial.stepIndex
       lastStatusRef.current = snap.trial.status
@@ -302,13 +399,12 @@ export function TrainingStageCanvas({
       const facing = facingSign(side)
       const attackerX = side === 'p2' ? W * 0.6 : W * 0.4
       const dummyX = side === 'p2' ? W * 0.4 : W * 0.6
-      const frozen = clock.visualFrozen
+      const frozen = physics.state.poseFrozen
+      const reduced = prefersReducedMotion()
+      physics.setPresentationFlags({ stealth: view.stealth, reducedMotion: reduced })
 
-      const shake = shakeRef.current
-      const shakeX = shake > 0 ? ((shake % 2 === 0 ? 1 : -1) * Math.min(4, shake * 0.7)) : 0
-      const shakeY = shake > 0 ? ((shake % 3 === 0 ? -1 : 1) * Math.min(3, shake * 0.45)) : 0
       ctx.save()
-      ctx.translate(shakeX, shakeY)
+      ctx.translate(physics.state.stagePunchX, 0)
 
       const sky = ctx.createLinearGradient(0, 0, 0, H)
       sky.addColorStop(0, '#101826')
@@ -316,41 +412,8 @@ export function TrainingStageCanvas({
       sky.addColorStop(1, '#090D14')
       ctx.fillStyle = sky
       ctx.fillRect(-8, -8, W + 16, H + 16)
-      ctx.fillStyle = 'rgba(61, 220, 151, 0.05)'
-      ctx.fillRect(0, groundY - 2, W, 3)
-
-      const vanishX = W * 0.5
-      const vanishY = groundY - Math.max(36, H * 0.16)
-      ctx.strokeStyle = 'rgba(90, 110, 140, 0.22)'
-      ctx.lineWidth = 1
-      for (let i = -8; i <= 8; i += 1) {
-        ctx.beginPath()
-        ctx.moveTo(vanishX, vanishY)
-        ctx.lineTo(vanishX + i * (W / 8), H)
-        ctx.stroke()
-      }
-      for (let i = 0; i < 6; i += 1) {
-        const y = groundY + i * ((H - groundY) / 5)
-        ctx.beginPath()
-        ctx.moveTo(0, y)
-        ctx.lineTo(W, y)
-        ctx.stroke()
-      }
-      const bodyPx = Math.max(42, W * 0.05)
-      ctx.fillStyle = 'rgba(168, 176, 194, 0.78)'
-      ctx.font = '11px sans-serif'
-      for (const t of [0.5, 1, 1.5, 2]) {
-        const x = attackerX + facing * t * bodyPx
-        ctx.fillRect(x, groundY + 2, 1, 5)
-        ctx.fillText(t.toFixed(1), x - 8, Math.min(H - 3, groundY + 14))
-      }
-
-      if (!frozen && recoilRef.current > 0) recoilRef.current *= 0.82
-      if (!frozen && sparkRef.current > 0) sparkRef.current -= 1
-      if (!frozen && shakeRef.current > 0) shakeRef.current -= 1
-      if (!frozen && smearRef.current > 0) smearRef.current -= 1
-      if (!frozen && dustRef.current > 0) dustRef.current -= 1
-      if (!frozen && speedRef.current > 0) speedRef.current -= 1
+      if (!view.stealth) drawTrainingRoom(ctx, artRef.current.room, W, H, groundY)
+      drawStageFloor(ctx, W, H, groundY, attackerX, facing)
 
       const stepIndex = snap?.trial.stepIndex ?? 0
       const lastSuccess = snap?.trial.lastSuccessFrame ?? null
@@ -367,21 +430,32 @@ export function TrainingStageCanvas({
               ? 'crouch_idle'
               : 'idle'
           : move
-            ? classifyPose(move, view.gameId, step)
+            ? poseIdFromSpec(getMoveVisualSpec(move, view.gameId))
             : 'stand_medium'
+      const posePlayhead = frozen ? physics.state.posePlayhead : clock.meterPlayhead
       const phase = attackPhase(
-        lastSuccess === null ? null : clock.meterPlayhead,
+        lastSuccess === null ? null : posePlayhead,
         parsed.startupListed,
         parsed.activeCells,
         parsed.recoveryCells,
       )
+      const profile = getVisualProfile(view.gameId)
+      const poseT = profile.cadence === 'stepped_anime' ? Math.round(phase.t * 3) / 3 : phase.t
       const bob = lastSuccess === null ? Math.sin((snap?.frame ?? idleFrames.current) / 14) : 0
-      const attackerJoints = sampleFighterPose(attackerPoseId, { phase: phase.phase, t: phase.t, bob })
-      const outcome = sparkKindRef.current === 'block' ? 'block' : snap?.trial.coach?.text?.includes('KD') ? 'kd' : 'hit'
+      const attackerJoints = sampleFighterPose(attackerPoseId, { phase: phase.phase, t: poseT, bob })
+      const dummy = physics.state.dummy
+      const outcome =
+        sparkKindRef.current === 'block'
+          ? 'block'
+          : dummy.knockdown || snap?.trial.coach?.text?.includes('KD')
+            ? 'kd'
+            : 'hit'
       const defenderId: PoseId =
-        sparkRef.current > 0 || recoilRef.current > 1
-          ? defenderPose(outcome === 'block' ? 'block' : outcome === 'kd' ? 'kd' : 'hit')
-          : 'idle'
+        dummy.knockdown
+          ? 'knockdown'
+          : physics.state.hitstopRemaining > 0 || !dummy.grounded || dummy.recoveryRemaining > 0
+            ? defenderPose(outcome === 'block' ? 'block' : outcome === 'kd' ? 'kd' : 'hit')
+            : 'idle'
       const defenderJoints = sampleFighterPose(defenderId, {
         phase: defenderId === 'idle' ? 'idle' : 'active',
         t: 1,
@@ -389,21 +463,16 @@ export function TrainingStageCanvas({
       })
 
       if (attackerPoseId !== lastPoseRef.current) {
-        if (
-          attackerPoseId.startsWith('crouch') ||
-          attackerPoseId === 'jump_air' ||
-          attackerPoseId === 'rush_dash_special' ||
-          lastPoseRef.current === 'jump_air'
-        ) {
-          dustRef.current = 8
-        }
         lastPoseRef.current = attackerPoseId
       }
 
-      const scale = shortView
+      const rawScale = shortView
         ? Math.max(1.72, Math.min(2.15, H / 250))
         : Math.max(2.15, Math.min(3.05, H / 188))
-      const dummyShift = facing * recoilRef.current * 0.45
+      const scale = Math.min(rawScale, Math.max(1.15, (groundY - 10) / 86))
+      const dummyShift = facing * dummy.x + physics.state.p2ShakeX
+      const maxLift = Math.max(18, groundY - (shortView ? 78 : 110))
+      const dummyLift = Math.min(dummy.y, maxLift)
       const wind = attackerPoseId === 'rush_dash_special' || attackerPoseId === 'dp_rising_aa' ? -facing * 0.55 : -facing * 0.12
       stepScarf(
         scarfRef.current,
@@ -413,17 +482,12 @@ export function TrainingStageCanvas({
         frozen,
       )
 
-      const drawShadow = (x: number) => {
-        ctx.fillStyle = 'rgba(0,0,0,0.38)'
-        ctx.beginPath()
-        ctx.ellipse(x, groundY + 4, 28 * (scale / 2), 6, 0, 0, Math.PI * 2)
-        ctx.fill()
-      }
-      drawShadow(attackerX)
-      drawShadow(dummyX + dummyShift)
+      drawDropShadow(ctx, attackerX, groundY, snap?.airborne ? 28 : 0, scale)
+      drawDropShadow(ctx, dummyX + dummyShift, groundY, dummyLift, scale)
 
       const drawActor = (
         x: number,
+        y: number,
         joints: FighterPose,
         fill: string,
         shade: string,
@@ -432,7 +496,7 @@ export function TrainingStageCanvas({
         scarf?: VerletNode[],
       ) => {
         ctx.save()
-        ctx.translate(x, groundY)
+        ctx.translate(x, y)
         ctx.scale(face * scale, scale)
         if (scarf) drawScarf(ctx, scarf, rim)
         drawFighterBody(ctx, joints, fill, shade, rim)
@@ -440,115 +504,104 @@ export function TrainingStageCanvas({
       }
 
       const [ar, ag, ab] = hexToRgb(view.accent)
-      drawActor(attackerX, attackerJoints, '#2A3548', '#1A2233', view.accent, facing, scarfRef.current)
-      drawActor(dummyX + dummyShift, defenderJoints, '#314056', '#242D3F', '#7DD3FC', -facing)
+      if (physics.state.tick !== lastHairTick.current) {
+        stepHairSpring(hairRef.current, (attackerJoints.head.x - 6) * 0.02, frozen || reduced)
+        stepHairSpring(ribbonRef.current, (attackerJoints.head.y + 70) * 0.01, frozen || reduced)
+        lastHairTick.current = physics.state.tick
+      }
+      const artReady = Boolean(artRef.current.oc.torso && artRef.current.mascot.idle)
+      if (!view.stealth && artReady) {
+        drawOcRig(
+          ctx,
+          artRef.current,
+          attackerJoints,
+          attackerX,
+          groundY,
+          facing,
+          scale,
+          profile.stance,
+          profile.cadence,
+          poseT,
+          hairRef.current,
+          ribbonRef.current,
+        )
+        drawHeavyBag(
+          ctx,
+          artRef.current.mascot[physics.state.mascotState],
+          physics.state.mascotState,
+          dummyX + dummyShift,
+          groundY,
+          dummyLift,
+          facing,
+          scale,
+          physics.state.mascotSwayDeg,
+          dummy.vy,
+        )
+      } else {
+        drawActor(attackerX, groundY, attackerJoints, '#2A3548', '#1A2233', view.accent, facing, scarfRef.current)
+        drawActor(dummyX + dummyShift, groundY - dummyLift, defenderJoints, '#314056', '#242D3F', '#7DD3FC', -facing)
+      }
 
-      if ((phase.phase === 'active' || smearRef.current > 0) && lastSuccess !== null) {
+      const spec = lastSpecRef.current
+      const vfx = presentationVfx(spec, {
+        stealth: view.stealth,
+        reducedMotion: reduced,
+        frameClean: sparkKindRef.current === 'just',
+      })
+
+      if ((phase.phase === 'active' || physics.state.spark) && lastSuccess !== null && vfx.slashTrailsEnabled) {
         const limb = strikingLimb(attackerPoseId)
-        const tip = limb === 'foot' ? attackerJoints.rFoot : attackerJoints.rHand
         const origin = limb === 'foot' ? attackerJoints.rKnee : attackerJoints.rElbow
         ctx.save()
         ctx.translate(attackerX, groundY)
         ctx.scale(facing * scale, scale)
-        ctx.beginPath()
-        ctx.arc(origin.x, origin.y, Math.hypot(tip.x - origin.x, tip.y - origin.y), -0.9, 0.55)
-        ctx.strokeStyle = `rgba(${ar}, ${ag}, ${ab}, 0.55)`
-        ctx.lineWidth = 3.4
-        ctx.stroke()
-        ctx.strokeStyle = 'rgba(255,255,255,0.28)'
-        ctx.lineWidth = 1.2
-        ctx.stroke()
+        ctx.translate(origin.x, origin.y)
+        drawSlashTrail(ctx, `rgba(${ar}, ${ag}, ${ab}, 0.55)`, vfx.style)
         ctx.restore()
+        const slashId = slashSpriteForStyle(vfx.style)
+        drawVfxSprite(ctx, artRef.current.vfx[slashId], attackerX + facing * 46, groundY - 52, 72, 0.85)
       }
 
-      if (dustRef.current > 0) {
-        ctx.fillStyle = `rgba(214, 220, 232, ${0.08 + dustRef.current * 0.03})`
-        for (let i = 0; i < 5; i += 1) {
-          ctx.beginPath()
-          ctx.ellipse(attackerX - facing * (8 + i * 5), groundY - 2 - (8 - dustRef.current) * 0.4, 5 + i, 2.2, 0, 0, Math.PI * 2)
-          ctx.fill()
-        }
+      if (physics.state.hitzoneVisible && physics.state.hitzone) {
+        drawHitzoneFlash(
+          ctx,
+          dummyX + dummyShift,
+          groundY,
+          dummyLift,
+          scale,
+          physics.state.hitzone,
+          !physics.state.flashesEnabled,
+        )
       }
 
       const sparkX = dummyX + dummyShift - facing * 16
-      const sparkY = groundY - 62 * (scale / 2)
-      if (sparkKindRef.current === 'hit' && sparkRef.current > 0) {
-        const g = ctx.createRadialGradient(sparkX, sparkY, 2, sparkX, sparkY, 26)
-        g.addColorStop(0, 'rgba(251, 191, 36, 0.95)')
-        g.addColorStop(1, 'rgba(249, 115, 22, 0)')
-        ctx.fillStyle = g
-        ctx.beginPath()
-        ctx.arc(sparkX, sparkY, 26, 0, Math.PI * 2)
-        ctx.fill()
-        ctx.strokeStyle = '#FDBA74'
-        ctx.lineWidth = 2
-        ctx.beginPath()
-        ctx.moveTo(sparkX - 16, sparkY + 8)
-        ctx.quadraticCurveTo(sparkX, sparkY - 10, sparkX + 18, sparkY + 4)
-        ctx.stroke()
-      } else if (sparkKindRef.current === 'block' && sparkRef.current > 0) {
-        ctx.strokeStyle = '#E0F2FE'
-        ctx.fillStyle = 'rgba(125, 211, 252, 0.2)'
-        ctx.beginPath()
-        for (let i = 0; i < 6; i += 1) {
-          const a = (Math.PI / 3) * i - Math.PI / 6
-          const x = dummyX + dummyShift + Math.cos(a) * 20
-          const y = sparkY + Math.sin(a) * 20
-          if (i === 0) ctx.moveTo(x, y)
-          else ctx.lineTo(x, y)
-        }
-        ctx.closePath()
-        ctx.fill()
-        ctx.stroke()
-      } else if (sparkKindRef.current === 'just' && sparkRef.current > 0) {
-        ctx.fillStyle = sparkRef.current > 6 ? '#FFFFFF' : '#22D3EE'
-        ctx.beginPath()
-        for (let i = 0; i < 8; i += 1) {
-          const a = (Math.PI / 4) * i
-          const r = i % 2 === 0 ? 18 : 8
-          const x = sparkX + Math.cos(a) * r
-          const y = sparkY + Math.sin(a) * r
-          if (i === 0) ctx.moveTo(x, y)
-          else ctx.lineTo(x, y)
-        }
-        ctx.closePath()
-        ctx.fill()
-        ctx.strokeStyle = '#67E8F9'
-        ctx.beginPath()
-        ctx.moveTo(sparkX - 20, sparkY)
-        ctx.lineTo(sparkX + 18, sparkY - 8)
-        ctx.moveTo(sparkX - 10, sparkY + 12)
-        ctx.lineTo(sparkX + 14, sparkY + 4)
-        ctx.stroke()
+      const sparkY = groundY - dummyLift - 62 * (scale / 2)
+      if (physics.state.spark && physics.state.flashesEnabled) {
+        drawHitspark(ctx, sparkX, sparkY, physics.state.spark.style, physics.state.spark.remaining, 12)
+        const hitId =
+          sparkKindRef.current === 'block'
+            ? eventSprite('block', profile)
+            : sparkKindRef.current === 'just'
+              ? eventSprite('perfect', profile)
+              : eventSprite('hit', profile)
+        drawVfxSprite(ctx, artRef.current.vfx[hitId], sparkX, sparkY, 86, 0.92)
+      }
+      if (physics.state.petalCount > 0 && physics.state.flashesEnabled) {
+        drawRosePetals(ctx, sparkX, sparkY, physics.state.petalCount)
+        drawVfxSprite(ctx, artRef.current.vfx.petals_perfect, sparkX, sparkY - 8, 96, 0.9)
+      }
+      if (physics.state.dummy.grounded && physics.state.dummy.recoveryRemaining > 10 && physics.state.flashesEnabled) {
+        drawVfxSprite(ctx, artRef.current.vfx.dust_puff, dummyX + dummyShift, groundY - 8, 70, 0.7)
+      }
+      if (physics.state.lastOutcome === 'whiff' && physics.state.flashesEnabled) {
+        drawVfxSprite(ctx, artRef.current.vfx.dust_puff, attackerX + facing * 28, groundY - 8, 64, 0.65)
+      }
+      if (spec.superFinisherArchetype && physics.state.spark && physics.state.flashesEnabled) {
+        drawVfxSprite(ctx, artRef.current.vfx.aura_crimson, attackerX, groundY - 48 * scale * 0.45, 110, 0.7)
       }
 
-      if (!frozen) {
-        for (let i = 0; i < particleCount.current; i += 1) {
-          const o = i * 6
-          if (particles.current[o + 4] <= 0) continue
-          particles.current[o] += particles.current[o + 2]
-          particles.current[o + 1] += particles.current[o + 3]
-          particles.current[o + 4] -= 1
-          ctx.fillStyle =
-            particles.current[o + 5] === 1 ? '#67E8F9' : particles.current[o + 5] === 2 ? '#BAE6FD' : '#FBBF24'
-          ctx.fillRect(sparkX + particles.current[o], sparkY + particles.current[o + 1], 2, 2)
-        }
-      }
-
-      if (speedRef.current > 0) {
-        ctx.strokeStyle = `rgba(255,255,255,${0.08 + speedRef.current * 0.03})`
-        ctx.lineWidth = 1
-        for (let i = 0; i < 18; i += 1) {
-          const a = (Math.PI * 2 * i) / 18
-          ctx.beginPath()
-          ctx.moveTo(W * 0.5 + Math.cos(a) * 40, H * 0.42 + Math.sin(a) * 24)
-          ctx.lineTo(W * 0.5 + Math.cos(a) * (W * 0.48), H * 0.42 + Math.sin(a) * (H * 0.4))
-          ctx.stroke()
-        }
-      }
-
-      if (move && classifyPose(move, view.gameId, step) === 'fireball_proj' && lastSuccess !== null) {
-        const t = clock.meterPlayhead ?? 0
+      if (move && poseIdFromSpec(getMoveVisualSpec(move, view.gameId)) === 'fireball_proj' && lastSuccess !== null) {
+        const t = posePlayhead ?? 0
         ctx.fillStyle = '#F97316'
         ctx.beginPath()
         ctx.arc(attackerX + facing * (28 + t * 3), groundY - 34, 7, 0, Math.PI * 2)
@@ -556,6 +609,10 @@ export function TrainingStageCanvas({
       }
 
       ctx.restore()
+      canvas.dataset.mascotState = physics.state.mascotState
+      canvas.dataset.dummyY = dummy.y.toFixed(2)
+      canvas.dataset.dummyGrounded = dummy.grounded ? '1' : '0'
+      canvas.dataset.mascotSway = physics.state.mascotSwayDeg.toFixed(2)
     }
 
     const loop = createStageRafLoop({
@@ -563,12 +620,13 @@ export function TrainingStageCanvas({
       isIdle: () => {
         const live = getLiveHud()
         const snap = live.snap
-        const key = `${snap?.frame ?? 0}:${sparkRef.current}:${recoilRef.current}:${clock.visualFrozen}:${shakeRef.current}`
+        const key = `${snap?.frame ?? 0}:${physics.state.hitstopRemaining}:${physics.state.dummy.y}:${physics.state.spark?.remaining ?? 0}:${physics.state.poseFrozen}:${physics.state.petalCount}`
         const idle =
           (!snap || snap.trial.status === 'idle') &&
-          sparkRef.current <= 0 &&
-          recoilRef.current < 0.4 &&
-          shakeRef.current <= 0
+          physics.state.hitstopRemaining <= 0 &&
+          physics.state.dummy.grounded &&
+          !physics.state.spark &&
+          physics.state.petalCount <= 0
         if (idle && lastDrawKey.current === key) {
           idleFrames.current += 1
           return false
@@ -590,7 +648,7 @@ export function TrainingStageCanvas({
   useLayoutEffect(() => {
     const wrap = wrapRef.current
     if (!wrap) return
-    wrap.style.display = !enabled || stealth ? 'none' : ''
+    wrap.style.display = !enabled ? 'none' : ''
   }, [enabled, stealth])
 
   if (!enabled) return null
@@ -600,7 +658,7 @@ export function TrainingStageCanvas({
       ref={wrapRef}
       className="training-stage"
       data-testid="training-stage"
-      aria-hidden={stealth}
+      aria-hidden={!enabled}
     >
       <canvas ref={canvasRef} data-testid="training-stage-canvas" />
     </div>

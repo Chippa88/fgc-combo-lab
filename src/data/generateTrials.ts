@@ -1,6 +1,7 @@
 import type { CharacterDef, GameDef, TrialDef, TrialStep } from '../engine/types'
 import type { MoveData } from './frameData'
 import { parseMoveStep } from './notation'
+import { isFlagshipGame } from './gameTier'
 
 function stepFromMove(game: GameDef, move: MoveData, id: string): TrialStep {
   return { ...parseMoveStep(game, move.notation, move.name), id }
@@ -126,28 +127,27 @@ export function mergeRoster(
   game: GameDef,
   remote: { id: string; name: string }[],
   tuned: CharacterDef[],
-  movesById: Record<string, MoveData[]>,
+  _movesById: Record<string, MoveData[]>,
 ): CharacterDef[] {
   const tunedMap = new Map(tuned.map((c) => [c.id, c]))
   const seen = new Set<string>()
   const out: CharacterDef[] = []
+  const keepTrials = isFlagshipGame(game.id)
 
   for (const entry of remote) {
     seen.add(entry.id)
     const existing = tunedMap.get(entry.id)
-    const moves = movesById[entry.id] ?? []
     out.push({
       id: entry.id,
       name: existing?.name ?? entry.name,
-      trials:
-        existing?.trials?.length
-          ? existing.trials
-          : generateTrials(game, entry.id, entry.name, moves),
+      trials: keepTrials && existing?.trials?.length ? existing.trials : [],
     })
   }
 
   for (const extra of tuned) {
-    if (!seen.has(extra.id)) out.push(extra)
+    if (!seen.has(extra.id)) {
+      out.push(keepTrials ? extra : { ...extra, trials: [] })
+    }
   }
 
   return out.length ? out : tuned

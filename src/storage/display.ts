@@ -11,6 +11,7 @@ export interface DisplaySettings {
   hitspark: boolean
   trainingStage: boolean
   notationStyle: 'arrows' | 'leverless'
+  cutInMode: 'full' | 'fast' | 'stealth'
 }
 
 export const DEFAULT_DISPLAY: DisplaySettings = {
@@ -26,6 +27,7 @@ export const DEFAULT_DISPLAY: DisplaySettings = {
   hitspark: true,
   trainingStage: true,
   notationStyle: 'arrows',
+  cutInMode: 'full',
 }
 
 const KEY = 'combo-lab-display-v2'

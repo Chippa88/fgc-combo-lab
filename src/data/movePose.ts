@@ -1,6 +1,7 @@
 import type { MoveData } from './frameData'
 import type { GameId, TrialStep } from '../engine/types'
 import type { PlayerSide } from '../engine/sides'
+import type { MartialArchetypeId, MoveVisualSpec } from '../stage/moveVisualMapper'
 
 export const POSE_IDS = [
   'idle',
@@ -127,6 +128,50 @@ export function classifyPose(move: MoveData, gameId: GameId, step?: TrialStep): 
   if (strength === 'heavy') return 'stand_heavy'
   if (move.category === 'special') return 'stand_heavy'
   return 'stand_medium'
+}
+
+const ARCHETYPE_POSE: Record<MartialArchetypeId, PoseId> = {
+  stand_light: 'stand_light',
+  stand_medium: 'stand_medium',
+  stand_heavy: 'stand_heavy',
+  crouch_light: 'crouch_light',
+  crouch_medium: 'crouch_heavy',
+  crouch_heavy: 'crouch_heavy',
+  jump_light: 'jump_air',
+  jump_medium: 'jump_air',
+  jump_heavy: 'jump_air',
+  crouch_sweep: 'crouch_low_sweep',
+  low_poke: 'crouch_light',
+  overhead: 'overhead',
+  launcher: 'dp_rising_aa',
+  anti_air_uppercut: 'dp_rising_aa',
+  rising_dp: 'dp_rising_aa',
+  fireball_projectile: 'fireball_proj',
+  lunging_rush: 'rush_dash_special',
+  rekka_flurry: 'stand_medium',
+  spinning_kick: 'stand_heavy',
+  command_grab: 'command_grab_throw',
+  normal_throw: 'command_grab_throw',
+  parry_armor: 'stand_medium',
+  air_special: 'jump_air',
+  heat_drive_burst: 'rush_dash_special',
+  dash_step: 'rush_dash_special',
+  dive_kick: 'jump_air',
+  charge_special: 'stand_heavy',
+  unique_command: 'stand_medium',
+  teleport_warp: 'rush_dash_special',
+  install_stance: 'stand_medium',
+  counter_reversal: 'dp_rising_aa',
+  ground_slam: 'crouch_heavy',
+}
+
+export function poseIdFromArchetype(archetypeId: MartialArchetypeId): PoseId {
+  return ARCHETYPE_POSE[archetypeId]
+}
+
+export function poseIdFromSpec(spec: MoveVisualSpec): PoseId {
+  if (spec.superFinisherArchetype) return 'super_flash'
+  return poseIdFromArchetype(spec.archetypeId)
 }
 
 export function defenderPose(outcome: DefenderOutcome): PoseId {
