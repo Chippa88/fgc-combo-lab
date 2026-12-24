@@ -12,6 +12,8 @@ import {
 } from './coach'
 import { LENIENCY } from './leniency'
 import { chargeFinishOk, matchDirNeed, matchMotion, matchStance } from './motions'
+import { scaleChargeFrames, scaleWindow, type PracticeSpeed } from './practiceSpeed'
+import { formatTimingDelta, timingDelta } from './timingDelta'
 import type {
   ChargeState,
   FrameSnap,
@@ -25,14 +27,15 @@ export type StepResult =
   | { type: 'success'; message: string; justFrame?: boolean; frames: number }
   | { type: 'fail'; message: string }
 
-function windowFor(
+export function windowFor(
   step: TrialStep,
   prev: TrialStep | undefined,
   leniency: Leniency,
+  speed: PracticeSpeed = 100,
 ): { min: number; max: number } {
   const w = LENIENCY[leniency]
   const isCancel = Boolean(prev && (step.motion !== 'none' || prev.motion === 'none'))
-  const max = step.windowMax ?? (isCancel ? w.cancelMax : w.linkMax)
+  const max = scaleWindow(step.windowMax ?? (isCancel ? w.cancelMax : w.linkMax), speed)
   const min = step.windowMin ?? w.earlyMin
   return { min, max }
 }
@@ -64,8 +67,10 @@ export function evaluateStep(args: {
   lastSuccessFrame: number | null
   leniency: Leniency
   airborne?: boolean
+  practiceSpeed?: PracticeSpeed
 }): StepResult {
   const { step, prev, game, snaps, charge, lastSuccessFrame, leniency } = args
+  const speed = args.practiceSpeed ?? 100
   const snap = snaps[snaps.length - 1]
   if (!snap) return { type: 'pending' }
 
@@ -73,12 +78,13 @@ export function evaluateStep(args: {
 
   const timed = lastSuccessFrame !== null
   const elapsed = timed ? snap.frame - lastSuccessFrame : 0
-  const win = windowFor(step, prev, leniency)
+  const win = windowFor(step, prev, leniency, speed)
 
   if (timed && elapsed > win.max) {
+    const delta = timingDelta(elapsed, win.min, win.max)
     return {
       type: 'fail',
-      message: tooLate(elapsed, prev?.name ?? 'the last move', step.name),
+      message: `${tooLate(elapsed, prev?.name ?? 'the last move', step.name)}${delta ? ` · ${formatTimingDelta(delta)}` : ''}`,
     }
   }
 
@@ -116,7 +122,11 @@ export function evaluateStep(args: {
   }
 
   if (timed && elapsed < win.min) {
-    return { type: 'fail', message: tooEarly(elapsed, step.name) }
+    const delta = timingDelta(elapsed, win.min, win.max)
+    return {
+      type: 'fail',
+      message: `${tooEarly(elapsed, step.name)}${delta ? ` · ${formatTimingDelta(delta)}` : ''}`,
+    }
   }
 
   if (step.air === 'air' && !args.airborne) {
@@ -147,11 +157,12 @@ export function evaluateStep(args: {
   }
 
   if (step.chargeDir && step.chargeFrames) {
+    const need = scaleChargeFrames(step.chargeFrames, speed)
     const have = chargeAvailable(charge, step.chargeDir)
-    if (have < step.chargeFrames) {
+    if (have < need) {
       return {
         type: 'fail',
-        message: chargeShort(have, step.chargeFrames, step.chargeDir),
+        message: chargeShort(have, need, step.chargeDir),
       }
     }
   }

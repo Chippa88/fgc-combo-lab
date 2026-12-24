@@ -20,7 +20,7 @@ export interface Settings {
   gameId: GameId
   characterId: string
   trialId: string
-  mode: 'trials' | 'lab' | 'custom' | 'moves' | 'rehearsal' | 'legendary' | 'boss' | 'movedex' | 'stats'
+  mode: 'trials' | 'lab' | 'custom' | 'moves' | 'rehearsal' | 'legendary' | 'boss' | 'movedex' | 'stats' | 'profile'
   preset: PresetId
   wasdUp: boolean
   socd: SocdMode
@@ -77,7 +77,7 @@ function read<T>(key: string, fallback: T): T {
 export function loadSettings(): Settings {
   const settings = read(SETTINGS_KEY, DEFAULT_SETTINGS)
   if (!GAME_IDS.includes(settings.gameId)) return DEFAULT_SETTINGS
-  const modes = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss', 'movedex', 'stats']
+  const modes = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss', 'movedex', 'stats', 'profile']
   if (!modes.includes(settings.mode)) settings.mode = 'trials'
   return settings
 }

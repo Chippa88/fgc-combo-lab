@@ -25,12 +25,13 @@ interface Props {
   runs: LeaderboardEntry[]
   profile: PlayerProfile
   onImport: (mastery: MasteryState) => void
+  onOpenProfile?: () => void
 }
 
 const CONTROLLERS: Array<ControllerType | 'all'> = ['all', 'Hitbox', 'Fightstick', 'Gamepad', 'Keyboard']
 const CATEGORIES: Array<MasteryEntryType | 'all'> = ['all', 'move', 'bnb', 'legendary', 'trial']
 
-export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props) {
+export function StatsPanel({ stealth, mastery, runs, profile, onImport, onOpenProfile }: Props) {
   const [lens, setLens] = useState<'ability' | 'hardwork'>('ability')
   const [filters, setFilters] = useState<StatFilters>({
     gameId: 'all',
@@ -81,6 +82,11 @@ export function StatsPanel({ stealth, mastery, runs, profile, onImport }: Props)
       <header>
         <p className="kicker">{stealth ? 'Metrics' : 'Stats / Profile'}</p>
         <h1>{stealth ? 'Performance sheet' : `${profile.tag} · Player Card`}</h1>
+        {onOpenProfile && (
+          <button type="button" data-testid="stats-open-profile" onClick={onOpenProfile}>
+            {stealth ? 'Open card' : 'View public profile'}
+          </button>
+        )}
       </header>
       <div className="seg" data-testid="stats-lens">
         <button

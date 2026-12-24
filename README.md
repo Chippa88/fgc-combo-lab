@@ -90,12 +90,30 @@ Use **Account** to edit a local player tag and controller badge. When Supabase i
 1. Create a Supabase project.
 2. Enable Google, GitHub, and Discord under Authentication → Providers, and keep Email magic links on.
 3. Run `supabase/migrations/001_accounts_movedex_leaderboards.sql` in the SQL editor.
-4. Copy `.env.example` to `.env.local` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
-5. Restart `npm run dev`.
+4. Run `supabase/migrations/003_pro_lab_profiles_tournaments_badges.sql`.
+5. Copy `.env.example` to `.env.local` and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
+6. Restart `npm run dev`.
 
 If those env vars are empty, the app stays fully offline. The Account modal shows local profile editing and the setup steps above.
 
 Apply `supabase/migrations/002_hardening.sql` after `001`, then deploy `supabase/functions/submit-boss-rush-run`. Direct client inserts into `boss_rush_runs` are revoked so authenticated runs go through that function.
+
+### Pro Lab training upgrades
+
+The trainer HUD adds compact, toggleable Pro Lab tools. Stealth Mode keeps every new control neutral and mutes the rhythm track.
+
+- **P1 / P2** mirrors horizontal directions in the evaluator and notation hints. Rehearsal can **Alternate Sides** after each clean rep and tracks P1 / P2 streaks separately.
+- Missed cancel/link windows show an exact signed delta such as `-2f early` or `+3f late`.
+- **Play Rhythm** runs a 3-beat count-in, then clicks on the active combo's step timing.
+- **50% / 75% / 100%** practice speed widens cancel, link, and charge windows. Non-100% runs are badged `Practice Speed` and never award `★★ JUST FRAME` or submit Boss Rush leaderboard times.
+- **Hit-Confirm Drill** flashes HIT or BLOCK on the starter. Finish the combo on HIT; stop safely on BLOCK or the trainer flags `Punished on Block!`.
+- The Custom Combo Builder accepts numpad routes such as `2MK > DR > 5HP > 236MK`, saves Public or Private, and copies a `?combo=` share link.
+
+### Public profiles, tournaments, and kudos
+
+Open **Profile**, a Stats/Account link, a leaderboard handle, or `?profile=<handle>`. Profiles show the controller badge, Move-Dex mastery tier, Ability vs Hard Work highlights, public custom combos with **Drill This Combo**, and tournament history. Tournament links must be `https://`. Profiles and combos have **no public comments**.
+
+Players can send curated positive badges (**GGs**, **Lab Monster**, **Clean Execution**, **Optimal Tech**, **Helpful Coach**, **Tournament Grinder**, **Clutch**, **Respect**). Only badge icons and counts are public. An optional private coaching note (max 240 characters) stays in the recipient's Inbox, with **Hide Note** and **Mute Sender**. Apply `supabase/migrations/003_pro_lab_profiles_tournaments_badges.sql` after `002`. Offline mode keeps a local demo for your profile, tournament logs, and sending/receiving badges.
 
 ### Step 2.5 Lab Basics
 

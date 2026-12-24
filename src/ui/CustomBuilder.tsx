@@ -1,133 +1,97 @@
-import { useState } from 'react'
-import type { GameDef, MotionId, TrialDef, TrialStep } from '../engine/types'
+import { useMemo, useState } from 'react'
+import { comboShareUrl, parseComboNotation, trialFromNotation } from '../data/comboShare'
+import type { GameDef, GameId, TrialDef } from '../engine/types'
 
 interface Props {
   game: GameDef
+  gameId: GameId
+  characterId: string
   trials: TrialDef[]
-  onSave: (trial: TrialDef) => void
+  stealth: boolean
+  onSave: (trial: TrialDef, meta: { notation: string; isPublic: boolean }) => void
   onDelete: (id: string) => void
   onPick: (id: string) => void
   activeId: string
 }
 
-const MOTIONS: MotionId[] = [
-  'none',
-  'qcf',
-  'qcb',
-  'dp',
-  'hcf',
-  'dd',
-  'chargeBack',
-  'chargeDown',
-  'ewgf',
-  'qcf2',
-  'ff',
-]
-
-export function CustomBuilder({ game, trials, onSave, onDelete, onPick, activeId }: Props) {
+export function CustomBuilder({
+  game,
+  gameId,
+  characterId,
+  trials,
+  stealth,
+  onSave,
+  onDelete,
+  onPick,
+  activeId,
+}: Props) {
   const [name, setName] = useState('My BnB')
-  const [steps, setSteps] = useState<TrialStep[]>([
-    {
-      id: 's1',
-      name: 'cr.MK',
-      notation: '↓ + MK',
-      motion: 'none',
-      buttons: [game.buttons[game.buttons.length - 2]?.id ?? game.buttons[0].id],
-      stance: 'crouch',
-      dirNeed: 'down',
-    },
-  ])
-
-  const addStep = () => {
-    setSteps((prev) => [
-      ...prev,
-      {
-        id: `s${prev.length + 1}`,
-        name: 'Special',
-        notation: '↓↘→ + P',
-        motion: 'qcf',
-        buttons: [game.buttons[0].id],
-      },
-    ])
-  }
-
-  const update = (index: number, patch: Partial<TrialStep>) => {
-    setSteps((prev) => prev.map((s, i) => (i === index ? { ...s, ...patch } : s)))
-  }
+  const [notation, setNotation] = useState('2MK > DR > 5HP > 236MK')
+  const [isPublic, setIsPublic] = useState(false)
+  const [copied, setCopied] = useState(false)
+  const preview = useMemo(() => parseComboNotation(game, notation), [game, notation])
 
   return (
     <section className="builder" data-testid="custom-builder">
-      <h2>Custom combo builder</h2>
+      <h2>{stealth ? 'User script' : 'Custom Combo Builder'}</h2>
       <label>
-        Trial name
+        {stealth ? 'Name' : 'Trial name'}
         <input value={name} onChange={(e) => setName(e.target.value)} data-testid="custom-name" />
       </label>
-      {steps.map((step, i) => (
-        <div className="step-edit" key={step.id}>
-          <input
-            value={step.name}
-            onChange={(e) => update(i, { name: e.target.value })}
-            placeholder="Move name"
-          />
-          <input
-            value={step.notation}
-            onChange={(e) => update(i, { notation: e.target.value })}
-            placeholder="Notation"
-          />
-          <select
-            value={step.motion}
-            onChange={(e) => update(i, { motion: e.target.value as MotionId })}
-          >
-            {MOTIONS.map((m) => (
-              <option key={m} value={m}>
-                {m}
-              </option>
-            ))}
-          </select>
-          <select
-            value={step.buttons[0] ?? ''}
-            onChange={(e) => update(i, { buttons: [e.target.value] })}
-          >
-            {[...game.buttons, ...game.macros].map((b) => (
-              <option key={b.id} value={b.id}>
-                {b.short}
-              </option>
-            ))}
-          </select>
-          <input
-            type="number"
-            min={0}
-            placeholder="Charge f"
-            value={step.chargeFrames ?? ''}
-            onChange={(e) =>
-              update(i, {
-                chargeFrames: e.target.value ? Number(e.target.value) : undefined,
-                chargeDir: step.motion === 'chargeDown' ? 'down' : 'back',
-              })
-            }
-          />
-        </div>
-      ))}
+      <label>
+        {stealth ? 'Sequence' : 'Numpad notation'}
+        <textarea
+          data-testid="custom-notation"
+          value={notation}
+          onChange={(e) => setNotation(e.target.value)}
+          placeholder="2MK > DR > 5HP > 236MK"
+        />
+      </label>
+      <ol className="combo-preview" data-testid="custom-preview">
+        {preview.map((step) => (
+          <li key={step.id}>
+            {step.notation}
+            {step.motion !== 'none' ? ` · ${step.motion}` : ''}
+          </li>
+        ))}
+      </ol>
+      <label className="check-row">
+        <input
+          type="checkbox"
+          data-testid="custom-public"
+          checked={isPublic}
+          onChange={(e) => setIsPublic(e.target.checked)}
+        />
+        {stealth ? 'Visible on card' : 'Public on profile'}
+      </label>
       <div className="builder-actions">
-        <button type="button" onClick={addStep}>
-          Add step
-        </button>
         <button
           type="button"
           data-testid="custom-save"
-          onClick={() =>
-            onSave({
-              id: `custom-${Date.now()}`,
-              name,
-              difficulty: 'Medium',
-              summary: 'Custom trial',
-              steps,
+          onClick={() => {
+            const trial = trialFromNotation(game, name, notation, {
+              gameId,
+              characterId,
             })
-          }
+            onSave(trial, { notation, isPublic })
+          }}
         >
-          Save trial
+          {stealth ? 'Save' : 'Save trial'}
+        </button>
+        <button
+          type="button"
+          data-testid="custom-share"
+          onClick={async () => {
+            const url = comboShareUrl({ gameId, characterId, name, notation })
+            await navigator.clipboard.writeText(url)
+            setCopied(true)
+            window.setTimeout(() => setCopied(false), 1200)
+          }}
+        >
+          {stealth ? 'Copy link' : 'Copy shareable link'}
         </button>
       </div>
+      {copied && <p className="hint">{stealth ? 'Copied' : 'Share link copied.'}</p>}
       <ul className="custom-list">
         {trials.map((t) => (
           <li key={t.id}>
@@ -139,7 +103,7 @@ export function CustomBuilder({ game, trials, onSave, onDelete, onPick, activeId
               {t.name}
             </button>
             <button type="button" onClick={() => onDelete(t.id)}>
-              Delete
+              {stealth ? 'Drop' : 'Delete'}
             </button>
           </li>
         ))}

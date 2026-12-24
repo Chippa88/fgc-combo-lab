@@ -15,9 +15,10 @@ interface Props {
   profile: PlayerProfile
   onClose: () => void
   onProfile: (profile: PlayerProfile) => void
+  onOpenPublicProfile?: () => void
 }
 
-export function AccountModal({ open, stealth, auth, profile, onClose, onProfile }: Props) {
+export function AccountModal({ open, stealth, auth, profile, onClose, onProfile, onOpenPublicProfile }: Props) {
   const [email, setEmail] = useState('')
   const [message, setMessage] = useState('')
   if (!open) return null
@@ -118,6 +119,11 @@ export function AccountModal({ open, stealth, auth, profile, onClose, onProfile 
               Sign out
             </button>
           </div>
+        )}
+        {onOpenPublicProfile && (
+          <button type="button" data-testid="account-open-profile" onClick={onOpenPublicProfile}>
+            {stealth ? 'Open card' : 'View public profile'}
+          </button>
         )}
         <p className="hint">
           {isSupabaseConfigured()
