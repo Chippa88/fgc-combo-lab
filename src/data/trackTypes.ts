@@ -9,7 +9,16 @@ export interface TrackStepHint extends MoveHint {
   id: string
 }
 
-export interface BnbTrackEntry {
+export type TrialTier = 'bronze' | 'silver' | 'gold' | 'master'
+
+export interface TrialMetaFields {
+  tier?: TrialTier
+  role?: string
+  patchVersion?: string
+  sourceUrl?: string
+}
+
+export interface BnbTrackEntry extends TrialMetaFields {
   rank: number
   gameId: GameId
   characterId: string
@@ -31,6 +40,10 @@ export interface LegendaryTrackEntry {
   originNote: string
   youtubeQuery: string
   steps: TrackStepHint[]
+  role?: string
+  patchVersion?: string
+  sourceUrl?: string
+  trialTier?: TrialTier
 }
 
 export interface ResolvedTrackTrial {

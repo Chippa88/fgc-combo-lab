@@ -1,3 +1,5 @@
+import { playHitSfx, playSfx, setSfxVolume, sfxAudible } from './sfxEngine'
+
 let ctx: AudioContext | null = null
 let master: GainNode | null = null
 let compressor: DynamicsCompressorNode | null = null
@@ -33,6 +35,7 @@ function bus(ac: AudioContext): AudioNode {
 
 export function setMasterVolume(value: number) {
   masterVolume = Math.max(0, Math.min(1, value))
+  setSfxVolume(masterVolume)
   if (master) master.gain.value = masterVolume
 }
 
@@ -86,10 +89,6 @@ function playSine(
 
 export function playTone(kind: 'ok' | 'fail' | 'clear', enabled: boolean) {
   if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
   if (kind === 'fail') {
     playDrop(true)
     return
@@ -98,91 +97,44 @@ export function playTone(kind: 'ok' | 'fail' | 'clear', enabled: boolean) {
     playConnected(true)
     return
   }
-  playSine(ac, now, 420, 0.08, 0.05)
+  playSfx('ui_confirm', true)
 }
 
 export function playStepHit(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  playNoiseBurst(ac, now, 0.018, 2400, 0.08)
-  playSine(ac, now, 140, 0.035, 0.07)
+  playHitSfx('medium', enabled)
 }
 
 export function playConnected(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  playSine(ac, now, 523.25, 0.12, 0.06)
-  playSine(ac, now + 0.09, 783.99, 0.16, 0.06)
+  playSfx('combo_step', enabled)
 }
 
 export function playJustFrame(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  playNoiseBurst(ac, now, 0.015, 4200, 0.09)
-  playSine(ac, now, 659.25, 0.08, 0.05)
-  playSine(ac, now + 0.06, 987.77, 0.08, 0.05)
-  playSine(ac, now + 0.12, 1318.51, 0.14, 0.055)
+  playSfx('hit_medium', enabled)
+  playSfx('frame_clean', enabled)
 }
 
 export function playGuardBlock(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  playNoiseBurst(ac, now, 0.028, 420, 0.07)
-  playSine(ac, now, 90, 0.05, 0.06, 'triangle')
+  playSfx('block', enabled)
 }
 
 export function playWhiff(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  playNoiseBurst(ac, now, 0.045, 1800, 0.035)
-  playSine(ac, now, 620, 0.04, 0.02)
+  playSfx('whiff', enabled)
 }
 
 export function playSuperFlash(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  playSine(ac, now, 392, 0.09, 0.05)
-  playSine(ac, now + 0.05, 587.33, 0.12, 0.05)
-  playSine(ac, now + 0.11, 784, 0.16, 0.045)
+  playSfx('super_freeze', enabled)
 }
 
 export function playDrop(enabled: boolean) {
-  if (!enabled) return
-  const ac = audio()
-  if (!ac) return
-  resume(ac)
-  const now = ac.currentTime
-  const osc = ac.createOscillator()
-  const gain = envGain(ac, now, 0.07, 0.12)
-  osc.type = 'sine'
-  osc.frequency.setValueAtTime(140, now)
-  osc.frequency.exponentialRampToValueAtTime(75, now + 0.1)
-  osc.connect(gain)
-  gain.connect(bus(ac))
-  osc.start(now)
-  osc.stop(now + 0.13)
+  playSfx('drop', enabled)
+}
+
+export function playTrialClear(enabled: boolean) {
+  playSfx('trial_clear', enabled)
 }
 
 export function playClick(enabled: boolean, accent = false) {
-  if (!enabled) return
+  if (!enabled || !sfxAudible()) return
   const ac = audio()
   if (!ac) return
   resume(ac)
@@ -225,7 +177,7 @@ export function playRhythmTrack(
   stepOffsetsMs: number[],
   onEnded?: () => void,
 ): () => void {
-  if (!enabled) return () => undefined
+  if (!enabled || !sfxAudible()) return () => undefined
   const ac = audio()
   if (!ac) {
     onEnded?.()

@@ -1,5 +1,16 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { playDrop, playJustFrame, playConnected, playRhythmTrack, playStepHit, playGuardBlock, playWhiff, playSuperFlash } from './audio/sfx'
+import { playDrop, playJustFrame, playConnected, playRhythmTrack, playStepHit, playGuardBlock, playWhiff, playSuperFlash, playTrialClear } from './audio/sfx'
+import {
+  audioModeLabel,
+  cycleAudioMode,
+  getSfxEngineState,
+  playHitSfx,
+  playSfx,
+  setAudioMode,
+  setStealthAudioLock,
+  toggleQuickMute,
+  type AudioMode,
+} from './audio/sfxEngine'
 import {
   applyStageResult,
   findStageTrial,
@@ -36,10 +47,12 @@ import { type CharacterDef, type GameId, type LegendaryTier, type TrialDef } fro
 import type { MoveDexEntry } from './data/movedex'
 import { GamepadState, mergeInputs } from './input/gamepad'
 import {
+  isTypingTarget,
   loadTrainerHotkeys,
   resolveTrainerHotkey,
   shouldSuppressTab,
 } from './input/hotkeys'
+import { getVisualProfile } from './stage/moveVisualMapper'
 import { KeyboardState } from './input/keyboard'
 import {
   defaultGamepad,
@@ -78,6 +91,7 @@ import {
   type AuthSnapshot,
 } from './storage/cloud'
 import {
+  formatTime,
   leaderboardAdapter,
   loadProfile,
   saveProfile,
@@ -187,6 +201,7 @@ export default function App() {
     return { ...loaded, preset: loadPreset(loaded.gameId, loaded.preset) }
   })
   const [display, setDisplay] = useState<DisplaySettings>(() => loadDisplay())
+  const [audioMode, setAudioModeState] = useState<AudioMode>(() => getSfxEngineState().mode)
   const [displayOpen, setDisplayOpen] = useState(false)
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress())
   const [custom, setCustom] = useState<TrialDef[]>(() => loadCustom())
@@ -329,6 +344,9 @@ export default function App() {
   useEffect(() => {
     settingsRef.current = settings
     saveSettings(settings)
+    setStealthAudioLock(settings.stealth)
+    if (settings.stealth) setAudioModeState(getSfxEngineState().priorMode)
+    else setAudioModeState(getSfxEngineState().mode)
     document.body.classList.toggle('stealth', settings.stealth)
     document.title = settings.stealth
       ? 'Keystroke Latency & Input Diagnostics'
@@ -550,9 +568,15 @@ export default function App() {
       } else if (event.kind === 'electric') playJustFrame(audioOn)
       else if (engine.hitFlash === 'block') playGuardBlock(audioOn)
       else {
-        playStepHit(audioOn)
         const step = engine.activeTrial?.steps[Math.max(0, engine.trial.stepIndex - 1)]
-        if (step && /236236|214214|super/i.test(`${step.notation} ${step.name}`)) {
+        const text = `${step?.notation ?? ''} ${step?.name ?? ''}`
+        if (/236236|214214|super/i.test(text)) playHitSfx('super', audioOn)
+        else if (/launcher|623|uppercut|shoryu/i.test(text)) playSfx('launcher', audioOn)
+        else if (/HP|HK|4|H\b/i.test(text)) playHitSfx('heavy', audioOn)
+        else if (/LP|LK|1|P\b/i.test(text)) playHitSfx('light', audioOn)
+        else playStepHit(audioOn)
+        playSfx('combo_step', audioOn)
+        if (step && /236236|214214|super/i.test(text)) {
           playSuperFlash(audioOn)
         }
       }
@@ -716,6 +740,7 @@ export default function App() {
       if (ok) {
         if (grade?.grade === 'perfect') playJustFrame(s.audio && displayRef.current.audio)
         else playConnected(s.audio && displayRef.current.audio)
+        playTrialClear(s.audio && displayRef.current.audio)
       } else playDrop(s.audio && displayRef.current.audio)
       if (ok) meterPlayheadRef.current = 0
       if (rearmTimerRef.current) window.clearTimeout(rearmTimerRef.current)
@@ -736,6 +761,13 @@ export default function App() {
       )
       if (shouldSuppressTab(e, practiceActive)) {
         e.preventDefault()
+        return
+      }
+      if (e.code === 'KeyM' && !isTypingTarget(e.target) && !capturing) {
+        e.preventDefault()
+        const next = toggleQuickMute()
+        setAudioModeState(next)
+        setSettings((s) => ({ ...s, audio: next !== 'mute' }))
         return
       }
       const action = resolveTrainerHotkey(e, trainerHotkeys.current, {
@@ -1098,6 +1130,7 @@ export default function App() {
     <div
       className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''} ${isTrainMode(settings.mode) ? 'has-train-subnav' : ''}`}
       data-testid="app-root"
+      data-game={settings.gameId}
       style={{ ['--game-accent' as string]: stealth ? '#6a6a6a' : gameAccent(settings.gameId) }}
     >
       <header className="top">
@@ -1131,9 +1164,12 @@ export default function App() {
                         : 'mode-profile'
                 }
                 className={primaryTabForMode(settings.mode) === tab.id ? 'on' : ''}
-                onClick={() => openPrimaryTab(tab.id)}
+                onClick={() => {
+                  playSfx('ui_confirm', settings.audio && display.audio)
+                  openPrimaryTab(tab.id)
+                }}
               >
-                {stealth ? tab.stealth : tab.label}
+                <span className="tab-label">{stealth ? tab.stealth : tab.label}</span>
               </button>
             ))}
           </div>
@@ -1174,6 +1210,42 @@ export default function App() {
               Coach
             </button>
           )}
+          <div className="quick-pills" data-testid="quick-pills">
+            <button
+              type="button"
+              className={`quick-pill${audioMode !== 'mute' ? ' on' : ''}`}
+              data-testid="audio-quick-pill"
+              onClick={() => {
+                const next = cycleAudioMode()
+                setAudioModeState(next)
+                setSettings((s) => ({ ...s, audio: next !== 'mute' }))
+                playSfx('ui_focus', next !== 'mute')
+              }}
+            >
+              {audioModeLabel(stealth ? 'mute' : audioMode, stealth)}
+            </button>
+            <button
+              type="button"
+              className={`quick-pill${display.cutInMode === 'full' ? ' on' : ''}`}
+              data-testid="display-quick-pill"
+              onClick={() =>
+                setDisplay((d) => ({
+                  ...d,
+                  cutInMode: d.cutInMode === 'full' ? 'fast' : d.cutInMode === 'fast' ? 'stealth' : 'full',
+                }))
+              }
+            >
+              {display.cutInMode === 'full'
+                ? stealth
+                  ? 'Full flash'
+                  : 'Full 28f'
+                : display.cutInMode === 'fast'
+                  ? stealth
+                    ? 'Short flash'
+                    : 'Fast 12f'
+                  : 'Stealth'}
+            </button>
+          </div>
           <DisplaySettingsPanel
             open={displayOpen}
             settings={display}
@@ -1435,7 +1507,7 @@ export default function App() {
                   key={t.id}
                   type="button"
                   data-testid={`trial-${t.id}`}
-                  className={activeTrial?.id === t.id ? 'on' : ''}
+                  className={`${activeTrial?.id === t.id ? 'on is-active' : ''} ${perfect ? 'is-mastered' : cleared ? 'is-cleared' : 'is-unplayed'}`}
                   onClick={() =>
                     setSettings((s) => ({
                       ...s,
@@ -1445,6 +1517,7 @@ export default function App() {
                   }
                 >
                   <span>
+                    {t.tier && !stealth ? <i className={`tier-badge ${t.tier}`}>{t.tier}</i> : null}
                     {perfect ? '★★ ' : cleared ? '★ ' : ''}
                     {t.characterName && !stealth ? `${t.characterName}: ` : ''}
                     {t.name}
@@ -1557,7 +1630,14 @@ export default function App() {
             stealth={stealth}
           />
           <div className="hud-layer hud-top">
-            <LiveHealthBars stealth={stealth} />
+            <LiveHealthBars
+              stealth={stealth}
+              gameLabel={game.shortName}
+              stanceLabel={getVisualProfile(settings.gameId).stance.replace('_', ' ').toUpperCase()}
+              streak={stats.streak}
+              timerLabel={rush && !rush.finished ? formatTime(Math.max(0, rushNow - rush.startedAt)) : '∞'}
+              timerPaused={false}
+            />
             {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
             <div className="hud-header-strip">
             <div className="trial-head">
@@ -1822,7 +1902,12 @@ export default function App() {
           }}
           onSocd={(socd) => setSettings((s) => ({ ...s, socd }))}
           onLeniency={(leniency) => setSettings((s) => ({ ...s, leniency }))}
-          onAudio={(audio) => setSettings((s) => ({ ...s, audio }))}
+          onAudio={(audio) => {
+            setSettings((s) => ({ ...s, audio }))
+            const next = audio ? (audioMode === 'bgm_sfx' ? 'bgm_sfx' : 'sfx') : 'mute'
+            setAudioMode(next)
+            setAudioModeState(next)
+          }}
           onStreak={(streakGoal) => setSettings((s) => ({ ...s, streakGoal }))}
           onListen={startListen}
           onClearKey={(slot) => setKeyboard((prev) => applyKeyBind(prev, slot, ''))}
