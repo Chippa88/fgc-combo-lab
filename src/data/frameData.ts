@@ -1,4 +1,5 @@
 import type { GameId } from '../engine/types'
+import { publicAssetUrl } from './publicUrl'
 
 export type MoveCategory = 'normal' | 'unique' | 'special' | 'super' | 'throw'
 
@@ -75,7 +76,7 @@ export async function loadRoster(game: GameId): Promise<GameRosterFile | null> {
   const cached = rosterCache.get(game)
   if (cached) return cached
   try {
-    const res = await fetch(`/data/${game}/roster.json`)
+    const res = await fetch(publicAssetUrl(`data/${game}/roster.json`))
     if (!res.ok) return null
     const data = (await res.json()) as GameRosterFile
     rosterCache.set(game, data)
@@ -93,7 +94,7 @@ export async function loadCharacterMoves(
   const cached = moveCache.get(key)
   if (cached) return cached
   try {
-    const res = await fetch(`/data/${game}/${characterId}.json`)
+    const res = await fetch(publicAssetUrl(`data/${game}/${characterId}.json`))
     if (!res.ok) return null
     const data = (await res.json()) as CharacterMovesFile
     const seen = new Map<string, number>()
@@ -111,7 +112,7 @@ export async function loadCharacterMoves(
 
 export async function loadCoverage(): Promise<CoverageFile | null> {
   try {
-    const res = await fetch('/data/coverage.json')
+    const res = await fetch(publicAssetUrl('data/coverage.json'))
     if (!res.ok) return null
     return (await res.json()) as CoverageFile
   } catch {
