@@ -181,7 +181,7 @@ button { cursor: pointer; }
 .check { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
 .rowline { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
 .binds { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 6px; }
-.binds button { display: flex; justify-content: space-between; }
+.binds button { display: flex; justify-content: space-between; gap: 8px; white-space: nowrap; }
 .binds button.capturing { border-color: var(--warn); }
 
 .builder { margin-top: 8px; }

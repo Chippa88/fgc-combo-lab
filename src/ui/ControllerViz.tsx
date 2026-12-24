@@ -85,7 +85,7 @@ export function ControllerViz({
             {game.macros.map((b) => (
               <span
                 key={b.id}
-                className={`atk macro ${held.includes(b.id) || (b.chord?.every((c) => held.includes(c)) ?? false) ? 'on' : ''}`}
+                className={`atk macro ${held.includes(b.id) || ((b.chord?.every((c) => held.includes(c)) ?? false) && (!b.chordAny?.length || b.chordAny.some((c) => held.includes(c)))) ? 'on' : ''}`}
               >
                 {b.short}
               </span>

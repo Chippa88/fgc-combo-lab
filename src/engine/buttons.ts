@@ -39,6 +39,7 @@ export function buttonsMatch(
         Boolean(macro.chordAny?.some((c) => snap.pressed.includes(c)))
       if (anyOk && pressedChord) return { ok: true }
     }
+    if (macro?.chordAny?.length) return { ok: false }
   }
 
   const needed = expandButtons(game, required)

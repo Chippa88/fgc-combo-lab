@@ -24,8 +24,17 @@ function twoxkoLab(): TrialDef[] {
     drill('lab-6s1', 'Forward special', '6S1 directional special.', [
       { id: 'a', name: '6S1', notation: '6S1', motion: 'none', buttons: ['S1'], dirNeed: 'forward' },
     ]),
+    drill('lab-4s1', 'Back special', '4S1 directional special.', [
+      { id: 'a', name: '4S1', notation: '4S1', motion: 'none', buttons: ['S1'], dirNeed: 'back' },
+    ]),
+    drill('lab-2s1', 'Down special 1', '2S1 directional special.', [
+      { id: 'a', name: '2S1', notation: '2S1', motion: 'none', buttons: ['S1'], dirNeed: 'down' },
+    ]),
     drill('lab-2s2', 'Down special', '2S2 directional special.', [
       { id: 'a', name: '2S2', notation: '2S2', motion: 'none', buttons: ['S2'], dirNeed: 'down' },
+    ]),
+    drill('lab-5s2', 'Neutral special 2', '5S2 directional special.', [
+      { id: 'a', name: '5S2', notation: '5S2', motion: 'none', buttons: ['S2'], dirNeed: 'neutral' },
     ]),
     drill('lab-js1', 'Air special', 'Jump, then j.S1.', [
       { id: 'a', name: 'Jump', notation: '8', motion: 'none', buttons: [], kind: 'jump', dirNeed: 'up' },

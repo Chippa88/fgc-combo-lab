@@ -67,7 +67,18 @@ export function prettyCode(code: string): string {
   if (!code) return '—'
   if (code.startsWith('Key')) return code.slice(3)
   if (code.startsWith('Digit')) return code.slice(5)
-  if (code.startsWith('Numpad')) return `Num ${code.slice(6)}`
+  if (code.startsWith('Numpad')) {
+    const tail = code.slice(6)
+    const short: Record<string, string> = {
+      Add: '+',
+      Subtract: '-',
+      Multiply: '*',
+      Divide: '/',
+      Decimal: '.',
+      Enter: 'Ent',
+    }
+    return `Num ${short[tail] ?? tail}`
+  }
   if (code === 'Space') return 'Space'
   if (code === 'ShiftLeft') return 'L Shift'
   if (code === 'ShiftRight') return 'R Shift'
