@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T01:42:54.981Z",
+  "fetchedAt": "2026-12-24T02:17:53.661Z",
   "games": {
     "sf6": {
       "source": "SuperCombo Wiki SF6_FrameData / SF6_CharacterData",
@@ -34,6 +34,61 @@
       "characters": 35,
       "moves": 2305,
       "movesWithFrameData": 2268,
+      "missingCharacters": []
+    },
+    "bbcf": {
+      "source": "Dustloop Wiki MoveData_BBCF / bbcfCharacters",
+      "characters": 38,
+      "moves": 2107,
+      "movesWithFrameData": 2075,
+      "missingCharacters": []
+    },
+    "mbtl": {
+      "source": "Mizuumi Wiki MBTL_MoveData",
+      "characters": 21,
+      "moves": 1230,
+      "movesWithFrameData": 1138,
+      "missingCharacters": []
+    },
+    "dbfz": {
+      "source": "Dustloop Wiki MoveData_DBFZ / dbfzCharacters",
+      "characters": 45,
+      "moves": 1965,
+      "movesWithFrameData": 1955,
+      "missingCharacters": []
+    },
+    "umvc3": {
+      "source": "SuperCombo Wiki UMVC3 character MoveData / AttackData-UMVC3 templates",
+      "characters": 50,
+      "moves": 1682,
+      "movesWithFrameData": 1682,
+      "missingCharacters": []
+    },
+    "usf4": {
+      "source": "SuperCombo Wiki Ultra Street Fighter IV character frame-data tables",
+      "characters": 44,
+      "moves": 3105,
+      "movesWithFrameData": 3105,
+      "missingCharacters": []
+    },
+    "mk1": {
+      "source": "SuperCombo Wiki MK1_FrameData / MK1_CharacterData",
+      "characters": 56,
+      "moves": 2753,
+      "movesWithFrameData": 2378,
+      "missingCharacters": [
+        "Cyrax (Kameo)",
+        "Kung Lao (Kameo)",
+        "Scorpion (Kameo)",
+        "Sektor (Kameo)",
+        "Sub-Zero (Kameo)"
+      ]
+    },
+    "tokon": {
+      "source": "Dustloop Wiki MoveData_MTFS / mtfsCharacters",
+      "characters": 22,
+      "moves": 1358,
+      "movesWithFrameData": 1287,
       "missingCharacters": []
     }
   }

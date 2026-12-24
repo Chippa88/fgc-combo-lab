@@ -261,6 +261,333 @@ export const BNB_TRACKS: Record<GameId, BnbTrackEntry[]> = {
       hint('c', '5H', '5H'),
     ]),
   ],
+  bbcf: [
+    track('bbcf', 1, 'ragna-the-bloodedge', 'Ragna the Bloodedge', 'Ragna rehearsal BnB', '5B, 5C, Hell\'s Fang.', [
+      hint('a', '5B', '5B'),
+      hint('b', '5C', '5C'),
+      hint('c', '214A', "Hell's Fang"),
+    ]),
+    track('bbcf', 2, 'jin-kisaragi', 'Jin Kisaragi', 'Jin rehearsal BnB', '5B, 5C, Fubuki.', [
+      hint('a', '5B', '5B'),
+      hint('b', '5C', '5C'),
+      hint('c', '623B', 'Fubuki'),
+    ]),
+    track('bbcf', 3, 'noel-vermillion', 'Noel Vermillion', 'Noel rehearsal BnB', '5B into Optic Barrel.', [
+      hint('a', '5B', '5B'),
+      hint('b', '236A', 'A Type XI: Optic Barrel'),
+    ]),
+    track('bbcf', 4, 'rachel-alucard', 'Rachel Alucard', 'Rachel rehearsal BnB', '5C into Tiny Lobelia.', [
+      hint('a', '5C', '5C'),
+      hint('b', '236A', 'Tiny Lobelia A'),
+    ]),
+    track('bbcf', 5, 'carl-clover', 'Carl Clover', 'Carl rehearsal BnB', '5C into Vivace.', [
+      hint('a', '5C', '5C'),
+      hint('b', '236A', 'A Vivace'),
+    ]),
+    track('bbcf', 6, 'hakumen', 'Hakumen', 'Hakumen rehearsal BnB', '5C into Gurren.', [
+      hint('a', '5C', '5C'),
+      hint('b', '214A', 'Gurren'),
+    ]),
+    track('bbcf', 7, 'nu-13', 'Nu-13', 'Nu rehearsal BnB', '5B, 5C gatling.', [
+      hint('a', '5B', '5B'),
+      hint('b', '5C', '5C'),
+    ]),
+    track('bbcf', 8, 'hazama', 'Hazama', 'Hazama rehearsal BnB', '5C into Bloody Fangs.', [
+      hint('a', '5C', '5C'),
+      hint('b', '236C', 'Bloody Fangs'),
+    ]),
+    track('bbcf', 9, 'naoto-kurogane', 'Naoto Kurogane', 'Naoto rehearsal BnB', '5C into Banishing Fang.', [
+      hint('a', '5C', '5C'),
+      hint('b', '236B', 'Banishing Fang'),
+    ]),
+    track('bbcf', 10, 'mai-natsume', 'Mai Natsume', 'Mai rehearsal BnB', '5C into Himeyuri.', [
+      hint('a', '5C', '5C'),
+      hint('b', '236A', 'A Himeyuri'),
+    ]),
+  ],
+  mbtl: [
+    track('mbtl', 1, 'shiki-tohno', 'Shiki Tohno', 'Shiki rehearsal BnB', '5B, 5C, 236A.', [
+      hint('a', '5B', '5B'),
+      hint('b', '5C', '5C'),
+      hint('c', '236A', '236A'),
+    ]),
+    track('mbtl', 2, 'ciel', 'Ciel', 'Ciel rehearsal BnB', '5B, 2C, 214B.', [
+      hint('a', '5B', '5B'),
+      hint('b', '2C', '2C'),
+      hint('c', '214B', '214B'),
+    ]),
+    track('mbtl', 3, 'aoko-aozaki', 'Aoko Aozaki', 'Aoko rehearsal BnB', '5B, 5C, 236A.', [
+      hint('a', '5B', '5B'),
+      hint('b', '5C', '5C'),
+      hint('c', '236A', '236A'),
+    ]),
+    track('mbtl', 4, 'red-arcueid', 'Red Arcueid', 'Red Arcueid rehearsal BnB', '5B, 2C, 236A.', [
+      hint('a', '5B', '5B'),
+      hint('b', '2C', '2C'),
+      hint('c', '236A', '236A'),
+    ]),
+    track('mbtl', 5, 'arcueid-brunestud', 'Arcueid Brunestud', 'Arcueid rehearsal BnB', '5A into 236A.', [
+      hint('a', '5A', '5A'),
+      hint('b', '236A', '236A'),
+    ]),
+    track('mbtl', 6, 'hisui', 'Hisui', 'Hisui rehearsal BnB', '2A, 2B, 236A.', [
+      hint('a', '2A', '2A'),
+      hint('b', '2B', '2B'),
+      hint('c', '236A', '236A'),
+    ]),
+    track('mbtl', 7, 'kohaku', 'Kohaku', 'Kohaku rehearsal BnB', '236A into 214A.', [
+      hint('a', '236A', '236A'),
+      hint('b', '214A', '214A'),
+    ]),
+    track('mbtl', 8, 'vlov-arkhangel', 'Vlov Arkhangel', 'Vlov rehearsal BnB', '5A, 2C, 214A.', [
+      hint('a', '5A', '5A'),
+      hint('b', '2C', '2C'),
+      hint('c', '214A', '214A'),
+    ]),
+    track('mbtl', 9, 'michael-roa-valdamjong', 'Michael Roa Valdamjong', 'Roa rehearsal BnB', '2A, 2B, 236A.', [
+      hint('a', '2A', '2A'),
+      hint('b', '2B', '2B'),
+      hint('c', '236A', '236A'),
+    ]),
+    track('mbtl', 10, 'saber', 'Saber', 'Saber rehearsal BnB', '236A into 214A.', [
+      hint('a', '236A', '236A'),
+      hint('b', '214A', '214A'),
+    ]),
+  ],
+  dbfz: [
+    track('dbfz', 1, 'cell', 'Cell', 'Cell rehearsal BnB', '2M, 5M, Rolling Crush.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '236L', 'L Rolling Crush'),
+    ]),
+    track('dbfz', 2, 'gohan-adult', 'Gohan (Adult)', 'Adult Gohan rehearsal BnB', '2M, 5M, Jet Uppercut.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '236L Level 0', 'L Jet Uppercut (Level 0)'),
+    ]),
+    track('dbfz', 3, 'vegito-ssgss', 'Vegito (SSGSS)', 'Vegito rehearsal BnB', '2M, 5M, Spiral Heel Shot.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '236L', 'L Spiral Heel Shot'),
+    ]),
+    track('dbfz', 4, 'gogeta-ssgss', 'Gogeta (SSGSS)', 'Gogeta rehearsal BnB', '2M, 5M, Soul Strike.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '236L', 'L Soul Strike'),
+    ]),
+    track('dbfz', 5, 'goku', 'Goku', 'Goku rehearsal BnB', '2M, 5M, 5H.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('dbfz', 6, 'vegeta', 'Vegeta', 'Vegeta rehearsal BnB', '2M, 5M, 5H.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('dbfz', 7, 'kid-buu', 'Kid Buu', 'Kid Buu rehearsal BnB', '2M, 5M, 5H.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('dbfz', 8, 'bardock', 'Bardock', 'Bardock rehearsal BnB', '2M, 5M, 5H.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('dbfz', 9, 'hit', 'Hit', 'Hit rehearsal BnB', '2M, 5M, 5H.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('dbfz', 10, 'goku-ultra-instinct', 'Goku (Ultra Instinct)', 'UI Goku rehearsal BnB', '2M, 5M, 5H.', [
+      hint('a', '2M', '2M'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+  ],
+  umvc3: [
+    track('umvc3', 1, 'magneto', 'Magneto', 'Magneto rehearsal BnB', '5M, 5H, Disruptor.', [
+      hint('a', '5M', 'Stand Medium'),
+      hint('b', '5H', 'Stand Heavy'),
+      hint('c', '236X', 'Electromagnetic Disruptor'),
+    ]),
+    track('umvc3', 2, 'dante', 'Dante', 'Dante rehearsal BnB', '5M, 5H, Crystal.', [
+      hint('a', '5M', 'Stand Medium'),
+      hint('b', '5H', 'Stand Heavy'),
+      hint('c', '236M', 'Crystal'),
+    ]),
+    track('umvc3', 3, 'zero', 'Zero', 'Zero rehearsal BnB', '5M, 5H, Ryuenjin.', [
+      hint('a', '5M', '5M'),
+      hint('b', '5H', '5H'),
+      hint('c', '623X', 'Ryuenjin'),
+    ]),
+    track('umvc3', 4, 'vergil', 'Vergil', 'Vergil rehearsal BnB', '5M, 5H, Judgment Cut.', [
+      hint('a', '5M', 'Stand Medium'),
+      hint('b', '5H', 'Stand Heavy'),
+      hint('c', '236X', 'Judgment Cut'),
+    ]),
+    track('umvc3', 5, 'doctor-doom', 'Doctor Doom', 'Doom rehearsal BnB', '5M into Plasma Beam.', [
+      hint('a', '5M', 'Stand Medium'),
+      hint('b', '236X', 'Plasma Beam'),
+    ]),
+    track('umvc3', 6, 'morrigan', 'Morrigan', 'Morrigan rehearsal BnB', 'Soul Fist into Shadow Blade.', [
+      hint('a', '236X', 'Soul Fist'),
+      hint('b', '623X', 'Shadow Blade'),
+    ]),
+    track('umvc3', 7, 'wolverine', 'Wolverine', 'Wolverine rehearsal BnB', 'Berserker Barrage into Tornado Claw.', [
+      hint('a', '236X', 'Berserker Barrage'),
+      hint('b', '623X', 'Tornado Claw'),
+    ]),
+    track('umvc3', 8, 'spencer', 'Spencer', 'Spencer rehearsal BnB', 'Launcher into Wire Grapple.', [
+      hint('a', 'S', 'Launcher/Special'),
+      hint('b', '236X', 'Wire Grapple'),
+    ]),
+    track('umvc3', 9, 'wesker', 'Wesker', 'Wesker rehearsal BnB', 'Cobra Strike into Ghost Butterfly.', [
+      hint('a', '236L', 'Cobra Strike'),
+      hint('b', '236M', 'Ghost Butterfly'),
+    ]),
+    track('umvc3', 10, 'phoenix', 'Phoenix', 'Phoenix rehearsal BnB', 'TK Shot into TK Overdrive.', [
+      hint('a', '236X', 'TK Shot'),
+      hint('b', '623X', 'TK Overdrive'),
+    ]),
+  ],
+  usf4: [
+    track('usf4', 1, 'evil-ryu', 'Evil Ryu', 'Evil Ryu rehearsal BnB', 'Crouch MK into Hadoken.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Hadoken', 'Hadoken'),
+    ]),
+    track('usf4', 2, 'c-viper', 'C. Viper', 'C. Viper rehearsal BnB', 'Crouch MK into Seismic Hammer.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Seismo', 'Seismic Hammer'),
+    ]),
+    track('usf4', 3, 'sakura', 'Sakura', 'Sakura rehearsal BnB', 'Crouch MK into Hadoken.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Hadoken (Lv1)', 'Hadoken'),
+    ]),
+    track('usf4', 4, 'yun', 'Yun', 'Yun rehearsal BnB', 'Crouch MK into Close MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Close MP', 'Close MP'),
+    ]),
+    track('usf4', 5, 'yang', 'Yang', 'Yang rehearsal BnB', 'Crouch MK into Close MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Close MP', 'Close MP'),
+    ]),
+    track('usf4', 6, 'akuma', 'Akuma', 'Akuma rehearsal BnB', 'Crouch MK into Close MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Close MP', 'Close MP'),
+    ]),
+    track('usf4', 7, 'elena', 'Elena', 'Elena rehearsal BnB', 'Crouch MK into Stand MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Stand MP', 'Stand MP'),
+    ]),
+    track('usf4', 8, 'ibuki', 'Ibuki', 'Ibuki rehearsal BnB', 'Crouch MK into Close MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Close MP', 'Close MP'),
+    ]),
+    track('usf4', 9, 'dudley', 'Dudley', 'Dudley rehearsal BnB', 'Crouch MK into Stand MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Stand MP', 'Stand MP'),
+    ]),
+    track('usf4', 10, 'makoto', 'Makoto', 'Makoto rehearsal BnB', 'Crouch MK into Stand MP.', [
+      hint('a', 'Crouch MK', 'Crouch MK'),
+      hint('b', 'Stand MP', 'Stand MP'),
+    ]),
+  ],
+  mk1: [
+    track('mk1', 1, 'johnny-cage', 'Johnny Cage', 'Johnny Cage rehearsal BnB', '1 into Shadow Kick.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF4', 'Shadow Kick'),
+    ]),
+    track('mk1', 2, 'kenshi', 'Kenshi', 'Kenshi rehearsal BnB', '1 into Soul Charge.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF2', 'Soul Charge'),
+    ]),
+    track('mk1', 3, 'scorpion', 'Scorpion', 'Scorpion rehearsal BnB', '1 into Spear.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'bf1', 'Spear'),
+    ]),
+    track('mk1', 4, 'smoke', 'Smoke', 'Smoke rehearsal BnB', '1 into Vicious Vapors.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF3', 'Vicious Vapors'),
+    ]),
+    track('mk1', 5, 'raiden', 'Raiden', 'Raiden rehearsal BnB', '1 into Electric Fly.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF3', 'Electric Fly'),
+    ]),
+    track('mk1', 6, 'liu-kang', 'Liu Kang', 'Liu Kang rehearsal BnB', '1 into Cosmic Flame.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF1', 'Cosmic Flame'),
+    ]),
+    track('mk1', 7, 'sub-zero', 'Sub-Zero', 'Sub-Zero rehearsal BnB', '1 into ice special.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF2', 'Back, Forward + Back Punch'),
+    ]),
+    track('mk1', 8, 'mileena', 'Mileena', 'Mileena rehearsal BnB', '1 into Straight Sai.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF1', 'Straight Sai'),
+    ]),
+    track('mk1', 9, 'reptile', 'Reptile', 'Reptile rehearsal BnB', '1 into Elbow Dash.', [
+      hint('a', '1', 'Standing Front Punch'),
+      hint('b', 'BF2', 'Elbow Dash'),
+    ]),
+    track('mk1', 10, 'ashrah', 'Ashrah', 'Ashrah rehearsal BnB', '1, 12 string.', [
+      hint('a', '1', "Heaven's Palm"),
+      hint('b', '12', 'Final Blessing'),
+    ]),
+  ],
+  tokon: [
+    track('tokon', 1, 'storm', 'Storm', 'Storm rehearsal BnB', '5M, 5H, Lightning Strike.', [
+      hint('a', '5M', '5M'),
+      hint('b', '5H', '5H'),
+      hint('c', '236L', 'L Lightning Strike'),
+    ]),
+    track('tokon', 2, 'spider-man', 'Spider-Man', 'Spider-Man rehearsal BnB', '5M, 5H, Web Shot.', [
+      hint('a', '5M', '5M'),
+      hint('b', '5H', '5H'),
+      hint('c', '236L', 'L Web Shot'),
+    ]),
+    track('tokon', 3, 'magneto', 'Magneto', 'Magneto rehearsal BnB', '5M, 5H, Magnetic Blast.', [
+      hint('a', '5M', '5M'),
+      hint('b', '5H', '5H'),
+      hint('c', '236L', 'L Magnetic Blast'),
+    ]),
+    track('tokon', 4, 'wolverine', 'Wolverine', 'Wolverine rehearsal BnB', '5M, 5H, X-Force.', [
+      hint('a', '5M', '5M'),
+      hint('b', '5H', '5H'),
+      hint('c', '236L', 'L X-Force'),
+    ]),
+    track('tokon', 5, 'iron-man', 'Iron Man', 'Iron Man rehearsal BnB', '5L, 5M, 5H.', [
+      hint('a', '5L', '5L'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('tokon', 6, 'captain-america', 'Captain America', 'Captain America rehearsal BnB', '5L, 5M, 2H.', [
+      hint('a', '5L', '5L'),
+      hint('b', '5M', '5M'),
+      hint('c', '2H', '2H'),
+    ]),
+    track('tokon', 7, 'doctor-doom', 'Doctor Doom', 'Doctor Doom rehearsal BnB', '5L, 5M, 5H.', [
+      hint('a', '5L', '5L'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('tokon', 8, 'star-lord', 'Star-Lord', 'Star-Lord rehearsal BnB', '5L, 5M, 5H.', [
+      hint('a', '5L', '5L'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+    track('tokon', 9, 'ms-marvel', 'Ms. Marvel', 'Ms. Marvel rehearsal BnB', '5L, 5M, 2H.', [
+      hint('a', '5L', '5L'),
+      hint('b', '5M', '5M'),
+      hint('c', '2H', '2H'),
+    ]),
+    track('tokon', 10, 'hulk', 'Hulk', 'Hulk rehearsal BnB', '5L, 5M, 5H.', [
+      hint('a', '5L', '5L'),
+      hint('b', '5M', '5M'),
+      hint('c', '5H', '5H'),
+    ]),
+  ],
 }
 
 export function bnbTracksFor(gameId: GameId): BnbTrackEntry[] {

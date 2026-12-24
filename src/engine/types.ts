@@ -1,6 +1,33 @@
 export type Dir = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
-export type GameId = 'sf6' | 'tekken8' | 'strive' | 'cotw' | '2xko'
+export type GameId =
+  | 'sf6'
+  | 'tekken8'
+  | 'strive'
+  | 'cotw'
+  | '2xko'
+  | 'bbcf'
+  | 'mbtl'
+  | 'dbfz'
+  | 'umvc3'
+  | 'usf4'
+  | 'mk1'
+  | 'tokon'
+
+export const GAME_IDS: GameId[] = [
+  'sf6',
+  'tekken8',
+  'strive',
+  'cotw',
+  '2xko',
+  'bbcf',
+  'mbtl',
+  'dbfz',
+  'umvc3',
+  'usf4',
+  'mk1',
+  'tokon',
+]
 
 export type SocdMode = 'neutral' | 'lastWin' | 'upPriority'
 

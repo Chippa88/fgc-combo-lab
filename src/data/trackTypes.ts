@@ -50,6 +50,13 @@ export const GAME_WIKI_SOURCE: Record<GameId, string> = {
   strive: 'Dustloop Wiki MoveData_GGST',
   cotw: 'Dream Cancel Wiki MoveData_COTW',
   '2xko': '2XKO Wiki FrameData / MoveInfo',
+  bbcf: 'Dustloop Wiki MoveData_BBCF',
+  mbtl: 'Mizuumi Wiki MBTL_MoveData',
+  dbfz: 'Dustloop Wiki MoveData_DBFZ',
+  umvc3: 'SuperCombo Wiki UMVC3 MoveData',
+  usf4: 'SuperCombo Wiki Ultra Street Fighter IV frame data',
+  mk1: 'SuperCombo Wiki MK1_FrameData',
+  tokon: 'Dustloop Wiki MoveData_MTFS',
 }
 
 export function youtubeSearchUrl(query: string): string {

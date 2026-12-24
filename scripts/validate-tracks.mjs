@@ -80,8 +80,8 @@ for (const entry of [...bnb, ...legendary]) {
 }
 
 console.log(`Checked ${bnb.length} BnB tracks and ${legendary.length} legendary trials, ${checked} hints.`)
-if (bnb.length !== 50) {
-  console.error(`Expected 50 BnB tracks, found ${bnb.length}`)
+if (bnb.length !== 120) {
+  console.error(`Expected 120 BnB tracks, found ${bnb.length}`)
   missing += 1
 }
 if (missing) {

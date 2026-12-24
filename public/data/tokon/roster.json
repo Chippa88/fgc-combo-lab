@@ -1,0 +1,139 @@
+{
+  "game": "tokon",
+  "source": "Dustloop Wiki MoveData_MTFS / mtfsCharacters",
+  "fetchedAt": "2026-12-24T02:16:00.769Z",
+  "characters": [
+    {
+      "id": "black-panther",
+      "name": "Black Panther",
+      "moveCount": 56,
+      "framedMoves": 52
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "moveCount": 53,
+      "framedMoves": 53
+    },
+    {
+      "id": "captain-america",
+      "name": "Captain America",
+      "moveCount": 66,
+      "framedMoves": 62
+    },
+    {
+      "id": "carnage",
+      "name": "Carnage",
+      "moveCount": 70,
+      "framedMoves": 70
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "moveCount": 60,
+      "framedMoves": 60
+    },
+    {
+      "id": "danger",
+      "name": "Danger",
+      "moveCount": 60,
+      "framedMoves": 60
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "moveCount": 76,
+      "framedMoves": 75
+    },
+    {
+      "id": "doctor-doom",
+      "name": "Doctor Doom",
+      "moveCount": 49,
+      "framedMoves": 48
+    },
+    {
+      "id": "ghost-rider",
+      "name": "Ghost Rider",
+      "moveCount": 82,
+      "framedMoves": 80
+    },
+    {
+      "id": "green-goblin",
+      "name": "Green Goblin",
+      "moveCount": 69,
+      "framedMoves": 64
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "moveCount": 54,
+      "framedMoves": 45
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "moveCount": 60,
+      "framedMoves": 56
+    },
+    {
+      "id": "loki",
+      "name": "Loki",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "magik",
+      "name": "Magik",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "magneto",
+      "name": "Magneto",
+      "moveCount": 61,
+      "framedMoves": 60
+    },
+    {
+      "id": "ms-marvel",
+      "name": "Ms. Marvel",
+      "moveCount": 51,
+      "framedMoves": 46
+    },
+    {
+      "id": "peni-parker",
+      "name": "Peni Parker",
+      "moveCount": 63,
+      "framedMoves": 63
+    },
+    {
+      "id": "phoenix-cyclops",
+      "name": "Phoenix Cyclops",
+      "moveCount": 65,
+      "framedMoves": 44
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "moveCount": 63,
+      "framedMoves": 62
+    },
+    {
+      "id": "star-lord",
+      "name": "Star-Lord",
+      "moveCount": 62,
+      "framedMoves": 58
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "moveCount": 50,
+      "framedMoves": 45
+    },
+    {
+      "id": "wolverine",
+      "name": "Wolverine",
+      "moveCount": 60,
+      "framedMoves": 56
+    }
+  ]
+}

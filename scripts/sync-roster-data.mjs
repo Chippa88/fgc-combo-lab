@@ -28,6 +28,9 @@ function stripHtml(value) {
   const text = String(value)
     .replace(/'{2,}/g, '')
     .replace(/\[\[(?:[^|\]]*\|)?([^\]]+)\]\]/g, '$1')
+    .replace(/\[\[Category:[^\]]+\]\]/gi, ' ')
+    .replace(/Category:[A-Za-z0-9 _-]+/g, ' ')
+    .replace(/\{\{[^}]+\}\}/g, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
@@ -43,7 +46,7 @@ function stripHtml(value) {
 function cleanField(value) {
   const text = stripHtml(value)
   if (!text) return null
-  if (text === '-' || text === '—' || text === '?' || text.toLowerCase() === 'n/a') {
+  if (text === '-' || text === '—' || text === '?' || text.toLowerCase() === 'n/a' || text.toLowerCase() === 'none') {
     return text === '-' || text === '—' ? text : null
   }
   return text
@@ -78,6 +81,48 @@ const ID_OVERRIDES = {
     Preecha: 'preecha',
     'Mai Shiranui': 'mai',
     'Terry Bogard': 'terry',
+  },
+  bbcf: {
+    'Ragna the Bloodedge': 'ragna-the-bloodedge',
+    'Carl Clover': 'carl-clover',
+    'Naoto Kurogane': 'naoto-kurogane',
+    'Rachel Alucard': 'rachel-alucard',
+  },
+  mbtl: {
+    'Shiki Tohno': 'shiki-tohno',
+    Ciel: 'ciel',
+    'Aoko Aozaki': 'aoko-aozaki',
+    'Red Arcueid': 'red-arcueid',
+  },
+  dbfz: {
+    Cell: 'cell',
+    'Gohan (Adult)': 'gohan-adult',
+    'Vegito (SSGSS)': 'vegito-ssgss',
+    'Gogeta (SSGSS)': 'gogeta-ssgss',
+  },
+  umvc3: {
+    Magneto: 'magneto',
+    Dante: 'dante',
+    Zero: 'zero',
+    Vergil: 'vergil',
+  },
+  usf4: {
+    'Evil Ryu': 'evil-ryu',
+    'C. Viper': 'c-viper',
+    Sakura: 'sakura',
+    Ryu: 'ryu',
+  },
+  mk1: {
+    'Johnny Cage': 'johnny-cage',
+    Kenshi: 'kenshi',
+    Scorpion: 'scorpion',
+    Smoke: 'smoke',
+  },
+  tokon: {
+    Storm: 'storm',
+    'Spider-Man': 'spider-man',
+    Magneto: 'magneto',
+    Wolverine: 'wolverine',
   },
 }
 
@@ -604,6 +649,502 @@ function parseLuaFrameData(lua) {
   return moves
 }
 
+function wikiTitle(name) {
+  return String(name).replaceAll(' ', '_')
+}
+
+function splitTemplateParams(body) {
+  const parts = []
+  let current = ''
+  let depth = 0
+  for (let i = 0; i < body.length; i += 1) {
+    const pair = body.slice(i, i + 2)
+    if (pair === '{{') {
+      depth += 1
+      current += pair
+      i += 1
+      continue
+    }
+    if (pair === '}}') {
+      depth = Math.max(0, depth - 1)
+      current += pair
+      i += 1
+      continue
+    }
+    if (body[i] === '|' && depth === 0) {
+      parts.push(current)
+      current = ''
+      continue
+    }
+    current += body[i]
+  }
+  parts.push(current)
+  return parts
+}
+
+function extractTemplates(wikitext, name) {
+  const needle = `{{${name}`
+  const out = []
+  let i = 0
+  while (i < wikitext.length) {
+    const start = wikitext.indexOf(needle, i)
+    if (start < 0) break
+    const after = wikitext[start + needle.length]
+    if (after && /[A-Za-z0-9_-]/.test(after)) {
+      i = start + needle.length
+      continue
+    }
+    let k = start + 2
+    let depth = 1
+    while (k < wikitext.length - 1 && depth > 0) {
+      const pair = wikitext.slice(k, k + 2)
+      if (pair === '{{') {
+        depth += 1
+        k += 2
+        continue
+      }
+      if (pair === '}}') {
+        depth -= 1
+        k += 2
+        continue
+      }
+      k += 1
+    }
+    out.push(wikitext.slice(start + 2, k - 2))
+    i = k
+  }
+  return out
+}
+
+function namedFields(templateBody) {
+  const fields = {}
+  const parts = splitTemplateParams(templateBody)
+  for (const part of parts.slice(1)) {
+    const m = part.match(/^\s*([A-Za-z0-9_]+)\s*=\s*([\s\S]*)$/)
+    if (m) fields[m[1].toLowerCase()] = m[2].trim()
+  }
+  return fields
+}
+
+const USF4_TOKENS = {
+  lp: 'LP',
+  mp: 'MP',
+  hp: 'HP',
+  lk: 'LK',
+  mk: 'MK',
+  hk: 'HK',
+  p: 'P',
+  k: 'K',
+  qcf: '236',
+  qcb: '214',
+  dp: '623',
+  hcf: '41236',
+  hcb: '63214',
+  ex: 'EX',
+  f: 'F',
+  b: 'B',
+  d: 'D',
+  u: 'U',
+  n: 'N',
+}
+
+function expandUsf4(value) {
+  if (!value) return ''
+  return String(value)
+    .replace(/\{\{\s*([A-Za-z0-9]+)\s*\}\}/g, (_, token) => USF4_TOKENS[token.toLowerCase()] ?? token)
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function parseUsf4Rows(wikitext) {
+  const rows = extractTemplates(wikitext, 'USFIVFrameDataRow')
+  const moves = []
+  for (const body of rows) {
+    const params = splitTemplateParams(body).slice(1)
+    const name = expandUsf4(params[0] || params[1] || '')
+    const notation = expandUsf4(params[4] || params[2] || name)
+    if (!name && !notation) continue
+    if (/^-+$/.test(name) && /^-+$/.test(notation)) continue
+    moves.push({
+      name: name || notation,
+      notation: notation || name,
+      damage: params[5],
+      guard: params[8],
+      cancel: params[9],
+      startup: params[10],
+      active: params[11],
+      recovery: params[12],
+      total: params[13],
+      onBlock: params[16],
+      onHit: params[17],
+      notes: params[18],
+    })
+  }
+  return moves
+}
+
+function parseUmvc3Moves(wikitext) {
+  const blocks = extractTemplates(wikitext, 'MoveData')
+  const moves = []
+  for (const body of blocks) {
+    const fields = namedFields(body)
+    const dataTemplates = extractTemplates(fields.data || body, 'AttackData-UMVC3')
+    const data = dataTemplates.length ? namedFields(dataTemplates[0]) : {}
+    const name = stripHtml(fields.name) || fields.input
+    const notation = stripHtml(fields.input) || name
+    if (!name && !notation) continue
+    moves.push({
+      name: name || notation,
+      notation: notation || name,
+      damage: data.damage,
+      guard: data.guard,
+      startup: data.startup,
+      active: data.active,
+      recovery: data.recovery,
+      onHit: data.onhit,
+      onBlock: data.onblock,
+      cancel: data.cancel,
+      notes: data.properties || data.description,
+      categoryHint: fields.input,
+    })
+  }
+  return moves
+}
+
+function mk1Notation(input) {
+  const text = stripHtml(input) || ''
+  return text.replace(/^S(?=[0-9djDJ])/, '')
+}
+
+function dustloopMoves(game, wikiName, rows) {
+  const id = characterId(game, wikiName)
+  return rows.map((row, i) =>
+    moveRecord({
+      id: `${id}-${row.input || i}`,
+      name: stripHtml(row.name) || row.input,
+      notation: row.input,
+      category: categorize(row.type, row.input, row.name),
+      startup: row.startup,
+      active: row.active,
+      recovery: row.recovery,
+      onHit: row.onHit,
+      onBlock: row.onBlock,
+      damage: row.damage,
+      guard: row.guard,
+      cancel: row.cancel,
+      notes: Array.isArray(row.notes) ? row.notes.join(' ') : row.notes,
+    }),
+  )
+}
+
+async function parseWikiPage(api, page) {
+  const url = `${api}?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json`
+  const data = await fetchJson(url)
+  return data.parse?.wikitext?.['*'] ?? ''
+}
+
+async function syncDustloopGame({ game, table, charTable, source, skipNames = [] }) {
+  await withChrome('https://www.dustloop.com/wiki/Main_Page', async (chrome) => {
+    const api = 'https://www.dustloop.com/wiki/api.php'
+    const fetchJsonFn = (url) => chrome.fetchJson(url)
+    const chars = await cargoAll(fetchJsonFn, api, charTable, 'name')
+    const skip = new Set(skipNames)
+    const names = [
+      ...new Set(
+        chars
+          .map((c) => c.name)
+          .filter((n) => n && !skip.has(n) && !String(n).includes('(Awakened)')),
+      ),
+    ]
+    const fieldSets = [
+      'chara,name,input,damage,guard,startup,active,recovery,onHit,onBlock,type,cancel,notes',
+      'chara,name,input,damage,guard,startup,active,recovery,onBlock,type,cancel,notes',
+      'chara,name,input,damage,guard,startup,active,recovery,onHit,onBlock,type,notes',
+      'chara,name,input,damage,guard,startup,active,recovery,onBlock,type,notes',
+    ]
+    let rows = []
+    let lastError
+    for (const fields of fieldSets) {
+      try {
+        rows = await cargoAll(fetchJsonFn, api, table, fields)
+        lastError = null
+        break
+      } catch (err) {
+        lastError = err
+      }
+    }
+    if (lastError) throw lastError
+    const byChar = new Map()
+    for (const row of rows) {
+      if (!row.chara || skip.has(row.chara)) continue
+      if (!byChar.has(row.chara)) byChar.set(row.chara, [])
+      byChar.get(row.chara).push(row)
+    }
+    const rosterNames = names.length ? names : [...byChar.keys()].sort()
+    const characters = rosterNames.map((wikiName) => ({
+      id: characterId(game, wikiName),
+      name: wikiName,
+      moves: dustloopMoves(game, wikiName, byChar.get(wikiName) ?? []),
+    }))
+    await writeGame(game, source, characters)
+  })
+}
+
+async function syncBbcf() {
+  await syncDustloopGame({
+    game: 'bbcf',
+    table: 'MoveData_BBCF',
+    charTable: 'bbcfCharacters',
+    source: 'Dustloop Wiki MoveData_BBCF / bbcfCharacters',
+  })
+}
+
+async function syncDbfz() {
+  await syncDustloopGame({
+    game: 'dbfz',
+    table: 'MoveData_DBFZ',
+    charTable: 'dbfzCharacters',
+    source: 'Dustloop Wiki MoveData_DBFZ / dbfzCharacters',
+  })
+}
+
+async function syncTokon() {
+  await syncDustloopGame({
+    game: 'tokon',
+    table: 'MoveData_MTFS',
+    charTable: 'mtfsCharacters',
+    source: 'Dustloop Wiki MoveData_MTFS / mtfsCharacters',
+    skipNames: ['Champion (Awakened)'],
+  })
+}
+
+async function syncMbtl() {
+  const source = 'Mizuumi Wiki MBTL_MoveData'
+  await withChrome('https://wiki.gbl.gg/w/Main_Page', async (chrome) => {
+    const api = 'https://wiki.gbl.gg/api.php'
+    const fetchJsonFn = (url) => chrome.fetchJson(url)
+    const rows = await cargoAll(
+      fetchJsonFn,
+      api,
+      'MBTL_MoveData',
+      'chara,moveId,name,input,damage,guard,startup,active,recovery,frameAdv,cancel,property',
+    )
+    const aliases = {
+      Mario: 'Mario Gallo Bestino',
+      Miyako: 'Miyako Arima',
+      MonteCristo: 'Monte Cristo',
+      Noel: 'Dead Apostle Noel',
+    }
+    const byChar = new Map()
+    for (const row of rows) {
+      if (!row.chara) continue
+      const wikiName = aliases[row.chara] ?? row.chara
+      if (!byChar.has(wikiName)) byChar.set(wikiName, [])
+      byChar.get(wikiName).push(row)
+    }
+    const characters = [...byChar.keys()].sort().map((wikiName) => {
+      const id = characterId('mbtl', wikiName)
+      const moves = (byChar.get(wikiName) ?? []).map((row, i) =>
+        moveRecord({
+          id: row.moveId || `${id}-${row.input || i}`,
+          name: stripHtml(row.name) || row.input,
+          notation: row.input,
+          category: categorize(row.input, row.input, row.name),
+          startup: row.startup,
+          active: row.active,
+          recovery: row.recovery,
+          onBlock: row.frameAdv,
+          damage: row.damage,
+          guard: row.guard,
+          cancel: row.cancel,
+          notes: row.property,
+        }),
+      )
+      return { id, name: wikiName, moves }
+    })
+    await writeGame('mbtl', source, characters)
+  })
+}
+
+async function syncUsf4() {
+  const api = 'https://wiki.supercombo.gg/api.php'
+  const source = 'SuperCombo Wiki Ultra Street Fighter IV character frame-data tables'
+  const chars = await cargoAll(fetchJson, api, 'USFIV_CharacterData', 'chara,name')
+  const skip = new Set(['Gen (Crane)', 'Gen (Mantis)', 'Hakan (Oiled)', 'Hakan (Unoiled)'])
+  const names = [...new Set(chars.map((c) => c.chara).filter((n) => n && !skip.has(n)))]
+  const characters = []
+  for (const wikiName of names) {
+    let parsed = []
+    try {
+      const wikitext = await parseWikiPage(api, `Ultra Street Fighter IV/${wikiTitle(wikiName)}`)
+      parsed = parseUsf4Rows(wikitext)
+    } catch (err) {
+      console.warn(`USF4 ${wikiName}: ${err.message}`)
+    }
+    const id = characterId('usf4', wikiName)
+    const moves = parsed.map((row, i) =>
+      moveRecord({
+        id: `${id}-${row.notation || i}`,
+        name: row.name,
+        notation: row.notation,
+        category: categorize(row.name, row.notation, row.name),
+        startup: row.startup,
+        active: row.active,
+        recovery: row.recovery,
+        total: row.total,
+        onHit: row.onHit,
+        onBlock: row.onBlock,
+        damage: row.damage,
+        guard: row.guard,
+        cancel: row.cancel,
+        notes: row.notes,
+      }),
+    )
+    characters.push({ id, name: wikiName, moves })
+    await sleep(60)
+  }
+  await writeGame('usf4', source, characters)
+}
+
+async function syncUmvc3() {
+  const api = 'https://wiki.supercombo.gg/api.php'
+  const source = 'SuperCombo Wiki UMVC3 character MoveData / AttackData-UMVC3 templates'
+  const chars = await cargoAll(fetchJson, api, 'UMVC3_CharacterData', 'chara')
+  const names = [
+    ...new Set(
+      chars
+        .map((c) => c.chara)
+        .filter((n) => n && !String(n).includes('(')),
+    ),
+  ]
+  const characters = []
+  for (const wikiName of names) {
+    let parsed = []
+    try {
+      const wikitext = await parseWikiPage(api, `UMVC3/${wikiTitle(wikiName)}`)
+      parsed = parseUmvc3Moves(wikitext)
+    } catch (err) {
+      console.warn(`UMvC3 ${wikiName}: ${err.message}`)
+    }
+    if (parsed.length === 0) {
+      try {
+        const cargoRows = await cargoAll(
+          fetchJson,
+          api,
+          'UMVC3_FrameData',
+          'chara,moveId,moveType,input,name,damage,startup,active,recovery,onHit,onBlock,guard,cancel',
+          { where: `chara="${wikiName}"` },
+        )
+        parsed = cargoRows.map((row) => ({
+          name: stripHtml(row.name) || row.input,
+          notation: row.input,
+          damage: row.damage,
+          guard: row.guard,
+          startup: row.startup,
+          active: row.active,
+          recovery: row.recovery,
+          onHit: row.onHit,
+          onBlock: row.onBlock,
+          cancel: row.cancel,
+        }))
+      } catch (err) {
+        console.warn(`UMvC3 cargo ${wikiName}: ${err.message}`)
+      }
+    }
+    const id = characterId('umvc3', wikiName)
+    const moves = parsed.map((row, i) =>
+      moveRecord({
+        id: `${id}-${row.notation || i}`,
+        name: row.name,
+        notation: row.notation,
+        category: categorize(row.notation, row.notation, row.name),
+        startup: row.startup,
+        active: row.active,
+        recovery: row.recovery,
+        onHit: row.onHit,
+        onBlock: row.onBlock,
+        damage: row.damage,
+        guard: row.guard,
+        cancel: row.cancel,
+        notes: row.notes,
+      }),
+    )
+    characters.push({ id, name: wikiName, moves })
+    await sleep(60)
+  }
+  await writeGame('umvc3', source, characters)
+}
+
+async function syncMk1() {
+  const api = 'https://wiki.supercombo.gg/api.php'
+  const source = 'SuperCombo Wiki MK1_FrameData / MK1_CharacterData'
+  const chars = await cargoAll(fetchJson, api, 'MK1_CharacterData', 'chara,name')
+  const rows = await cargoAll(
+    fetchJson,
+    api,
+    'MK1_FrameData',
+    'chara,moveId,moveType,input,name,damage,startup,active,recovery,guard,cancel,hitAdv,blockAdv,notes',
+  )
+  const byChar = new Map()
+  for (const row of rows) {
+    if (!row.chara) continue
+    const key = String(row.chara).replaceAll('_', ' ')
+    if (!byChar.has(key)) byChar.set(key, [])
+    byChar.get(key).push(row)
+  }
+  const seen = new Set()
+  const fighterNames = new Set(
+    chars
+      .map((entry) => entry.name || String(entry.chara || '').replaceAll('_', ' '))
+      .filter((name) => name && !/\(Kameo\)/i.test(name)),
+  )
+  const characters = []
+  for (const entry of chars) {
+    const wikiName = entry.name || String(entry.chara || '').replaceAll('_', ' ')
+    if (!wikiName || seen.has(wikiName)) continue
+    seen.add(wikiName)
+    const isKameo = /\(Kameo\)/i.test(wikiName)
+    const kameoBase = wikiName.replace(/\s*\(Kameo\)\s*$/i, '')
+    const keys = isKameo
+      ? [
+          wikiName,
+          `k_${slugify(kameoBase).replaceAll('-', '_')}`,
+          ...(fighterNames.has(kameoBase) ? [] : [kameoBase]),
+        ]
+      : [entry.chara, wikiName, String(entry.chara || '').replaceAll('_', ' ')]
+    const matched = keys.flatMap((key) => byChar.get(String(key).replaceAll('_', ' ')) ?? byChar.get(key) ?? [])
+    const unique = []
+    const ids = new Set()
+    for (const row of matched) {
+      const stamp = row.moveId || `${row.input}-${row.name}`
+      if (ids.has(stamp)) continue
+      ids.add(stamp)
+      unique.push(row)
+    }
+    const id = characterId('mk1', wikiName)
+    const moves = unique.map((row, i) => {
+      const notation = mk1Notation(row.input)
+      return moveRecord({
+        id: row.moveId || `${id}-${i}`,
+        name: stripHtml(row.name) || notation,
+        notation,
+        category: categorize(row.moveType, notation, row.name),
+        startup: row.startup,
+        active: row.active,
+        recovery: row.recovery,
+        onHit: row.hitAdv,
+        onBlock: row.blockAdv,
+        damage: row.damage,
+        guard: Array.isArray(row.guard) ? row.guard.join(', ') : row.guard,
+        cancel: Array.isArray(row.cancel) ? row.cancel.join(', ') : row.cancel,
+        notes: row.notes,
+      })
+    })
+    characters.push({ id, name: wikiName, moves })
+  }
+  await writeGame('mk1', source, characters)
+}
+
 async function sync2xko() {
   const api = 'https://wiki.play2xko.com/en-us/api.php'
   const source = '2XKO Wiki Module:FrameData/* and champion MoveInfo templates'
@@ -686,6 +1227,13 @@ async function main() {
     ['2xko', sync2xko],
     ['strive', syncStrive],
     ['cotw', syncCotw],
+    ['bbcf', syncBbcf],
+    ['mbtl', syncMbtl],
+    ['dbfz', syncDbfz],
+    ['umvc3', syncUmvc3],
+    ['usf4', syncUsf4],
+    ['mk1', syncMk1],
+    ['tokon', syncTokon],
   ].filter(([game]) => !wanted || wanted.has(game))
   for (const [game, fn] of jobs) {
     try {

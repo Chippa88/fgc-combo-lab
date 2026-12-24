@@ -21,7 +21,7 @@ import {
   trackCharacterIds,
 } from './data/resolveTracks'
 import { startFixedLoop, TrainerEngine, type TrainerSnapshot } from './engine/trainer'
-import type { CharacterDef, GameId, LegendaryTier, TrialDef } from './engine/types'
+import { GAME_IDS, type CharacterDef, type GameId, type LegendaryTier, type TrialDef } from './engine/types'
 import { GamepadState, mergeInputs, type PadLive } from './input/gamepad'
 import { KeyboardState } from './input/keyboard'
 import {
@@ -125,7 +125,10 @@ export default function App() {
     () => mergeRoster(game, remoteRoster, tuned, movesById),
     [game, remoteRoster, tuned, movesById],
   )
-  const character = roster.find((c) => c.id === settings.characterId) ?? roster[0] ?? tuned[0]
+  const character =
+    roster.find((c) => c.id === settings.characterId) ??
+    roster[0] ??
+    tuned[0] ?? { id: '', name: '', trials: [] }
   const lab = useMemo(() => motionLabTrials(settings.gameId), [settings.gameId])
   const characterMoves = movesById[character?.id ?? ''] ?? []
   const gameTrackMoves = useMemo(() => {
@@ -235,7 +238,7 @@ export default function App() {
 
   useEffect(() => {
     let cancelled = false
-    const games: GameId[] = ['sf6', 'tekken8', 'strive', 'cotw', '2xko']
+    const games: GameId[] = GAME_IDS
     Promise.all(
       games.flatMap((gameId) =>
         trackCharacterIds(gameId).map(async (characterId) => {
@@ -267,6 +270,12 @@ export default function App() {
       if (cancelled || !file) return
       setRemoteRoster(file.characters.map((c) => ({ id: c.id, name: c.name })))
       setMoveSource(file.source)
+      setSettings((s) => {
+        if (file.characters.some((c) => c.id === s.characterId)) return s
+        const first = file.characters[0]
+        if (!first) return s
+        return { ...s, characterId: first.id, trialId: '' }
+      })
     })
     return () => {
       cancelled = true
@@ -499,8 +508,8 @@ export default function App() {
     setSettings((s) => ({
       ...s,
       gameId: id,
-      characterId: first.id,
-      trialId: first.trials[0].id,
+      characterId: first?.id ?? '',
+      trialId: first?.trials[0]?.id ?? '',
       mode: s.mode === 'boss' || s.mode === 'rehearsal' || s.mode === 'legendary' ? s.mode : 'trials',
     }))
   }

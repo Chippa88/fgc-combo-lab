@@ -1,4 +1,4 @@
-import type { GameId, Leniency, SocdMode, TrialDef, TrialStep } from '../engine/types'
+import { GAME_IDS, type GameId, type Leniency, type SocdMode, type TrialDef, type TrialStep } from '../engine/types'
 import {
   DEFAULT_PAD_DIRS,
   defaultGamepad,
@@ -74,8 +74,7 @@ function read<T>(key: string, fallback: T): T {
 
 export function loadSettings(): Settings {
   const settings = read(SETTINGS_KEY, DEFAULT_SETTINGS)
-  const games = ['sf6', 'tekken8', 'strive', 'cotw', '2xko']
-  if (!games.includes(settings.gameId)) return DEFAULT_SETTINGS
+  if (!GAME_IDS.includes(settings.gameId)) return DEFAULT_SETTINGS
   const modes = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss']
   if (!modes.includes(settings.mode)) settings.mode = 'trials'
   return settings

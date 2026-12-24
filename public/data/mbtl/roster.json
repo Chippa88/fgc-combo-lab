@@ -1,0 +1,133 @@
+{
+  "game": "mbtl",
+  "source": "Mizuumi Wiki MBTL_MoveData",
+  "fetchedAt": "2026-12-24T02:12:38.283Z",
+  "characters": [
+    {
+      "id": "akiha-tohno",
+      "name": "Akiha Tohno",
+      "moveCount": 50,
+      "framedMoves": 50
+    },
+    {
+      "id": "aoko-aozaki",
+      "name": "Aoko Aozaki",
+      "moveCount": 63,
+      "framedMoves": 63
+    },
+    {
+      "id": "arcueid-brunestud",
+      "name": "Arcueid Brunestud",
+      "moveCount": 57,
+      "framedMoves": 57
+    },
+    {
+      "id": "ciel",
+      "name": "Ciel",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "dead-apostle-noel",
+      "name": "Dead Apostle Noel",
+      "moveCount": 111,
+      "framedMoves": 110
+    },
+    {
+      "id": "hisui",
+      "name": "Hisui",
+      "moveCount": 52,
+      "framedMoves": 52
+    },
+    {
+      "id": "hisui-kohaku",
+      "name": "Hisui & Kohaku",
+      "moveCount": 98,
+      "framedMoves": 20
+    },
+    {
+      "id": "kohaku",
+      "name": "Kohaku",
+      "moveCount": 47,
+      "framedMoves": 45
+    },
+    {
+      "id": "kouma-kishima",
+      "name": "Kouma Kishima",
+      "moveCount": 52,
+      "framedMoves": 52
+    },
+    {
+      "id": "mario-gallo-bestino",
+      "name": "Mario Gallo Bestino",
+      "moveCount": 51,
+      "framedMoves": 50
+    },
+    {
+      "id": "mash-kyrielight",
+      "name": "Mash Kyrielight",
+      "moveCount": 52,
+      "framedMoves": 52
+    },
+    {
+      "id": "michael-roa-valdamjong",
+      "name": "Michael Roa Valdamjong",
+      "moveCount": 45,
+      "framedMoves": 44
+    },
+    {
+      "id": "miyako-arima",
+      "name": "Miyako Arima",
+      "moveCount": 54,
+      "framedMoves": 52
+    },
+    {
+      "id": "monte-cristo",
+      "name": "Monte Cristo",
+      "moveCount": 49,
+      "framedMoves": 49
+    },
+    {
+      "id": "neco-arc",
+      "name": "Neco-Arc",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "powered-ciel",
+      "name": "Powered Ciel",
+      "moveCount": 58,
+      "framedMoves": 58
+    },
+    {
+      "id": "red-arcueid",
+      "name": "Red Arcueid",
+      "moveCount": 47,
+      "framedMoves": 44
+    },
+    {
+      "id": "saber",
+      "name": "Saber",
+      "moveCount": 49,
+      "framedMoves": 47
+    },
+    {
+      "id": "shiki-tohno",
+      "name": "Shiki Tohno",
+      "moveCount": 46,
+      "framedMoves": 44
+    },
+    {
+      "id": "ushiwakamaru",
+      "name": "Ushiwakamaru",
+      "moveCount": 52,
+      "framedMoves": 52
+    },
+    {
+      "id": "vlov-arkhangel",
+      "name": "Vlov Arkhangel",
+      "moveCount": 69,
+      "framedMoves": 69
+    }
+  ]
+}

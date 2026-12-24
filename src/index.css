@@ -44,6 +44,8 @@ button { cursor: pointer; }
 .brand span { color: var(--muted); font-size: 12px; }
 
 .games, .tools, .seg { display: flex; gap: 6px; flex-wrap: wrap; }
+.games { max-width: min(920px, 100%); justify-content: flex-end; }
+.games button { min-width: 58px; }
 .games button, .tools button, .seg button, .list button, .builder button, .sheet button, .status-line button, .display-wrap > button, .display-pop button, .jump button {
   background: var(--bg-3);
   border: 1px solid var(--line);
@@ -487,6 +489,8 @@ body.stealth, .app.is-stealth {
   .layout, .layout.with-moves { grid-template-columns: 1fr; }
   .history ol, .move-table { max-height: 240px; }
   .top { flex-wrap: wrap; }
+  .games { max-width: 100%; justify-content: flex-start; }
+  .games button { min-width: 52px; padding: 7px 8px; }
   .config-tools, .bind-row, .bind-head, .bind-listen { grid-template-columns: 1fr; }
   .config-bar { flex-wrap: wrap; }
   .attack-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }

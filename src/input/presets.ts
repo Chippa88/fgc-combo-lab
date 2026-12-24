@@ -149,6 +149,129 @@ function twoxkoFrom(preset: PresetId): Record<string, string> {
   }
 }
 
+function fourButtonFrom(
+  ids: [string, string, string, string],
+  extras: Record<string, string>,
+  homeExtras: Record<string, string>,
+  preset: PresetId,
+): Record<string, string> {
+  if (usesNumpad(preset)) {
+    return {
+      [ids[0]]: 'Numpad2',
+      [ids[1]]: 'Numpad5',
+      [ids[2]]: 'Numpad8',
+      [ids[3]]: 'Numpad6',
+      ...extras,
+    }
+  }
+  return {
+    [ids[0]]: 'KeyU',
+    [ids[1]]: 'KeyI',
+    [ids[2]]: 'KeyO',
+    [ids[3]]: 'KeyJ',
+    ...homeExtras,
+  }
+}
+
+function bbcfFrom(preset: PresetId): Record<string, string> {
+  return fourButtonFrom(
+    ['A', 'B', 'C', 'D'],
+    { OD: 'Numpad9', RC: 'Numpad0' },
+    { OD: 'KeyL', RC: 'KeyP' },
+    preset,
+  )
+}
+
+function mbtlFrom(preset: PresetId): Record<string, string> {
+  return fourButtonFrom(
+    ['A', 'B', 'C', 'D'],
+    { SHIELD: 'Numpad3', MOON: 'Numpad9', RAPID: 'Numpad0' },
+    { SHIELD: 'KeyK', MOON: 'KeyL', RAPID: 'KeyP' },
+    preset,
+  )
+}
+
+function tagFighterFrom(preset: PresetId, extras: Record<string, string>, homeExtras: Record<string, string>) {
+  return fourButtonFrom(['L', 'M', 'H', 'S'], extras, homeExtras, preset)
+}
+
+function usf4From(src: Record<string, string>, preset: PresetId): Record<string, string> {
+  if (usesNumpad(preset)) {
+    return {
+      LP: 'Numpad2',
+      MP: 'Numpad5',
+      HP: 'Numpad8',
+      LK: 'Numpad3',
+      MK: 'Numpad6',
+      HK: 'Numpad9',
+      FA: 'ShiftLeft',
+      THROW: 'NumpadAdd',
+    }
+  }
+  return {
+    LP: src.LP,
+    MP: src.MP,
+    HP: src.HP,
+    LK: src.LK,
+    MK: src.MK,
+    HK: src.HK,
+    FA: src.PARRY,
+    THROW: src.THROW,
+  }
+}
+
+function mk1From(preset: PresetId): Record<string, string> {
+  if (usesNumpad(preset)) {
+    return {
+      '1': 'Numpad2',
+      '2': 'Numpad5',
+      '3': 'Numpad3',
+      '4': 'Numpad6',
+      BLOCK: 'Numpad8',
+      KAMEO: 'Numpad9',
+      STANCE: 'Numpad0',
+      THROW: 'NumpadAdd',
+    }
+  }
+  return {
+    '1': 'KeyU',
+    '2': 'KeyI',
+    '3': 'KeyJ',
+    '4': 'KeyK',
+    BLOCK: 'KeyO',
+    KAMEO: 'KeyL',
+    STANCE: 'KeyP',
+    THROW: 'Semicolon',
+  }
+}
+
+function tokonFrom(preset: PresetId): Record<string, string> {
+  if (usesNumpad(preset)) {
+    return {
+      L: 'Numpad2',
+      M: 'Numpad5',
+      H: 'Numpad8',
+      U: 'Numpad3',
+      A: 'Numpad6',
+      S: 'Numpad9',
+      T: 'Numpad0',
+      DASH: 'ShiftLeft',
+      THROW: 'NumpadAdd',
+    }
+  }
+  return {
+    L: 'KeyU',
+    M: 'KeyI',
+    H: 'KeyO',
+    U: 'KeyJ',
+    A: 'KeyK',
+    S: 'KeyL',
+    T: 'KeyP',
+    DASH: 'ShiftLeft',
+    THROW: 'Semicolon',
+  }
+}
+
 function cotwFrom(src: Record<string, string>, preset: PresetId): Record<string, string> {
   if (usesNumpad(preset)) {
     return {
@@ -188,6 +311,25 @@ export function defaultKeyboard(game: GameId, preset: PresetId, wasdUp: boolean)
   if (game === 'strive') buttons = striveFrom(src, preset)
   if (game === 'cotw') buttons = cotwFrom(src, preset)
   if (game === '2xko') buttons = twoxkoFrom(preset)
+  if (game === 'bbcf') buttons = bbcfFrom(preset)
+  if (game === 'mbtl') buttons = mbtlFrom(preset)
+  if (game === 'dbfz') {
+    buttons = tagFighterFrom(
+      preset,
+      { A1: 'Numpad3', A2: 'Numpad9', SD: 'Numpad0', VANISH: 'ShiftLeft' },
+      { A1: 'KeyK', A2: 'KeyL', SD: 'KeyP', VANISH: 'ShiftLeft' },
+    )
+  }
+  if (game === 'umvc3') {
+    buttons = tagFighterFrom(
+      preset,
+      { A1: 'Numpad3', A2: 'Numpad9' },
+      { A1: 'KeyK', A2: 'KeyL' },
+    )
+  }
+  if (game === 'usf4') buttons = usf4From(src, preset)
+  if (game === 'mk1') buttons = mk1From(preset)
+  if (game === 'tokon') buttons = tokonFrom(preset)
   return { ...dirs, buttons: { ...buttons } }
 }
 
@@ -240,6 +382,36 @@ export function defaultGamepad(game: GameId): GamepadBinds {
         SUPER2: 8,
         ULT: 9,
       })
+  }
+  if (game === 'bbcf') {
+    return withPadDirs({ A: 2, B: 3, C: 5, D: 1, OD: 7, RC: 4 })
+  }
+  if (game === 'mbtl') {
+    return withPadDirs({ A: 2, B: 3, C: 5, D: 1, SHIELD: 0, MOON: 7, RAPID: 4 })
+  }
+  if (game === 'dbfz') {
+    return withPadDirs({ L: 2, M: 3, H: 5, S: 1, A1: 0, A2: 7, SD: 4, VANISH: 6 })
+  }
+  if (game === 'umvc3') {
+    return withPadDirs({ L: 2, M: 3, H: 5, S: 1, A1: 0, A2: 7 })
+  }
+  if (game === 'usf4') {
+    return withPadDirs({
+      LP: 2,
+      MP: 3,
+      HP: 5,
+      LK: 0,
+      MK: 1,
+      HK: 7,
+      FA: 6,
+      THROW: 4,
+    })
+  }
+  if (game === 'mk1') {
+    return withPadDirs({ '1': 2, '2': 3, '3': 0, '4': 1, BLOCK: 5, KAMEO: 7, STANCE: 4, THROW: 6 })
+  }
+  if (game === 'tokon') {
+    return withPadDirs({ L: 2, M: 3, H: 5, U: 0, A: 1, S: 7, T: 4, DASH: 6, THROW: 10 })
   }
   return withPadDirs({ LP: 2, HP: 3, LK: 0, HK: 1, REV: 5, FEINT: 4 })
 }
