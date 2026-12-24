@@ -1,6 +1,6 @@
 # FGC Combo Lab
 
-Open-source, browser-based fighting game combo trial and muscle-memory trainer. Drill bread-and-butter routes, motion inputs, and cancel timing on a Hitbox, leverless controller, arcade fightstick, gamepad, or keyboard.
+Open-source, browser-based fighting game combo trial and muscle-memory trainer. Drill bread-and-butter routes, motion inputs, listed moves, and cancel timing on a Hitbox, leverless controller, arcade fightstick, gamepad, or keyboard.
 
 Everything runs locally in the browser. There is no account, and progress stays on your machine.
 
@@ -12,7 +12,53 @@ Everything runs locally in the browser. There is no account, and progress stays 
 - Fatal Fury: City of the Wolves
 - 2XKO
 
-Each game has its own roster, notation, button layout, and starter-to-advanced trials.
+Each game has its full playable roster, notation, button layout, wiki-backed move lists, and starter-to-advanced trials.
+
+## Practice Mode
+
+The trainer is a Practice Mode without the game engine: you still perform the real inputs, and the HUD reports timing, listed frame data, and diagnostics.
+
+### Display Settings
+
+Open **Display** on the trainer page to toggle every HUD element independently. Choices persist in `localStorage`. **Reset Defaults** restores the full Practice Mode layout.
+
+- **Frame Meter** — color-coded bar for Startup (green), Active (red), and Recovery (blue), plus On-Hit / On-Block advantage
+- **Attack & Frame Data Strip** — move name, notation, guard level, startup, active, recovery, on-hit, on-block, damage, and cancel properties
+- **Input History** — 60 Hz scrolling feed with frame hold counts
+- **Virtual Controller / Hitbox** — live directions and buttons
+- **Cancel & Link Timing Bar**
+- **Step-by-Step Coaching Hints / Diagnostics**
+- **Move List Panel**
+- **Audio / Metronome**
+- **Controller & Input Config** — per-game docked binds stay intact and can be hidden
+
+Stealth Mode (`F2` or `\`) keeps the same tools with neutral labels and a muted studio layout.
+
+### Interactive Move List
+
+Every character has a searchable, categorized Move List: Normals, Unique / Command Normals, Specials, Supers / Rage / Overdrives, and Throws. Click any move to drill it on the 60 Hz input engine. The Frame Meter and Attack & Frame Data Strip then show that move's listed frame data. Missing wiki fields render as `—`.
+
+Combo Trials, Motion Lab, and the Custom Combo Builder stay available beside move drilling.
+
+## Data sync
+
+Roster, move-list, and frame data are fetched from public community sources. The sync script never invents frame numbers.
+
+```bash
+npm run sync-data
+```
+
+That writes lazy-loaded files under `public/data/<game>/roster.json` and `public/data/<game>/<character>.json`.
+
+| Game | Source |
+| --- | --- |
+| Street Fighter 6 | SuperCombo Wiki MediaWiki Cargo (`SF6_FrameData`, `SF6_CharacterData`) |
+| Guilty Gear Strive | Dustloop Wiki MediaWiki Cargo (`MoveData_GGST`, `ggstCharacters`) |
+| Tekken 8 | TekkenDocs public roster API + Wavu Wiki MediaWiki Cargo (`Move`) |
+| Fatal Fury: City of the Wolves | SuperCombo has no CotW cargo tables and links out to Dream Cancel; sync reads Dream Cancel Wiki Cargo (`MoveData_COTW`) |
+| 2XKO | 2XKO Wiki champion pages (`MoveInfo` templates) |
+
+If a field is missing on the wiki, the JSON stores `null` and the UI shows `—`. `public/data/coverage.json` records character counts, move counts, and how many moves have real frame data.
 
 ## Features
 
@@ -30,10 +76,11 @@ Default Hitbox directions are `A` left, `S` down, `D` right, and `Space` up. USB
 
 ```bash
 npm install
+npm run sync-data
 npm run dev
 npm run build
 ```
 
-`npm run dev` starts the local trainer. `npm run build` typechecks the project and writes a production build.
+`npm run dev` starts the local trainer. `npm run build` typechecks the project and writes a production build. `npm run sync-data` refreshes wiki-backed roster files.
 
-Progress, settings, keybinds, and custom trials stay in `localStorage`. Confirm audio is muted by default.
+Progress, settings, display toggles, keybinds, and custom trials stay in `localStorage`. Confirm audio is muted by default.

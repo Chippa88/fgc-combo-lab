@@ -1,0 +1,115 @@
+{
+  "game": "2xko",
+  "source": "2XKO Wiki Module:FrameData/* and champion MoveInfo templates",
+  "fetchedAt": "2026-12-24T01:42:54.981Z",
+  "characters": [
+    {
+      "id": "ahri",
+      "name": "Ahri",
+      "moveCount": 35,
+      "framedMoves": 35
+    },
+    {
+      "id": "akali",
+      "name": "Akali",
+      "moveCount": 44,
+      "framedMoves": 42
+    },
+    {
+      "id": "blitzcrank",
+      "name": "Blitzcrank",
+      "moveCount": 25,
+      "framedMoves": 25
+    },
+    {
+      "id": "braum",
+      "name": "Braum",
+      "moveCount": 43,
+      "framedMoves": 43
+    },
+    {
+      "id": "caitlyn",
+      "name": "Caitlyn",
+      "moveCount": 53,
+      "framedMoves": 53
+    },
+    {
+      "id": "darius",
+      "name": "Darius",
+      "moveCount": 28,
+      "framedMoves": 28
+    },
+    {
+      "id": "ekko",
+      "name": "Ekko",
+      "moveCount": 29,
+      "framedMoves": 29
+    },
+    {
+      "id": "illaoi",
+      "name": "Illaoi",
+      "moveCount": 24,
+      "framedMoves": 24
+    },
+    {
+      "id": "jinx",
+      "name": "Jinx",
+      "moveCount": 39,
+      "framedMoves": 39
+    },
+    {
+      "id": "lux",
+      "name": "Lux",
+      "moveCount": 39,
+      "framedMoves": 39
+    },
+    {
+      "id": "samira",
+      "name": "Samira",
+      "moveCount": 40,
+      "framedMoves": 40
+    },
+    {
+      "id": "senna",
+      "name": "Senna",
+      "moveCount": 53,
+      "framedMoves": 53
+    },
+    {
+      "id": "sett",
+      "name": "Sett",
+      "moveCount": 42,
+      "framedMoves": 42
+    },
+    {
+      "id": "teemo",
+      "name": "Teemo",
+      "moveCount": 44,
+      "framedMoves": 44
+    },
+    {
+      "id": "thresh",
+      "name": "Thresh",
+      "moveCount": 36,
+      "framedMoves": 36
+    },
+    {
+      "id": "vi",
+      "name": "Vi",
+      "moveCount": 31,
+      "framedMoves": 31
+    },
+    {
+      "id": "warwick",
+      "name": "Warwick",
+      "moveCount": 48,
+      "framedMoves": 44
+    },
+    {
+      "id": "yasuo",
+      "name": "Yasuo",
+      "moveCount": 35,
+      "framedMoves": 35
+    }
+  ]
+}

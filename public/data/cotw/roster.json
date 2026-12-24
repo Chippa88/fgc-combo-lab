@@ -1,0 +1,217 @@
+{
+  "game": "cotw",
+  "source": "Dream Cancel Wiki MoveData_COTW (SuperCombo has no CotW cargo tables; SuperCombo links out to Dream Cancel)",
+  "fetchedAt": "2026-12-24T01:42:54.981Z",
+  "characters": [
+    {
+      "id": "andy-bogard",
+      "name": "Andy Bogard",
+      "moveCount": 67,
+      "framedMoves": 67
+    },
+    {
+      "id": "b-jenet",
+      "name": "B. Jenet",
+      "moveCount": 65,
+      "framedMoves": 65
+    },
+    {
+      "id": "billy-kane",
+      "name": "Billy Kane",
+      "moveCount": 67,
+      "framedMoves": 67
+    },
+    {
+      "id": "blue-mary",
+      "name": "Blue Mary",
+      "moveCount": 73,
+      "framedMoves": 73
+    },
+    {
+      "id": "chun-li",
+      "name": "Chun-Li",
+      "moveCount": 66,
+      "framedMoves": 65
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "moveCount": 54,
+      "framedMoves": 51
+    },
+    {
+      "id": "draken",
+      "name": "Draken",
+      "moveCount": 69,
+      "framedMoves": 68
+    },
+    {
+      "id": "duck-king",
+      "name": "Duck King",
+      "moveCount": 77,
+      "framedMoves": 76
+    },
+    {
+      "id": "gato",
+      "name": "Gato",
+      "moveCount": 73,
+      "framedMoves": 73
+    },
+    {
+      "id": "hokutomaru",
+      "name": "Hokutomaru",
+      "moveCount": 62,
+      "framedMoves": 61
+    },
+    {
+      "id": "hotaru-futaba",
+      "name": "Hotaru Futaba",
+      "moveCount": 59,
+      "framedMoves": 59
+    },
+    {
+      "id": "joe-higashi",
+      "name": "Joe Higashi",
+      "moveCount": 68,
+      "framedMoves": 68
+    },
+    {
+      "id": "kain-r-heinlein",
+      "name": "Kain R. Heinlein",
+      "moveCount": 48,
+      "framedMoves": 46
+    },
+    {
+      "id": "ken-masters",
+      "name": "Ken Masters",
+      "moveCount": 84,
+      "framedMoves": 84
+    },
+    {
+      "id": "kenshiro",
+      "name": "Kenshiro",
+      "moveCount": 62,
+      "framedMoves": 59
+    },
+    {
+      "id": "kevin-rian",
+      "name": "Kevin Rian",
+      "moveCount": 56,
+      "framedMoves": 56
+    },
+    {
+      "id": "kim-dong-hwan",
+      "name": "Kim Dong Hwan",
+      "moveCount": 51,
+      "framedMoves": 51
+    },
+    {
+      "id": "kim-jae-hoon",
+      "name": "Kim Jae Hoon",
+      "moveCount": 60,
+      "framedMoves": 60
+    },
+    {
+      "id": "kim-kaphwan",
+      "name": "Kim Kaphwan",
+      "moveCount": 65,
+      "framedMoves": 65
+    },
+    {
+      "id": "laocorn",
+      "name": "Laocorn",
+      "moveCount": 114,
+      "framedMoves": 98
+    },
+    {
+      "id": "mai",
+      "name": "Mai Shiranui",
+      "moveCount": 60,
+      "framedMoves": 56
+    },
+    {
+      "id": "marco-rodrigues",
+      "name": "Marco Rodrigues",
+      "moveCount": 58,
+      "framedMoves": 57
+    },
+    {
+      "id": "mikey",
+      "name": "Mikey",
+      "moveCount": 58,
+      "framedMoves": 58
+    },
+    {
+      "id": "mr-big",
+      "name": "Mr. Big",
+      "moveCount": 61,
+      "framedMoves": 61
+    },
+    {
+      "id": "mr-karate",
+      "name": "Mr. Karate",
+      "moveCount": 79,
+      "framedMoves": 77
+    },
+    {
+      "id": "nightmare-geese",
+      "name": "Nightmare Geese",
+      "moveCount": 71,
+      "framedMoves": 71
+    },
+    {
+      "id": "preecha",
+      "name": "Preecha",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "reina",
+      "name": "Reina",
+      "moveCount": 79,
+      "framedMoves": 79
+    },
+    {
+      "id": "rick-strowd",
+      "name": "Rick Strowd",
+      "moveCount": 52,
+      "framedMoves": 52
+    },
+    {
+      "id": "rock-howard",
+      "name": "Rock Howard",
+      "moveCount": 70,
+      "framedMoves": 70
+    },
+    {
+      "id": "salvatore-ganacci",
+      "name": "Salvatore Ganacci",
+      "moveCount": 73,
+      "framedMoves": 73
+    },
+    {
+      "id": "terry",
+      "name": "Terry Bogard",
+      "moveCount": 62,
+      "framedMoves": 62
+    },
+    {
+      "id": "tizoc",
+      "name": "Tizoc",
+      "moveCount": 67,
+      "framedMoves": 67
+    },
+    {
+      "id": "vox-reaper",
+      "name": "Vox Reaper",
+      "moveCount": 51,
+      "framedMoves": 49
+    },
+    {
+      "id": "wolfgang-krauser",
+      "name": "Wolfgang Krauser",
+      "moveCount": 55,
+      "framedMoves": 55
+    }
+  ]
+}

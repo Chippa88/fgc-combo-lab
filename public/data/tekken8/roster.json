@@ -1,0 +1,265 @@
+{
+  "game": "tekken8",
+  "source": "Wavu Wiki Move cargo (TekkenDocs roster)",
+  "fetchedAt": "2026-12-24T01:41:07.837Z",
+  "characters": [
+    {
+      "id": "alisa",
+      "name": "Alisa",
+      "moveCount": 188,
+      "framedMoves": 187
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "moveCount": 165,
+      "framedMoves": 156
+    },
+    {
+      "id": "armor-king",
+      "name": "Armor King",
+      "moveCount": 173,
+      "framedMoves": 173
+    },
+    {
+      "id": "asuka",
+      "name": "Asuka",
+      "moveCount": 146,
+      "framedMoves": 144
+    },
+    {
+      "id": "azucena",
+      "name": "Azucena",
+      "moveCount": 149,
+      "framedMoves": 149
+    },
+    {
+      "id": "bob",
+      "name": "Bob",
+      "moveCount": 161,
+      "framedMoves": 160
+    },
+    {
+      "id": "bryan",
+      "name": "Bryan",
+      "moveCount": 168,
+      "framedMoves": 168
+    },
+    {
+      "id": "claudio",
+      "name": "Claudio",
+      "moveCount": 99,
+      "framedMoves": 99
+    },
+    {
+      "id": "clive",
+      "name": "Clive",
+      "moveCount": 122,
+      "framedMoves": 121
+    },
+    {
+      "id": "devil-jin",
+      "name": "Devil Jin",
+      "moveCount": 141,
+      "framedMoves": 141
+    },
+    {
+      "id": "dragunov",
+      "name": "Dragunov",
+      "moveCount": 141,
+      "framedMoves": 141
+    },
+    {
+      "id": "eddy",
+      "name": "Eddy",
+      "moveCount": 152,
+      "framedMoves": 151
+    },
+    {
+      "id": "fahkumram",
+      "name": "Fahkumram",
+      "moveCount": 150,
+      "framedMoves": 150
+    },
+    {
+      "id": "feng",
+      "name": "Feng",
+      "moveCount": 149,
+      "framedMoves": 146
+    },
+    {
+      "id": "hwoarang",
+      "name": "Hwoarang",
+      "moveCount": 209,
+      "framedMoves": 205
+    },
+    {
+      "id": "heihachi",
+      "name": "Heihachi",
+      "moveCount": 145,
+      "framedMoves": 145
+    },
+    {
+      "id": "jack-8",
+      "name": "Jack-8",
+      "moveCount": 199,
+      "framedMoves": 196
+    },
+    {
+      "id": "jin",
+      "name": "Jin",
+      "moveCount": 128,
+      "framedMoves": 128
+    },
+    {
+      "id": "jun",
+      "name": "Jun",
+      "moveCount": 149,
+      "framedMoves": 148
+    },
+    {
+      "id": "kazuya",
+      "name": "Kazuya",
+      "moveCount": 135,
+      "framedMoves": 131
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "moveCount": 215,
+      "framedMoves": 214
+    },
+    {
+      "id": "kuma",
+      "name": "Kuma",
+      "moveCount": 142,
+      "framedMoves": 140
+    },
+    {
+      "id": "kunimitsu",
+      "name": "Kunimitsu",
+      "moveCount": 167,
+      "framedMoves": 167
+    },
+    {
+      "id": "lars",
+      "name": "Lars",
+      "moveCount": 121,
+      "framedMoves": 118
+    },
+    {
+      "id": "law",
+      "name": "Law",
+      "moveCount": 162,
+      "framedMoves": 156
+    },
+    {
+      "id": "lee",
+      "name": "Lee",
+      "moveCount": 156,
+      "framedMoves": 152
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "moveCount": 142,
+      "framedMoves": 138
+    },
+    {
+      "id": "leroy",
+      "name": "Leroy",
+      "moveCount": 130,
+      "framedMoves": 126
+    },
+    {
+      "id": "lidia",
+      "name": "Lidia",
+      "moveCount": 167,
+      "framedMoves": 167
+    },
+    {
+      "id": "lili",
+      "name": "Lili",
+      "moveCount": 148,
+      "framedMoves": 147
+    },
+    {
+      "id": "miary-zo",
+      "name": "Miary Zo",
+      "moveCount": 122,
+      "framedMoves": 122
+    },
+    {
+      "id": "nina",
+      "name": "Nina",
+      "moveCount": 191,
+      "framedMoves": 190
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "moveCount": 132,
+      "framedMoves": 126
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "moveCount": 143,
+      "framedMoves": 142
+    },
+    {
+      "id": "raven",
+      "name": "Raven",
+      "moveCount": 177,
+      "framedMoves": 177
+    },
+    {
+      "id": "reina",
+      "name": "Reina",
+      "moveCount": 150,
+      "framedMoves": 144
+    },
+    {
+      "id": "roger-jr",
+      "name": "Roger Jr.",
+      "moveCount": 131,
+      "framedMoves": 127
+    },
+    {
+      "id": "shaheen",
+      "name": "Shaheen",
+      "moveCount": 90,
+      "framedMoves": 87
+    },
+    {
+      "id": "steve",
+      "name": "Steve",
+      "moveCount": 171,
+      "framedMoves": 166
+    },
+    {
+      "id": "victor",
+      "name": "Victor",
+      "moveCount": 122,
+      "framedMoves": 119
+    },
+    {
+      "id": "xiaoyu",
+      "name": "Xiaoyu",
+      "moveCount": 175,
+      "framedMoves": 170
+    },
+    {
+      "id": "yoshimitsu",
+      "name": "Yoshimitsu",
+      "moveCount": 312,
+      "framedMoves": 307
+    },
+    {
+      "id": "zafina",
+      "name": "Zafina",
+      "moveCount": 146,
+      "framedMoves": 146
+    }
+  ]
+}

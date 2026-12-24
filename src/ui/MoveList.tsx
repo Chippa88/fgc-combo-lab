@@ -1,0 +1,80 @@
+import { useMemo, useState } from 'react'
+import { dash, MOVE_CATEGORIES, type MoveData } from '../data/frameData'
+
+interface Props {
+  moves: MoveData[]
+  activeId: string | null
+  loading: boolean
+  stealth: boolean
+  source: string | null
+  onPick: (move: MoveData) => void
+}
+
+export function MoveList({ moves, activeId, loading, stealth, source, onPick }: Props) {
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState<string>('all')
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    return moves.filter((m) => {
+      if (category !== 'all' && m.category !== category) return false
+      if (!q) return true
+      return `${m.name} ${m.notation} ${m.notes ?? ''}`.toLowerCase().includes(q)
+    })
+  }, [moves, query, category])
+
+  return (
+    <section className="move-list" data-testid="move-list">
+      <header>
+        <h2>{stealth ? 'Action list' : 'Move List'}</h2>
+        <span data-testid="move-count">{loading ? 'Loading…' : `${filtered.length}`}</span>
+      </header>
+      <input
+        data-testid="move-search"
+        value={query}
+        onChange={(e) => setQuery(e.target.value)}
+        placeholder={stealth ? 'Filter actions' : 'Search moves or notation'}
+      />
+      <div className="seg cats">
+        <button
+          type="button"
+          className={category === 'all' ? 'on' : ''}
+          onClick={() => setCategory('all')}
+        >
+          All
+        </button>
+        {MOVE_CATEGORIES.map((c) => (
+          <button
+            key={c.id}
+            type="button"
+            className={category === c.id ? 'on' : ''}
+            onClick={() => setCategory(c.id)}
+          >
+            {stealth ? c.stealth : c.label}
+          </button>
+        ))}
+      </div>
+      <div className="move-table" data-testid="move-table">
+        {filtered.map((move) => (
+          <button
+            key={move.id}
+            type="button"
+            data-testid={`move-${move.id}`}
+            className={activeId === move.id ? 'on' : ''}
+            onClick={() => onPick(move)}
+          >
+            <strong>{move.name}</strong>
+            <em>{move.notation}</em>
+            <span>
+              {dash(move.startup)} / {dash(move.onBlock)}
+            </span>
+          </button>
+        ))}
+        {!loading && filtered.length === 0 && (
+          <p className="empty">No listed moves match this filter.</p>
+        )}
+      </div>
+      {source && !stealth && <p className="source-note">Source: {source}</p>}
+    </section>
+  )
+}
