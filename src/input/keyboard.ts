@@ -5,6 +5,7 @@ export class KeyboardState {
   down = new Set<string>()
   binds: KeyboardBinds
   capture: ((code: string) => void) | null = null
+  cancelCapture: (() => void) | null = null
 
   constructor(binds: KeyboardBinds) {
     this.binds = binds
@@ -25,8 +26,17 @@ export class KeyboardState {
   private onDown = (e: KeyboardEvent) => {
     if (this.capture) {
       e.preventDefault()
-      this.capture(e.code)
+      if (e.code === 'Escape') {
+        const cancel = this.cancelCapture
+        this.capture = null
+        this.cancelCapture = null
+        cancel?.()
+        return
+      }
+      const capture = this.capture
       this.capture = null
+      this.cancelCapture = null
+      capture(e.code)
       return
     }
     if (this.isBound(e.code)) e.preventDefault()
@@ -54,10 +64,12 @@ export class KeyboardState {
       if (code && this.down.has(code)) buttons.push(id)
     }
     return {
-      left: this.down.has(b.left),
-      right: this.down.has(b.right),
-      down: this.down.has(b.down),
-      up: this.down.has(b.up) || (b.upAlt !== '' && this.down.has(b.upAlt)),
+      left: Boolean(b.left) && this.down.has(b.left),
+      right: Boolean(b.right) && this.down.has(b.right),
+      down: Boolean(b.down) && this.down.has(b.down),
+      up:
+        (Boolean(b.up) && this.down.has(b.up)) ||
+        (b.upAlt !== '' && this.down.has(b.upAlt)),
       buttons,
     }
   }

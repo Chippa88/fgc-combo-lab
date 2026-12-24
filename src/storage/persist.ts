@@ -1,9 +1,12 @@
 import type { GameId, Leniency, SocdMode, TrialDef, TrialStep } from '../engine/types'
 import {
+  DEFAULT_PAD_DIRS,
   defaultGamepad,
   defaultKeyboard,
+  type DirSlot,
   type GamepadBinds,
   type KeyboardBinds,
+  type PadSource,
   type PresetId,
 } from '../input/presets'
 
@@ -80,24 +83,46 @@ export function saveSettings(settings: Settings) {
   localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings))
 }
 
-export function loadKeyboard(game: GameId, preset: PresetId, wasdUp: boolean): KeyboardBinds {
-  const fallback = defaultKeyboard(game, preset, wasdUp)
-  try {
-    const raw = localStorage.getItem(`${KEYS_KEY}:${game}:${preset}`)
-    if (!raw) return fallback
-    const parsed = JSON.parse(raw) as KeyboardBinds
-    return {
-      ...fallback,
-      ...parsed,
-      buttons: { ...fallback.buttons, ...parsed.buttons },
-    }
-  } catch {
-    return fallback
+function mergeKeyboard(fallback: KeyboardBinds, parsed: Partial<KeyboardBinds>): KeyboardBinds {
+  return {
+    ...fallback,
+    ...parsed,
+    buttons: { ...fallback.buttons, ...(parsed.buttons ?? {}) },
   }
 }
 
-export function saveKeyboard(game: GameId, preset: PresetId, binds: KeyboardBinds) {
-  localStorage.setItem(`${KEYS_KEY}:${game}:${preset}`, JSON.stringify(binds))
+function readKeyboard(key: string): KeyboardBinds | null {
+  try {
+    const raw = localStorage.getItem(key)
+    if (!raw) return null
+    return JSON.parse(raw) as KeyboardBinds
+  } catch {
+    return null
+  }
+}
+
+export function loadKeyboard(game: GameId, preset: PresetId, wasdUp: boolean): KeyboardBinds {
+  const fallback = defaultKeyboard(game, 'hitbox-numpad', wasdUp)
+  const saved = readKeyboard(`${KEYS_KEY}:${game}`)
+  if (saved) return mergeKeyboard(fallback, saved)
+  const legacy =
+    readKeyboard(`${KEYS_KEY}:${game}:${preset}`) ??
+    readKeyboard(`${KEYS_KEY}:${game}:hitbox-numpad`)
+  if (legacy) return mergeKeyboard(fallback, legacy)
+  return defaultKeyboard(game, preset, wasdUp)
+}
+
+export function saveKeyboard(game: GameId, binds: KeyboardBinds) {
+  localStorage.setItem(`${KEYS_KEY}:${game}`, JSON.stringify(binds))
+}
+
+function cloneDirs(dirs: Record<DirSlot, PadSource[]>): Record<DirSlot, PadSource[]> {
+  return {
+    left: dirs.left.map((s) => ({ ...s })),
+    right: dirs.right.map((s) => ({ ...s })),
+    up: dirs.up.map((s) => ({ ...s })),
+    down: dirs.down.map((s) => ({ ...s })),
+  }
 }
 
 export function loadGamepad(game: GameId): GamepadBinds {
@@ -105,8 +130,12 @@ export function loadGamepad(game: GameId): GamepadBinds {
   try {
     const raw = localStorage.getItem(`${PAD_KEY}:${game}`)
     if (!raw) return fallback
-    const parsed = JSON.parse(raw) as GamepadBinds
-    return { ...fallback, ...parsed, buttons: { ...fallback.buttons, ...parsed.buttons } }
+    const parsed = JSON.parse(raw) as Partial<GamepadBinds>
+    return {
+      deadzone: parsed.deadzone ?? fallback.deadzone,
+      buttons: { ...fallback.buttons, ...(parsed.buttons ?? {}) },
+      dirs: parsed.dirs ? cloneDirs({ ...DEFAULT_PAD_DIRS, ...parsed.dirs }) : cloneDirs(fallback.dirs),
+    }
   } catch {
     return fallback
   }
@@ -114,6 +143,16 @@ export function loadGamepad(game: GameId): GamepadBinds {
 
 export function saveGamepad(game: GameId, binds: GamepadBinds) {
   localStorage.setItem(`${PAD_KEY}:${game}`, JSON.stringify(binds))
+}
+
+export function loadPreset(game: GameId, fallback: PresetId): PresetId {
+  const raw = localStorage.getItem(`combo-lab-preset:${game}`)
+  if (raw === 'hitbox-numpad' || raw === 'hitbox-homerow' || raw === 'wasd') return raw
+  return fallback
+}
+
+export function savePreset(game: GameId, preset: PresetId) {
+  localStorage.setItem(`combo-lab-preset:${game}`, preset)
 }
 
 export function loadProgress(): ProgressState {

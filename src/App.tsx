@@ -4,20 +4,28 @@ import { GAMES, ROSTER, getCharacter, getGame } from './data/games'
 import { motionLabTrials } from './data/motionLab'
 import { startFixedLoop, TrainerEngine, type TrainerSnapshot } from './engine/trainer'
 import type { GameId, TrialDef } from './engine/types'
-import { GamepadState, mergeInputs } from './input/gamepad'
+import { GamepadState, mergeInputs, type PadLive } from './input/gamepad'
 import { KeyboardState } from './input/keyboard'
-import type { PresetId } from './input/presets'
+import {
+  defaultGamepad,
+  defaultKeyboard,
+  type DirSlot,
+  type PadSource,
+  type PresetId,
+} from './input/presets'
 import {
   emptyTrialProgress,
   loadCustom,
   loadGamepad,
   loadKeyboard,
+  loadPreset,
   loadProgress,
   loadSettings,
   progressKey,
   saveCustom,
   saveGamepad,
   saveKeyboard,
+  savePreset,
   saveProgress,
   saveSettings,
   type ProgressState,
@@ -25,13 +33,16 @@ import {
 } from './storage/persist'
 import { ControllerViz } from './ui/ControllerViz'
 import { CustomBuilder } from './ui/CustomBuilder'
+import { InputConfigPanel } from './ui/InputConfigPanel'
 import { InputHistory } from './ui/InputHistory'
-import { SettingsPanel } from './ui/SettingsPanel'
 
 const EMPTY_SNAP: TrainerSnapshot | null = null
 
 export default function App() {
-  const [settings, setSettings] = useState<Settings>(() => loadSettings())
+  const [settings, setSettings] = useState<Settings>(() => {
+    const loaded = loadSettings()
+    return { ...loaded, preset: loadPreset(loaded.gameId, loaded.preset) }
+  })
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress())
   const [custom, setCustom] = useState<TrialDef[]>(() => loadCustom())
   const [keyboard, setKeyboard] = useState(() =>
@@ -39,9 +50,10 @@ export default function App() {
   )
   const [gamepad, setGamepad] = useState(() => loadGamepad(settings.gameId))
   const [snap, setSnap] = useState<TrainerSnapshot | null>(EMPTY_SNAP)
-  const [settingsOpen, setSettingsOpen] = useState(false)
+  const [configOpen, setConfigOpen] = useState(true)
   const [capturing, setCapturing] = useState<string | null>(null)
-  const [padName, setPadName] = useState<string | null>(null)
+  const [padLive, setPadLive] = useState<PadLive>({ name: null, pressed: [] })
+  const bindsGameRef = useRef(settings.gameId)
 
   const game = getGame(settings.gameId)
   const roster = ROSTER[settings.gameId]
@@ -79,23 +91,32 @@ export default function App() {
     engine.setGame(game)
     engine.socdMode = settings.socd
     engine.leniency = settings.leniency
-    const nextKeys = loadKeyboard(settings.gameId, settings.preset, settings.wasdUp)
-    const nextPad = loadGamepad(settings.gameId)
-    setKeyboard(nextKeys)
-    setGamepad(nextPad)
-    keyRef.current.binds = nextKeys
-    padRef.current.binds = nextPad
-  }, [game, settings.gameId, settings.preset, settings.wasdUp, settings.socd, settings.leniency])
+  }, [game, settings.socd, settings.leniency])
 
   useEffect(() => {
+    if (bindsGameRef.current !== settings.gameId) {
+      saveKeyboard(bindsGameRef.current, keyboard)
+      saveGamepad(bindsGameRef.current, gamepad)
+      bindsGameRef.current = settings.gameId
+      const preset = loadPreset(settings.gameId, 'hitbox-numpad')
+      const nextKeys = loadKeyboard(settings.gameId, preset, settings.wasdUp)
+      const nextPad = loadGamepad(settings.gameId)
+      setKeyboard(nextKeys)
+      setGamepad(nextPad)
+      keyRef.current.binds = nextKeys
+      padRef.current.binds = nextPad
+      setSettings((s) => (s.preset === preset ? s : { ...s, preset }))
+      setCapturing(null)
+      keyRef.current.capture = null
+      keyRef.current.cancelCapture = null
+      padRef.current.capture = null
+      return
+    }
     keyRef.current.binds = keyboard
-    saveKeyboard(settings.gameId, settings.preset, keyboard)
-  }, [keyboard, settings.gameId, settings.preset])
-
-  useEffect(() => {
     padRef.current.binds = gamepad
+    saveKeyboard(settings.gameId, keyboard)
     saveGamepad(settings.gameId, gamepad)
-  }, [gamepad, settings.gameId])
+  }, [keyboard, gamepad, settings.gameId, settings.wasdUp])
 
   useEffect(() => {
     const engine = engineRef.current
@@ -160,8 +181,11 @@ export default function App() {
     window.addEventListener('keydown', onHotkey)
     const stop = startFixedLoop((now) => {
       const pad = padRef.current.poll()
-      setPadName(padRef.current.info?.id ?? null)
-      const input = mergeInputs(keys.sample(), pad)
+      setPadLive(padRef.current.live)
+      const listening = Boolean(keys.capture || padRef.current.capture || capturing)
+      const input = listening
+        ? { left: false, right: false, up: false, down: false, buttons: [] }
+        : mergeInputs(keys.sample(), pad)
       const next = engineRef.current.tick(input, now)
       setSnap({ ...next, history: [...next.history], held: [...next.held] })
     })
@@ -207,27 +231,39 @@ export default function App() {
     }))
   }
 
-  const startCaptureKey = (slot: string) => {
-    setCapturing(slot)
-    keyRef.current.capture = (code) => {
-      setKeyboard((prev) => {
-        if (slot.startsWith('btn:')) {
-          const id = slot.slice(4)
-          return { ...prev, buttons: { ...prev.buttons, [id]: code } }
-        }
-        return { ...prev, [slot]: code }
-      })
-      setCapturing(null)
-    }
+  const stopListen = () => {
+    setCapturing(null)
+    keyRef.current.capture = null
+    keyRef.current.cancelCapture = null
+    padRef.current.capture = null
   }
 
-  const startCapturePad = (slot: string) => {
+  const startListen = (slot: string) => {
     setCapturing(slot)
-    padRef.current.capture = (button) => {
-      const id = slot.slice(4)
-      setGamepad((prev) => ({ ...prev, buttons: { ...prev.buttons, [id]: button } }))
-      setCapturing(null)
+    const armPad = () => {
+      padRef.current.capture = (source: PadSource) => {
+        if (slot === 'dir:upAlt' || (slot.startsWith('btn:') && source.kind !== 'button')) {
+          armPad()
+          return
+        }
+        setGamepad((prev) => applyPadBind(prev, slot, source))
+        stopListen()
+      }
     }
+    keyRef.current.capture = (code) => {
+      setKeyboard((prev) => applyKeyBind(prev, slot, code))
+      stopListen()
+    }
+    keyRef.current.cancelCapture = () => stopListen()
+    armPad()
+  }
+
+  const applyPreset = (preset: PresetId) => {
+    const next = defaultKeyboard(settings.gameId, preset, settings.wasdUp)
+    setKeyboard(next)
+    savePreset(settings.gameId, preset)
+    setSettings((s) => ({ ...s, preset }))
+    stopListen()
   }
 
   return (
@@ -306,7 +342,8 @@ export default function App() {
           <button
             type="button"
             data-testid="settings-open"
-            onClick={() => setSettingsOpen(true)}
+            className={configOpen ? 'on' : ''}
+            onClick={() => setConfigOpen((open) => !open)}
           >
             {stealth ? 'Map' : 'Controls'}
           </button>
@@ -477,35 +514,91 @@ export default function App() {
         {snap && <InputHistory entries={snap.history} game={game} stealth={stealth} />}
       </div>
 
-      {settingsOpen && (
-        <SettingsPanel
-          game={game}
-          preset={settings.preset}
-          wasdUp={settings.wasdUp}
-          socd={settings.socd}
-          leniency={settings.leniency}
-          audio={settings.audio}
-          streakGoal={settings.streakGoal}
-          keyboard={keyboard}
-          gamepad={gamepad}
-          padName={padName}
-          capturing={capturing}
-          onPreset={(preset: PresetId) => setSettings((s) => ({ ...s, preset }))}
-          onWasdUp={(wasdUp) => setSettings((s) => ({ ...s, wasdUp }))}
-          onSocd={(socd) => setSettings((s) => ({ ...s, socd }))}
-          onLeniency={(leniency) => setSettings((s) => ({ ...s, leniency }))}
-          onAudio={(audio) => setSettings((s) => ({ ...s, audio }))}
-          onStreak={(streakGoal) => setSettings((s) => ({ ...s, streakGoal }))}
-          onCaptureKey={startCaptureKey}
-          onCapturePad={startCapturePad}
-          onClose={() => {
-            setSettingsOpen(false)
-            setCapturing(null)
-            keyRef.current.capture = null
-            padRef.current.capture = null
-          }}
-        />
-      )}
+      <InputConfigPanel
+        open={configOpen}
+        game={game}
+        preset={settings.preset}
+        wasdUp={settings.wasdUp}
+        socd={settings.socd}
+        leniency={settings.leniency}
+        audio={settings.audio}
+        streakGoal={settings.streakGoal}
+        keyboard={keyboard}
+        gamepad={gamepad}
+        live={padLive}
+        capturing={capturing}
+        stealth={stealth}
+        onToggle={() => setConfigOpen((open) => !open)}
+        onPreset={applyPreset}
+        onFightstick={() => {
+          setGamepad(defaultGamepad(settings.gameId))
+          stopListen()
+        }}
+        onWasdUp={(wasdUp) => {
+          setSettings((s) => ({ ...s, wasdUp }))
+          setKeyboard((prev) => ({
+            ...prev,
+            upAlt: wasdUp ? (settings.preset === 'wasd' ? 'Space' : 'KeyW') : '',
+          }))
+        }}
+        onSocd={(socd) => setSettings((s) => ({ ...s, socd }))}
+        onLeniency={(leniency) => setSettings((s) => ({ ...s, leniency }))}
+        onAudio={(audio) => setSettings((s) => ({ ...s, audio }))}
+        onStreak={(streakGoal) => setSettings((s) => ({ ...s, streakGoal }))}
+        onListen={startListen}
+        onClearKey={(slot) => setKeyboard((prev) => applyKeyBind(prev, slot, ''))}
+        onClearPad={(slot) => setGamepad((prev) => clearPadBind(prev, slot))}
+        onReset={() => {
+          setKeyboard(defaultKeyboard(settings.gameId, 'hitbox-numpad', settings.wasdUp))
+          setGamepad(defaultGamepad(settings.gameId))
+          savePreset(settings.gameId, 'hitbox-numpad')
+          setSettings((s) => ({ ...s, preset: 'hitbox-numpad' }))
+          stopListen()
+        }}
+      />
     </div>
   )
+}
+
+function applyKeyBind(
+  prev: ReturnType<typeof loadKeyboard>,
+  slot: string,
+  code: string,
+) {
+  if (slot.startsWith('btn:')) {
+    const id = slot.slice(4)
+    return { ...prev, buttons: { ...prev.buttons, [id]: code } }
+  }
+  const dir = slot.slice(4) as DirSlot | 'upAlt'
+  return { ...prev, [dir]: code }
+}
+
+function applyPadBind(
+  prev: ReturnType<typeof loadGamepad>,
+  slot: string,
+  source: PadSource,
+) {
+  if (slot.startsWith('btn:') && source.kind === 'button') {
+    const id = slot.slice(4)
+    return { ...prev, buttons: { ...prev.buttons, [id]: source.index } }
+  }
+  if (slot.startsWith('dir:')) {
+    const dir = slot.slice(4)
+    if (dir === 'upAlt') return prev
+    return { ...prev, dirs: { ...prev.dirs, [dir]: [source] } }
+  }
+  return prev
+}
+
+function clearPadBind(prev: ReturnType<typeof loadGamepad>, slot: string) {
+  if (slot.startsWith('btn:')) {
+    const id = slot.slice(4)
+    return { ...prev, buttons: { ...prev.buttons, [id]: -1 } }
+  }
+  if (slot.startsWith('dir:')) {
+    const dir = slot.slice(4)
+    if (dir === 'upAlt') return prev
+    return { ...prev, dirs: { ...prev.dirs, [dir]: [] } }
+  }
+  return prev
 }

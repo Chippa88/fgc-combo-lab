@@ -2,6 +2,12 @@ import type { GameId } from '../engine/types'
 
 export type PresetId = 'hitbox-numpad' | 'hitbox-homerow' | 'wasd'
 
+export type DirSlot = 'left' | 'right' | 'down' | 'up'
+
+export type PadSource =
+  | { kind: 'button'; index: number }
+  | { kind: 'axis'; axis: number; dir: -1 | 1 }
+
 export interface KeyboardBinds {
   left: string
   right: string
@@ -13,7 +19,27 @@ export interface KeyboardBinds {
 
 export interface GamepadBinds {
   buttons: Record<string, number>
+  dirs: Record<DirSlot, PadSource[]>
   deadzone: number
+}
+
+export const DEFAULT_PAD_DIRS: Record<DirSlot, PadSource[]> = {
+  left: [
+    { kind: 'axis', axis: 0, dir: -1 },
+    { kind: 'button', index: 14 },
+  ],
+  right: [
+    { kind: 'axis', axis: 0, dir: 1 },
+    { kind: 'button', index: 15 },
+  ],
+  up: [
+    { kind: 'axis', axis: 1, dir: -1 },
+    { kind: 'button', index: 12 },
+  ],
+  down: [
+    { kind: 'axis', axis: 1, dir: 1 },
+    { kind: 'button', index: 13 },
+  ],
 }
 
 const NUMPAD_SF6: Record<string, string> = {
@@ -42,21 +68,12 @@ const HOMEROW_SF6: Record<string, string> = {
   ODK: 'KeyM',
 }
 
-const WASD_SF6: Record<string, string> = {
-  LP: 'KeyU',
-  MP: 'KeyI',
-  HP: 'KeyO',
-  LK: 'KeyJ',
-  MK: 'KeyK',
-  HK: 'KeyL',
-  DI: 'Semicolon',
-  PARRY: 'ShiftLeft',
-  THROW: 'KeyN',
-  ODK: 'KeyM',
+function usesNumpad(preset: PresetId): boolean {
+  return preset === 'hitbox-numpad' || preset === 'wasd'
 }
 
 function tekkenFrom(src: Record<string, string>, preset: PresetId): Record<string, string> {
-  if (preset === 'hitbox-numpad') {
+  if (usesNumpad(preset)) {
     return {
       '1': 'Numpad2',
       '2': 'Numpad5',
@@ -79,7 +96,7 @@ function tekkenFrom(src: Record<string, string>, preset: PresetId): Record<strin
 }
 
 function striveFrom(src: Record<string, string>, preset: PresetId): Record<string, string> {
-  if (preset === 'hitbox-numpad') {
+  if (usesNumpad(preset)) {
     return {
       P: 'Numpad2',
       K: 'Numpad3',
@@ -100,7 +117,7 @@ function striveFrom(src: Record<string, string>, preset: PresetId): Record<strin
 }
 
 function twoxkoFrom(preset: PresetId): Record<string, string> {
-  if (preset === 'hitbox-numpad') {
+  if (usesNumpad(preset)) {
     return {
       L: 'Numpad2',
       M: 'Numpad5',
@@ -133,7 +150,7 @@ function twoxkoFrom(preset: PresetId): Record<string, string> {
 }
 
 function cotwFrom(src: Record<string, string>, preset: PresetId): Record<string, string> {
-  if (preset === 'hitbox-numpad') {
+  if (usesNumpad(preset)) {
     return {
       LP: 'Numpad2',
       HP: 'Numpad5',
@@ -165,7 +182,7 @@ export function defaultKeyboard(game: GameId, preset: PresetId, wasdUp: boolean)
           upAlt: wasdUp ? 'KeyW' : '',
         }
 
-  const src = preset === 'hitbox-numpad' ? NUMPAD_SF6 : preset === 'wasd' ? WASD_SF6 : HOMEROW_SF6
+  const src = preset === 'hitbox-homerow' ? HOMEROW_SF6 : NUMPAD_SF6
   let buttons = src
   if (game === 'tekken8') buttons = tekkenFrom(src, preset)
   if (game === 'strive') buttons = striveFrom(src, preset)
@@ -174,11 +191,22 @@ export function defaultKeyboard(game: GameId, preset: PresetId, wasdUp: boolean)
   return { ...dirs, buttons: { ...buttons } }
 }
 
+function withPadDirs(buttons: Record<string, number>): GamepadBinds {
+  return {
+    deadzone: 0.45,
+    buttons,
+    dirs: {
+      left: DEFAULT_PAD_DIRS.left.map((s) => ({ ...s })),
+      right: DEFAULT_PAD_DIRS.right.map((s) => ({ ...s })),
+      up: DEFAULT_PAD_DIRS.up.map((s) => ({ ...s })),
+      down: DEFAULT_PAD_DIRS.down.map((s) => ({ ...s })),
+    },
+  }
+}
+
 export function defaultGamepad(game: GameId): GamepadBinds {
   if (game === 'sf6') {
-    return {
-      deadzone: 0.45,
-      buttons: {
+    return withPadDirs({
         LP: 2,
         MP: 3,
         HP: 5,
@@ -189,25 +217,16 @@ export function defaultGamepad(game: GameId): GamepadBinds {
         PARRY: 6,
         THROW: 10,
         ODK: 11,
-      },
-    }
+      })
   }
   if (game === 'tekken8') {
-    return {
-      deadzone: 0.45,
-      buttons: { '1': 2, '2': 3, '3': 0, '4': 1, HEAT: 5, '12': 4, '34': 7 },
-    }
+    return withPadDirs({ '1': 2, '2': 3, '3': 0, '4': 1, HEAT: 5, '12': 4, '34': 7 })
   }
   if (game === 'strive') {
-    return {
-      deadzone: 0.45,
-      buttons: { P: 2, K: 0, S: 3, H: 1, D: 5, DASH: 7 },
-    }
+    return withPadDirs({ P: 2, K: 0, S: 3, H: 1, D: 5, DASH: 7 })
   }
   if (game === '2xko') {
-    return {
-      deadzone: 0.45,
-      buttons: {
+    return withPadDirs({
         L: 2,
         M: 3,
         H: 5,
@@ -220,17 +239,13 @@ export function defaultGamepad(game: GameId): GamepadBinds {
         SUPER1: 11,
         SUPER2: 8,
         ULT: 9,
-      },
-    }
+      })
   }
-  return {
-    deadzone: 0.45,
-    buttons: { LP: 2, HP: 3, LK: 0, HK: 1, REV: 5, FEINT: 4 },
-  }
+  return withPadDirs({ LP: 2, HP: 3, LK: 0, HK: 1, REV: 5, FEINT: 4 })
 }
 
 export const PRESET_LABELS: Record<PresetId, string> = {
   'hitbox-numpad': 'Hitbox + Numpad',
-  'hitbox-homerow': 'Hitbox + Home Row',
-  wasd: 'Full WASD',
+  wasd: 'WASD + Numpad',
+  'hitbox-homerow': 'Home Row',
 }

@@ -18,7 +18,9 @@ Browser-based fighting game combo trial and bread-and-butter input trainer. Dril
 
 ## Controls
 
-Default keyboard layout is Hitbox directions (`A` left, `S` down, `D` right, `Space` up) plus the numpad for attacks. Home-row and WASD presets are included, and every bind can be remapped. USB and Bluetooth controllers are detected through the Web Gamepad API.
+Open **Controller & Input Config** on the trainer page to remap every direction, attack, and macro. Click an action, then press a key or a controller button, D-pad direction, or stick axis. Esc cancels. Each game stores its own keyboard and gamepad binds in `localStorage`.
+
+Presets are starting points only: Hitbox + Numpad, WASD + Numpad, Home Row, and Standard Fightstick/Pad. After applying one, customize any bind. Default Hitbox directions are `A` left, `S` down, `D` right, and `Space` up, with numpad attacks. USB and Bluetooth controllers are detected through the Web Gamepad API, and the device bar shows the connected controller plus live presses.
 
 2XKO uses `L` `M` `H` `S1` `S2` `T`, plus Dash and Parry. Hitbox + Numpad maps `L/M/H` to Numpad `2/5/8` and `S1/S2/T` to `3/6/9`. Home Row maps `L/M/H` to `J/K/L` and `S1/S2/T` to `U/I/O`.
 
