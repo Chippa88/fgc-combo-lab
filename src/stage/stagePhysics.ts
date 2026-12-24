@@ -1,5 +1,11 @@
 import type { MartialArchetypeId, MoveVisualSpec } from './moveVisualMapper'
 import { presentationVfx, type VfxStyle } from './stageVfx'
+import {
+  juggleRotationDeg,
+  pendulumAmplitude,
+  selectMascotState,
+  type MascotState,
+} from './dummyMascot'
 
 export const STAGE_GRAVITY = 0.55
 export const STAGE_FRICTION = 0.84
@@ -44,6 +50,13 @@ export interface StagePhysicsState {
   spark: SparkState | null
   petalCount: number
   flashesEnabled: boolean
+  mascotState: MascotState
+  mascotSwayDeg: number
+  mascotRotDeg: number
+  lastOutcome: 'hit' | 'block' | 'whiff' | null
+  lastWeight: 'light' | 'medium' | 'heavy' | 'super'
+  lastPerfect: boolean
+  outcomeHold: number
 }
 
 export interface ImpactInput {
@@ -178,7 +191,16 @@ export function createStagePhysics(): StagePhysics {
     spark: null,
     petalCount: 0,
     flashesEnabled: true,
+    mascotState: 'idle',
+    mascotSwayDeg: 0,
+    mascotRotDeg: 0,
+    lastOutcome: null,
+    lastWeight: 'medium',
+    lastPerfect: false,
+    outcomeHold: 0,
   }
+
+  let swayVel = 0
 
   const quiet = () => stealth || reducedMotion
 
@@ -268,6 +290,40 @@ export function createStagePhysics(): StagePhysics {
       state.hitzoneVisible = hitzoneLife > 0
       if (!state.hitzoneVisible) state.hitzone = null
     }
+
+    if (state.outcomeHold > 0) state.outcomeHold -= 1
+    else if (state.lastOutcome && state.dummy.grounded && state.dummy.recoveryRemaining === 0) {
+      state.lastOutcome = null
+      state.lastPerfect = false
+    }
+    state.mascotState = selectMascotState({
+      grounded: state.dummy.grounded,
+      knockdown: state.dummy.knockdown,
+      airborne: !state.dummy.grounded,
+      outcome: state.lastOutcome,
+      weight: state.lastWeight,
+      perfect: state.lastPerfect,
+      recoveryRemaining: state.dummy.recoveryRemaining,
+    })
+    if (state.dummy.grounded && state.mascotState !== 'knockdown') {
+      const amp = pendulumAmplitude(state.mascotState)
+      swayVel += (-state.mascotSwayDeg * 0.22) + (amp === 0 ? 0 : 0)
+      swayVel *= 0.82
+      state.mascotSwayDeg += swayVel
+      if (Math.abs(state.mascotSwayDeg) < 0.05 && Math.abs(swayVel) < 0.05) {
+        state.mascotSwayDeg = 0
+        swayVel = 0
+      }
+      state.mascotRotDeg = state.mascotSwayDeg
+    } else if (!state.dummy.grounded) {
+      state.mascotRotDeg = juggleRotationDeg(state.dummy.vy)
+      state.mascotSwayDeg = 0
+      swayVel = 0
+    } else {
+      state.mascotRotDeg = 0
+      state.mascotSwayDeg = 0
+      swayVel = 0
+    }
   }
 
   const physics: StagePhysics = {
@@ -306,12 +362,22 @@ export function createStagePhysics(): StagePhysics {
       hitzoneLife = 18
       state.flashesEnabled = vfx.flashesEnabled
 
+      state.lastOutcome = input.outcome
+      state.lastWeight = hitWeightFromSpec(input.spec, Boolean(input.counter))
+      state.lastPerfect = Boolean(input.frameClean)
+      state.outcomeHold = 18
       if (input.outcome === 'whiff') {
         state.hitstopRemaining = 0
         state.poseFrozen = false
         applyShake()
         return
       }
+
+      const amp = pendulumAmplitude(
+        input.outcome === 'block' ? 'block' : state.lastWeight === 'heavy' || state.lastWeight === 'super' ? 'hit_heavy' : 'hit_light',
+      )
+      swayVel = (input.facing === 1 ? 1 : -1) * amp * 0.55
+      state.mascotSwayDeg = (input.facing === 1 ? -1 : 1) * amp
 
       state.hitstopRemaining = authenticHitstopFrames(input.spec, { counter: input.counter })
       state.poseFrozen = true
@@ -347,6 +413,14 @@ export function createStagePhysics(): StagePhysics {
       state.spark = null
       state.petalCount = 0
       state.flashesEnabled = !quiet()
+      state.mascotState = 'idle'
+      state.mascotSwayDeg = 0
+      state.mascotRotDeg = 0
+      state.lastOutcome = null
+      state.lastWeight = 'medium'
+      state.lastPerfect = false
+      state.outcomeHold = 0
+      swayVel = 0
       pendingLaunch = 0
       pendingPush = 0
       pendingKnockdown = false

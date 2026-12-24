@@ -1,10 +1,16 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { findMoveForStep, parseMoveFrames } from '../data/frameParse'
 import type { MoveData } from '../data/frameData'
-import { classifyPose, defenderPose, facingSign, type PoseId } from '../data/movePose'
+import { defenderPose, facingSign, poseIdFromSpec, type PoseId } from '../data/movePose'
 import { getLiveHud, subscribeLiveHud } from '../engine/liveHud'
 import type { GameId, TrialDef } from '../engine/types'
-import { formatMoveVisualDebug, getMoveVisualSpec } from '../stage/moveVisualMapper'
+import { formatMoveVisualDebug, getMoveVisualSpec, getVisualProfile } from '../stage/moveVisualMapper'
+import { mascotUrl, ocPartUrl, trainingRoomUrl, vfxUrl, cutInUrl } from '../stage/assetCatalog'
+import { MASCOT_STATES } from '../stage/dummyMascot'
+import { OC_PART_IDS, createHairSpring, stepHairSpring } from '../stage/ocRig'
+import { drawHeavyBag, drawOcRig, drawTrainingRoom, drawVfxSprite, type LoadedArt } from '../stage/stageArt'
+import { eventSprite, slashSpriteForStyle } from '../stage/vfxSprites'
+import { VFX_SPRITE_IDS } from '../stage/vfxSprites'
 import {
   drawDropShadow,
   drawHitzoneFlash,
@@ -239,13 +245,60 @@ export function TrainingStageCanvas({
   const lastPoseRef = useRef<PoseId>('idle')
   const idleFrames = useRef(0)
   const lastDrawKey = useRef('')
+  const artRef = useRef<LoadedArt>({
+    room: null,
+    oc: {},
+    mascot: {},
+    vfx: {},
+    cutin1: null,
+    cutin3: null,
+  })
+  const hairRef = useRef(createHairSpring())
+  const ribbonRef = useRef(createHairSpring())
+  const lastHairTick = useRef(-1)
+
+  useEffect(() => {
+    const load = (src: string) =>
+      new Promise<HTMLImageElement>((resolve, reject) => {
+        const img = new Image()
+        img.onload = () => resolve(img)
+        img.onerror = () => reject(new Error(src))
+        img.src = src
+      })
+    let cancelled = false
+    const run = async () => {
+      try {
+        const room = await load(trainingRoomUrl())
+        const ocEntries = await Promise.all(OC_PART_IDS.map(async (id) => [id, await load(ocPartUrl(id))] as const))
+        const mascotEntries = await Promise.all(MASCOT_STATES.map(async (id) => [id, await load(mascotUrl(id))] as const))
+        const vfxEntries = await Promise.all(VFX_SPRITE_IDS.map(async (id) => [id, await load(vfxUrl(id))] as const))
+        const cutin1 = await load(cutInUrl(1))
+        const cutin3 = await load(cutInUrl(3))
+        if (cancelled) return
+        artRef.current = {
+          room,
+          oc: Object.fromEntries(ocEntries),
+          mascot: Object.fromEntries(mascotEntries),
+          vfx: Object.fromEntries(vfxEntries),
+          cutin1,
+          cutin3,
+        }
+      } catch {
+        // Geometric fallback stays available if an asset fails to load.
+      }
+    }
+    void run()
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   useLayoutEffect(() => {
     const wrap = wrapRef.current
     const canvas = canvasRef.current
     if (!wrap || !canvas) return
-    wrap.style.display = !enabled || stealth ? 'none' : ''
-    if (!enabled || stealth) return
+    wrap.style.display = !enabled ? 'none' : ''
+    if (!enabled) return
 
     const clock = clockRef.current
     const physics = physicsRef.current
@@ -359,6 +412,7 @@ export function TrainingStageCanvas({
       sky.addColorStop(1, '#090D14')
       ctx.fillStyle = sky
       ctx.fillRect(-8, -8, W + 16, H + 16)
+      if (!view.stealth) drawTrainingRoom(ctx, artRef.current.room, W, H, groundY)
       drawStageFloor(ctx, W, H, groundY, attackerX, facing)
 
       const stepIndex = snap?.trial.stepIndex ?? 0
@@ -376,7 +430,7 @@ export function TrainingStageCanvas({
               ? 'crouch_idle'
               : 'idle'
           : move
-            ? classifyPose(move, view.gameId, step)
+            ? poseIdFromSpec(getMoveVisualSpec(move, view.gameId))
             : 'stand_medium'
       const posePlayhead = frozen ? physics.state.posePlayhead : clock.meterPlayhead
       const phase = attackPhase(
@@ -385,8 +439,10 @@ export function TrainingStageCanvas({
         parsed.activeCells,
         parsed.recoveryCells,
       )
+      const profile = getVisualProfile(view.gameId)
+      const poseT = profile.cadence === 'stepped_anime' ? Math.round(phase.t * 3) / 3 : phase.t
       const bob = lastSuccess === null ? Math.sin((snap?.frame ?? idleFrames.current) / 14) : 0
-      const attackerJoints = sampleFighterPose(attackerPoseId, { phase: phase.phase, t: phase.t, bob })
+      const attackerJoints = sampleFighterPose(attackerPoseId, { phase: phase.phase, t: poseT, bob })
       const dummy = physics.state.dummy
       const outcome =
         sparkKindRef.current === 'block'
@@ -410,9 +466,10 @@ export function TrainingStageCanvas({
         lastPoseRef.current = attackerPoseId
       }
 
-      const scale = shortView
+      const rawScale = shortView
         ? Math.max(1.72, Math.min(2.15, H / 250))
         : Math.max(2.15, Math.min(3.05, H / 188))
+      const scale = Math.min(rawScale, Math.max(1.15, (groundY - 10) / 86))
       const dummyShift = facing * dummy.x + physics.state.p2ShakeX
       const maxLift = Math.max(18, groundY - (shortView ? 78 : 110))
       const dummyLift = Math.min(dummy.y, maxLift)
@@ -447,8 +504,43 @@ export function TrainingStageCanvas({
       }
 
       const [ar, ag, ab] = hexToRgb(view.accent)
-      drawActor(attackerX, groundY, attackerJoints, '#2A3548', '#1A2233', view.accent, facing, scarfRef.current)
-      drawActor(dummyX + dummyShift, groundY - dummyLift, defenderJoints, '#314056', '#242D3F', '#7DD3FC', -facing)
+      if (physics.state.tick !== lastHairTick.current) {
+        stepHairSpring(hairRef.current, (attackerJoints.head.x - 6) * 0.02, frozen || reduced)
+        stepHairSpring(ribbonRef.current, (attackerJoints.head.y + 70) * 0.01, frozen || reduced)
+        lastHairTick.current = physics.state.tick
+      }
+      const artReady = Boolean(artRef.current.oc.torso && artRef.current.mascot.idle)
+      if (!view.stealth && artReady) {
+        drawOcRig(
+          ctx,
+          artRef.current,
+          attackerJoints,
+          attackerX,
+          groundY,
+          facing,
+          scale,
+          profile.stance,
+          profile.cadence,
+          poseT,
+          hairRef.current,
+          ribbonRef.current,
+        )
+        drawHeavyBag(
+          ctx,
+          artRef.current.mascot[physics.state.mascotState],
+          physics.state.mascotState,
+          dummyX + dummyShift,
+          groundY,
+          dummyLift,
+          facing,
+          scale,
+          physics.state.mascotSwayDeg,
+          dummy.vy,
+        )
+      } else {
+        drawActor(attackerX, groundY, attackerJoints, '#2A3548', '#1A2233', view.accent, facing, scarfRef.current)
+        drawActor(dummyX + dummyShift, groundY - dummyLift, defenderJoints, '#314056', '#242D3F', '#7DD3FC', -facing)
+      }
 
       const spec = lastSpecRef.current
       const vfx = presentationVfx(spec, {
@@ -466,6 +558,8 @@ export function TrainingStageCanvas({
         ctx.translate(origin.x, origin.y)
         drawSlashTrail(ctx, `rgba(${ar}, ${ag}, ${ab}, 0.55)`, vfx.style)
         ctx.restore()
+        const slashId = slashSpriteForStyle(vfx.style)
+        drawVfxSprite(ctx, artRef.current.vfx[slashId], attackerX + facing * 46, groundY - 52, 72, 0.85)
       }
 
       if (physics.state.hitzoneVisible && physics.state.hitzone) {
@@ -484,12 +578,29 @@ export function TrainingStageCanvas({
       const sparkY = groundY - dummyLift - 62 * (scale / 2)
       if (physics.state.spark && physics.state.flashesEnabled) {
         drawHitspark(ctx, sparkX, sparkY, physics.state.spark.style, physics.state.spark.remaining, 12)
+        const hitId =
+          sparkKindRef.current === 'block'
+            ? eventSprite('block', profile)
+            : sparkKindRef.current === 'just'
+              ? eventSprite('perfect', profile)
+              : eventSprite('hit', profile)
+        drawVfxSprite(ctx, artRef.current.vfx[hitId], sparkX, sparkY, 86, 0.92)
       }
       if (physics.state.petalCount > 0 && physics.state.flashesEnabled) {
         drawRosePetals(ctx, sparkX, sparkY, physics.state.petalCount)
+        drawVfxSprite(ctx, artRef.current.vfx.petals_perfect, sparkX, sparkY - 8, 96, 0.9)
+      }
+      if (physics.state.dummy.grounded && physics.state.dummy.recoveryRemaining > 10 && physics.state.flashesEnabled) {
+        drawVfxSprite(ctx, artRef.current.vfx.dust_puff, dummyX + dummyShift, groundY - 8, 70, 0.7)
+      }
+      if (physics.state.lastOutcome === 'whiff' && physics.state.flashesEnabled) {
+        drawVfxSprite(ctx, artRef.current.vfx.dust_puff, attackerX + facing * 28, groundY - 8, 64, 0.65)
+      }
+      if (spec.superFinisherArchetype && physics.state.spark && physics.state.flashesEnabled) {
+        drawVfxSprite(ctx, artRef.current.vfx.aura_crimson, attackerX, groundY - 48 * scale * 0.45, 110, 0.7)
       }
 
-      if (move && classifyPose(move, view.gameId, step) === 'fireball_proj' && lastSuccess !== null) {
+      if (move && poseIdFromSpec(getMoveVisualSpec(move, view.gameId)) === 'fireball_proj' && lastSuccess !== null) {
         const t = posePlayhead ?? 0
         ctx.fillStyle = '#F97316'
         ctx.beginPath()
@@ -498,6 +609,10 @@ export function TrainingStageCanvas({
       }
 
       ctx.restore()
+      canvas.dataset.mascotState = physics.state.mascotState
+      canvas.dataset.dummyY = dummy.y.toFixed(2)
+      canvas.dataset.dummyGrounded = dummy.grounded ? '1' : '0'
+      canvas.dataset.mascotSway = physics.state.mascotSwayDeg.toFixed(2)
     }
 
     const loop = createStageRafLoop({
@@ -533,7 +648,7 @@ export function TrainingStageCanvas({
   useLayoutEffect(() => {
     const wrap = wrapRef.current
     if (!wrap) return
-    wrap.style.display = !enabled || stealth ? 'none' : ''
+    wrap.style.display = !enabled ? 'none' : ''
   }, [enabled, stealth])
 
   if (!enabled) return null
@@ -543,7 +658,7 @@ export function TrainingStageCanvas({
       ref={wrapRef}
       className="training-stage"
       data-testid="training-stage"
-      aria-hidden={stealth}
+      aria-hidden={!enabled}
     >
       <canvas ref={canvasRef} data-testid="training-stage-canvas" />
     </div>

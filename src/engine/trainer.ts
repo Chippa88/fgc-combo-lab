@@ -11,6 +11,7 @@ import {
 import { pushHistory } from './history'
 import { emptyIntegrity, measureIntegrity, type IntegrityTelemetry } from './integrity'
 import { LENIENCY } from './leniency'
+import { gameTimingWindows } from './gameTiming'
 import { evaluateHitConfirm, rollHitConfirm, type HitConfirmFlash } from './hitConfirm'
 import {
   applyPracticeGrade,
@@ -314,7 +315,7 @@ export class TrainerEngine {
       this.trial.stepIndex >= 1 &&
       this.blockWaitFrom !== null
     ) {
-      const win = windowFor(step, trial.steps[this.trial.stepIndex - 1], this.leniency, this.practiceSpeed)
+      const win = windowFor(step, trial.steps[this.trial.stepIndex - 1], this.leniency, this.practiceSpeed, this.game.id)
       const elapsed = snap.frame - this.blockWaitFrom
       const attempted = snap.pressed.length > 0
       const verdict = evaluateHitConfirm({
@@ -345,7 +346,7 @@ export class TrainerEngine {
 
     if (step.air === 'air' && !this.airborne && this.trial.lastSuccessFrame !== null) {
       const elapsed = snap.frame - this.trial.lastSuccessFrame
-      if (elapsed > (step.windowMax ?? LENIENCY[this.leniency].cancelMax) + 8) {
+      if (elapsed > (step.windowMax ?? gameTimingWindows(this.game.id, this.leniency).cancelMax) + 8) {
         this.failTrial('Landed — jump-cancel and finish the air string before landing', snap.frame)
         return
       }
@@ -361,7 +362,7 @@ export class TrainerEngine {
         } else if (
           this.trial.lastSuccessFrame !== null &&
           snap.frame - this.trial.lastSuccessFrame >
-            (step.windowMax ?? LENIENCY[this.leniency].cancelMax) + (step.holdFrames ?? 16)
+            (step.windowMax ?? gameTimingWindows(this.game.id, this.leniency).cancelMax) + (step.holdFrames ?? 16)
         ) {
           this.failTrial(`Hold ${btn ?? 'the button'} for ${step.name}`, snap.frame)
         }
@@ -374,7 +375,7 @@ export class TrainerEngine {
       } else if (
         this.trial.lastSuccessFrame !== null &&
         snap.frame - this.trial.lastSuccessFrame >
-          (step.windowMax ?? LENIENCY[this.leniency].cancelMax)
+          (step.windowMax ?? gameTimingWindows(this.game.id, this.leniency).cancelMax)
       ) {
         this.failTrial(
           `Too late — hold ${step.holdDir ?? 'forward'} for the follow-up`,
@@ -400,7 +401,7 @@ export class TrainerEngine {
     if (result.type === 'fail') {
       const prev = trial.steps[this.trial.stepIndex - 1]
       if (this.trial.lastSuccessFrame !== null) {
-        const win = windowFor(step, prev, this.leniency, this.practiceSpeed)
+        const win = windowFor(step, prev, this.leniency, this.practiceSpeed, this.game.id)
         this.lastTimingDelta = timingDelta(snap.frame - this.trial.lastSuccessFrame, win.min, win.max)
       }
       this.failTrial(result.message, snap.frame)
@@ -502,7 +503,7 @@ export class TrainerEngine {
   snapshot(): TrainerSnapshot {
     const step = this.activeTrial?.steps[this.trial.stepIndex]
     const prev = this.activeTrial?.steps[this.trial.stepIndex - 1]
-    const w = LENIENCY[this.leniency]
+    const w = gameTimingWindows(this.game.id, this.leniency)
     const cancelMax = scaleWindow(
       step?.windowMax ??
         (prev && step && step.motion !== 'none' ? w.cancelMax : w.linkMax),

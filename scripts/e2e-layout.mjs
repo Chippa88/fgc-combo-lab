@@ -1,7 +1,9 @@
 import puppeteer from 'puppeteer-core'
 
 const BASE = process.env.E2E_URL ?? 'http://127.0.0.1:5173/'
-const chrome = process.env.CHROME_PATH ?? '/usr/bin/google-chrome-stable'
+const chrome =
+  process.env.CHROME_PATH ??
+  (process.env.CHROME_BIN || '/usr/bin/google-chrome-stable')
 const DESKTOPS = [
   { width: 1280, height: 720 },
   { width: 1366, height: 768 },

@@ -10,7 +10,8 @@ import {
   tooEarly,
   tooLate,
 } from './coach'
-import { LENIENCY } from './leniency'
+import { gameTimingWindows } from './gameTiming'
+import type { GameId } from './types'
 import { chargeFinishOk, matchDirNeed, matchMotion, matchStance } from './motions'
 import { scaleChargeFrames, scaleWindow, type PracticeSpeed } from './practiceSpeed'
 import { formatTimingDelta, timingDelta } from './timingDelta'
@@ -32,8 +33,9 @@ export function windowFor(
   prev: TrialStep | undefined,
   leniency: Leniency,
   speed: PracticeSpeed = 100,
+  gameId: GameId = 'sf6',
 ): { min: number; max: number } {
-  const w = LENIENCY[leniency]
+  const w = gameTimingWindows(gameId, leniency)
   const isCancel = Boolean(prev && (step.motion !== 'none' || prev.motion === 'none'))
   const max = scaleWindow(step.windowMax ?? (isCancel ? w.cancelMax : w.linkMax), speed)
   const min = step.windowMin ?? w.earlyMin
@@ -78,7 +80,7 @@ export function evaluateStep(args: {
 
   const timed = lastSuccessFrame !== null
   const elapsed = timed ? snap.frame - lastSuccessFrame : 0
-  const win = windowFor(step, prev, leniency, speed)
+  const win = windowFor(step, prev, leniency, speed, game.id)
 
   if (timed && elapsed > win.max) {
     const delta = timingDelta(elapsed, win.min, win.max)

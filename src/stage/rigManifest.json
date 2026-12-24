@@ -1,0 +1,534 @@
+{
+  "version": 2,
+  "notes": {
+    "coordinates": "Joint and anchor values are normalized [x,y] within the trimmed sprite, origin top-left.",
+    "dummyAnchor": "anchorBottomCenter is the bottom center of the leather bag body (chain stub excluded), used as the FLOOR_Y simulation anchor.",
+    "dummyPendulum": "Grounded sway pivots near the top brass ring at y = pendulumPivotY * height; airborne/knockdown use centerPivot.",
+    "ocJoints": "Joint anchors are estimated from the art and can be tuned in the rig editor."
+  },
+  "oc": {
+    "parts": {
+      "head": {
+        "file": "assets/oc/parts/head.webp",
+        "width": 218,
+        "height": 207,
+        "sheetCell": {
+          "row": 0,
+          "col": 0
+        },
+        "joints": {
+          "neck": [
+            0.66,
+            0.95
+          ],
+          "ponytailAttach": [
+            0.4,
+            0.2
+          ],
+          "ribbonAttach": [
+            0.18,
+            0.24
+          ]
+        }
+      },
+      "ponytail": {
+        "file": "assets/oc/parts/ponytail.webp",
+        "width": 242,
+        "height": 259,
+        "sheetCell": {
+          "row": 0,
+          "col": 1
+        },
+        "joints": {
+          "root": [
+            0.72,
+            0.1
+          ]
+        }
+      },
+      "ribbon": {
+        "file": "assets/oc/parts/ribbon.webp",
+        "width": 142,
+        "height": 138,
+        "sheetCell": {
+          "row": 0,
+          "col": 2
+        },
+        "joints": {
+          "knot": [
+            0.56,
+            0.27
+          ]
+        }
+      },
+      "torso": {
+        "file": "assets/oc/parts/torso.webp",
+        "width": 224,
+        "height": 220,
+        "sheetCell": {
+          "row": 0,
+          "col": 3
+        },
+        "joints": {
+          "neck": [
+            0.56,
+            0.06
+          ],
+          "waist": [
+            0.55,
+            0.95
+          ],
+          "shoulderFront": [
+            0.22,
+            0.27
+          ],
+          "shoulderBack": [
+            0.81,
+            0.23
+          ]
+        }
+      },
+      "shorts": {
+        "file": "assets/oc/parts/shorts.webp",
+        "width": 214,
+        "height": 181,
+        "sheetCell": {
+          "row": 1,
+          "col": 0
+        },
+        "joints": {
+          "waist": [
+            0.5,
+            0.06
+          ],
+          "hipFront": [
+            0.36,
+            0.62
+          ],
+          "hipBack": [
+            0.66,
+            0.62
+          ]
+        }
+      },
+      "upper_arm": {
+        "file": "assets/oc/parts/upper_arm.webp",
+        "width": 95,
+        "height": 153,
+        "sheetCell": {
+          "row": 1,
+          "col": 1
+        },
+        "joints": {
+          "shoulder": [
+            0.48,
+            0.1
+          ],
+          "elbow": [
+            0.5,
+            0.86
+          ]
+        }
+      },
+      "forearm_punch": {
+        "file": "assets/oc/parts/forearm_punch.webp",
+        "width": 156,
+        "height": 128,
+        "sheetCell": {
+          "row": 1,
+          "col": 2
+        },
+        "joints": {
+          "elbow": [
+            0.12,
+            0.75
+          ],
+          "wrist": [
+            0.8,
+            0.2
+          ]
+        }
+      },
+      "arm_guard": {
+        "file": "assets/oc/parts/arm_guard.webp",
+        "width": 128,
+        "height": 175,
+        "sheetCell": {
+          "row": 1,
+          "col": 3
+        },
+        "joints": {
+          "shoulder": [
+            0.22,
+            0.1
+          ],
+          "elbow": [
+            0.3,
+            0.62
+          ],
+          "wrist": [
+            0.72,
+            0.22
+          ]
+        }
+      },
+      "thigh_front": {
+        "file": "assets/oc/parts/thigh_front.webp",
+        "width": 129,
+        "height": 222,
+        "sheetCell": {
+          "row": 2,
+          "col": 0
+        },
+        "joints": {
+          "hip": [
+            0.55,
+            0.05
+          ],
+          "knee": [
+            0.3,
+            0.95
+          ]
+        }
+      },
+      "shin_front": {
+        "file": "assets/oc/parts/shin_front.webp",
+        "width": 121,
+        "height": 268,
+        "sheetCell": {
+          "row": 2,
+          "col": 1
+        },
+        "joints": {
+          "knee": [
+            0.55,
+            0.04
+          ],
+          "ankle": [
+            0.42,
+            0.84
+          ]
+        }
+      },
+      "thigh_back": {
+        "file": "assets/oc/parts/thigh_back.webp",
+        "width": 142,
+        "height": 213,
+        "sheetCell": {
+          "row": 2,
+          "col": 2
+        },
+        "joints": {
+          "hip": [
+            0.38,
+            0.05
+          ],
+          "knee": [
+            0.78,
+            0.94
+          ]
+        }
+      },
+      "shin_back": {
+        "file": "assets/oc/parts/shin_back.webp",
+        "width": 109,
+        "height": 251,
+        "sheetCell": {
+          "row": 2,
+          "col": 3
+        },
+        "joints": {
+          "knee": [
+            0.36,
+            0.04
+          ],
+          "ankle": [
+            0.55,
+            0.86
+          ]
+        }
+      }
+    }
+  },
+  "dummy": {
+    "mascot": {
+      "idle": {
+        "file": "assets/dummy/mascot/idle.webp",
+        "width": 175,
+        "height": 318,
+        "sheetCell": {
+          "row": 0,
+          "col": 0
+        },
+        "anchorBottomCenter": [
+          0.397,
+          0.984
+        ],
+        "anchorBottomCenterPx": [
+          69.5,
+          313
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "hit_light": {
+        "file": "assets/dummy/mascot/hit_light.webp",
+        "width": 234,
+        "height": 306,
+        "sheetCell": {
+          "row": 0,
+          "col": 1
+        },
+        "anchorBottomCenter": [
+          0.34,
+          0.987
+        ],
+        "anchorBottomCenterPx": [
+          79.5,
+          302
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "hit_heavy": {
+        "file": "assets/dummy/mascot/hit_heavy.webp",
+        "width": 191,
+        "height": 315,
+        "sheetCell": {
+          "row": 0,
+          "col": 2
+        },
+        "anchorBottomCenter": [
+          0.552,
+          0.984
+        ],
+        "anchorBottomCenterPx": [
+          105.5,
+          310
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "block": {
+        "file": "assets/dummy/mascot/block.webp",
+        "width": 195,
+        "height": 286,
+        "sheetCell": {
+          "row": 0,
+          "col": 3
+        },
+        "anchorBottomCenter": [
+          0.615,
+          0.983
+        ],
+        "anchorBottomCenterPx": [
+          120.0,
+          281
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "juggle": {
+        "file": "assets/dummy/mascot/juggle.webp",
+        "width": 238,
+        "height": 292,
+        "sheetCell": {
+          "row": 1,
+          "col": 0
+        },
+        "anchorBottomCenter": [
+          0.443,
+          0.894
+        ],
+        "anchorBottomCenterPx": [
+          105.5,
+          261
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "knockdown": {
+        "file": "assets/dummy/mascot/knockdown.webp",
+        "width": 387,
+        "height": 126,
+        "sheetCell": {
+          "row": 1,
+          "col": 1
+        },
+        "anchorBottomCenter": [
+          0.435,
+          0.952
+        ],
+        "anchorBottomCenterPx": [
+          168.5,
+          120
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "perfect": {
+        "file": "assets/dummy/mascot/perfect.webp",
+        "width": 183,
+        "height": 343,
+        "sheetCell": {
+          "row": 1,
+          "col": 2
+        },
+        "anchorBottomCenter": [
+          0.391,
+          0.985
+        ],
+        "anchorBottomCenterPx": [
+          71.5,
+          338
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "whiff": {
+        "file": "assets/dummy/mascot/whiff.webp",
+        "width": 219,
+        "height": 305,
+        "sheetCell": {
+          "row": 1,
+          "col": 3
+        },
+        "anchorBottomCenter": [
+          0.322,
+          0.984
+        ],
+        "anchorBottomCenterPx": [
+          70.5,
+          300
+        ],
+        "pendulumPivotY": 0.16,
+        "centerPivot": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "vfx": {
+    "hit_crimson": {
+      "file": "assets/vfx/hit_crimson.webp",
+      "width": 304,
+      "height": 316,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "slash_pink": {
+      "file": "assets/vfx/slash_pink.webp",
+      "width": 312,
+      "height": 259,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "petals_perfect": {
+      "file": "assets/vfx/petals_perfect.webp",
+      "width": 299,
+      "height": 298,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "electric_cyan": {
+      "file": "assets/vfx/electric_cyan.webp",
+      "width": 313,
+      "height": 317,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "guard_hex": {
+      "file": "assets/vfx/guard_hex.webp",
+      "width": 312,
+      "height": 315,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "aura_crimson": {
+      "file": "assets/vfx/aura_crimson.webp",
+      "width": 272,
+      "height": 292,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "swipe_silver": {
+      "file": "assets/vfx/swipe_silver.webp",
+      "width": 285,
+      "height": 224,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    },
+    "dust_puff": {
+      "file": "assets/vfx/dust_puff.webp",
+      "width": 307,
+      "height": 154,
+      "centerPivot": [
+        0.5,
+        0.5
+      ],
+      "blend": "additive-or-normal"
+    }
+  },
+  "stage": {
+    "trainingRoomBg": {
+      "file": "assets/stage/training-room-bg.webp",
+      "width": 1493,
+      "height": 640
+    }
+  },
+  "cutin": {
+    "lvl1": {
+      "file": "assets/cutin/cutin-lvl1.webp",
+      "width": 1236,
+      "height": 756
+    },
+    "lvl3": {
+      "file": "assets/cutin/cutin-lvl3.webp",
+      "width": 1493,
+      "height": 432
+    }
+  }
+}

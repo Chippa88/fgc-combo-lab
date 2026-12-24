@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { MoveData } from './frameData'
-import { classifyPose, defenderPose, facingSign, POSE_IDS } from './movePose'
+import { classifyPose, defenderPose, facingSign, poseIdFromArchetype, POSE_IDS } from './movePose'
+import { MARTIAL_ARCHETYPE_IDS } from '../stage/moveVisualMapper'
 import type { GameId } from '../engine/types'
 
 function move(partial: Partial<MoveData> & Pick<MoveData, 'name' | 'notation'>): MoveData {
@@ -99,5 +100,15 @@ describe('18-pose classifier', () => {
   it('mirrors facing around the feet for P1 and P2', () => {
     expect(facingSign('p1')).toBe(1)
     expect(facingSign('p2')).toBe(-1)
+  })
+
+  it('drives a stage pose from every martial archetype', () => {
+    expect(MARTIAL_ARCHETYPE_IDS).toHaveLength(32)
+    for (const archetypeId of MARTIAL_ARCHETYPE_IDS) {
+      expect(POSE_IDS).toContain(poseIdFromArchetype(archetypeId))
+    }
+    expect(poseIdFromArchetype('rising_dp')).toBe('dp_rising_aa')
+    expect(poseIdFromArchetype('fireball_projectile')).toBe('fireball_proj')
+    expect(poseIdFromArchetype('crouch_sweep')).toBe('crouch_low_sweep')
   })
 })
