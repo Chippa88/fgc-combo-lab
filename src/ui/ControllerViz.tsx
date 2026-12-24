@@ -14,6 +14,7 @@ interface Props {
   socdY: boolean
   airborne?: boolean
   showCancel?: boolean
+  compact?: boolean
 }
 
 const DIRS: { dir: Dir; label: string; cls: string }[] = [
@@ -41,6 +42,7 @@ export function ControllerViz({
   socdY,
   airborne,
   showCancel = true,
+  compact = false,
 }: Props) {
   const back = chargeAvailable(charge, 'back')
   const down = chargeAvailable(charge, 'down')
@@ -51,7 +53,7 @@ export function ControllerViz({
     cancelElapsed === null ? 0 : Math.min(100, (cancelElapsed / Math.max(1, cancelMax)) * 100)
 
   return (
-    <section className="viz" data-testid="controller-viz">
+    <section className={`viz ${compact ? 'compact' : ''}`} data-testid="controller-viz">
       <div className="pad">
         <div className="dirs">
           {DIRS.map((d) => (
@@ -95,7 +97,7 @@ export function ControllerViz({
           </div>
         </div>
       </div>
-      <div className="meters">
+      {!compact && <div className="meters">
         {game.id === '2xko' ? (
           <>
             <label>
@@ -142,7 +144,7 @@ export function ControllerViz({
             {stealth ? 'Air state' : 'Airborne · j. inputs live'}
           </p>
         )}
-      </div>
+      </div>}
     </section>
   )
 }

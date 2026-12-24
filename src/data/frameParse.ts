@@ -46,6 +46,23 @@ export interface ParsedMoveFrames {
   printedStartup: string
 }
 
+export function activeHeaderDisplay(
+  move: MoveData | null,
+  parsed: ParsedMoveFrames,
+): { label: string; tooltip: string | null } {
+  if (!move) return { label: '—', tooltip: null }
+  const listed = move.active && move.active.trim() && move.active.trim() !== '-' ? move.active.trim() : null
+  if (listed) return { label: listed, tooltip: null }
+  if (parsed.activeCells !== null && !parsed.unknownActive) {
+    const source = move.startup?.trim()
+    return {
+      label: String(parsed.activeCells),
+      tooltip: source ? `Derived from ${source}` : 'Derived from startup',
+    }
+  }
+  return { label: '—', tooltip: null }
+}
+
 export function sf6MeterTotal(startup: number, active: number, recovery: number): number {
   return Math.max(0, startup - 1) + active + recovery
 }

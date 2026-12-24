@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { dash, type MoveData } from '../data/frameData'
 import { explainFrameField, type FrameField } from '../data/frameExplain'
-import { findMoveForStep, parseMoveFrames, type FrameCell } from '../data/frameParse'
+import { activeHeaderDisplay, findMoveForStep, parseMoveFrames, type FrameCell } from '../data/frameParse'
 import { characterWikiUrl, moveClipSearchUrl } from '../data/wiki'
 import type { GameDef, GameId, TrialDef } from '../engine/types'
 import { NotationChips } from './NotationChips'
@@ -19,6 +19,8 @@ interface Props {
   leverless: boolean
   showMeter: boolean
   showStrip: boolean
+  overlay?: boolean
+  chargeSlot?: ReactNode
 }
 
 function blockClass(value: string | null | undefined): string {
@@ -67,6 +69,8 @@ export function FrameDataBar({
   leverless,
   showMeter,
   showStrip,
+  overlay = false,
+  chargeSlot,
 }: Props) {
   const { meterPlayhead, sawInput, snap } = useLiveHud()
   const [tip, setTip] = useState<FrameField | null>(null)
@@ -84,9 +88,10 @@ export function FrameDataBar({
     [move, moves, trial, snap?.trial.stepIndex, snap?.trial.lastSuccessFrame, snap?.trial.status],
   )
   if (!showMeter && !showStrip) return null
-  if (!sawInput) return null
+  if (!overlay && !sawInput) return null
 
   const parsed = parseMoveFrames(liveMove, gameId)
+  const activeHeader = activeHeaderDisplay(liveMove, parsed)
   const wiki = characterWikiUrl(gameId, characterName)
   const clips = liveMove ? moveClipSearchUrl(gameName, characterName, liveMove.name) : null
   const total = parsed.totalCells
@@ -96,7 +101,8 @@ export function FrameDataBar({
   const outcome = snap?.hitFlash === 'block' ? 'block' : 'hit'
 
   return (
-    <section className="frame-data-bar" data-testid="attack-strip">
+    <section className={`frame-data-bar ${overlay ? 'overlay' : ''}`} data-testid="attack-strip">
+      {chargeSlot}
       {showStrip && (
         <div className="frame-data-cells">
           <div>
@@ -123,7 +129,9 @@ export function FrameDataBar({
           </div>
           <div>
             <span>{stealth ? 'A' : 'Active'}</span>
-            <b data-testid="strip-active">{dash(liveMove?.active)}</b>
+            <b data-testid="strip-active" title={activeHeader.tooltip ?? undefined}>
+              {activeHeader.label}
+            </b>
           </div>
           <div>
             <span>{stealth ? 'R' : 'Recovery'}</span>
@@ -260,7 +268,7 @@ export function FrameDataBar({
             {parsed.flashTag && <span className="meter-flash">{parsed.flashTag}</span>}
           </div>
           <span data-testid="frame-meter-total" className="sr-only">
-            {liveMove ? `${dash(liveMove.startup)} / ${dash(liveMove.active)} / ${dash(liveMove.recovery)}` : '—'}
+            {liveMove ? `${dash(liveMove.startup)} / ${activeHeader.label} / ${dash(liveMove.recovery)}` : '—'}
           </span>
         </div>
       )}

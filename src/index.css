@@ -1081,3 +1081,255 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   .stage h1 { font-size: 22px; white-space: normal; }
   .trial-head { flex-direction: column; align-items: stretch; }
 }
+
+/* Full-viewport training HUD */
+.app.training-lock {
+  height: 100vh;
+  overflow: hidden;
+}
+.app.training-lock .layout.training-layout {
+  height: calc(100vh - 48px);
+  overflow: hidden;
+  padding: 0;
+  gap: 0;
+}
+.app.training-lock .side {
+  top: 48px;
+  max-height: calc(100vh - 48px);
+  border-radius: 0;
+  border-left: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+.stage.training-viewport {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  padding: 0;
+  gap: 0;
+  background: #090D14;
+  background-image: none;
+  border: 0;
+  border-top: 0;
+}
+.training-viewport-shell {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  min-height: 0;
+}
+.stage.training-viewport .training-stage {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  z-index: 0;
+}
+.hud-layer {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+.hud-layer button,
+.hud-layer a,
+.hud-layer input,
+.hud-layer select,
+.hud-layer .link-pop,
+.hud-layer .frame-tip {
+  pointer-events: auto;
+}
+.hud-top {
+  top: 6px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.hud-health {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 54px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  padding: 6px 10px;
+  background: rgba(10, 14, 22, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+.health-side { display: flex; flex-direction: column; gap: 3px; }
+.health-side span {
+  font-family: var(--display);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+.health-side.dummy { align-items: flex-end; }
+.health-track {
+  position: relative;
+  height: 12px;
+  width: 100%;
+  background: #0E121A;
+  border: 1px solid #3A4356;
+  overflow: hidden;
+}
+.health-side.dummy .health-track { transform: scaleX(-1); }
+.health-fill, .health-trail {
+  position: absolute;
+  inset: 1px auto 1px 1px;
+  display: block;
+}
+.health-fill { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+.health-fill.full { width: calc(100% - 2px); background: linear-gradient(90deg, var(--game-accent), #86efac); }
+.health-trail { background: rgba(255,255,255,0.7); }
+.health-timer {
+  text-align: center;
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 800;
+  color: #F8FAFC;
+}
+.hud-top .trial-head,
+.hud-top .training-hud,
+.hud-top .legendary-meta,
+.hud-top .gauntlet-hud {
+  background: rgba(10, 14, 22, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  padding: 6px 8px;
+}
+.hud-top .stage h1,
+.training-viewport .trial-head h1 { font-size: 16px; }
+.hud-top .training-hud { flex-wrap: nowrap; overflow: hidden; }
+.hud-top .status-line { font-size: 11px; }
+.hud-top .pro-lab { padding: 4px 6px; }
+.hud-left {
+  top: 168px;
+  bottom: auto;
+  left: 8px;
+  width: 168px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: calc(100% - 360px);
+  overflow: hidden;
+}
+.hud-left .history,
+.hud-left .viz {
+  background: rgba(10, 14, 22, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  padding: 6px;
+  position: relative;
+  z-index: 1;
+}
+.hud-left .history {
+  max-height: 168px;
+  overflow: hidden;
+}
+.hud-left .history ol {
+  max-height: 140px;
+  overflow: hidden;
+  gap: 2px;
+}
+.hud-left .history li { padding: 2px 2px; font-size: 11px; }
+.hud-left .history h2 { margin: 0 0 4px; font-size: 10px; }
+.viz.compact { padding: 6px; display: block; }
+.viz.compact .pad { gap: 8px; }
+.viz.compact .dirs { grid-template-columns: repeat(3, 22px); gap: 2px; }
+.viz.compact .cell, .viz.compact .atk { height: 22px; min-width: 22px; font-size: 10px; border-radius: 3px; }
+.viz.compact .atk { min-width: 28px; padding: 0 4px; }
+.hud-bottom {
+  left: 184px;
+  right: 10px;
+  bottom: 8px;
+  transform: none;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: stretch;
+}
+.hud-bottom .coach,
+.hud-bottom .steps,
+.hud-bottom .frame-data-bar {
+  background: rgba(10, 14, 22, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+.hud-bottom .coach {
+  min-height: 0;
+  padding: 6px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hud-bottom .steps { padding: 4px; }
+.hud-bottom .steps li {
+  min-width: 88px;
+  flex: 1 1 96px;
+  padding: 5px 6px;
+  background: rgba(15, 20, 30, 0.8);
+}
+.hud-bottom .frame-data-bar { padding: 6px; }
+.hud-bottom .frame-data-cells { gap: 4px 8px; }
+.hud-bottom .frame-data-cells b { font-size: 12px; }
+.hud-bottom .meter-cell { height: 12px; }
+.hud-bottom .meter-adv { margin-top: 4px; }
+.charge-micro {
+  display: grid;
+  grid-template-columns: auto minmax(60px, 1fr) auto minmax(60px, 1fr);
+  gap: 6px 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.charge-micro label {
+  display: flex;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+.charge-micro .bar { margin: 0; height: 6px; }
+.app.is-stealth .stage.training-viewport { background: #f4f4f4; }
+.app.is-stealth .hud-health,
+.app.is-stealth .hud-top .trial-head,
+.app.is-stealth .hud-top .training-hud,
+.app.is-stealth .hud-left .history,
+.app.is-stealth .hud-left .viz,
+.app.is-stealth .hud-bottom .coach,
+.app.is-stealth .hud-bottom .steps,
+.app.is-stealth .hud-bottom .frame-data-bar {
+  background: rgba(255,255,255,0.88);
+  color: #222;
+}
+
+@media (max-width: 768px) {
+  .app.training-lock,
+  .app.training-lock .layout.training-layout {
+    height: auto;
+    overflow: auto;
+  }
+  .stage.training-viewport { height: auto; overflow: visible; }
+  .training-viewport-shell {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    gap: 8px;
+    padding: 8px;
+  }
+  .stage.training-viewport .training-stage {
+    position: relative;
+    height: 220px;
+  }
+  .hud-layer, .hud-top, .hud-left, .hud-bottom {
+    position: static;
+    transform: none;
+    width: auto;
+    max-height: none;
+    left: auto;
+    right: auto;
+    pointer-events: auto;
+  }
+  .hud-left { width: auto; max-height: none; overflow: visible; }
+  .hud-left .history, .hud-left .history ol { max-height: none; }
+  .hud-bottom { width: auto; }
+}

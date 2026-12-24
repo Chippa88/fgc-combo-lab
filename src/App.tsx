@@ -139,9 +139,11 @@ import { InputConfigPanel } from './ui/InputConfigPanel'
 import { LeaderboardPanel } from './ui/LeaderboardPanel'
 import { LegendaryMeta } from './ui/LegendaryMeta'
 import {
+  LiveChargeCancel,
   LiveCoach,
   LiveComboRail,
   LiveController,
+  LiveHealthBars,
   LiveHistory,
   LiveProLab,
   LiveStatus,
@@ -997,10 +999,15 @@ export default function App() {
         .includes(m.notation.toLowerCase()),
     ) ??
     null
+  const trainingLive =
+    settings.mode !== 'movedex' &&
+    settings.mode !== 'stats' &&
+    settings.mode !== 'profile' &&
+    (settings.mode !== 'boss' || Boolean(rush && !rush.finished))
 
   return (
     <div
-      className={`app ${stealth ? 'is-stealth' : ''}`}
+      className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''}`}
       data-testid="app-root"
       style={{ ['--game-accent' as string]: stealth ? '#6a6a6a' : gameAccent(settings.gameId) }}
     >
@@ -1276,7 +1283,7 @@ export default function App() {
       )}
 
       {settings.mode !== 'movedex' && settings.mode !== 'stats' && settings.mode !== 'profile' && (
-      <div className={`layout ${display.moveList ? 'with-moves' : ''}`}>
+      <div className={`layout ${display.moveList ? 'with-moves' : ''} ${trainingLive ? 'training-layout' : ''}`}>
         <aside className="side">
           <div className="trial-switch">
             <b>
@@ -1417,7 +1424,7 @@ export default function App() {
           )}
         </aside>
 
-        <main className="stage">
+        <main className={`stage ${trainingLive ? 'training-viewport' : ''}`}>
           {settings.mode === 'boss' && (!rush || rush.finished) && (
             <>
               {rush?.finished && (
@@ -1458,75 +1465,7 @@ export default function App() {
             </>
           )}
           {(settings.mode !== 'boss' || (rush && !rush.finished)) && (
-          <>
-          {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
-          <div className="trial-head">
-            <div>
-              <p className="kicker">
-                {stealth
-                  ? 'Active script'
-                  : `${game.name} · ${
-                      settings.mode === 'rehearsal' || settings.mode === 'legendary' || settings.mode === 'boss'
-                        ? activeTrial?.characterName ?? character.name
-                        : settings.mode === 'trials' || settings.mode === 'moves'
-                          ? character.name
-                          : settings.mode
-                    }`}
-              </p>
-              <h1 data-testid="trial-name">{activeTrial?.name ?? 'No trial selected'}</h1>
-              <p className="summary">{activeTrial?.summary}</p>
-            </div>
-            <div className="statbox" data-testid="stats">
-              <div>
-                <span>Streak</span>
-                <b data-testid="streak">
-                  {stats.streak}x / {activeTrial?.streakGoal ?? settings.streakGoal}x
-                </b>
-              </div>
-              {stats.attempts > 0 && (
-              <div>
-                <span>{stealth ? 'Marks' : 'Mastery'}</span>
-                <b data-testid="mastery-rates">{masteryRateLabel}</b>
-              </div>
-              )}
-              {ewgfPct !== null && (
-                <div>
-                  <span>{stealth ? 'Timing' : 'Just-frame'}</span>
-                  <b data-testid="ewgf-rate">{ewgfPct}%</b>
-                </div>
-              )}
-            </div>
-          </div>
-
-          <div className="training-hud">
-          <LiveProLab
-            stealth={stealth}
-            settings={proLab}
-            rehearsal={settings.mode === 'rehearsal'}
-            hitStats={hitStats}
-            sideStreaks={sideStreaks}
-            onChange={setProLab}
-            onPlayRhythm={() => {
-              rhythmStopRef.current?.()
-              if (stealth || !activeTrial) return
-              const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed)
-              rhythmStopRef.current = playRhythmTrack(
-                !stealth,
-                plan.countInBeats,
-                plan.beatMs,
-                plan.stepOffsetsMs,
-                () => setProLab((p) => ({ ...p, rhythm: false })),
-              )
-            }}
-          />
-          {settings.mode === 'rehearsal' && (
-            <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
-          )}
-          <GradeBadge grade={lastGrade} stealth={stealth} hitspark={display.hitspark} />
-          </div>
-          {activeTrial?.trackKind === 'legendary' && (
-            <LegendaryMeta trial={activeTrial} stealth={stealth} />
-          )}
+          <div className="training-viewport-shell" data-testid="training-viewport">
           <TrainingStageCanvas
             enabled={display.trainingStage}
             stealth={stealth}
@@ -1535,6 +1474,110 @@ export default function App() {
             moves={characterMoves}
             trial={activeTrial}
             fallbackMove={hudMove}
+          />
+          <div className="hud-layer hud-top">
+            <LiveHealthBars stealth={stealth} />
+            {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
+            <div className="trial-head">
+              <div>
+                <p className="kicker">
+                  {stealth
+                    ? 'Active script'
+                    : `${game.name} · ${
+                        settings.mode === 'rehearsal' || settings.mode === 'legendary' || settings.mode === 'boss'
+                          ? activeTrial?.characterName ?? character.name
+                          : settings.mode === 'trials' || settings.mode === 'moves'
+                            ? character.name
+                            : settings.mode
+                      }`}
+                </p>
+                <h1 data-testid="trial-name">{activeTrial?.name ?? 'No trial selected'}</h1>
+                <p className="summary">{activeTrial?.summary}</p>
+              </div>
+              <div className="statbox" data-testid="stats">
+                <div>
+                  <span>Streak</span>
+                  <b data-testid="streak">
+                    {stats.streak}x / {activeTrial?.streakGoal ?? settings.streakGoal}x
+                  </b>
+                </div>
+                {stats.attempts > 0 && (
+                <div>
+                  <span>{stealth ? 'Marks' : 'Mastery'}</span>
+                  <b data-testid="mastery-rates">{masteryRateLabel}</b>
+                </div>
+                )}
+                {ewgfPct !== null && (
+                  <div>
+                    <span>{stealth ? 'Timing' : 'Just-frame'}</span>
+                    <b data-testid="ewgf-rate">{ewgfPct}%</b>
+                  </div>
+                )}
+              </div>
+            </div>
+            <div className="training-hud">
+            <LiveProLab
+              stealth={stealth}
+              settings={proLab}
+              rehearsal={settings.mode === 'rehearsal'}
+              hitStats={hitStats}
+              sideStreaks={sideStreaks}
+              onChange={setProLab}
+              onPlayRhythm={() => {
+                rhythmStopRef.current?.()
+                if (stealth || !activeTrial) return
+                const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed)
+                rhythmStopRef.current = playRhythmTrack(
+                  !stealth,
+                  plan.countInBeats,
+                  plan.beatMs,
+                  plan.stepOffsetsMs,
+                  () => setProLab((p) => ({ ...p, rhythm: false })),
+                )
+              }}
+            />
+            <LiveStatus
+              trial={activeTrial}
+              e2e={E2E}
+              onRetry={() => engineRef.current?.armTrial(activeTrial)}
+              onClear={() => engineRef.current?.forceClear()}
+              onSloppy={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
+              onFail={() => engineRef.current?.forceFail()}
+            />
+            {settings.mode === 'rehearsal' && (
+              <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
+            )}
+            <GradeBadge grade={lastGrade} stealth={stealth} hitspark={display.hitspark} />
+            </div>
+            {activeTrial?.trackKind === 'legendary' && (
+              <LegendaryMeta trial={activeTrial} stealth={stealth} />
+            )}
+          </div>
+          <div className="hud-layer hud-left">
+          {display.inputHistory && (
+            <LiveHistory
+              game={game}
+              stealth={stealth}
+              leverless={display.notationStyle === 'leverless'}
+            />
+          )}
+          {display.controller && (
+            <LiveController
+              game={game}
+              trial={activeTrial}
+              stealth={stealth}
+              showCancel={display.cancelBar}
+              compact
+            />
+          )}
+          </div>
+          <div className="hud-layer hud-bottom">
+          <LiveCoach stealth={stealth} enabled={display.coaching} />
+          <LiveComboRail
+            trial={activeTrial}
+            game={game}
+            stealth={stealth}
+            leverless={display.notationStyle === 'leverless'}
           />
           <FrameDataBar
             move={hudMove}
@@ -1552,43 +1595,15 @@ export default function App() {
             leverless={display.notationStyle === 'leverless'}
             showMeter={display.frameMeter}
             showStrip={display.attackStrip}
+            overlay
+            chargeSlot={
+              display.cancelBar || display.controller ? (
+                <LiveChargeCancel trial={activeTrial} stealth={stealth} showCancel={display.cancelBar} />
+              ) : null
+            }
           />
-
-          <LiveComboRail
-            trial={activeTrial}
-            game={game}
-            stealth={stealth}
-            leverless={display.notationStyle === 'leverless'}
-          />
-
-          <LiveCoach stealth={stealth} enabled={display.coaching} />
-          <LiveStatus
-            trial={activeTrial}
-            e2e={E2E}
-            onRetry={() => engineRef.current?.armTrial(activeTrial)}
-            onClear={() => engineRef.current?.forceClear()}
-            onSloppy={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
-            onFail={() => engineRef.current?.forceFail()}
-          />
-
-          <div className="input-dock">
-          {display.controller && (
-            <LiveController
-              game={game}
-              trial={activeTrial}
-              stealth={stealth}
-              showCancel={display.cancelBar}
-            />
-          )}
-          {display.inputHistory && (
-            <LiveHistory
-              game={game}
-              stealth={stealth}
-              leverless={display.notationStyle === 'leverless'}
-            />
-          )}
           </div>
-          </>
+          </div>
           )}
         </main>
 

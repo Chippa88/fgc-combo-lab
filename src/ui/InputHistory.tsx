@@ -1,5 +1,6 @@
 import { HITBOX_DIR, LEVERLESS_DIR } from '../data/notationChips'
 import type { GameDef, HistoryEntry } from '../engine/types'
+import { visibleHistory } from './historyDisplay'
 
 interface Props {
   entries: HistoryEntry[]
@@ -10,6 +11,7 @@ interface Props {
 
 export function InputHistory({ entries, game, stealth, leverless }: Props) {
   const defs = [...game.buttons, ...game.macros]
+  const rows = visibleHistory(entries)
   return (
     <aside className="history" data-testid="input-history">
       <header>
@@ -17,8 +19,8 @@ export function InputHistory({ entries, game, stealth, leverless }: Props) {
         <span>newest first</span>
       </header>
       <ol>
-        {entries.length === 0 && <li className="empty">Waiting for input</li>}
-        {entries.map((entry) => (
+        {rows.length === 0 && <li className="empty">Waiting for input</li>}
+        {rows.map((entry) => (
           <li key={entry.id}>
             <span className="arrow" aria-label={`direction ${entry.dir}`}>
               {leverless
