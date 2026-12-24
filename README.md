@@ -40,6 +40,25 @@ Every character has a searchable, categorized Move List: Normals, Unique / Comma
 
 Combo Trials, Motion Lab, and the Custom Combo Builder stay available beside move drilling.
 
+### Rehearsed Performance BnB Tracks
+
+Each game has a **Top 10 Characters — Rehearsed Performance (BnB) Track**. These are tournament-practical bread-and-butter routes built from the wiki-synced move lists. Every BnB trial has a Rehearsal Rep Tracker: consecutive clean clears toward a `5` rep target, personal best streak, and lifetime clean-clear consistency.
+
+### Legendary Trials
+
+**Legendary** lists iconic high-execution routes across all five games. Each trial shows a difficulty tier (`Master`, `Legendary`, or `Godlike`), an origin / pro-tech note, and a **Watch Reference on YouTube** button that opens a targeted search for that combo.
+
+### Boss Rush
+
+**Boss Rush** is in the top navigation.
+
+- **Daily Boss Rush** uses a `YYYY-MM-DD` seed so every player gets the same daily gauntlet.
+- **Per-game** rushes run that game's BnB Rehearsal Rush or Legendary Boss Rush.
+- **Cross-Game Ultimate Boss Rush** runs all five games back to back.
+- **Custom Challenge Run Builder** lets you pick trials, set Standard / Sudden Death / Max Attempts, and share a `?challenge=` link.
+
+The live gauntlet HUD shows stage progress, a speedrun stopwatch, attempts, and clean-clear consistency. Local leaderboards rank **Time to 1st Completion** and **Consistency / Clean Clear %**. Entries store a player tag, controller badge, and date, and **Copy Run Receipt** copies a shareable summary. Storage sits behind a `LeaderboardAdapter` so a later global backend can replace `localStorage` without rewriting the UI.
+
 ## Data sync
 
 Roster, move-list, and frame data are fetched from public community sources. The sync script never invents frame numbers.
@@ -68,6 +87,7 @@ If a field is missing on the wiki, the JSON stores `null` and the UI shows `—`
 - **Motion Lab** for quarter-circles, dragon punches, charges, just-frames, and 2XKO directional specials, with 10-rep streaks.
 - **Custom Combo Builder** for your own routes, saved in the browser.
 - **Charge and cancel diagnostics** with frame counts, cancel windows, and input history.
+- **Rehearsal**, **Legendary**, and **Boss Rush** tracks with local leaderboards and shareable challenge links.
 - **Stealth Mode** (`F2` or `\`) switches the page to a muted input-diagnostics view.
 
 Default Hitbox directions are `A` left, `S` down, `D` right, and `Space` up. USB and Bluetooth controllers show up through the Web Gamepad API, and the device bar reports the connected controller plus live presses.

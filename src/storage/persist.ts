@@ -20,7 +20,7 @@ export interface Settings {
   gameId: GameId
   characterId: string
   trialId: string
-  mode: 'trials' | 'lab' | 'custom' | 'moves'
+  mode: 'trials' | 'lab' | 'custom' | 'moves' | 'rehearsal' | 'legendary' | 'boss'
   preset: PresetId
   wasdUp: boolean
   socd: SocdMode
@@ -76,6 +76,8 @@ export function loadSettings(): Settings {
   const settings = read(SETTINGS_KEY, DEFAULT_SETTINGS)
   const games = ['sf6', 'tekken8', 'strive', 'cotw', '2xko']
   if (!games.includes(settings.gameId)) return DEFAULT_SETTINGS
+  const modes = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss']
+  if (!modes.includes(settings.mode)) settings.mode = 'trials'
   return settings
 }
 

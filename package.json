@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "sync-data": "node scripts/sync-roster-data.mjs"
+    "sync-data": "node scripts/sync-roster-data.mjs",
+    "validate-tracks": "node scripts/validate-tracks.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
