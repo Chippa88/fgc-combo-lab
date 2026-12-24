@@ -70,7 +70,10 @@ function read<T>(key: string, fallback: T): T {
 }
 
 export function loadSettings(): Settings {
-  return read(SETTINGS_KEY, DEFAULT_SETTINGS)
+  const settings = read(SETTINGS_KEY, DEFAULT_SETTINGS)
+  const games = ['sf6', 'tekken8', 'strive', 'cotw', '2xko']
+  if (!games.includes(settings.gameId)) return DEFAULT_SETTINGS
+  return settings
 }
 
 export function saveSettings(settings: Settings) {

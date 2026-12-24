@@ -41,6 +41,8 @@ export interface TrainerSnapshot {
   cancelElapsed: number | null
   cancelMax: number
   lastSnap: FrameSnap | null
+  airborne: boolean
+  airTimer: number
 }
 
 export class TrainerEngine {
@@ -59,6 +61,9 @@ export class TrainerEngine {
     lastDrop: null,
   }
   holdCount = 0
+  airborne = false
+  airTimer = 0
+  launchReady = false
   socdMemory: SocdMemory = { lastX: null, lastY: null }
   prevButtons = new Set<string>()
   lastSnap: FrameSnap | null = null
@@ -108,6 +113,9 @@ export class TrainerEngine {
     }
     this.holdCount = 0
     this.lastJustFrame = false
+    this.airborne = false
+    this.airTimer = 0
+    this.launchReady = false
   }
 
   tick(input: RawInput, nowMs: number): TrainerSnapshot {
@@ -153,6 +161,7 @@ export class TrainerEngine {
       dir,
       LENIENCY[this.leniency].chargeBuffer,
     )
+    this.tickAir(dir)
 
     const hist = pushHistory(this.history, snap, this.historyId)
     this.history = hist.entries
@@ -174,6 +183,22 @@ export class TrainerEngine {
 
   private rawWas(dir: 'left' | 'right' | 'up' | 'down'): boolean {
     return this.prevRaw[dir]
+  }
+
+  private tickAir(dir: FrameSnap['dir']) {
+    const up = dir === 7 || dir === 8 || dir === 9
+    if (up && (!this.airborne || this.launchReady)) {
+      this.airborne = true
+      this.airTimer = 72
+      this.launchReady = false
+      return
+    }
+    if (!this.airborne) return
+    this.airTimer -= 1
+    if (this.airTimer <= 0) {
+      this.airborne = false
+      this.airTimer = 0
+    }
   }
 
   private updateFps(nowMs: number) {
@@ -198,7 +223,35 @@ export class TrainerEngine {
     const step = trial.steps[this.trial.stepIndex]
     if (!step) return
 
-    if (step.kind === 'hold') {
+    if (step.air === 'ground' && this.airborne && snap.pressed.length > 0) {
+      this.airborne = false
+      this.airTimer = 0
+    }
+
+    if (step.air === 'air' && !this.airborne && this.trial.lastSuccessFrame !== null) {
+      const elapsed = snap.frame - this.trial.lastSuccessFrame
+      if (elapsed > (step.windowMax ?? LENIENCY[this.leniency].cancelMax) + 8) {
+        this.failTrial('Landed — jump-cancel and finish the air string before landing', snap.frame)
+        return
+      }
+    }
+
+    if (step.kind === 'hold' || step.kind === 'holdButton') {
+      if (step.kind === 'holdButton') {
+        const btn = step.holdButton ?? step.buttons[0]
+        if (btn && snap.held.includes(btn)) this.holdCount += 1
+        else this.holdCount = 0
+        if (this.holdCount >= (step.holdFrames ?? 16)) {
+          this.succeedStep(step.name, snap.frame, false)
+        } else if (
+          this.trial.lastSuccessFrame !== null &&
+          snap.frame - this.trial.lastSuccessFrame >
+            (step.windowMax ?? LENIENCY[this.leniency].cancelMax) + (step.holdFrames ?? 16)
+        ) {
+          this.failTrial(`Hold ${btn ?? 'the button'} for ${step.name}`, snap.frame)
+        }
+        return
+      }
       const hold = evaluateHold(step, snap, this.holdCount)
       this.holdCount = hold.nextHold
       if (hold.done) {
@@ -224,6 +277,7 @@ export class TrainerEngine {
       charge: this.charge,
       lastSuccessFrame: this.trial.lastSuccessFrame,
       leniency: this.leniency,
+      airborne: this.airborne,
     })
 
     if (result.type === 'pending') return
@@ -232,6 +286,17 @@ export class TrainerEngine {
       return
     }
     this.succeedStep(result.message, snap.frame, Boolean(result.justFrame))
+    if (step.kind === 'jump' || step.launch) {
+      this.launchReady = Boolean(step.launch)
+      if (step.kind === 'jump') {
+        this.airborne = true
+        this.airTimer = 72
+        this.launchReady = false
+      }
+    }
+    if ((step.motion === 'ff' || step.dash) && this.airborne) {
+      this.airTimer = Math.max(this.airTimer, 48)
+    }
   }
 
   private succeedStep(message: string, frame: number, justFrame: boolean) {
@@ -286,6 +351,8 @@ export class TrainerEngine {
       cancelElapsed,
       cancelMax,
       lastSnap: this.lastSnap,
+      airborne: this.airborne,
+      airTimer: this.airTimer,
     }
   }
 }

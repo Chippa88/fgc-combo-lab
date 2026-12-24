@@ -12,6 +12,7 @@ interface Props {
   stealth: boolean
   socdX: boolean
   socdY: boolean
+  airborne?: boolean
 }
 
 const DIRS: { dir: Dir; label: string; cls: string }[] = [
@@ -37,6 +38,7 @@ export function ControllerViz({
   stealth,
   socdX,
   socdY,
+  airborne,
 }: Props) {
   const back = chargeAvailable(charge, 'back')
   const down = chargeAvailable(charge, 'down')
@@ -92,15 +94,29 @@ export function ControllerViz({
         </div>
       </div>
       <div className="meters">
-        <label>
-          {stealth ? 'Hold meter' : chargeNeed?.dir === 'down' ? 'Charge ↓' : 'Charge ←'}
-          <b data-testid="charge-frames">
-            {live}/{need}f
-          </b>
-        </label>
-        <div className="bar" data-testid="charge-bar">
-          <i style={{ width: `${pct}%` }} className={live >= need ? 'ready' : ''} />
-        </div>
+        {game.id === '2xko' ? (
+          <>
+            <label>
+              {stealth ? 'Air timer' : 'Air state'}
+              <b data-testid="air-state">{airborne ? 'j.' : 'ground'}</b>
+            </label>
+            <div className="bar" data-testid="air-bar">
+              <i style={{ width: airborne ? '100%' : '0%' }} className={airborne ? 'ready' : ''} />
+            </div>
+          </>
+        ) : (
+          <>
+            <label>
+              {stealth ? 'Hold meter' : chargeNeed?.dir === 'down' ? 'Charge ↓' : 'Charge ←'}
+              <b data-testid="charge-frames">
+                {live}/{need}f
+              </b>
+            </label>
+            <div className="bar" data-testid="charge-bar">
+              <i style={{ width: `${pct}%` }} className={live >= need ? 'ready' : ''} />
+            </div>
+          </>
+        )}
         <label>
           {stealth ? 'Window' : 'Cancel window'}
           <b>
@@ -113,6 +129,11 @@ export function ControllerViz({
         {(socdX || socdY) && (
           <p className="socd-flag" data-testid="socd-flag">
             SOCD overlap cleaned
+          </p>
+        )}
+        {airborne && (
+          <p className="socd-flag" data-testid="air-flag">
+            {stealth ? 'Air state' : 'Airborne · j. inputs live'}
           </p>
         )}
       </div>

@@ -99,6 +99,39 @@ function striveFrom(src: Record<string, string>, preset: PresetId): Record<strin
   }
 }
 
+function twoxkoFrom(preset: PresetId): Record<string, string> {
+  if (preset === 'hitbox-numpad') {
+    return {
+      L: 'Numpad2',
+      M: 'Numpad5',
+      H: 'Numpad8',
+      S1: 'Numpad3',
+      S2: 'Numpad6',
+      T: 'Numpad9',
+      DASH: 'Numpad0',
+      PARRY: 'ShiftLeft',
+      THROW: 'NumpadAdd',
+      SUPER1: 'NumpadEnter',
+      SUPER2: 'NumpadSubtract',
+      ULT: 'NumpadDecimal',
+    }
+  }
+  return {
+    L: 'KeyJ',
+    M: 'KeyK',
+    H: 'KeyL',
+    S1: 'KeyU',
+    S2: 'KeyI',
+    T: 'KeyO',
+    DASH: 'KeyP',
+    PARRY: 'ShiftLeft',
+    THROW: 'Semicolon',
+    SUPER1: 'KeyN',
+    SUPER2: 'KeyM',
+    ULT: 'KeyH',
+  }
+}
+
 function cotwFrom(src: Record<string, string>, preset: PresetId): Record<string, string> {
   if (preset === 'hitbox-numpad') {
     return {
@@ -137,6 +170,7 @@ export function defaultKeyboard(game: GameId, preset: PresetId, wasdUp: boolean)
   if (game === 'tekken8') buttons = tekkenFrom(src, preset)
   if (game === 'strive') buttons = striveFrom(src, preset)
   if (game === 'cotw') buttons = cotwFrom(src, preset)
+  if (game === '2xko') buttons = twoxkoFrom(preset)
   return { ...dirs, buttons: { ...buttons } }
 }
 
@@ -168,6 +202,25 @@ export function defaultGamepad(game: GameId): GamepadBinds {
     return {
       deadzone: 0.45,
       buttons: { P: 2, K: 0, S: 3, H: 1, D: 5, DASH: 7 },
+    }
+  }
+  if (game === '2xko') {
+    return {
+      deadzone: 0.45,
+      buttons: {
+        L: 2,
+        M: 3,
+        H: 5,
+        S1: 0,
+        S2: 1,
+        T: 7,
+        DASH: 4,
+        PARRY: 6,
+        THROW: 10,
+        SUPER1: 11,
+        SUPER2: 8,
+        ULT: 9,
+      },
     }
   }
   return {

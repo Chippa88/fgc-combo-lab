@@ -1,6 +1,6 @@
 export type Dir = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
-export type GameId = 'sf6' | 'tekken8' | 'strive' | 'cotw'
+export type GameId = 'sf6' | 'tekken8' | 'strive' | 'cotw' | '2xko'
 
 export type SocdMode = 'neutral' | 'lastWin' | 'upPriority'
 
@@ -44,6 +44,7 @@ export interface ButtonDef {
   short: string
   color: string
   chord?: string[]
+  chordAny?: string[]
 }
 
 export interface GameDef {
@@ -67,9 +68,13 @@ export interface TrialStep {
   justFrame?: boolean
   holdDir?: DirNeed
   holdFrames?: number
+  holdButton?: string
   windowMin?: number
   windowMax?: number
-  kind?: 'input' | 'hold'
+  kind?: 'input' | 'hold' | 'jump' | 'holdButton'
+  air?: 'ground' | 'air' | 'any'
+  launch?: boolean
+  dash?: boolean
 }
 
 export interface TrialDef {

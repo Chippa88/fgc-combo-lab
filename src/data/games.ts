@@ -1,4 +1,5 @@
 import type { CharacterDef, GameDef, GameId, TrialDef, TrialStep } from '../engine/types'
+import { TWOXKO_GAME, TWOXKO_ROSTER } from './twoxko'
 
 function step(
   id: string,
@@ -90,6 +91,7 @@ export const GAMES: GameDef[] = [
       { id: 'FEINT', label: 'Feint', short: 'FNT', color: '#5ad0c8' },
     ],
   },
+  TWOXKO_GAME,
 ]
 
 export function getGame(id: GameId): GameDef {
@@ -654,6 +656,7 @@ export const ROSTER: Record<GameId, CharacterDef[]> = {
   tekken8: [t8Lili, t8Reina, t8Jun, t8Kazuya],
   strive: [ggSol, ggKy, ggBridget, ggRam],
   cotw: [cotwPreecha, cotwMai, cotwTerry],
+  '2xko': TWOXKO_ROSTER,
 }
 
 export function getCharacter(game: GameId, id: string): CharacterDef {

@@ -31,8 +31,13 @@ export function buttonsMatch(
       return { ok: true }
     }
     if (macro?.chord && macro.chord.every((c) => snap.held.includes(c))) {
-      const pressedChord = macro.chord.some((c) => snap.pressed.includes(c))
-      if (pressedChord) return { ok: true }
+      const anyOk =
+        !macro.chordAny?.length ||
+        macro.chordAny.some((c) => snap.held.includes(c))
+      const pressedChord =
+        macro.chord.some((c) => snap.pressed.includes(c)) ||
+        Boolean(macro.chordAny?.some((c) => snap.pressed.includes(c)))
+      if (anyOk && pressedChord) return { ok: true }
     }
   }
 

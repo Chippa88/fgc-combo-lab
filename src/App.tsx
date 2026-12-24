@@ -63,7 +63,7 @@ export default function App() {
     document.body.classList.toggle('stealth', settings.stealth)
     document.title = settings.stealth
       ? 'Keystroke Latency & Input Diagnostics'
-      : 'Combo Trial Trainer'
+      : 'FGC Combo Lab'
   }, [settings])
 
   useEffect(() => {
@@ -235,7 +235,7 @@ export default function App() {
       <header className="top">
         <div className="brand">
           <strong data-testid="app-title">
-            {stealth ? 'Keystroke Latency & Input Diagnostics' : 'Combo Trial Trainer'}
+            {stealth ? 'Keystroke Latency & Input Diagnostics' : 'FGC Combo Lab'}
           </strong>
           <span>
             {stealth
@@ -469,6 +469,7 @@ export default function App() {
               stealth={stealth}
               socdX={snap.socdX}
               socdY={snap.socdY}
+              airborne={snap.airborne}
             />
           )}
         </main>

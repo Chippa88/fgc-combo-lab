@@ -63,12 +63,13 @@ export function evaluateStep(args: {
   charge: ChargeState
   lastSuccessFrame: number | null
   leniency: Leniency
+  airborne?: boolean
 }): StepResult {
   const { step, prev, game, snaps, charge, lastSuccessFrame, leniency } = args
   const snap = snaps[snaps.length - 1]
   if (!snap) return { type: 'pending' }
 
-  if (step.kind === 'hold') return { type: 'pending' }
+  if (step.kind === 'hold' || step.kind === 'holdButton') return { type: 'pending' }
 
   const timed = lastSuccessFrame !== null
   const elapsed = timed ? snap.frame - lastSuccessFrame : 0
@@ -81,24 +82,59 @@ export function evaluateStep(args: {
     }
   }
 
-  const btn = buttonsMatch(game, step.buttons, snap, snaps, leniency)
-  if (!btn.ok) {
-    if (btn.reason && step.buttons.length > 1 && snap.pressed.length > 0) {
-      return { type: 'fail', message: btn.reason }
+  if (step.dash) {
+    const dashed =
+      snap.pressed.includes('DASH') || matchMotion('ff', snaps, leniency).ok
+    if (!dashed) return { type: 'pending' }
+  }
+
+  const directionalOnly =
+    !step.dash &&
+    step.buttons.length === 0 &&
+    (step.kind === 'jump' || Boolean(step.dirNeed && step.dirNeed !== 'none' && step.dirNeed !== 'any'))
+
+  if (directionalOnly) {
+    const wantUp = step.kind === 'jump' || step.dirNeed === 'up'
+    const matched = wantUp
+      ? snap.dir === 7 || snap.dir === 8 || snap.dir === 9
+      : matchDirNeed(snap.dir, step.dirNeed)
+    if (!matched) return { type: 'pending' }
+  } else if (!step.dash && step.buttons.length === 0 && step.motion !== 'none') {
+    const motion = matchMotion(step.motion, snaps, leniency)
+    if (!motion.ok) return { type: 'pending' }
+  } else {
+    const btn = buttonsMatch(game, step.buttons, snap, snaps, leniency)
+    if (!btn.ok) {
+      if (btn.reason && step.buttons.length > 1 && snap.pressed.length > 0) {
+        return { type: 'fail', message: btn.reason }
+      }
+      return { type: 'pending' }
     }
-    return { type: 'pending' }
   }
 
   if (timed && elapsed < win.min) {
     return { type: 'fail', message: tooEarly(elapsed, step.name) }
   }
 
-  if (!matchStance(snap.dir, step.stance) && step.motion === 'none') {
+  if (step.air === 'air' && !args.airborne) {
+    return {
+      type: 'fail',
+      message: `${step.name} is an air move — jump or jump-cancel first`,
+    }
+  }
+  if (step.air === 'ground' && args.airborne) {
+    return {
+      type: 'fail',
+      message: `${step.name} is grounded — land before this input`,
+    }
+  }
+
+  if (!matchStance(snap.dir, step.stance) && step.motion === 'none' && step.air !== 'air') {
     const want = step.stance === 'crouch' ? 'crouch (hold ↓)' : 'stand'
     return { type: 'fail', message: `${step.name} needs ${want}` }
   }
 
-  if (step.dirNeed && step.dirNeed !== 'none' && step.motion === 'none') {
+  if (step.dirNeed && step.dirNeed !== 'none' && step.motion === 'none' && !directionalOnly) {
     if (!matchDirNeed(snap.dir, step.dirNeed)) {
       return {
         type: 'fail',
