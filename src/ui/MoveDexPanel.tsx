@@ -119,7 +119,7 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
               data-testid={`movedex-game-${game.gameId}`}
               onClick={() => setGameId(game.gameId)}
             >
-              <strong>{stealth ? `Set ${String.fromCharCode(65 + games.indexOf(game))}` : game.name}</strong>
+              <strong>{stealth ? `Set ${String(games.indexOf(game) + 1).padStart(2, '0')}` : game.name}</strong>
               <span>
                 ★ {game.cleared} / {game.total} · ★★ {game.perfect} / {game.total}
               </span>

@@ -14,6 +14,11 @@ export function formatTimingDelta(delta: TimingDelta): string {
   return `+${delta.frames}f late`
 }
 
+export function formatTimingDeltaChip(delta: TimingDelta): string {
+  if (delta.kind === 'early') return `EARLY ${delta.frames}f`
+  return `LATE +${delta.frames}f`
+}
+
 export function windowForTiming(
   windowMin: number | undefined,
   windowMax: number | undefined,

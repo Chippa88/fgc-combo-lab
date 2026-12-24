@@ -172,7 +172,6 @@ export class TrainerEngine {
     this.airborne = false
     this.airTimer = 0
     this.launchReady = false
-    this.lastTimingDelta = null
     this.blockWaitFrom = null
     this.hitFlash = null
   }
@@ -193,7 +192,7 @@ export class TrainerEngine {
 
     const cleaned = cleanSocd(sided, this.socdMode, this.socdMemory)
     const dir = dirsToNumpad(cleaned)
-    const held = [...sided.buttons].sort()
+    const held = this.sortedHeld(sided.buttons)
     const pressed = held.filter((b) => !this.prevButtons.has(b))
     const released = [...this.prevButtons].filter((b) => !held.includes(b))
     this.prevButtons = new Set(held)
@@ -235,9 +234,27 @@ export class TrainerEngine {
     this.historyId = hist.nextId
 
     this.advanceTrial(snap)
-    this.prevRaw = { ...sided, buttons: [...sided.buttons] }
+    this.copyRaw(sided)
 
     return this.snapshot()
+  }
+
+  private heldScratch: string[] = []
+
+  private sortedHeld(buttons: string[]): string[] {
+    this.heldScratch.length = 0
+    for (const btn of buttons) this.heldScratch.push(btn)
+    this.heldScratch.sort()
+    return this.heldScratch
+  }
+
+  private copyRaw(input: RawInput) {
+    this.prevRaw.left = input.left
+    this.prevRaw.right = input.right
+    this.prevRaw.up = input.up
+    this.prevRaw.down = input.down
+    this.prevRaw.buttons.length = 0
+    for (const btn of input.buttons) this.prevRaw.buttons.push(btn)
   }
 
   private prevRaw: RawInput = {
@@ -388,7 +405,6 @@ export class TrainerEngine {
       this.failTrial(result.message, snap.frame)
       return
     }
-    this.lastTimingDelta = null
     this.noteStepQuality(step, trial.steps[this.trial.stepIndex - 1], result.frames)
     this.succeedStep(result.message, snap.frame, Boolean(result.justFrame))
     if (this.hitConfirmEnabled && this.hitFlash === 'block' && this.trial.stepIndex === 1) {
@@ -421,6 +437,7 @@ export class TrainerEngine {
     })
     if (this.trial.stepIndex >= trial.steps.length) {
       this.trial.status = 'success'
+      this.lastTimingDelta = null
       this.finishGrade(true)
       this.emit({ kind: 'success', text: trialClear(trial.name), frame })
       this.onTrialEnd?.(true, this.lastJustFrame)
@@ -479,6 +496,8 @@ export class TrainerEngine {
     this.lastGrade = applyPracticeGrade(gradeExecution(ok, this.gradeTelemetry), this.practiceSpeed)
   }
 
+  private cachedSnap: TrainerSnapshot | null = null
+
   snapshot(): TrainerSnapshot {
     const step = this.activeTrial?.steps[this.trial.stepIndex]
     const prev = this.activeTrial?.steps[this.trial.stepIndex - 1]
@@ -492,32 +511,63 @@ export class TrainerEngine {
       this.trial.lastSuccessFrame !== null && this.trial.status === 'running'
         ? this.frame - this.trial.lastSuccessFrame
         : null
-    return {
-      frame: this.frame,
-      fps: this.fps,
-      dir: this.lastSnap?.dir ?? 5,
-      held: this.lastSnap?.held ?? [],
-      raw: this.raw,
-      socdX: this.lastSnap?.socdX ?? false,
-      socdY: this.lastSnap?.socdY ?? false,
-      history: this.history,
-      charge: this.charge,
-      trial: this.trial,
-      holdCount: this.holdCount,
-      cancelElapsed,
-      cancelMax,
-      lastSnap: this.lastSnap,
-      airborne: this.airborne,
-      airTimer: this.airTimer,
-      lastGrade: this.lastGrade,
-      lastIntegrity: this.lastIntegrity,
-      timingDelta: this.lastTimingDelta,
-      timingDeltaLabel: this.lastTimingDelta ? formatTimingDelta(this.lastTimingDelta) : null,
-      hitFlash: this.hitFlash,
-      practiceSpeed: this.practiceSpeed,
-      side: this.side,
+    const held = this.lastSnap?.held ?? this.emptyHeld
+    if (!this.cachedSnap) {
+      this.cachedSnap = {
+        frame: this.frame,
+        fps: this.fps,
+        dir: this.lastSnap?.dir ?? 5,
+        held,
+        raw: this.raw,
+        socdX: this.lastSnap?.socdX ?? false,
+        socdY: this.lastSnap?.socdY ?? false,
+        history: this.history,
+        charge: this.charge,
+        trial: this.trial,
+        holdCount: this.holdCount,
+        cancelElapsed,
+        cancelMax,
+        lastSnap: this.lastSnap,
+        airborne: this.airborne,
+        airTimer: this.airTimer,
+        lastGrade: this.lastGrade,
+        lastIntegrity: this.lastIntegrity,
+        timingDelta: this.lastTimingDelta,
+        timingDeltaLabel: this.lastTimingDelta ? formatTimingDelta(this.lastTimingDelta) : null,
+        hitFlash: this.hitFlash,
+        practiceSpeed: this.practiceSpeed,
+        side: this.side,
+      }
+      return this.cachedSnap
     }
+    const snap = this.cachedSnap
+    snap.frame = this.frame
+    snap.fps = this.fps
+    snap.dir = this.lastSnap?.dir ?? 5
+    snap.held = held
+    snap.raw = this.raw
+    snap.socdX = this.lastSnap?.socdX ?? false
+    snap.socdY = this.lastSnap?.socdY ?? false
+    snap.history = this.history
+    snap.charge = this.charge
+    snap.trial = this.trial
+    snap.holdCount = this.holdCount
+    snap.cancelElapsed = cancelElapsed
+    snap.cancelMax = cancelMax
+    snap.lastSnap = this.lastSnap
+    snap.airborne = this.airborne
+    snap.airTimer = this.airTimer
+    snap.lastGrade = this.lastGrade
+    snap.lastIntegrity = this.lastIntegrity
+    snap.timingDelta = this.lastTimingDelta
+    snap.timingDeltaLabel = this.lastTimingDelta ? formatTimingDelta(this.lastTimingDelta) : null
+    snap.hitFlash = this.hitFlash
+    snap.practiceSpeed = this.practiceSpeed
+    snap.side = this.side
+    return snap
   }
+
+  private emptyHeld: string[] = []
 }
 
 export function startFixedLoop(

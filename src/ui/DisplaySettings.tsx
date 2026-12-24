@@ -48,9 +48,9 @@ export function DisplaySettingsPanel({
                   <input
                     type="checkbox"
                     data-testid={`display-${item.key}`}
-                    checked={settings[item.key]}
+                    checked={Boolean(settings[item.key])}
                     onChange={(e) =>
-                      onChange({ ...settings, [item.key]: e.target.checked })
+                      onChange({ ...settings, [item.key]: e.target.checked } as DisplaySettings)
                     }
                   />
                   {stealth ? item.stealth : item.label}
@@ -58,6 +58,24 @@ export function DisplaySettingsPanel({
               </li>
             ))}
           </ul>
+          <div className="seg" style={{ marginTop: 8 }}>
+            <button
+              type="button"
+              data-testid="notation-arrows"
+              className={settings.notationStyle === 'arrows' ? 'on' : ''}
+              onClick={() => onChange({ ...settings, notationStyle: 'arrows' })}
+            >
+              {stealth ? 'Marks' : 'Arrows'}
+            </button>
+            <button
+              type="button"
+              data-testid="notation-leverless"
+              className={settings.notationStyle === 'leverless' ? 'on' : ''}
+              onClick={() => onChange({ ...settings, notationStyle: 'leverless' })}
+            >
+              {stealth ? 'Pads' : 'Hitbox'}
+            </button>
+          </div>
         </div>
       )}
     </div>

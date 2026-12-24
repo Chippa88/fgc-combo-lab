@@ -32,6 +32,10 @@ export class KeyboardState {
 
   private onDown = (e: KeyboardEvent) => {
     if (this.isTypingTarget(e) && !this.capture) return
+    if (e.code === 'Tab' && !this.capture) {
+      e.preventDefault()
+      return
+    }
     if (this.capture) {
       e.preventDefault()
       if (e.code === 'Escape') {

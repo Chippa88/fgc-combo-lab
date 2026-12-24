@@ -8,6 +8,7 @@ import {
   type PresetId,
 } from '../input/presets'
 import type { GameDef, Leniency, SocdMode } from '../engine/types'
+import { useLiveHud } from './useLiveHud'
 
 interface Props {
   open: boolean
@@ -20,7 +21,7 @@ interface Props {
   streakGoal: 3 | 5 | 10
   keyboard: KeyboardBinds
   gamepad: GamepadBinds
-  live: PadLive
+  live?: PadLive
   capturing: string | null
   stealth: boolean
   onToggle: () => void
@@ -52,33 +53,39 @@ const SOCD_OPTIONS: { id: SocdMode; label: string; stealth: string }[] = [
 ]
 
 export function InputConfigPanel(props: Props) {
+  if (!props.open) return null
+  return <InputConfigBody {...props} />
+}
+
+function InputConfigBody(props: Props) {
   const actions = [...props.game.buttons, ...props.game.macros]
   const listening = Boolean(props.capturing)
+  const live = useLiveHud().padLive
 
   return (
+    <div className="modal-backdrop" data-testid="input-config">
     <section
-      className={`config-dock ${props.open ? 'open' : ''}`}
-      data-testid="input-config"
+      className="config-dock open sheet"
     >
       <header className="config-bar">
         <button
           type="button"
           data-testid="config-toggle"
-          className={props.open ? 'on' : ''}
+          className="on"
           onClick={props.onToggle}
         >
-          {props.stealth ? 'Device map' : 'Controller & Input Config'}
+          {props.stealth ? 'Close map' : 'Close Controls'}
         </button>
         <div className="device-bar" data-testid="device-bar">
           <span data-testid="device-name">
-            {props.live.name
-              ? props.live.name
+            {live.name
+              ? live.name
               : props.stealth
                 ? 'No device'
                 : 'No controller detected'}
           </span>
           <span className="live-inputs" data-testid="live-inputs">
-            {props.live.pressed.length > 0 ? props.live.pressed.join(' · ') : 'Idle'}
+            {live.pressed.length > 0 ? live.pressed.join(' · ') : 'Idle'}
           </span>
         </div>
       </header>
@@ -226,6 +233,7 @@ export function InputConfigPanel(props: Props) {
         </div>
       )}
     </section>
+    </div>
   )
 }
 

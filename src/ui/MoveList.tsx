@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
 import { dash, MOVE_CATEGORIES, type MoveData } from '../data/frameData'
 import { masteryKey, recordRates, type MasteryState } from '../storage/mastery'
-import type { GameId } from '../engine/types'
+import type { GameDef, GameId } from '../engine/types'
+import { NotationChips } from './NotationChips'
 
 interface Props {
   moves: MoveData[]
@@ -12,7 +13,10 @@ interface Props {
   gameId: GameId
   characterId: string
   mastery: MasteryState
+  game: GameDef
+  leverless?: boolean
   onPick: (move: MoveData) => void
+  onClose?: () => void
 }
 
 export function MoveList({
@@ -24,7 +28,10 @@ export function MoveList({
   gameId,
   characterId,
   mastery,
+  game,
+  leverless,
   onPick,
+  onClose,
 }: Props) {
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState<string>('all')
@@ -43,6 +50,11 @@ export function MoveList({
       <header>
         <h2>{stealth ? 'Action list' : 'Move List'}</h2>
         <span data-testid="move-count">{loading ? 'Loading…' : `${filtered.length}`}</span>
+        {onClose && (
+          <button type="button" data-testid="move-list-close" onClick={onClose}>
+            Close
+          </button>
+        )}
       </header>
       <input
         data-testid="move-search"
@@ -78,8 +90,10 @@ export function MoveList({
             className={activeId === move.id ? 'on' : ''}
             onClick={() => onPick(move)}
           >
-            <strong>{move.name}</strong>
-            <em className={stealth ? undefined : 'note-pills'}>{move.notation}</em>
+            <strong>{stealth ? 'Action' : move.name}</strong>
+            <em className={stealth ? undefined : 'note-pills'}>
+              {stealth ? 'Input' : <NotationChips game={game} notation={move.notation} leverless={leverless} />}
+            </em>
             <span>
               {dash(move.startup)} / {dash(move.onBlock)}
             </span>

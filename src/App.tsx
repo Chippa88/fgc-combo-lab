@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
-import { playRhythmTrack, playTone } from './audio/sfx'
+import { playDrop, playJustFrame, playConnected, playRhythmTrack, playStepHit } from './audio/sfx'
 import {
   applyStageResult,
   findStageTrial,
@@ -11,7 +11,7 @@ import {
   type RushRunState,
 } from './data/bossRush'
 import { loadCharacterMoves, loadRoster, type MoveData } from './data/frameData'
-import { GAMES, ROSTER, getGame } from './data/games'
+import { ROSTER, getGame } from './data/games'
 import { generateTrials, mergeRoster } from './data/generateTrials'
 import { motionLabTrials } from './data/motionLab'
 import { parseMoveStep } from './data/notation'
@@ -26,10 +26,18 @@ import { recordHitConfirm, type HitConfirmStats } from './engine/hitConfirm'
 import { canSubmitBossRush } from './engine/practiceSpeed'
 import { buildRhythmPlan } from './engine/rhythm'
 import { mirrorTrial, nextAlternateSide } from './engine/sides'
-import { startFixedLoop, TrainerEngine, type TrainerSnapshot } from './engine/trainer'
+import { publishLiveHud, resetLiveHudInputFlag } from './engine/liveHud'
+import { modeAfterCharacterSwitch, modeAfterGameSwitch } from './engine/modePreserve'
+import { startFixedLoop, TrainerEngine } from './engine/trainer'
+import { gameAccent } from './data/gameAccent'
 import { type CharacterDef, type GameId, type LegendaryTier, type TrialDef } from './engine/types'
 import type { MoveDexEntry } from './data/movedex'
-import { GamepadState, mergeInputs, type PadLive } from './input/gamepad'
+import { GamepadState, mergeInputs } from './input/gamepad'
+import {
+  loadTrainerHotkeys,
+  resolveTrainerHotkey,
+  shouldSuppressTab,
+} from './input/hotkeys'
 import { KeyboardState } from './input/keyboard'
 import {
   defaultGamepad,
@@ -119,18 +127,24 @@ import {
   type SideStreaks,
 } from './storage/proLab'
 import { AccountModal } from './ui/AccountModal'
-import { AttackStrip } from './ui/AttackStrip'
 import { CharacterPicker } from './ui/CharacterPicker'
-import { ControllerViz } from './ui/ControllerViz'
+import { CommandPalette } from './ui/CommandPalette'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
-import { ProLabBar } from './ui/ProLabBar'
-import { FrameMeter } from './ui/FrameMeter'
+import { FrameDataBar } from './ui/FrameDataBar'
+import { GamePicker } from './ui/GamePicker'
 import { GauntletHud } from './ui/GauntletHud'
 import { GradeBadge } from './ui/GradeBadge'
 import { InputConfigPanel } from './ui/InputConfigPanel'
-import { InputHistory } from './ui/InputHistory'
 import { LeaderboardPanel } from './ui/LeaderboardPanel'
 import { LegendaryMeta } from './ui/LegendaryMeta'
+import {
+  LiveCoach,
+  LiveComboRail,
+  LiveController,
+  LiveHistory,
+  LiveProLab,
+  LiveStatus,
+} from './ui/LiveBits'
 import { MoveList } from './ui/MoveList'
 import { RehearsalTracker } from './ui/RehearsalTracker'
 
@@ -148,7 +162,6 @@ const E2E =
   typeof window !== 'undefined' &&
   new URLSearchParams(window.location.search).get('e2e') === '1'
 
-const EMPTY_SNAP: TrainerSnapshot | null = null
 
 export default function App() {
   const [settings, setSettings] = useState<Settings>(() => {
@@ -163,16 +176,14 @@ export default function App() {
     loadKeyboard(settings.gameId, settings.preset, settings.wasdUp),
   )
   const [gamepad, setGamepad] = useState(() => loadGamepad(settings.gameId))
-  const [snap, setSnap] = useState<TrainerSnapshot | null>(EMPTY_SNAP)
-  const [configOpen, setConfigOpen] = useState(true)
+  const [configOpen, setConfigOpen] = useState(false)
   const [capturing, setCapturing] = useState<string | null>(null)
-  const [padLive, setPadLive] = useState<PadLive>({ name: null, pressed: [] })
   const [remoteRoster, setRemoteRoster] = useState<{ id: string; name: string }[]>([])
   const [movesById, setMovesById] = useState<Record<string, MoveData[]>>({})
   const [moveSource, setMoveSource] = useState<string | null>(null)
   const [movesLoading, setMovesLoading] = useState(false)
   const [activeMove, setActiveMove] = useState<MoveData | null>(null)
-  const [meterPlayhead, setMeterPlayhead] = useState<number | null>(null)
+  const meterPlayheadRef = useRef<number | null>(null)
   const [trackMoves, setTrackMoves] = useState<Record<string, MoveData[]>>({})
   const [rehearsal, setRehearsal] = useState<RehearsalState>(() => loadRehearsal())
   const [legendaryFilter, setLegendaryFilter] = useState<LegendaryTier | 'all'>('all')
@@ -187,6 +198,12 @@ export default function App() {
   const [auth, setAuth] = useState<AuthSnapshot>({ configured: false, session: null, user: null })
   const [boardRuns, setBoardRuns] = useState<import('./storage/leaderboard').LeaderboardEntry[]>([])
   const [labBasicsOpen, setLabBasicsOpen] = useState(false)
+  const [paletteOpen, setPaletteOpen] = useState(false)
+  const [accountMenuOpen, setAccountMenuOpen] = useState(false)
+  const [mobileTab, setMobileTab] = useState<'train' | 'moves' | 'dex' | 'profile'>('train')
+  const trainerHotkeys = useRef(loadTrainerHotkeys())
+  const endedAtRef = useRef(0)
+  const rearmTimerRef = useRef<number | null>(null)
   const [proLab, setProLab] = useState<ProLabSettings>(() => loadProLab())
   const [hitStats, setHitStats] = useState<HitConfirmStats>(() => loadHitConfirmStats())
   const [sideStreaks, setSideStreaks] = useState<SideStreaks>(() => loadSideStreaks())
@@ -296,6 +313,12 @@ export default function App() {
     document.title = settings.stealth
       ? 'Keystroke Latency & Input Diagnostics'
       : 'FGC Combo Lab'
+    const icon = document.querySelector<HTMLLinkElement>('link[rel="icon"]')
+    if (icon) {
+      icon.href = settings.stealth
+        ? `${import.meta.env.BASE_URL}favicon-sheet.svg`
+        : `${import.meta.env.BASE_URL}favicon.svg`
+    }
   }, [settings])
 
   useEffect(() => {
@@ -485,14 +508,17 @@ export default function App() {
     engine.practiceSpeed = proLab.practiceSpeed
     engine.hitConfirmEnabled = proLab.hitConfirm
     engine.armTrial(activeTrial)
-    setMeterPlayhead(null)
+    meterPlayheadRef.current = null
+    resetLiveHudInputFlag()
   }, [activeTrial?.id, rush?.stageIndex, rush?.finished, proLab.side, proLab.practiceSpeed, proLab.hitConfirm])
 
   useEffect(() => {
     const engine = engineRef.current
     engine.onCoach = (event) => {
       const audioOn = settingsRef.current.audio && displayRef.current.audio
-      playTone(event.kind === 'fail' ? 'fail' : 'ok', audioOn)
+      if (event.kind === 'fail') playDrop(audioOn)
+      else if (event.kind === 'electric') playJustFrame(audioOn)
+      else playStepHit(audioOn)
     }
     engine.onTrialEnd = (ok, justFrame) => {
       const s = settingsRef.current
@@ -505,7 +531,8 @@ export default function App() {
       )
       const grade = engine.lastGrade
       const perfect = Boolean(ok && grade?.grade === 'perfect')
-      setLastGrade(ok ? grade : null)
+      if (ok) setLastGrade(grade)
+      endedAtRef.current = performance.now()
       if (proLabRef.current.hitConfirm) {
         setHitStats((prev) => recordHitConfirm(prev, ok))
       }
@@ -613,11 +640,12 @@ export default function App() {
           }
           if (nextRush.kind === 'daily') bumpDailyStreak(todayStamp())
           if (!canSubmitBossRush(proLabRef.current.practiceSpeed)) {
-            playTone(ok ? 'clear' : 'fail', s.audio && displayRef.current.audio)
-            if (ok) setMeterPlayhead(0)
+            if (ok) playConnected(s.audio && displayRef.current.audio)
+            else playDrop(s.audio && displayRef.current.audio)
+            if (ok) meterPlayheadRef.current = 0
             window.setTimeout(() => {
               if (!nextRush.finished) engineRef.current.armTrial(engineRef.current.activeTrial)
-            }, ok ? 700 : 1100)
+            }, 300)
             return
           }
           void leaderboardAdapter
@@ -639,20 +667,26 @@ export default function App() {
             setDailyStamp(nextRush.date)
           }
         }
-        playTone(ok ? 'clear' : 'fail', s.audio && displayRef.current.audio)
-        if (ok) setMeterPlayhead(0)
-        window.setTimeout(() => {
+        if (ok) playConnected(s.audio && displayRef.current.audio)
+        else playDrop(s.audio && displayRef.current.audio)
+        if (ok) meterPlayheadRef.current = 0
+        if (rearmTimerRef.current) window.clearTimeout(rearmTimerRef.current)
+        rearmTimerRef.current = window.setTimeout(() => {
           if (!nextRush.finished) engineRef.current.armTrial(engineRef.current.activeTrial)
-        }, ok ? 700 : 1100)
+        }, 300)
         return
       }
-      playTone(ok ? 'clear' : 'fail', s.audio && displayRef.current.audio)
-      if (ok) setMeterPlayhead(0)
-      window.setTimeout(() => {
+      if (ok) {
+        if (grade?.grade === 'perfect') playJustFrame(s.audio && displayRef.current.audio)
+        else playConnected(s.audio && displayRef.current.audio)
+      } else playDrop(s.audio && displayRef.current.audio)
+      if (ok) meterPlayheadRef.current = 0
+      if (rearmTimerRef.current) window.clearTimeout(rearmTimerRef.current)
+      rearmTimerRef.current = window.setTimeout(() => {
         if (engineRef.current.activeTrial?.id === trial.id) {
           engineRef.current.armTrial(trial)
         }
-      }, ok ? 900 : 1500)
+      }, 300)
     }
   }, [])
 
@@ -660,34 +694,82 @@ export default function App() {
     const keys = keyRef.current
     keys.attach()
     const onHotkey = (e: KeyboardEvent) => {
-      if (capturing) return
-      if (e.code === 'F2' || e.code === 'Backslash') {
+      const practiceActive = ['trials', 'lab', 'custom', 'moves', 'rehearsal', 'legendary', 'boss'].includes(
+        settingsRef.current.mode,
+      )
+      if (shouldSuppressTab(e, practiceActive)) {
         e.preventDefault()
-        setSettings((s) => ({ ...s, stealth: !s.stealth }))
+        return
+      }
+      const action = resolveTrainerHotkey(e, trainerHotkeys.current, {
+        capturing: Boolean(capturing),
+        practiceActive,
+      })
+      if (!action) return
+      e.preventDefault()
+      if (action === 'blurSearch') {
+        const el = e.target
+        if (el instanceof HTMLElement) el.blur()
+        return
+      }
+      if (action === 'stealth') setSettings((s) => ({ ...s, stealth: !s.stealth }))
+      if (action === 'retry') engineRef.current.armTrial(engineRef.current.activeTrial)
+      if (action === 'quickJump') setPaletteOpen(true)
+      if (action === 'toggleMoveList') setDisplay((d) => ({ ...d, moveList: !d.moveList }))
+      if (action === 'toggleHistory') setDisplay((d) => ({ ...d, inputHistory: !d.inputHistory }))
+      if (action === 'sideSwitch') {
+        setProLab((p) => ({ ...p, side: p.side === 'p1' ? 'p2' : 'p1' }))
+      }
+      if (action === 'slowMo') {
+        setProLab((p) => ({
+          ...p,
+          practiceSpeed: p.practiceSpeed === 100 ? 75 : p.practiceSpeed === 75 ? 50 : 100,
+        }))
+      }
+      if (action === 'playRhythm') {
+        document.querySelector<HTMLButtonElement>('[data-testid="play-rhythm"]')?.click()
+      }
+      if (action === 'nextTrial' || action === 'prevTrial') {
+        const list = document.querySelectorAll<HTMLButtonElement>('[data-testid="trial-list"] button')
+        const ids = [...list].map((btn) => btn.dataset.testid?.replace('trial-', '') ?? '')
+        const current = settingsRef.current.trialId
+        const idx = Math.max(0, ids.indexOf(current))
+        const next = action === 'nextTrial' ? ids[idx + 1] : ids[idx - 1]
+        if (next) setSettings((s) => ({ ...s, trialId: next }))
       }
     }
+    const onPointer = (e: PointerEvent) => {
+      const t = e.target
+      if (t instanceof HTMLButtonElement) t.blur()
+    }
     window.addEventListener('keydown', onHotkey)
+    window.addEventListener('pointerup', onPointer)
     const stop = startFixedLoop((now) => {
       const pad = padRef.current.poll()
-      setPadLive(padRef.current.live)
       const listening = Boolean(keys.capture || padRef.current.capture || capturing)
       const input = listening
         ? { left: false, right: false, up: false, down: false, buttons: [] }
         : mergeInputs(keys.sample(), pad)
-      const next = engineRef.current.tick(input, now)
-      setSnap({ ...next, history: [...next.history], held: [...next.held] })
-      setMeterPlayhead((prev) => (prev === null ? prev : prev + 1))
+      const engine = engineRef.current
       if (
-        displayRef.current.audio &&
-        settingsRef.current.audio &&
-        next.frame % 60 === 0
+        (engine.trial.status === 'success' || engine.trial.status === 'fail') &&
+        input.buttons.length > 0 &&
+        performance.now() - endedAtRef.current > 80
       ) {
-        playTone('ok', true)
+        engine.armTrial(engine.activeTrial)
       }
+      const next = engine.tick(input, now)
+      if (meterPlayheadRef.current !== null) meterPlayheadRef.current += 1
+      publishLiveHud({
+        snap: next,
+        padLive: padRef.current.live,
+        meterPlayhead: meterPlayheadRef.current,
+      })
     })
     return () => {
       keys.detach()
       window.removeEventListener('keydown', onHotkey)
+      window.removeEventListener('pointerup', onPointer)
       stop()
     }
   }, [capturing])
@@ -711,23 +793,11 @@ export default function App() {
   const ewgf = progress.ewgf[`${settings.gameId}:${settings.characterId}`]
   const ewgfPct =
     ewgf && ewgf.attempts > 0 ? Math.round((ewgf.electrics / ewgf.attempts) * 100) : null
-  const rate =
-    stats.attempts > 0 ? Math.round((stats.successes / stats.attempts) * 100) : 0
   const masteryRateLabel = formatMasteryRates(
     stats.successes,
     stats.attempts,
     stats.perfectClears ?? 0,
   )
-  const step = activeTrial?.steps[snap?.trial.stepIndex ?? 0]
-  const chargeNeed = activeTrial?.steps.find((s) => s.chargeFrames)
-    ? {
-        dir: (step?.chargeDir ??
-          activeTrial.steps.find((s) => s.chargeDir)?.chargeDir ??
-          'back') as 'back' | 'down',
-        frames: step?.chargeFrames ?? activeTrial.steps.find((s) => s.chargeFrames)?.chargeFrames ?? 50,
-      }
-    : undefined
-
   const pickGame = (id: GameId) => {
     const first = ROSTER[id][0]
     setRush(null)
@@ -736,7 +806,7 @@ export default function App() {
       gameId: id,
       characterId: first?.id ?? '',
       trialId: first?.trials[0]?.id ?? '',
-      mode: s.mode === 'boss' || s.mode === 'rehearsal' || s.mode === 'legendary' ? s.mode : 'trials',
+      mode: modeAfterGameSwitch(s.mode),
     }))
   }
 
@@ -836,7 +906,7 @@ export default function App() {
       ...s,
       characterId: id,
       trialId: firstTrial?.id ?? '',
-      mode: 'trials',
+      mode: modeAfterCharacterSwitch(s.mode),
     }))
   }
 
@@ -918,32 +988,20 @@ export default function App() {
     null
 
   return (
-    <div className={`app ${stealth ? 'is-stealth' : ''}`} data-testid="app-root">
+    <div
+      className={`app ${stealth ? 'is-stealth' : ''}`}
+      data-testid="app-root"
+      style={{ ['--game-accent' as string]: stealth ? '#6a6a6a' : gameAccent(settings.gameId) }}
+    >
       <header className="top">
         <div className="brand">
           <strong data-testid="app-title">
             {stealth ? 'Keystroke Latency & Input Diagnostics' : 'FGC Combo Lab'}
           </strong>
-          <span>
-            {stealth
-              ? '60 Hz sample · local only'
-              : `Practice Mode · 60 FPS · facing ${proLab.side === 'p2' ? 'left' : 'right'}`}
-          </span>
+          <GamePicker gameId={settings.gameId} stealth={stealth} onPick={pickGame} />
         </div>
-        <nav className="games" data-testid="game-tabs">
-          {GAMES.map((g, i) => (
-            <button
-              key={g.id}
-              type="button"
-              data-testid={`game-${g.id}`}
-              className={settings.gameId === g.id ? 'on' : ''}
-              onClick={() => pickGame(g.id)}
-            >
-              {stealth ? `Set ${String.fromCharCode(65 + i)}` : g.shortName}
-            </button>
-          ))}
-        </nav>
-        <div className="tools">
+        <div className="top-center">
+          <div className="drill-tabs">
           <button
             type="button"
             data-testid="mode-trials"
@@ -960,13 +1018,27 @@ export default function App() {
           </button>
           <button
             type="button"
+            data-testid="mode-moves"
+            className={settings.mode === 'moves' ? 'on' : ''}
+            onClick={() =>
+              setSettings((s) => ({
+                ...s,
+                mode: 'moves',
+                trialId: moveTrial?.id ?? character.trials[0]?.id ?? '',
+              }))
+            }
+          >
+            {stealth ? 'Actions' : 'Moves'}
+          </button>
+          <button
+            type="button"
             data-testid="mode-lab"
             className={settings.mode === 'lab' ? 'on' : ''}
             onClick={() =>
               setSettings((s) => ({ ...s, mode: 'lab', trialId: lab[0].id }))
             }
           >
-            {stealth ? 'Primitives' : 'Motion Lab'}
+            {stealth ? 'Primitives' : 'Motion'}
           </button>
           <button
             type="button"
@@ -981,20 +1053,6 @@ export default function App() {
             }
           >
             {stealth ? 'User list' : 'Custom'}
-          </button>
-          <button
-            type="button"
-            data-testid="mode-moves"
-            className={settings.mode === 'moves' ? 'on' : ''}
-            onClick={() =>
-              setSettings((s) => ({
-                ...s,
-                mode: 'moves',
-                trialId: moveTrial?.id ?? character.trials[0]?.id ?? '',
-              }))
-            }
-          >
-            {stealth ? 'Actions' : 'Moves'}
           </button>
           <button
             type="button"
@@ -1028,6 +1086,7 @@ export default function App() {
           >
             {stealth ? 'Advanced' : 'Legendary'}
           </button>
+          </div>
           <button
             type="button"
             data-testid="mode-boss"
@@ -1041,6 +1100,7 @@ export default function App() {
           >
             {stealth ? 'Sequence run' : 'Boss Rush'}
           </button>
+          <div className="progress-tabs">
           <button
             type="button"
             data-testid="mode-movedex"
@@ -1076,22 +1136,34 @@ export default function App() {
           >
             {stealth ? 'Card' : 'Profile'}
           </button>
-          <button
-            type="button"
-            data-testid="kudos-inbox-open"
-            className={inboxOpen ? 'on' : ''}
-            onClick={() => setInboxOpen(true)}
-          >
-            {stealth ? 'Notes' : 'Inbox'}
-          </button>
-          <button
-            type="button"
-            data-testid="account-open"
-            className={accountOpen ? 'on' : ''}
-            onClick={() => setAccountOpen(true)}
-          >
-            {stealth ? 'Profile' : 'Account'}
-          </button>
+          </div>
+        </div>
+        <div className="tools top-right">
+          <div className="account-menu desk-only">
+            <button
+              type="button"
+              data-testid="account-menu"
+              className={accountMenuOpen ? 'on' : ''}
+              onClick={() => setAccountMenuOpen((open) => !open)}
+            >
+              {stealth ? 'Card' : 'Account'}
+            </button>
+            {accountMenuOpen && (
+              <div className="account-pop">
+                <button type="button" data-testid="kudos-inbox-open" onClick={() => { setInboxOpen(true); setAccountMenuOpen(false) }}>
+                  {stealth ? 'Notes' : 'Inbox'}
+                </button>
+                <button type="button" data-testid="account-open" onClick={() => { setAccountOpen(true); setAccountMenuOpen(false) }}>
+                  {stealth ? 'Profile' : 'Account'}
+                </button>
+                {!stealth && (
+                  <button type="button" data-testid="step25-open" onClick={() => { setLabBasicsOpen(true); setAccountMenuOpen(false) }}>
+                    Lab Basics
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
           <DisplaySettingsPanel
             open={displayOpen}
             settings={display}
@@ -1099,16 +1171,6 @@ export default function App() {
             onToggleOpen={() => setDisplayOpen((open) => !open)}
             onChange={setDisplay}
           />
-          {!stealth && (
-            <button
-              type="button"
-              data-testid="step25-open"
-              className={labBasicsOpen ? 'on' : ''}
-              onClick={() => setLabBasicsOpen((open) => !open)}
-            >
-              Lab Basics
-            </button>
-          )}
           <button
             type="button"
             data-testid="stealth-toggle"
@@ -1205,6 +1267,14 @@ export default function App() {
       {settings.mode !== 'movedex' && settings.mode !== 'stats' && settings.mode !== 'profile' && (
       <div className={`layout ${display.moveList ? 'with-moves' : ''}`}>
         <aside className="side">
+          <div className="trial-switch">
+            <b>
+              {stealth ? 'Pick' : `${game.shortName} › ${character.name}`}
+            </b>
+            <button type="button" data-testid="quick-jump" onClick={() => setPaletteOpen(true)}>
+              /
+            </button>
+          </div>
           {(settings.mode === 'trials' || settings.mode === 'moves') && (
             <>
               <h2>{stealth ? 'Profiles' : 'Characters'}</h2>
@@ -1226,7 +1296,17 @@ export default function App() {
                   className={legendaryFilter === tier ? 'on' : ''}
                   onClick={() => setLegendaryFilter(tier)}
                 >
-                  {tier === 'all' ? (stealth ? 'All' : 'All tiers') : stealth ? 'Tier' : tier}
+                  {tier === 'all'
+                    ? stealth
+                      ? 'All'
+                      : 'All tiers'
+                    : stealth
+                      ? tier === 'Master'
+                        ? 'Tier 1'
+                        : tier === 'Legendary'
+                          ? 'Tier 2'
+                          : 'Tier 3'
+                      : tier}
                 </button>
               ))}
             </div>
@@ -1392,45 +1472,39 @@ export default function App() {
                   {stats.streak}x / {activeTrial?.streakGoal ?? settings.streakGoal}x
                 </b>
               </div>
-              <div>
-                <span>Success</span>
-                <b data-testid="success-rate">{rate}%</b>
-              </div>
+              {stats.attempts > 0 && (
               <div>
                 <span>{stealth ? 'Marks' : 'Mastery'}</span>
                 <b data-testid="mastery-rates">{masteryRateLabel}</b>
               </div>
+              )}
               {ewgfPct !== null && (
                 <div>
                   <span>{stealth ? 'Timing' : 'Just-frame'}</span>
                   <b data-testid="ewgf-rate">{ewgfPct}%</b>
                 </div>
               )}
-              <div>
-                <span>Loop</span>
-                <b data-testid="fps">{snap?.fps ?? 60} Hz</b>
-              </div>
             </div>
           </div>
 
-          <ProLabBar
+          <div className="training-hud">
+          <LiveProLab
             stealth={stealth}
             settings={proLab}
             rehearsal={settings.mode === 'rehearsal'}
-            hitFlash={snap?.hitFlash ?? null}
             hitStats={hitStats}
             sideStreaks={sideStreaks}
-            timingDeltaLabel={snap?.timingDeltaLabel ?? null}
             onChange={setProLab}
             onPlayRhythm={() => {
               rhythmStopRef.current?.()
               if (stealth || !activeTrial) return
               const plan = buildRhythmPlan(activeTrial, settings.leniency, proLab.practiceSpeed)
               rhythmStopRef.current = playRhythmTrack(
-                true,
+                !stealth,
                 plan.countInBeats,
                 plan.beatMs,
                 plan.stepOffsetsMs,
+                () => setProLab((p) => ({ ...p, rhythm: false })),
               )
             }}
           />
@@ -1438,135 +1512,66 @@ export default function App() {
             <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
           )}
           <GradeBadge grade={lastGrade} stealth={stealth} hitspark={display.hitspark} />
+          </div>
           {activeTrial?.trackKind === 'legendary' && (
             <LegendaryMeta trial={activeTrial} stealth={stealth} />
           )}
-          {display.attackStrip && (
-            <AttackStrip
-              move={hudMove}
-              stealth={stealth}
-              gameId={settings.gameId}
-              gameName={game.name}
-              characterName={
-                settings.mode === 'rehearsal' || settings.mode === 'legendary' || settings.mode === 'boss'
-                  ? activeTrial?.characterName ?? character.name
-                  : character.name
-              }
-            />
-          )}
-          {display.frameMeter && (
-            <FrameMeter move={hudMove} playhead={meterPlayhead} stealth={stealth} />
-          )}
+          <FrameDataBar
+            move={hudMove}
+            game={game}
+            stealth={stealth}
+            gameId={settings.gameId}
+            gameName={game.name}
+            characterName={
+              settings.mode === 'rehearsal' || settings.mode === 'legendary' || settings.mode === 'boss'
+                ? activeTrial?.characterName ?? character.name
+                : character.name
+            }
+            leverless={display.notationStyle === 'leverless'}
+            showMeter={display.frameMeter}
+            showStrip={display.attackStrip}
+          />
 
-          <ol className="steps" data-testid="step-list">
-            {activeTrial?.steps.map((st, i) => {
-              const idx = snap?.trial.stepIndex ?? 0
-              const state =
-                snap?.trial.status === 'success' || i < idx
-                  ? 'done'
-                  : i === idx
-                    ? 'now'
-                    : 'wait'
-              return (
-                <li key={st.id} className={state} data-testid={`step-${i}`}>
-                  <b>{st.name}</b>
-                  <span>{st.notation}</span>
-                  {state === 'now' && snap?.timingDeltaLabel && (
-                    <em data-testid="step-timing-delta">{snap.timingDeltaLabel}</em>
-                  )}
-                </li>
-              )
-            })}
-          </ol>
+          <LiveComboRail
+            trial={activeTrial}
+            game={game}
+            stealth={stealth}
+            leverless={display.notationStyle === 'leverless'}
+          />
 
-          {display.coaching && (
-            <div
-              className={`coach ${snap?.trial.coach?.kind ?? 'info'}`}
-              data-testid="coaching"
-            >
-              {snap?.trial.coach?.text ??
-                (stealth
-                  ? 'Perform the listed sequence. Timing is measured in frames.'
-                  : 'Trial is armed. Hit the first step — cancel windows are live.')}
-            </div>
-          )}
-          <div className="status-line">
-            <span data-testid="trial-status">{snap?.trial.status ?? 'idle'}</span>
-            <span data-testid="current-step">
-              Step {(snap?.trial.stepIndex ?? 0) + (snap?.trial.status === 'success' ? 0 : 1)} /{' '}
-              {activeTrial?.steps.length ?? 0}
-            </span>
-            <button
-              type="button"
-              data-testid="retry-trial"
-              onClick={() => engineRef.current?.armTrial(activeTrial)}
-            >
-              Retry
-            </button>
-            {E2E && (
-              <>
-                <button
-                  type="button"
-                  data-testid="e2e-clear"
-                  onClick={() => engineRef.current?.forceClear()}
-                >
-                  E2E clear
-                </button>
-                <button
-                  type="button"
-                  data-testid="e2e-clear-sloppy"
-                  onClick={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
-                >
-                  E2E sloppy clear
-                </button>
-                <button
-                  type="button"
-                  data-testid="e2e-fail"
-                  onClick={() => engineRef.current?.forceFail()}
-                >
-                  E2E fail
-                </button>
-              </>
-            )}
-          </div>
+          <LiveCoach stealth={stealth} enabled={display.coaching} />
+          <LiveStatus
+            trial={activeTrial}
+            e2e={E2E}
+            onRetry={() => engineRef.current?.armTrial(activeTrial)}
+            onClear={() => engineRef.current?.forceClear()}
+            onSloppy={() => engineRef.current?.forceClear({ extraInputs: 2, loose: true })}
+            onFail={() => engineRef.current?.forceFail()}
+          />
 
-          {snap && display.controller && (
-            <ControllerViz
-              dir={snap.dir}
-              held={snap.held}
+          <div className="input-dock">
+          {display.controller && (
+            <LiveController
               game={game}
-              charge={snap.charge}
-              chargeNeed={chargeNeed}
-              cancelElapsed={snap.cancelElapsed}
-              cancelMax={snap.cancelMax}
+              trial={activeTrial}
               stealth={stealth}
-              socdX={snap.socdX}
-              socdY={snap.socdY}
-              airborne={snap.airborne}
               showCancel={display.cancelBar}
             />
           )}
-          {snap && !display.controller && display.cancelBar && (
-            <div className="bar window" data-testid="cancel-bar">
-              <i
-                style={{
-                  width: `${
-                    snap.cancelElapsed === null
-                      ? 0
-                      : Math.min(100, (snap.cancelElapsed / Math.max(1, snap.cancelMax)) * 100)
-                  }%`,
-                }}
-              />
-            </div>
+          {display.inputHistory && (
+            <LiveHistory
+              game={game}
+              stealth={stealth}
+              leverless={display.notationStyle === 'leverless'}
+            />
           )}
+          </div>
           </>
           )}
         </main>
 
-        {snap && display.inputHistory && (
-          <InputHistory entries={snap.history} game={game} stealth={stealth} />
-        )}
         {display.moveList && (
+          <div className="move-drawer">
           <MoveList
             moves={characterMoves}
             activeId={activeMove?.id ?? null}
@@ -1576,11 +1581,46 @@ export default function App() {
             gameId={settings.gameId}
             characterId={character.id}
             mastery={mastery}
+            game={game}
+            leverless={display.notationStyle === 'leverless'}
             onPick={drillMove}
+            onClose={() => setDisplay((d) => ({ ...d, moveList: false }))}
           />
+          </div>
         )}
       </div>
       )}
+
+      <CommandPalette
+        open={paletteOpen}
+        stealth={stealth}
+        roster={roster}
+        trials={trials}
+        onClose={() => setPaletteOpen(false)}
+        onPickCharacter={pickCharacter}
+        onPickTrial={(id, characterId) =>
+          setSettings((s) => ({
+            ...s,
+            trialId: id,
+            characterId: characterId ?? s.characterId,
+          }))
+        }
+      />
+
+      <nav className="mobile-tabs" data-testid="mobile-tabs">
+        <button type="button" className={mobileTab === 'train' ? 'on' : ''} onClick={() => { setMobileTab('train'); setSettings((s) => ({ ...s, mode: 'trials' })) }}>
+          {stealth ? 'Bench' : 'Train'}
+        </button>
+        <button type="button" className={mobileTab === 'moves' ? 'on' : ''} onClick={() => { setMobileTab('moves'); setDisplay((d) => ({ ...d, moveList: true })) }}>
+          {stealth ? 'Actions' : 'Moves'}
+        </button>
+        <button type="button" className={mobileTab === 'dex' ? 'on' : ''} onClick={() => { setMobileTab('dex'); setSettings((s) => ({ ...s, mode: 'movedex' })) }}>
+          {stealth ? 'Catalog' : 'Dex'}
+        </button>
+        <button type="button" className={mobileTab === 'profile' ? 'on' : ''} onClick={() => { setMobileTab('profile'); setProfileHandle(profile.tag); setSettings((s) => ({ ...s, mode: 'profile' })) }}>
+          {stealth ? 'Card' : 'Profile'}
+        </button>
+      </nav>
 
       <Suspense fallback={null}>
         <Step25Guide open={labBasicsOpen} stealth={stealth} onClose={() => setLabBasicsOpen(false)} />
@@ -1623,7 +1663,6 @@ export default function App() {
           streakGoal={settings.streakGoal}
           keyboard={keyboard}
           gamepad={gamepad}
-          live={padLive}
           capturing={capturing}
           stealth={stealth}
           onToggle={() => setConfigOpen((open) => !open)}
