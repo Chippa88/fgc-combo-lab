@@ -35,7 +35,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 3f delay * Links to f+1 extensions * Interrupt with i4 from 1st block </div>"
+      "notes": "Combo from 1st CH with 3f delay · Links to f+1 extensions · Interrupt with i4 from 1st block"
     },
     {
       "id": "Asuka-1,1,3",
@@ -51,7 +51,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 9f delay * Interrupt with i1 from 2nd block * Input can be delayed 10f </div>"
+      "notes": "Combo from 2nd CH with 9f delay · Interrupt with i1 from 2nd block · Input can be delayed 10f"
     },
     {
       "id": "Asuka-1+2",
@@ -83,7 +83,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Combo from 1st CH with 3f delay * Interrupt with i2 from 1st block</div>"
+      "notes": "Combo from 1st hit · Combo from 1st CH with 3f delay · Interrupt with i2 from 1st block"
     },
     {
       "id": "Asuka-1,2,3",
@@ -99,7 +99,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * 4 chip damage on block * Cancel to r18 with B * Interrupt with i15 from 2nd block * Whiffs vs SS, SW from 2nd block * Interrupt with i1 from 2nd hit * Last input can be held to power up</div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · 4 chip damage on block · Cancel to r18 with B · Interrupt with i15 from 2nd block · Whiffs vs SS, SW from 2nd block · Interrupt with i1 from 2nd hit · Last input can be held to power up"
     },
     {
       "id": "Asuka-1,2,3*",
@@ -115,7 +115,7 @@
       "damage": ",26",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * 10 chip damage on block * Cancel to r15 with B * Interrupt with i36 from 2nd block * Interrupt with i22 from 2nd hit * Whiffs vs delayed SS, SW from 2nd block or hit</div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · 10 chip damage on block · Cancel to r15 with B · Interrupt with i36 from 2nd block · Interrupt with i22 from 2nd hit · Whiffs vs delayed SS, SW from 2nd block or hit"
     },
     {
       "id": "Asuka-1+2+3+4",
@@ -131,7 +131,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to Ultimate Tackle throw with 1+2 * Cannot block for 5 seconds * CH state for 5 seconds</div>"
+      "notes": "Transition to Ultimate Tackle throw with 1+2 · Cannot block for 5 seconds · CH state for 5 seconds"
     },
     {
       "id": "Asuka-1+2+3+4,1+2",
@@ -147,7 +147,7 @@
       "damage": ",0,0",
       "guard": ",m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * Works on standing or crouching opponent * Tackle is reversed on the player on break * Opponent recovers FUFT on hit</div>"
+      "notes": "Throw break 1+2 · Works on standing or crouching opponent · Tackle is reversed on the player on break · Opponent recovers FUFT on hit"
     },
     {
       "id": "Asuka-1,2,4",
@@ -163,7 +163,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH or 2nd CH with 1f delay * Move cannot be interrupted * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Balcony Break · Combo from 1st CH or 2nd CH with 1f delay · Move cannot be interrupted · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Asuka-1+3",
@@ -179,7 +179,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break 1 or 2</div>"
+      "notes": "Homing · Floor Break · Throw break 1 or 2"
     },
     {
       "id": "Asuka-1,3",
@@ -195,7 +195,7 @@
       "damage": ",10",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2f delay * Combo from 1st CH with 3f delay * Interrupt with i1 from 1st block</div>"
+      "notes": "Combo from 1st hit with 2f delay · Combo from 1st CH with 3f delay · Interrupt with i1 from 1st block"
     },
     {
       "id": "Asuka-1+4",
@@ -211,7 +211,7 @@
       "damage": "5,8",
       "guard": "sl,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st attack </div>"
+      "notes": "Jail from 1st attack"
     },
     {
       "id": "Asuka-1+4,2",
@@ -227,7 +227,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Move cannot be interrupted </div>"
+      "notes": "Combo from 2nd CH · Move cannot be interrupted"
     },
     {
       "id": "Asuka-1+4,2,4",
@@ -243,7 +243,7 @@
       "damage": ",26",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (CH)</div> * Combo from 3rd CH * Interrupt with i4 from 3rd block </div>"
+      "notes": "Balcony Break (CH) · Combo from 3rd CH · Interrupt with i4 from 3rd block"
     },
     {
       "id": "Asuka-1+4,2,d+4",
@@ -259,7 +259,7 @@
       "damage": ",15",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd CH * Interrupt with i4 from 3rd block * Cancel to FC -7 -18 r37 with DB </div>"
+      "notes": "Combo from 3rd CH · Interrupt with i4 from 3rd block · Cancel to FC -7 -18 r37 with DB"
     },
     {
       "id": "Asuka-1+4,3",
@@ -275,7 +275,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * 4 chip on block * Cancel to r18 with B * Interrupt with i18 from 2nd block * Interrupt with i17 from 2nd hit * Whiffs vs SS, SW from 2nd block or hit * Last input can be held to power up ** Interrupt with i39 from 2nd block ** Interrupt with i38 from 2nd hit ** Whiffs vs delayed SS, SW from 2nd block or hit * Link to attack from Spinning Heel Drop (f+3) </div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · 4 chip on block · Cancel to r18 with B · Interrupt with i18 from 2nd block · Interrupt with i17 from 2nd hit · Whiffs vs SS, SW from 2nd block or hit · Last input can be held to power up ** Interrupt with i39 from 2nd block ** Interrupt with i38 from 2nd hit ** Whiffs vs delayed SS, SW from 2nd block or hit · Link to attack from Spinning Heel Drop (f+3)"
     },
     {
       "id": "Asuka-2",
@@ -307,7 +307,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Jail from 1st attack with 1f delay</div>"
+      "notes": "Elbow · Jail from 1st attack with 1f delay"
     },
     {
       "id": "Asuka-2,1,2",
@@ -323,7 +323,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 1f delay * Interrupt with i8 from 2nd block * Might whiff vs delayed SWL (inconsistent, SSL -> SWL) </div>"
+      "notes": "Tornado · Balcony Break · Combo from 2nd CH with 1f delay · Interrupt with i8 from 2nd block · Might whiff vs delayed SWL (inconsistent, SSL -> SWL)"
     },
     {
       "id": "Asuka-2,1,d+1+2",
@@ -339,7 +339,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd CH with 1f delay * Cancel to r20 with B * Cancel to FC with D * Whiffs vs SSL, SWL from 1st block * Interrupt with i10 from 2nd block</div>"
+      "notes": "Spike · Combo from 2nd CH with 1f delay · Cancel to r20 with B · Cancel to FC with D · Whiffs vs SSL, SWL from 1st block · Interrupt with i10 from 2nd block"
     },
     {
       "id": "Asuka-2+3",
@@ -355,7 +355,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Asuka-2,3",
@@ -371,7 +371,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 1f delay * Interrupt with i1 from 1st block </div>"
+      "notes": "Balcony Break · Combo from 1st hit with 1f delay · Interrupt with i1 from 1st block"
     },
     {
       "id": "Asuka-2+4",
@@ -387,7 +387,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Side switch on hit * Opponent recovers FDFA on hit</div>"
+      "notes": "Homing · Throw break 1 or 2 · Side switch on hit · Opponent recovers FDFA on hit"
     },
     {
       "id": "Asuka-3",
@@ -419,7 +419,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (CH)</div> * Combo from 1st hit with 14f delay * Interrupt with i2 from 1st block * Input can be delayed 14f * Move can be delayed 10f </div>"
+      "notes": "Balcony Break (CH) · Combo from 1st hit with 14f delay · Interrupt with i2 from 1st block · Input can be delayed 14f · Move can be delayed 10f"
     },
     {
       "id": "Asuka-3+4",
@@ -435,7 +435,7 @@
       "damage": "10,21",
       "guard": "m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Cancel to FC with D * r44 on grounded hit </div>"
+      "notes": "Floor Break · Cancel to FC with D · r44 on grounded hit"
     },
     {
       "id": "Asuka-4",
@@ -451,7 +451,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (CH)</div>"
+      "notes": "Balcony Break (CH)"
     },
     {
       "id": "Asuka-b+1",
@@ -467,7 +467,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to attack throw on CH, +22 damage * Cancel to r39 FC with D at frame 25 </div>"
+      "notes": "Transition to attack throw on CH, +22 damage · Cancel to r39 FC with D at frame 25"
     },
     {
       "id": "Asuka-b+1+3",
@@ -483,7 +483,7 @@
       "damage": "25",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Opponent recovers FUFT * Reverses high or mid attacks</div>"
+      "notes": "Opponent recovers FUFT · Reverses high or mid attacks"
     },
     {
       "id": "Asuka-b+1+3*",
@@ -499,7 +499,7 @@
       "damage": "25",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Opponent recovers FUFT * Reverses high or mid attacks</div>"
+      "notes": "Opponent recovers FUFT · Reverses high or mid attacks"
     },
     {
       "id": "Asuka-b+1+4",
@@ -515,7 +515,7 @@
       "damage": "15,8",
       "guard": "h,L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i1 from 1st block </div>"
+      "notes": "Combo from 1st hit · Interrupt with i1 from 1st block"
     },
     {
       "id": "Asuka-b+1+4,3",
@@ -531,7 +531,7 @@
       "damage": ",18",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Interrupt with i13 from 2nd block </div>"
+      "notes": "Combo from 2nd CH · Interrupt with i13 from 2nd block"
     },
     {
       "id": "Asuka-b+1+4,4",
@@ -547,7 +547,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Combo from 2nd CH * Interrupt with i6 from 2nd block </div>"
+      "notes": "Balcony Break (airborne) · Combo from 2nd CH · Interrupt with i6 from 2nd block"
     },
     {
       "id": "Asuka-b+2",
@@ -579,7 +579,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i2 WS from 1st block * Links to f+1 extensions </div>"
+      "notes": "Combo from 1st CH · Interrupt with i2 WS from 1st block · Links to f+1 extensions"
     },
     {
       "id": "Asuka-b+2,1+2",
@@ -595,7 +595,7 @@
       "damage": ",7",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Jail from 1st attack with 5f delay * Combo from 1st CH with 9f delay * Input can be delayed 12F * Cancel to r15 FC with D </div>"
+      "notes": "Elbow · Jail from 1st attack with 5f delay · Combo from 1st CH with 9f delay · Input can be delayed 12F · Cancel to r15 FC with D"
     },
     {
       "id": "Asuka-b+2,1+2,4",
@@ -611,7 +611,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH * Combo from 2nd CH * Interrupt with i4 from 1st block </div>"
+      "notes": "Balcony Break · Combo from 1st CH · Combo from 2nd CH · Interrupt with i4 from 1st block"
     },
     {
       "id": "Asuka-b+2+3",
@@ -627,7 +627,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Kick Sabaki, +59a on successful parry </div>"
+      "notes": "Balcony Break (airborne) · Kick Sabaki, +59a on successful parry"
     },
     {
       "id": "Asuka-b+2,4",
@@ -643,7 +643,7 @@
       "damage": ",14",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Links to db+4 extensions * Interrupt with i7 from 1st block * Can be low parried from block or hit * Transition to r22 FC with D </div>"
+      "notes": "Links to db+4 extensions · Interrupt with i7 from 1st block · Can be low parried from block or hit · Transition to r22 FC with D"
     },
     {
       "id": "Asuka-b+3",
@@ -675,7 +675,7 @@
       "damage": ",20 (14)",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Airborne combo from 1st hit (+19a (+1)) * Cancel to r11 with D * Gain NWG on hit with 1 * Interrupt with i23 on 1st block * Whiffs vs SSL, SWL from 1st block </div>"
+      "notes": "Airborne combo from 1st hit (+19a (+1)) · Cancel to r11 with D · Gain NWG on hit with 1 · Interrupt with i23 on 1st block · Whiffs vs SSL, SWL from 1st block"
     },
     {
       "id": "Asuka-b+3,4",
@@ -691,7 +691,7 @@
       "damage": ",14",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Airborne combo from 1st hit (+20a (+13)) * Links to db+4 extensions * Transition to r22 FC with D * Interrupt with i26 from 1st block * Whiffs vs SWR from 1st block </div>"
+      "notes": "Airborne combo from 1st hit (+20a (+13)) · Links to db+4 extensions · Transition to r22 FC with D · Interrupt with i26 from 1st block · Whiffs vs SWR from 1st block"
     },
     {
       "id": "Asuka-b+4",
@@ -707,7 +707,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Asuka-b+4,2",
@@ -723,7 +723,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Jail from 1st block with ?F delay * Input can be delayed 14f </div>"
+      "notes": "Floor Break · Knee · Jail from 1st block with ?F delay · Input can be delayed 14f"
     },
     {
       "id": "Asuka-b+4,2,3",
@@ -739,7 +739,7 @@
       "damage": ",21",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit with 6f delay * Interrupt with i4 from 1st block * Move can be delayed 3f * Gain NWG on hit with 1 </div>"
+      "notes": "Balcony Break · Combo from 2nd hit with 6f delay · Interrupt with i4 from 1st block · Move can be delayed 3f · Gain NWG on hit with 1"
     },
     {
       "id": "Asuka-Back throw",
@@ -755,7 +755,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable * Side switch on hit * Opponent recovers FDFA on hit</div>"
+      "notes": "Unbreakable · Side switch on hit · Opponent recovers FDFA on hit"
     },
     {
       "id": "Asuka-(Back to wall).b,b,UB",
@@ -787,7 +787,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Can be done from Crouch Level 1 </div>"
+      "notes": "Floor Break · Can be done from Crouch Level 1"
     },
     {
       "id": "Asuka-d+2",
@@ -803,7 +803,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Gain NWG on Heat activation </div>"
+      "notes": "Heat Engager · Heat Dash +5, +67a (+50) · Spike · Balcony Break · Gain NWG on Heat activation"
     },
     {
       "id": "Asuka-d+3+4",
@@ -819,7 +819,7 @@
       "damage": "5,15",
       "guard": "l,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * -25 if 1st hit is blocked </div>"
+      "notes": "Combo from 1st CH · -25 if 1st hit is blocked"
     },
     {
       "id": "Asuka-db+1",
@@ -851,7 +851,7 @@
       "damage": "10,20",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Sabaki, parries lows except weapons ** +62a on successful parry * Gain NWG on hit with 1 </div>"
+      "notes": "Balcony Break · Sabaki, parries lows except weapons ** +62a on successful parry · Gain NWG on hit with 1"
     },
     {
       "id": "Asuka-db+1,2",
@@ -867,7 +867,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8f delay * Interrupt with i6 from 1st block * Gain NWG on Heat activation </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st hit with 8f delay · Interrupt with i6 from 1st block · Gain NWG on Heat activation"
     },
     {
       "id": "Asuka-db+1,4",
@@ -883,7 +883,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit * Interrupt with i8 from 1st block * Evades high punishes during recovery </div>"
+      "notes": "Tornado · Combo from 1st hit · Interrupt with i8 from 1st block · Evades high punishes during recovery"
     },
     {
       "id": "Asuka-db+2",
@@ -899,7 +899,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div>"
+      "notes": "Tornado"
     },
     {
       "id": "Asuka-db+3",
@@ -947,7 +947,7 @@
       "damage": ",5,8",
       "guard": ",sl,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 2nd attack * Links to 1+4 string extensions * Interrupt with i12 from any block * Can be low parried from block or normal hit only * -19 if entire string is ducked </div>"
+      "notes": "Jail from 2nd attack · Links to 1+4 string extensions · Interrupt with i12 from any block · Can be low parried from block or normal hit only · -19 if entire string is ducked"
     },
     {
       "id": "Asuka-db+4,3",
@@ -963,7 +963,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 1f delay * Crouch assist bufferable on hit (Perform moves with df_d_db inputs) * -30 from any block </div>"
+      "notes": "Combo from 1st CH with 1f delay · Crouch assist bufferable on hit (Perform moves with df_d_db inputs) · -30 from any block"
     },
     {
       "id": "Asuka-db+4,4",
@@ -979,7 +979,7 @@
       "damage": ",15",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r22 FC with D * Interrupt with i12 from 1st block * Slight mid evasion * Can be low parried from block or normal hit only </div>"
+      "notes": "Transition to r22 FC with D · Interrupt with i12 from 1st block · Slight mid evasion · Can be low parried from block or normal hit only"
     },
     {
       "id": "Asuka-db+4,4,4",
@@ -995,7 +995,7 @@
       "damage": ",16",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r22 FC with D * Interrupt with i12 from 2nd block * Can be low parried from block or normal hit only </div>"
+      "notes": "Transition to r22 FC with D · Interrupt with i12 from 2nd block · Can be low parried from block or normal hit only"
     },
     {
       "id": "Asuka-df+1",
@@ -1027,7 +1027,7 @@
       "damage": ",13,25",
       "guard": ",h,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Combo from 1st CH with 2f delay * Combo from 1st hit when off-axis to the left or right * Interrupt with i2 from 1st block * Input can be delayed 7f * +18a on off-axis hit, +16a on BT hit * Transition to attack throw on standing front hit * Won't transition to throw if opponent is too far (Jack-8 range 3.3~), gives +13 on hit instead </div>"
+      "notes": "Floor Break · Combo from 1st CH with 2f delay · Combo from 1st hit when off-axis to the left or right · Interrupt with i2 from 1st block · Input can be delayed 7f · +18a on off-axis hit, +16a on BT hit · Transition to attack throw on standing front hit · Won't transition to throw if opponent is too far (Jack-8 range 3.3~), gives +13 on hit instead"
     },
     {
       "id": "Asuka-df+1,4",
@@ -1043,7 +1043,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 1f delay * Interrupt with i3 from 1st block * Input can be delayed 7f </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 1f delay · Interrupt with i3 from 1st block · Input can be delayed 7f"
     },
     {
       "id": "Asuka-df+2",
@@ -1075,7 +1075,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break 2 * Opponent recovers off-axis FUFT on hit * Can side switch on hit</div>"
+      "notes": "Floor Break · Throw break 2 · Opponent recovers off-axis FUFT on hit · Can side switch on hit"
     },
     {
       "id": "Asuka-df+3",
@@ -1091,7 +1091,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Asuka-df+3+4",
@@ -1107,7 +1107,7 @@
       "damage": "22",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Alternate input: 3~4 * Cancel to r47? FC with DB </div>"
+      "notes": "Homing · Alternate input: 3~4 · Cancel to r47? FC with DB"
     },
     {
       "id": "Asuka-df+4",
@@ -1139,7 +1139,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Gain NWG on Heat Activation * Chip damage on block</div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · Elbow · Gain NWG on Heat Activation · Chip damage on block"
     },
     {
       "id": "Asuka-DST.4",
@@ -1187,7 +1187,7 @@
       "damage": "26",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * +0 frame advantage and 10 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · Elbow · +0 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Asuka-f+1+3",
@@ -1203,7 +1203,7 @@
       "damage": "0",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -3 when exiting stance with no input </div>"
+      "notes": "-3 when exiting stance with no input"
     },
     {
       "id": "Asuka-f+1,3",
@@ -1219,7 +1219,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 9f delay * Interrupt with i1 from 1st block * Input can be delayed 10f </div>"
+      "notes": "Combo from 1st CH with 9f delay · Interrupt with i1 from 1st block · Input can be delayed 10f"
     },
     {
       "id": "Asuka-f+1,4",
@@ -1235,7 +1235,7 @@
       "damage": ",26",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Combo from 1st CH * Input can be delayed 15f * Interrupt with i10 from 1st block * Cancel to FC -24 -13 r43? with DB </div>"
+      "notes": "Homing · Combo from 1st CH · Input can be delayed 15f · Interrupt with i10 from 1st block · Cancel to FC -24 -13 r43? with DB"
     },
     {
       "id": "Asuka-f+2",
@@ -1251,7 +1251,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r26 FC with D * Gain NWG on hit with 1 * Hit advantage becomes +26a (+16) on NWG gain </div>"
+      "notes": "Cancel to r26 FC with D · Gain NWG on hit with 1 · Hit advantage becomes +26a (+16) on NWG gain"
     },
     {
       "id": "Asuka-f+2+3",
@@ -1267,7 +1267,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Sabaki, parries high or mid punches * +51a on a successful parry </div>"
+      "notes": "Balcony Break · Sabaki, parries high or mid punches · +51a on a successful parry"
     },
     {
       "id": "Asuka-f+2,NWG.1+2",
@@ -1283,7 +1283,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Jail from 1st attack * 4 chip damage on block * Consumes NWG * Consumes 600F of remaining Heat time * Available only on hit or block </div>"
+      "notes": "Tornado · Jail from 1st attack · 4 chip damage on block · Consumes NWG · Consumes 600F of remaining Heat time · Available only on hit or block"
     },
     {
       "id": "Asuka-f+3",
@@ -1299,7 +1299,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Chip damage on block * Cancel to r33 with B </div>"
+      "notes": "Balcony Break · Chip damage on block · Cancel to r33 with B"
     },
     {
       "id": "Asuka-f+3*",
@@ -1315,7 +1315,7 @@
       "damage": "26",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Chip damage on block * Cancel to r55? with B </div>"
+      "notes": "Balcony Break · Chip damage on block · Cancel to r55? with B"
     },
     {
       "id": "Asuka-f+3**",
@@ -1331,7 +1331,7 @@
       "damage": "28",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Cancel to r58? with B </div>"
+      "notes": "Balcony Break · Cancel to r58? with B"
     },
     {
       "id": "Asuka-f+3+4",
@@ -1347,7 +1347,7 @@
       "damage": "27",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 8 chip damage on block * Gain NWG on hit * -2a (-11) on hit after NWG gain </div>"
+      "notes": "Balcony Break · 8 chip damage on block · Gain NWG on hit · -2a (-11) on hit after NWG gain"
     },
     {
       "id": "Asuka-f+4",
@@ -1363,7 +1363,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (CH)</div> </div>"
+      "notes": "Homing · Balcony Break (CH)"
     },
     {
       "id": "Asuka-FC.db+1+2",
@@ -1379,7 +1379,7 @@
       "damage": "15,15,15",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * Side switch on hit * 2nd damage on landing * 3rd damage without tech roll</div>"
+      "notes": "Throw break 1+2 · Side switch on hit · 2nd damage on landing · 3rd damage without tech roll"
     },
     {
       "id": "Asuka-FC.df+2",
@@ -1411,7 +1411,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Asuka-FC.df+3*",
@@ -1427,7 +1427,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * 6 chip damage on block </div>"
+      "notes": "Balcony Break (airborne) · 6 chip damage on block"
     },
     {
       "id": "Asuka-f,F+1",
@@ -1443,7 +1443,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Recovers in r55 on hit or on block * 8 chip damage on block </div>"
+      "notes": "Spike · Recovers in r55 on hit or on block · 8 chip damage on block"
     },
     {
       "id": "Asuka-f,F+1+2",
@@ -1459,7 +1459,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 4 chip damage on block * Grounded hit can be inconsistent sometimes </div>"
+      "notes": "Tornado · 4 chip damage on block · Grounded hit can be inconsistent sometimes"
     },
     {
       "id": "Asuka-f,F+2",
@@ -1475,7 +1475,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Transition to -9 +2 FC r30 with D at frame 18 * Has good right sidestep tracking </div>"
+      "notes": "Elbow · Transition to -9 +2 FC r30 with D at frame 18 · Has good right sidestep tracking"
     },
     {
       "id": "Asuka-f,F+2,1",
@@ -1491,7 +1491,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 6f delay * Combo from 1st CH with 12f delay * Interrupt with i1 from 1st block * Input can be delayed 12f * Move can be delayed 10f * Gain Naniwa Gusto on Heat activation * Forces tech backroll on hit </div>"
+      "notes": "Heat Engager · Heat Dash +36a (+26) · Balcony Break · Elbow · Combo from 1st hit with 6f delay · Combo from 1st CH with 12f delay · Interrupt with i1 from 1st block · Input can be delayed 12f · Move can be delayed 10f · Gain Naniwa Gusto on Heat activation · Forces tech backroll on hit"
     },
     {
       "id": "Asuka-f,F+2,1+2",
@@ -1507,7 +1507,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 2F delay * Combo from 1st CH with 7f delay * Interrupt with i5 from 1st block * Input can be delayed 12f * Move can be delayed 10f * Gain Naniwa Gusto on hit, advantage becomes +0a (-10) </div>"
+      "notes": "Balcony Break · Combo from 1st hit with 2F delay · Combo from 1st CH with 7f delay · Interrupt with i5 from 1st block · Input can be delayed 12f · Move can be delayed 10f · Gain Naniwa Gusto on hit, advantage becomes +0a (-10)"
     },
     {
       "id": "Asuka-f,F+2,3",
@@ -1523,7 +1523,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 5f delay * Interrupt with i7 from 1st block * Input can be delayed 12f * Move can be delayed 10f </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 5f delay · Interrupt with i7 from 1st block · Input can be delayed 12f · Move can be delayed 10f"
     },
     {
       "id": "Asuka-f,F+2,3*",
@@ -1539,7 +1539,7 @@
       "damage": ",26",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i18 from 1st block * Interrupt with i7 from 1st hit * Whiffs vs SSL, SW from 1st block * 10 chip damage on block </div>"
+      "notes": "Interrupt with i18 from 1st block · Interrupt with i7 from 1st hit · Whiffs vs SSL, SW from 1st block · 10 chip damage on block"
     },
     {
       "id": "Asuka-f,F+3",
@@ -1555,7 +1555,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Asuka-f,F+4",
@@ -1571,7 +1571,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break"
     },
     {
       "id": "Asuka-f,f,F+1+2",
@@ -1587,7 +1587,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block * Instant Tornado on CH * Unparryable by traditional punch parries (running attack) </div>"
+      "notes": "Tornado · Homing · Balcony Break · 4 chip damage on block · Instant Tornado on CH · Unparryable by traditional punch parries (running attack)"
     },
     {
       "id": "Asuka-f,f,F+3",
@@ -1603,7 +1603,7 @@
       "damage": "32",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * ub,b+3:i68~72 effective startup * 9 chip damage on block </div>"
+      "notes": "Balcony Break · ub,b+3:i68~72 effective startup · 9 chip damage on block"
     },
     {
       "id": "Asuka-H.2+3",
@@ -1619,7 +1619,7 @@
       "damage": "12,11,27",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * 7 chip damage on block * Transition to attack throw on hit * +15a if only the last hit connects * +11d (-24) if only the last two hits connect * 2nd hit damage 11 > 18 if 1st hit whiffs * 3rd hit damage 27 > 30 if 1st hit whiffs * Hit level becomes m,m,m on block/whiff </div>"
+      "notes": "Heat Smash · Floor Break · 7 chip damage on block · Transition to attack throw on hit · +15a if only the last hit connects · +11d (-24) if only the last two hits connect · 2nd hit damage 11 > 18 if 1st hit whiffs · 3rd hit damage 27 > 30 if 1st hit whiffs · Hit level becomes m,m,m on block/whiff"
     },
     {
       "id": "Asuka-hFC.1",
@@ -1635,7 +1635,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Asuka-hFC.2",
@@ -1683,7 +1683,7 @@
       "damage": "10,10",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r22 FC with D * Can be done from Crouch Level 1 </div>"
+      "notes": "Transition to r22 FC with D · Can be done from Crouch Level 1"
     },
     {
       "id": "Asuka-hFC.4",
@@ -1715,7 +1715,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1 * Opponent recovers FDFT on hit</div>"
+      "notes": "Throw break 1 · Opponent recovers FDFT on hit"
     },
     {
       "id": "Asuka-NWG.f,F+1+2",
@@ -1731,7 +1731,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 7 chip damage on block * Consumes NWG * Consumes 300F of remaining Heat time * Grounded hit can be inconsistent sometimes * Unparryable with traditional punch parries (bug?) </div>"
+      "notes": "Tornado · 7 chip damage on block · Consumes NWG · Consumes 300F of remaining Heat time · Grounded hit can be inconsistent sometimes · Unparryable with traditional punch parries (bug?)"
     },
     {
       "id": "Asuka-NWG.f,f,F+1+2",
@@ -1747,7 +1747,7 @@
       "damage": "26",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +18g~19g on block </div> * 7 chip damage on block * Increased attack range * Consumes NWG * Consumes 300F of remaining Heat time * Unparryable by traditional punch parries (running attack) </div>"
+      "notes": "Tornado · Homing · Balcony Break · Wall Crush +18g~19g on block · 7 chip damage on block · Increased attack range · Consumes NWG · Consumes 300F of remaining Heat time · Unparryable by traditional punch parries (running attack)"
     },
     {
       "id": "Asuka-NWG.u+1+2",
@@ -1763,7 +1763,7 @@
       "damage": "33",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * 13 chip damage on block * Consumes NWG * Consumes 180F of remaining Heat time </div>"
+      "notes": "Floor Break · 13 chip damage on block · Consumes NWG · Consumes 180F of remaining Heat time"
     },
     {
       "id": "Asuka-R.df+1+2",
@@ -1779,7 +1779,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Asuka-Right Throw",
@@ -1795,7 +1795,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * Side switch on hit * Opponent recovers FUFA on hit</div>"
+      "notes": "Throw break 2 · Side switch on hit · Opponent recovers FUFA on hit"
     },
     {
       "id": "Asuka-SS.2",
@@ -1811,7 +1811,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Gain NWG on Heat activation </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break (airborne) · Gain NWG on Heat activation"
     },
     {
       "id": "Asuka-SS.4",
@@ -1843,7 +1843,7 @@
       "damage": "5,5,5,10",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable unless reversed * only 1st and 4th hits can be blocked * 1 to defend left side (against right punch) * 2 to defend right side (against left punch) * 1, 2 or 1+2 to defend tackle from behind * Does not consume CH state on hit </div>"
+      "notes": "Unbreakable unless reversed · only 1st and 4th hits can be blocked · 1 to defend left side (against right punch) · 2 to defend right side (against left punch) · 1, 2 or 1+2 to defend tackle from behind · Does not consume CH state on hit"
     },
     {
       "id": "Asuka-u+1+2",
@@ -1859,7 +1859,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 6 chip damage on block * Power up when using NWG or in Heat </div>"
+      "notes": "Spike · 6 chip damage on block · Power up when using NWG or in Heat"
     },
     {
       "id": "Asuka-u+4",
@@ -1875,7 +1875,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 4F faster on hit (t49 r28) * No forward momentum </div>"
+      "notes": "Recovers 4F faster on hit (t49 r28) · No forward momentum"
     },
     {
       "id": "Asuka-ub+1+2",
@@ -1891,7 +1891,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Cancel to r35 with B * Transition to FC -3 +6d with D </div>"
+      "notes": "Floor Break · Spike · Cancel to r35 with B · Transition to FC -3 +6d with D"
     },
     {
       "id": "Asuka-ub+4",
@@ -1907,7 +1907,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Backwards momentum </div>"
+      "notes": "Backwards momentum"
     },
     {
       "id": "Asuka-ub,b",
@@ -1923,7 +1923,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Perform f,f,f+3 (Ame-no-Uzume) with 3; i68~72 effective startup </div>"
+      "notes": "Perform f,f,f+3 (Ame-no-Uzume) with 3; i68~72 effective startup"
     },
     {
       "id": "Asuka-uf+1",
@@ -1939,7 +1939,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Has good left sidestep tracking </div>"
+      "notes": "Has good left sidestep tracking"
     },
     {
       "id": "Asuka-uf+1+2",
@@ -1955,7 +1955,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * Opponent recovers FUFA on hit</div>"
+      "notes": "Throw break 1+2 · Opponent recovers FUFA on hit"
     },
     {
       "id": "Asuka-uf+1,2",
@@ -1971,7 +1971,7 @@
       "damage": ",19",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Combo from 1st hit * Interrupt with i6 from 1st block * Cancel to FC r34 with D at frame 20 (-3/-15) </div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · Combo from 1st hit · Interrupt with i6 from 1st block · Cancel to FC r34 with D at frame 20 (-3/-15)"
     },
     {
       "id": "Asuka-uf+1,NWG.2",
@@ -1987,7 +1987,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Combo from 1st hit * Unparryable by traditional punch parries (bug?) * Cancel to FC r34 with D at frame 20 (-3/-15) * Consumes NWG * Consumes 150F of remaining Heat time * 4 chip damage on block </div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · Combo from 1st hit · Unparryable by traditional punch parries (bug?) · Cancel to FC r34 with D at frame 20 (-3/-15) · Consumes NWG · Consumes 150F of remaining Heat time · 4 chip damage on block"
     },
     {
       "id": "Asuka-uf+2",
@@ -2003,7 +2003,7 @@
       "damage": "20,25",
       "guard": "h,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * +12a on off-axis hit, +10a on BT hit * Transition to attack throw on standing front hit * Won't transition to throw if opponent is too far (Jack-8 range 2.7~), gives +7 on hit instead </div>"
+      "notes": "Balcony Break (airborne) · Floor Break · +12a on off-axis hit, +10a on BT hit · Transition to attack throw on standing front hit · Won't transition to throw if opponent is too far (Jack-8 range 2.7~), gives +7 on hit instead"
     },
     {
       "id": "Asuka-uf+3",
@@ -2035,7 +2035,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 4F faster on hit (t49 r28) </div>"
+      "notes": "Recovers 4F faster on hit (t49 r28)"
     },
     {
       "id": "Asuka-ws1",
@@ -2067,7 +2067,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +25g on hit </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Cancel to r18 FC with D</div>"
+      "notes": "Wall Crush +25g on hit · Elbow · Cancel to r18 FC with D"
     },
     {
       "id": "Asuka-ws1,4",
@@ -2083,7 +2083,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 7f delay * Interrupt with i1 from 1st block * Move can be delayed 6f </div>"
+      "notes": "Balcony Break · Combo from 1st hit with 7f delay · Interrupt with i1 from 1st block · Move can be delayed 6f"
     },
     {
       "id": "Asuka-ws2",
@@ -2099,7 +2099,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div>"
+      "notes": "Elbow"
     },
     {
       "id": "Asuka-ws2,1",
@@ -2115,7 +2115,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 3f delay * Interrupt with i6 from 1st block * Whiffs vs SSR, SWR from 1st block * Continues into 10 strings </div>"
+      "notes": "Combo from 1st hit with 3f delay · Interrupt with i6 from 1st block · Whiffs vs SSR, SWR from 1st block · Continues into 10 strings"
     },
     {
       "id": "Asuka-ws2,1,1",
@@ -2131,7 +2131,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1",
@@ -2147,7 +2147,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2",
@@ -2163,7 +2163,7 @@
       "damage": ",6",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1",
@@ -2179,7 +2179,7 @@
       "damage": ",5",
       "guard": ",sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1+4",
@@ -2195,7 +2195,7 @@
       "damage": ",7,5",
       "guard": ",sll,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1,4",
@@ -2211,7 +2211,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1+4,1",
@@ -2227,7 +2227,7 @@
       "damage": ",6",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1+4,1,3+4",
@@ -2243,7 +2243,7 @@
       "damage": ",5,24",
       "guard": ",l,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1,4,3",
@@ -2259,7 +2259,7 @@
       "damage": ",7",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,1,2,1,4,3,3+4",
@@ -2275,7 +2275,7 @@
       "damage": ",25,25",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1,1,3",
@@ -2291,7 +2291,7 @@
       "damage": ",10",
       "guard": ",,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 10-hit combo string </div>"
+      "notes": "Balcony Break · 10-hit combo string"
     },
     {
       "id": "Asuka-ws2,1+2",
@@ -2307,7 +2307,7 @@
       "damage": ",12",
       "guard": ",t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 3f delay * Interrupt with i6 from 1st block * Whiffs vs SSR, SWR from 1st block * Move can be delayed 2f * Links to Destabilizer (f+1+3_f+2+4) extensions on hit * +9 on BT hit </div>"
+      "notes": "Combo from 1st hit with 3f delay · Interrupt with i6 from 1st block · Whiffs vs SSR, SWR from 1st block · Move can be delayed 2f · Links to Destabilizer (f+1+3_f+2+4) extensions on hit · +9 on BT hit"
     },
     {
       "id": "Asuka-ws3",
@@ -2323,7 +2323,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div>"
+      "notes": "Tornado"
     },
     {
       "id": "Asuka-ws4",

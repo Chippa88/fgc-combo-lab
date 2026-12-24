@@ -35,7 +35,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * First 3 hits are a natural combo </div>"
+      "notes": "10-hit combo string · First 3 hits are a natural combo"
     },
     {
       "id": "Law-1,1",
@@ -51,7 +51,7 @@
       "damage": ",5",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * CH frames also apply to combo from 1st CH </div>"
+      "notes": "CH frames also apply to combo from 1st CH"
     },
     {
       "id": "Law-1,1,1",
@@ -67,7 +67,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * Combos from 1st or 2nd hit CH * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech backroll on hit</div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Combos from 1st or 2nd hit CH · Balcony Break · Forces tech backroll on hit"
     },
     {
       "id": "Law-1,1,2",
@@ -83,7 +83,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS with F ** (-6 oB, +6 oH) </div>"
+      "notes": "Transition to DSS with F ** (-6 oB, +6 oH)"
     },
     {
       "id": "Law-1+2",
@@ -99,7 +99,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Partially uses remaining Heat Time in heat * Instant Tornado on CH </div>"
+      "notes": "Tornado · Weapon · Partially uses remaining Heat Time in heat · Instant Tornado on CH"
     },
     {
       "id": "Law-1,2",
@@ -115,7 +115,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st attack * Combos from 1st hit</div>"
+      "notes": "Jails from 1st attack · Combos from 1st hit"
     },
     {
       "id": "Law-1,2,2",
@@ -147,7 +147,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-1,2,2,2",
@@ -163,7 +163,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st or 3rd hit CH * Delay-able * Transition to DSS with F ** (-4 oB, +9g oH, +14d CH)</div>"
+      "notes": "Combos from 1st or 3rd hit CH · Delay-able · Transition to DSS with F ** (-4 oB, +9g oH, +14d CH)"
     },
     {
       "id": "Law-1,2,3",
@@ -179,7 +179,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +24g on hit </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combos from 1st hit CH * Jails from 1st attack</div>"
+      "notes": "Wall Crush +24g on hit · Knee · Combos from 1st hit CH · Jails from 1st attack"
     },
     {
       "id": "Law-1+2+3+4",
@@ -211,7 +211,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input: ** uf+1 ** b,B+2+3~1,3 </div>"
+      "notes": "Alternate input: ** uf+1 ** b,B+2+3~1,3"
     },
     {
       "id": "Law-1+2+3+4,1+2*",
@@ -243,7 +243,7 @@
       "damage": "22",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block </div>"
+      "notes": "Balcony Break · 6 chip damage on block"
     },
     {
       "id": "Law-1+2+3+4~1,3",
@@ -259,7 +259,7 @@
       "damage": ",10",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit * Alternate input: ** uf+1,3 ** b,B+2+3~1,3 </div>"
+      "notes": "Combos from 1st hit · Alternate input: ** uf+1,3 ** b,B+2+3~1,3"
     },
     {
       "id": "Law-1,2,uf+3,4",
@@ -291,7 +291,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 </div>"
+      "notes": "Homing · Throw break 1 or 2"
     },
     {
       "id": "Law-2",
@@ -339,7 +339,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combos from 2nd hit CH * Delay-able</div>"
+      "notes": "Balcony Break · Combos from 2nd hit CH · Delay-able"
     },
     {
       "id": "Law-2,2,2",
@@ -355,7 +355,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 2nd hit * Transition to DSS with F ** (-4 oB, +9g oH, +14d)</div>"
+      "notes": "Combos from 2nd hit · Transition to DSS with F ** (-4 oB, +9g oH, +14d)"
     },
     {
       "id": "Law-2+3",
@@ -371,7 +371,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Law-2+3+4",
@@ -403,7 +403,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Side swap * Transition to BT with D ** (+5 BT) </div>"
+      "notes": "Homing · Throw break 1 or 2 · Side swap · Transition to BT with D ** (+5 BT)"
     },
     {
       "id": "Law-2,b+2",
@@ -419,7 +419,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combos from 1st hit * Delay-able</div>"
+      "notes": "Elbow · Combos from 1st hit · Delay-able"
     },
     {
       "id": "Law-2,b+2,1",
@@ -435,7 +435,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 2nd hit CH * Delay-able</div>"
+      "notes": "Combos from 2nd hit CH · Delay-able"
     },
     {
       "id": "Law-2,b+2,1,2",
@@ -451,7 +451,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 3rd hit CH * Delay-able * Transition to FC with D</div>"
+      "notes": "Combos from 3rd hit CH · Delay-able · Transition to FC with D"
     },
     {
       "id": "Law-3",
@@ -483,7 +483,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit CH * Delay-able</div>"
+      "notes": "Combos from 1st hit CH · Delay-able"
     },
     {
       "id": "Law-3+4",
@@ -515,7 +515,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Combos from 1st hit · Balcony Break"
     },
     {
       "id": "Law-3+4,4",
@@ -531,7 +531,7 @@
       "damage": ",25",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combos from 1st hit * Interrupt with i13 * 5 chip damage on block * Forces tech backroll on hit * Alternate input DSS.3+4,4</div>"
+      "notes": "Balcony Break · Combos from 1st hit · Interrupt with i13 · 5 chip damage on block · Forces tech backroll on hit · Alternate input DSS.3+4,4"
     },
     {
       "id": "Law-4",
@@ -563,7 +563,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Airborne combo from 1st CH (+24a (+17)) * Transition to DSS with F (+7/+16g/+39a (+32)) </div>"
+      "notes": "Combo from 1st hit · Airborne combo from 1st CH (+24a (+17)) · Transition to DSS with F (+7/+16g/+39a (+32))"
     },
     {
       "id": "Law-4,3,4",
@@ -579,7 +579,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Airborne combo from 1st CH (+31a (+24)/+44a (+37)) * Transition to DSS with F (+7/+12g/+43a (+33)) </div>"
+      "notes": "Airborne combo from 1st CH (+31a (+24)/+44a (+37)) · Transition to DSS with F (+7/+12g/+43a (+33))"
     },
     {
       "id": "Law-4,u+3",
@@ -611,7 +611,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS with F ** (-4 oB, +7 oH) </div>"
+      "notes": "Transition to DSS with F ** (-4 oB, +7 oH)"
     },
     {
       "id": "Law-b+1+2",
@@ -627,7 +627,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-b+1,2",
@@ -643,7 +643,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 11F delay * Move can be delayed by 14F * Transition to DSS with F ** (-10 oB, +4 oH) </div>"
+      "notes": "Combo from 1st hit with 11F delay · Move can be delayed by 14F · Transition to DSS with F ** (-10 oB, +4 oH)"
     },
     {
       "id": "Law-b+1,2,2",
@@ -659,7 +659,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st or 2nd hit CH with 12F delay * Move can be delayed by 8F * Input can be delayed by 16F</div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st or 2nd hit CH with 12F delay · Move can be delayed by 8F · Input can be delayed by 16F"
     },
     {
       "id": "Law-b+1+3",
@@ -675,7 +675,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS on successful parry with F to be +20g (i14? guaranteed followups) </div>"
+      "notes": "Transition to DSS on successful parry with F to be +20g (i14? guaranteed followups)"
     },
     {
       "id": "Law-b+2",
@@ -707,7 +707,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combos from 1st hit CH</div>"
+      "notes": "Tornado · Balcony Break · Combos from 1st hit CH"
     },
     {
       "id": "Law-b+2,2",
@@ -723,7 +723,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit * Delay-able * Transition to DSS with F ** (-4 oB, +9 oH, +14d CH)</div>"
+      "notes": "Combos from 1st hit · Delay-able · Transition to DSS with F ** (-4 oB, +9 oH, +14d CH)"
     },
     {
       "id": "Law-b+2,3",
@@ -755,7 +755,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combos from 2nd hit CH * Delay-able * Transition to DSS with F ** (+5 oB, +48a (+38) oH)</div>"
+      "notes": "Tornado · Combos from 2nd hit CH · Delay-able · Transition to DSS with F ** (+5 oB, +48a (+38) oH)"
     },
     {
       "id": "Law-b+2,3,d+4",
@@ -787,7 +787,7 @@
       "damage": "34",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Punches only * Partially restores remaining Heat Time * Does 38 damage in Heat</div>"
+      "notes": "Punches only · Partially restores remaining Heat Time · Does 38 damage in Heat"
     },
     {
       "id": "Law-b+3",
@@ -803,7 +803,7 @@
       "damage": "27",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to BT with B ** (-11 oB, +18a (+9) oH)</div>"
+      "notes": "Homing · Balcony Break · Transition to BT with B ** (-11 oB, +18a (+9) oH)"
     },
     {
       "id": "Law-b+3+4",
@@ -819,7 +819,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-b+4",
@@ -835,7 +835,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to BT with B ** (-4 oB, +6 oH) </div>"
+      "notes": "Homing · Transition to BT with B ** (-4 oB, +6 oH)"
     },
     {
       "id": "Law-b+4,3",
@@ -851,7 +851,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combos from 1st hit </div>"
+      "notes": "Balcony Break · Combos from 1st hit"
     },
     {
       "id": "Law-Back throw",
@@ -883,7 +883,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Forces tech backroll on hit"
     },
     {
       "id": "Law-b,B+2+3",
@@ -931,7 +931,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Jab evasion</div>"
+      "notes": "Balcony Break · Homing · Jab evasion"
     },
     {
       "id": "Law-BT.2",
@@ -947,7 +947,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Law-BT.2,2",
@@ -963,7 +963,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combos from 1st hit * Delay-able * Forces tech backroll on hit</div>"
+      "notes": "Elbow · Combos from 1st hit · Delay-able · Forces tech backroll on hit"
     },
     {
       "id": "Law-BT.3",
@@ -1011,7 +1011,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combos from 1st hit CH </div>"
+      "notes": "Balcony Break · Combos from 1st hit CH"
     },
     {
       "id": "Law-BT.d+3",
@@ -1043,7 +1043,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FUFA with D ** (-2 oB, +13d oH) </div>"
+      "notes": "Transition to FUFA with D ** (-2 oB, +13d oH)"
     },
     {
       "id": "Law-BT.d+4",
@@ -1091,7 +1091,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS * Stance moves can be delayed by 51F * Transition to Slide Step r15 with DF </div>"
+      "notes": "Transition to DSS · Stance moves can be delayed by 51F · Transition to Slide Step r15 with DF"
     },
     {
       "id": "Law-d+1,3",
@@ -1107,7 +1107,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div></div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-d+2",
@@ -1139,7 +1139,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit CH * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Combos from 1st hit CH · Tornado"
     },
     {
       "id": "Law-d+3",
@@ -1171,7 +1171,7 @@
       "damage": ",17",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit CH * -30 on block from 1st block * Delay-able </div>"
+      "notes": "Combos from 1st hit CH · -30 on block from 1st block · Delay-able"
     },
     {
       "id": "Law-d+3+4",
@@ -1203,7 +1203,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combos from 1st hit CH * Alternate input hFC.4,3</div>"
+      "notes": "Balcony Break · Combos from 1st hit CH · Alternate input hFC.4,3"
     },
     {
       "id": "Law-d+4",
@@ -1235,7 +1235,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit * -26 on 1st block * Nosebleed stun </div>"
+      "notes": "Combos from 1st hit · -26 on 1st block · Nosebleed stun"
     },
     {
       "id": "Law-db+1",
@@ -1267,7 +1267,7 @@
       "damage": "8,8,8",
       "guard": "m,h,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS ** Reduced input window for blue spark moves (input f+1_3_4 on frame 2 of DSS only)</div>"
+      "notes": "Transition to DSS ** Reduced input window for blue spark moves (input f+1_3_4 on frame 2 of DSS only)"
     },
     {
       "id": "Law-db+1+2,1",
@@ -1283,7 +1283,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 3rd CH </div>"
+      "notes": "Balcony Break · Combo from 3rd CH"
     },
     {
       "id": "Law-db+2",
@@ -1299,7 +1299,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Law-db+2,4",
@@ -1347,7 +1347,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div>"
+      "notes": "Homing"
     },
     {
       "id": "Law-db+4,4",
@@ -1395,7 +1395,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Combo from 1st hit with 2F delay * Interrupt with i2 * Powered up in Heat * Move cannot be delayed </div>"
+      "notes": "Weapon · Balcony Break · Strong Aerial Tailspin · Combo from 1st hit with 2F delay · Interrupt with i2 · Powered up in Heat · Move cannot be delayed"
     },
     {
       "id": "Law-df+1,3",
@@ -1411,7 +1411,7 @@
       "damage": ",6",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2F delay * Interrupt with i2 * Move cannot be delayed * Links to 10-hit combo</div>"
+      "notes": "Combo from 1st hit with 2F delay · Interrupt with i2 · Move cannot be delayed · Links to 10-hit combo"
     },
     {
       "id": "Law-df+1,3,2",
@@ -1427,7 +1427,7 @@
       "damage": ",6",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i8 </div>"
+      "notes": "Combo from 1st hit · Interrupt with i8"
     },
     {
       "id": "Law-df+1,H.2",
@@ -1443,7 +1443,7 @@
       "damage": ",27",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Combo from 1st hit with 2F delay * Interrupt with i2 * Consumes 120F of remaining Heat Time * Move cannot be delayed * 5 chip damage on block </div>"
+      "notes": "Weapon · Balcony Break · Strong Aerial Tailspin · Combo from 1st hit with 2F delay · Interrupt with i2 · Consumes 120F of remaining Heat Time · Move cannot be delayed · 5 chip damage on block"
     },
     {
       "id": "Law-df+2",
@@ -1523,7 +1523,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Instant tornado * Combo from 1st CH</div>"
+      "notes": "Tornado · Instant tornado · Combo from 1st CH"
     },
     {
       "id": "Law-DSS.1",
@@ -1539,7 +1539,7 @@
       "damage": "14",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 4 chip damage on block * Transition to DSS</div>"
+      "notes": "4 chip damage on block · Transition to DSS"
     },
     {
       "id": "Law-DSS.2",
@@ -1555,7 +1555,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block </div>"
+      "notes": "Balcony Break · 6 chip damage on block"
     },
     {
       "id": "Law-DSS.3",
@@ -1571,7 +1571,7 @@
       "damage": "25",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 5 Chip damage on block </div>"
+      "notes": "Homing · Balcony Break · 5 Chip damage on block"
     },
     {
       "id": "Law-DSS.4",
@@ -1603,7 +1603,7 @@
       "damage": "20 (24)",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block * 7 chip damage on block (Just Frame) * Forces tech backroll on hit * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-white \" >While transitioning to DSS from other moves, it is possible to input DSS.f+1 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+1) for 4 more damage on hit, 3 more chip damage on block, and startup becomes i13~14 with increased pushback on block</div> </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · 4 chip damage on block · 7 chip damage on block (Just Frame) · Forces tech backroll on hit · While transitioning to DSS from other moves, it is possible to input DSS.f+1 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+1) for 4 more damage on hit, 3 more chip damage on block, and startup becomes i13~14 with increased pushback on block"
     },
     {
       "id": "Law-DSS.f+3",
@@ -1619,7 +1619,7 @@
       "damage": "27 (32)",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 8 chip damage on block * 9 chip damage on block (Just Frame) * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-white \" >While transitioning to DSS from other moves, it is possible to input DSS.f+3 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+3) for 5 more damage with increased pushback on block</div> </div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · 8 chip damage on block · 9 chip damage on block (Just Frame) · While transitioning to DSS from other moves, it is possible to input DSS.f+3 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+3) for 5 more damage with increased pushback on block"
     },
     {
       "id": "Law-DSS.f+4",
@@ -1635,7 +1635,7 @@
       "damage": "36 (40)",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 7 chip damage on block * 12 chip damage on block (Just Frame) * Forces tech backroll on hit * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-white \" >While transitioning to DSS from other moves, it is possible to input DSS.f+4 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+4) for 4 more damage.</div> </div>"
+      "notes": "Balcony Break · 7 chip damage on block · 12 chip damage on block (Just Frame) · Forces tech backroll on hit · While transitioning to DSS from other moves, it is possible to input DSS.f+4 on frame 1 or 2 of DSS (ex; 4,3~F:DSS.f+4) for 4 more damage."
     },
     {
       "id": "Law-DSS.uf+1+2",
@@ -1683,7 +1683,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can route into: ** Rave War Combo (f+2,2,2), or ** Blazing Fist Combo (f+2,2,1+2) * Alternate input DSS.f+2</div>"
+      "notes": "Can route into: ** Rave War Combo (f+2,2,2), or ** Blazing Fist Combo (f+2,2,1+2) · Alternate input DSS.f+2"
     },
     {
       "id": "Law-f+2~1",
@@ -1699,7 +1699,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block * Transition to DSS with F (+6/+32a (+6)/+56a) * Alternate input DSS.f+2~1</div>"
+      "notes": "Balcony Break · 4 chip damage on block · Transition to DSS with F (+6/+32a (+6)/+56a) · Alternate input DSS.f+2~1"
     },
     {
       "id": "Law-f+2+3",
@@ -1747,7 +1747,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS with F ** (+3 oB, +13g) </div>"
+      "notes": "Transition to DSS with F ** (+3 oB, +13g)"
     },
     {
       "id": "Law-f+3+4",
@@ -1779,7 +1779,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input df+3 in Slide Step</div>"
+      "notes": "Alternate input df+3 in Slide Step"
     },
     {
       "id": "Law-FC.UF+3+4",
@@ -1827,7 +1827,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8F delay * Combo from 1st CH with 13F delay * Move can be delayed by 17F * Input can be delayed by 19F </div>"
+      "notes": "Combo from 1st hit with 8F delay · Combo from 1st CH with 13F delay · Move can be delayed by 17F · Input can be delayed by 19F"
     },
     {
       "id": "Law-f,F+2,1,3",
@@ -1843,7 +1843,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit CH with 1F delay * Move can be delayed by 17F * Input can be delayed by 18F</div>"
+      "notes": "Balcony Break · Combo from 2nd hit CH with 1F delay · Move can be delayed by 17F · Input can be delayed by 18F"
     },
     {
       "id": "Law-f,F+2,3",
@@ -1859,7 +1859,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block with 6F delay * Combo from 1st hit with 13F delay * Move can be delayed by 11F * Input can be delayed by 13F * Forces tech backroll on hit</div>"
+      "notes": "Tornado · Balcony Break · Jail from 1st block with 6F delay · Combo from 1st hit with 13F delay · Move can be delayed by 11F · Input can be delayed by 13F · Forces tech backroll on hit"
     },
     {
       "id": "Law-f,F+2,f+1+2",
@@ -1875,7 +1875,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 4F delay * Transition to DSS with F (+6/+32a (+6)/+56a) * 4 chip damage on block * Move can be delayed by 17F * Input can be delayed by 19F </div>"
+      "notes": "Combo from 1st CH with 4F delay · Transition to DSS with F (+6/+32a (+6)/+56a) · 4 chip damage on block · Move can be delayed by 17F · Input can be delayed by 19F"
     },
     {
       "id": "Law-f,F+3",
@@ -1891,7 +1891,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 6 chip damage </div>"
+      "notes": "Spike · 6 chip damage"
     },
     {
       "id": "Law-f,F+3+4",
@@ -1923,7 +1923,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-f,f,F+3",
@@ -1939,7 +1939,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · 6 chip damage on block · Forces tech backroll on hit"
     },
     {
       "id": "Law-H.1+2",
@@ -1955,7 +1955,7 @@
       "damage": "23",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Consumes 240F of remaining Heat Time</div>"
+      "notes": "Tornado · Weapon · Consumes 240F of remaining Heat Time"
     },
     {
       "id": "Law-H.2+3",
@@ -1971,7 +1971,7 @@
       "damage": "24,23 (50)",
       "guard": "m,M,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Shift to attack throw on 1st hit (50dmg) * Transition to DSS r36 on 1st block * -8 on 2nd block * +12a (-5) on 2nd hit * 8 chip damage on block</div>"
+      "notes": "Heat Smash · Balcony Break · Shift to attack throw on 1st hit (50dmg) · Transition to DSS r36 on 1st block · -8 on 2nd block · +12a (-5) on 2nd hit · 8 chip damage on block"
     },
     {
       "id": "Law-H.DSS,P",
@@ -1987,7 +1987,7 @@
       "damage": "38",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Punches only * Heat only * Consumes 240F? of remaining Heat Time on successful parry * Throws are unbreakable </div>"
+      "notes": "Punches only · Heat only · Consumes 240F? of remaining Heat Time on successful parry · Throws are unbreakable"
     },
     {
       "id": "Law-hFC.1",
@@ -2083,7 +2083,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit CH * Alternate input d+3+4,3</div>"
+      "notes": "Combos from 1st hit CH · Alternate input d+3+4,3"
     },
     {
       "id": "Law-H.uf+2",
@@ -2099,7 +2099,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Consumes 120F of remaining Heat Time * 4 chip damage on block </div>"
+      "notes": "Weapon · Strong Aerial Tailspin · Balcony Break · Consumes 120F of remaining Heat Time · 4 chip damage on block"
     },
     {
       "id": "Law-Left throw",
@@ -2131,7 +2131,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Law-Right throw",
@@ -2163,7 +2163,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block </div>"
+      "notes": "Balcony Break · 4 chip damage on block"
     },
     {
       "id": "Law-ss3",
@@ -2179,7 +2179,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS on hit </div>"
+      "notes": "Transition to DSS on hit"
     },
     {
       "id": "Law-ss3+4",
@@ -2195,7 +2195,7 @@
       "damage": "9,10",
       "guard": "m,h",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-u+4",
@@ -2227,7 +2227,7 @@
       "damage": "3,3,3,25",
       "guard": "h,h,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st CH * Jails from 1st to 4st attack * Last hit delay-able * Frame data for 1st, 2nd and 3rd hits: ** (-9 oB, -3 oH) </div>"
+      "notes": "Combos from 1st CH · Jails from 1st to 4st attack · Last hit delay-able · Frame data for 1st, 2nd and 3rd hits: ** (-9 oB, -3 oH)"
     },
     {
       "id": "Law-ub+1+2",
@@ -2243,7 +2243,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Jab evasion</div>"
+      "notes": "Balcony Break · Homing · Jab evasion"
     },
     {
       "id": "Law-ub+2",
@@ -2275,7 +2275,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to Slide Step with DF * Alternate input u+3 </div>"
+      "notes": "Transition to Slide Step with DF · Alternate input u+3"
     },
     {
       "id": "Law-ub+3,4",
@@ -2307,7 +2307,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input: ** Ki Charge~1 ** b,B+2+3~1,3 </div>"
+      "notes": "Alternate input: ** Ki Charge~1 ** b,B+2+3~1,3"
     },
     {
       "id": "Law-uf+1+2",
@@ -2339,7 +2339,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> </div>"
+      "notes": "Throw break 1+2 · Floor Break"
     },
     {
       "id": "Law-uf+1,3",
@@ -2355,7 +2355,7 @@
       "damage": "10",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit * Alternate input: ** Ki Charge~1,3 ** b,B+2+3~1,3 </div>"
+      "notes": "Combos from 1st hit · Alternate input: ** Ki Charge~1,3 ** b,B+2+3~1,3"
     },
     {
       "id": "Law-uf+2",
@@ -2371,7 +2371,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block </div>"
+      "notes": "Weapon · Strong Aerial Tailspin · Balcony Break · 4 chip damage on block"
     },
     {
       "id": "Law-uf+3",
@@ -2387,7 +2387,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36d (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech backroll on hit</div>"
+      "notes": "Heat Engager · Heat Dash +5, +36d (+26) · Balcony Break · Forces tech backroll on hit"
     },
     {
       "id": "Law-uf+3+4",
@@ -2435,7 +2435,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input ** UB+4, U+4, FC.ub+4, FC.u+4, FC.uf+4 * 18 dmg when performed with UB+4 or FC.ub+4</div>"
+      "notes": "Alternate input ** UB+4, U+4, FC.ub+4, FC.u+4, FC.uf+4 · 18 dmg when performed with UB+4 or FC.ub+4"
     },
     {
       "id": "Law-UF+4,3",
@@ -2451,7 +2451,7 @@
       "damage": "16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 2nd hit Instant Tornado ** (+68a (+52) oH) * Alternate input ** UB+4,3 U+4,3 ** FC.ub+4,3 FC.u+4,3 FC.uf+4,3 </div>"
+      "notes": "Combos from 1st hit · Tornado · 2nd hit Instant Tornado ** (+68a (+52) oH) · Alternate input ** UB+4,3 U+4,3 ** FC.ub+4,3 FC.u+4,3 FC.uf+4,3"
     },
     {
       "id": "Law-uf,n,4",
@@ -2499,7 +2499,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS with F ** (-5 oB, +1 oH) </div>"
+      "notes": "Transition to DSS with F ** (-5 oB, +1 oH)"
     },
     {
       "id": "Law-ws1,2",
@@ -2515,7 +2515,7 @@
       "damage": ",25",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Delayable * Forces tech backroll on hit</div>"
+      "notes": "Balcony Break · Delayable · Forces tech backroll on hit"
     },
     {
       "id": "Law-ws2",
@@ -2547,7 +2547,7 @@
       "damage": "16",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DSS </div>"
+      "notes": "Transition to DSS"
     },
     {
       "id": "Law-ws3+4",
@@ -2563,7 +2563,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Law-ws4",
@@ -2579,7 +2579,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to +4, +12, +13 DSS with F </div>"
+      "notes": "Transition to +4, +12, +13 DSS with F"
     },
     {
       "id": "Law-ws4,3",
@@ -2595,7 +2595,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> ** Combos from 1st hit CH </div>"
+      "notes": "Tornado · Combos from 1st hit CH"
     }
   ]
 }

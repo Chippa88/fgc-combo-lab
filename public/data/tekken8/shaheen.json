@@ -51,7 +51,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH or 2nd CH with 10F delay * Interrupt with i2 from 1st block * Move can be delayed by 10F * Input can be delayed by 12F * Cancel to SNK (-13/-2) with DF </div>"
+      "notes": "Combo from 1st CH or 2nd CH with 10F delay · Interrupt with i2 from 1st block · Move can be delayed by 10F · Input can be delayed by 12F · Cancel to SNK (-13/-2) with DF"
     },
     {
       "id": "Shaheen-1,2,3",
@@ -67,7 +67,7 @@
       "damage": ",18",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -1, +10 SNK with DF * Combo from 1st CH with 7F delay * Interrupt with i2 from 1st block * Move can be delayed by 5F * Input can be delayed by 7F </div>"
+      "notes": "Transition to -1, +10 SNK with DF · Combo from 1st CH with 7F delay · Interrupt with i2 from 1st block · Move can be delayed by 5F · Input can be delayed by 7F"
     },
     {
       "id": "Shaheen-1+2+3+4",
@@ -99,7 +99,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st or 2nd CH with 2F delay * Interrupt with i6 from 1st block * Move cannot be delayed * Input can be delayed by 2F </div>"
+      "notes": "Tornado · Combo from 1st or 2nd CH with 2F delay · Interrupt with i6 from 1st block · Move cannot be delayed · Input can be delayed by 2F"
     },
     {
       "id": "Shaheen-1+3",
@@ -115,7 +115,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw escape: 1 or 2 * Opponent status on hit: FUFA </div>"
+      "notes": "Homing · Throw escape: 1 or 2 · Opponent status on hit: FUFA"
     },
     {
       "id": "Shaheen-2",
@@ -147,7 +147,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit </div>"
+      "notes": "Combo from 1st hit"
     },
     {
       "id": "Shaheen-2+3",
@@ -163,7 +163,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Shaheen-2,3",
@@ -179,7 +179,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -1, +10 SNK with DF * Combo from 1st hit with 2F delay * Interrupt with i2 from 1st block * Move cannot be delayed * Input can be delayed by 2F </div>"
+      "notes": "Transition to -1, +10 SNK with DF · Combo from 1st hit with 2F delay · Interrupt with i2 from 1st block · Move cannot be delayed · Input can be delayed by 2F"
     },
     {
       "id": "Shaheen-2+4",
@@ -195,7 +195,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw escape: 1 or 2 * Opponent status on hit: FUFA * Side switch on hit </div>"
+      "notes": "Homing · Floor Break · Throw escape: 1 or 2 · Opponent status on hit: FUFA · Side switch on hit"
     },
     {
       "id": "Shaheen-3",
@@ -211,7 +211,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -1, +10 SNK with DF </div>"
+      "notes": "Transition to -1, +10 SNK with DF"
     },
     {
       "id": "Shaheen-3+4",
@@ -227,7 +227,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Tornado · Balcony Break"
     },
     {
       "id": "Shaheen-4",
@@ -259,7 +259,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +31a (+24) from 1st CH * Combo from 1st hit * Jails attack inputs from 1st block (crouch assist bufferable) * Duckable </div>"
+      "notes": "+31a (+24) from 1st CH · Combo from 1st hit · Jails attack inputs from 1st block (crouch assist bufferable) · Duckable"
     },
     {
       "id": "Shaheen-4,3",
@@ -275,7 +275,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Crouch assist bufferable * Interrupt with i11 from 1st block * Whiffs vs SSR from 1st block </div>"
+      "notes": "Balcony Break · Crouch assist bufferable · Interrupt with i11 from 1st block · Whiffs vs SSR from 1st block"
     },
     {
       "id": "Shaheen-4,4",
@@ -291,7 +291,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Aerial combo from 1st CH * When combo from 1st CH: <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Interrupt with i4 from 1st block </div>"
+      "notes": "Aerial combo from 1st CH · When combo from 1st CH: Floor Break · Interrupt with i4 from 1st block"
     },
     {
       "id": "Shaheen-b+1",
@@ -307,7 +307,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +67a (+50) </div> * Transition to +0c, +6c FC with D </div>"
+      "notes": "Heat Engager · Heat Dash +67a (+50) · Transition to +0c, +6c FC with D"
     },
     {
       "id": "Shaheen-b+1+3",
@@ -323,7 +323,7 @@
       "damage": "15 (15)",
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Alternate input: b+2+4 * Punch parry * Hit throw on successful parry * Side switch on parry </div>"
+      "notes": "Removes Recoverable Health · Alternate input: b+2+4 · Punch parry · Hit throw on successful parry · Side switch on parry"
     },
     {
       "id": "Shaheen-b+2",
@@ -339,7 +339,7 @@
       "damage": "12,16",
       "guard": "m(th)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Transition to attack throw on standing front hit </div>"
+      "notes": "Removes Recoverable Health · Transition to attack throw on standing front hit"
     },
     {
       "id": "Shaheen-b+3",
@@ -355,7 +355,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 5 chip damage on block </div>"
+      "notes": "5 chip damage on block"
     },
     {
       "id": "Shaheen-b+3+4",
@@ -371,7 +371,7 @@
       "damage": "25",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * +0 frame advantage and 10 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · +0 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Shaheen-b+4",
@@ -403,7 +403,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Throw escape: none * Opponent status on hit: FUFA * Side switch on hit </div>"
+      "notes": "Removes Recoverable Health · Throw escape: none · Opponent status on hit: FUFA · Side switch on hit"
     },
     {
       "id": "Shaheen-(back to wall).b,b,UB",
@@ -419,7 +419,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Typically +1~+3 on block </div>"
+      "notes": "Typically +1~+3 on block"
     },
     {
       "id": "Shaheen-BT.2",
@@ -435,7 +435,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +24a (+17a) on BT hit </div>"
+      "notes": "+24a (+17a) on BT hit"
     },
     {
       "id": "Shaheen-d+1",
@@ -451,7 +451,7 @@
       "damage": "16",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Shaheen-d+2",
@@ -467,7 +467,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jab evasion </div>"
+      "notes": "Jab evasion"
     },
     {
       "id": "Shaheen-d+3",
@@ -483,7 +483,7 @@
       "damage": "12",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -10, +4 SNK with DF </div>"
+      "notes": "Transition to -10, +4 SNK with DF"
     },
     {
       "id": "Shaheen-d+3+4",
@@ -499,7 +499,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Shaheen-d+4",
@@ -531,7 +531,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Shaheen-db+1+2",
@@ -563,7 +563,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SNK with input db+2,DF (-3/+8/+8) </div>"
+      "notes": "Transition to SNK with input db+2,DF (-3/+8/+8)"
     },
     {
       "id": "Shaheen-db+2,1",
@@ -579,7 +579,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * Combo from 1st hit with 10?F delay * Interrupt with i2 from 1st block * Move can be delayed by 8F * Input can be delayed by 10F * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +43d (+35) · Combo from 1st hit with 10?F delay · Interrupt with i2 from 1st block · Move can be delayed by 8F · Input can be delayed by 10F · Forces tech backroll on hit"
     },
     {
       "id": "Shaheen-db+3",
@@ -611,7 +611,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st CH * Jail from 1st hit * -36? from 1st block </div>"
+      "notes": "Tornado · Combo from 1st CH · Jail from 1st hit · -36? from 1st block"
     },
     {
       "id": "Shaheen-db+4",
@@ -627,7 +627,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Shaheen-df+1",
@@ -659,7 +659,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Only launches standing opponents * +4s on hit against crouching opponents * Launches crouching on CH </div>"
+      "notes": "Only launches standing opponents · +4s on hit against crouching opponents · Launches crouching on CH"
     },
     {
       "id": "Shaheen-df+3",
@@ -675,7 +675,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> </div>"
+      "notes": "Homing"
     },
     {
       "id": "Shaheen-df+3+4",
@@ -691,7 +691,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transitions to SNK * Transition to r1? FC with SNK.DB </div>"
+      "notes": "Transitions to SNK · Transition to r1? FC with SNK.DB"
     },
     {
       "id": "Shaheen-df+4",
@@ -723,7 +723,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -2, +9 SNK with DF * Combo from 1st hit * Jail from 1st block with ?F delay </div>"
+      "notes": "Transition to -2, +9 SNK with DF · Combo from 1st hit · Jail from 1st block with ?F delay"
     },
     {
       "id": "Shaheen-df+4,1,3",
@@ -739,7 +739,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 3F delay * Interrupt with i8 from 1st block * Move can be delayed by 10F * Input can be delayed by 11F </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 3F delay · Interrupt with i8 from 1st block · Move can be delayed by 10F · Input can be delayed by 11F"
     },
     {
       "id": "Shaheen-df+4,3",
@@ -755,7 +755,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Move cannot be interrupted </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Move cannot be interrupted"
     },
     {
       "id": "Shaheen-D*,u+2",
@@ -771,7 +771,7 @@
       "damage": "35",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Alternate input: SNK.D*,u+2 * 12 chip damage on block * FUFA knockdown on hit * Powered up during Heat * Read more </div>"
+      "notes": "Balcony Break · Tornado · Alternate input: SNK.D*,u+2 · 12 chip damage on block · FUFA knockdown on hit · Powered up during Heat · Read more"
     },
     {
       "id": "Shaheen-f+2",
@@ -803,7 +803,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Jail from 1st block with ?F delay * Combo from 1st hit with 7F delay * Move can be delayed by 9F * Input can be delayed by 10F </div>"
+      "notes": "Tornado · Jail from 1st block with ?F delay · Combo from 1st hit with 7F delay · Move can be delayed by 9F · Input can be delayed by 10F"
     },
     {
       "id": "Shaheen-f+2,4",
@@ -819,7 +819,7 @@
       "damage": ",16",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 3F delay * Interrupt with i3 from 1st block * Transition to -11, +4, +31a SNK with DF * Move can be delayed by 10F * Input can be delayed by 11F </div>"
+      "notes": "Combo from 1st hit with 3F delay · Interrupt with i3 from 1st block · Transition to -11, +4, +31a SNK with DF · Move can be delayed by 10F · Input can be delayed by 11F"
     },
     {
       "id": "Shaheen-f+2,4,4",
@@ -835,7 +835,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Aerial combo from 2nd CH * Interrupt with i7 from 2nd block * Whiffs vs SSR, SWR from 2nd block </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Aerial combo from 2nd CH · Interrupt with i7 from 2nd block · Whiffs vs SSR, SWR from 2nd block"
     },
     {
       "id": "Shaheen-f+3",
@@ -851,7 +851,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Good right sidestep tracking * Transition to SNK (-3/+8/+15c) with DF </div>"
+      "notes": "Good right sidestep tracking · Transition to SNK (-3/+8/+15c) with DF"
     },
     {
       "id": "Shaheen-f+3+4",
@@ -867,7 +867,7 @@
       "damage": "20",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 6 chip damage on block * Transitions to SNK * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> </div>"
+      "notes": "6 chip damage on block · Transitions to SNK · Floor Break"
     },
     {
       "id": "Shaheen-f+4",
@@ -883,7 +883,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * 7 chip damage on block </div>"
+      "notes": "Balcony Break · Homing · 7 chip damage on block"
     },
     {
       "id": "Shaheen-f,b+2",
@@ -899,7 +899,7 @@
       "damage": "42",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Transition to attack throw on standing front hit * Quick input properties during Heat * See also: f:b+2 </div>"
+      "notes": "Tornado · Removes Recoverable Health · Transition to attack throw on standing front hit · Quick input properties during Heat · See also: f:b+2"
     },
     {
       "id": "Shaheen-f:b+2",
@@ -915,7 +915,7 @@
       "damage": "42",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Transition to attack throw on standing front hit * Quick input properties during Heat * input must be less or equal to 6 frames * (example : 2 frames of f, 3 frames of neutral, 1 frame of b, then b+2) </div>"
+      "notes": "Tornado · Removes Recoverable Health · Transition to attack throw on standing front hit · Quick input properties during Heat · input must be less or equal to 6 frames · (example : 2 frames of f, 3 frames of neutral, 1 frame of b, then b+2)"
     },
     {
       "id": "Shaheen-FC.df+2",
@@ -931,7 +931,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break"
     },
     {
       "id": "Shaheen-FC.df+4",
@@ -947,7 +947,7 @@
       "damage": "16",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -11, +4 SNK with DF ** -12 with perfect SNK cancel </div>"
+      "notes": "Transition to -11, +4 SNK with DF ** -12 with perfect SNK cancel"
     },
     {
       "id": "Shaheen-FC.df+4,1",
@@ -963,7 +963,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH * Interrupt with i7 from 1st block * Whiffs vs SSR, SWR from 1st block </div>"
+      "notes": "Balcony Break · Combo from 1st CH · Interrupt with i7 from 1st block · Whiffs vs SSR, SWR from 1st block"
     },
     {
       "id": "Shaheen-FC.df,d,DF",
@@ -995,7 +995,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transitions to SNK on hit </div>"
+      "notes": "Transitions to SNK on hit"
     },
     {
       "id": "Shaheen-f,F+3",
@@ -1011,7 +1011,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Alternate input: f,f,F+3 * Hit throw which side switches </div>"
+      "notes": "Tornado · Alternate input: f,f,F+3 · Hit throw which side switches"
     },
     {
       "id": "Shaheen-f,f,F+2",
@@ -1027,7 +1027,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * chip damage on block * Forces tech backroll on hit * Jab evasion </div>"
+      "notes": "Balcony Break · chip damage on block · Forces tech backroll on hit · Jab evasion"
     },
     {
       "id": "Shaheen-H.2+3",
@@ -1043,7 +1043,7 @@
       "damage": "40",
       "guard": "L,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * Transition to attack throw on 1st hit * 52dmg and +13a (+3) from 2nd hit * 8 chip damage on block </div>"
+      "notes": "Balcony Break · Heat Smash · Transition to attack throw on 1st hit · 52dmg and +13a (+3) from 2nd hit · 8 chip damage on block"
     },
     {
       "id": "Shaheen-H.D*,u+2",
@@ -1059,7 +1059,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Guard break * i57~58 effective startup when unbuffered (Charge takes 40f) * Consumes 450F of remaining Heat Time * Read more </div>"
+      "notes": "Balcony Break · Tornado · Guard break · i57~58 effective startup when unbuffered (Charge takes 40f) · Consumes 450F of remaining Heat Time · Read more"
     },
     {
       "id": "Shaheen-H.f+1+2",
@@ -1075,7 +1075,7 @@
       "damage": "15,25 (17)",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 32 damage with scaling from 1st hit * +21a from 2nd hit ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> from 2nd hit only * Transition to SNK r27 on hit or block * Consumes 450F of remaining Heat time * Opponent recovers in FDFA </div>"
+      "notes": "Floor Break · Spike · 32 damage with scaling from 1st hit · +21a from 2nd hit ** Balcony Break · from 2nd hit only · Transition to SNK r27 on hit or block · Consumes 450F of remaining Heat time · Opponent recovers in FDFA"
     },
     {
       "id": "Shaheen-Left throw",
@@ -1091,7 +1091,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw escape: 1 * Opponent status on hit: FUFT * Side switch on hit </div>"
+      "notes": "Throw escape: 1 · Opponent status on hit: FUFT · Side switch on hit"
     },
     {
       "id": "Shaheen-R.df+1+2",
@@ -1107,7 +1107,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Shaheen-Right throw",
@@ -1123,7 +1123,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Throw escape: 2 * Opponent status on hit: FUFA </div>"
+      "notes": "Removes Recoverable Health · Throw escape: 2 · Opponent status on hit: FUFA"
     },
     {
       "id": "Shaheen-SNK.1",
@@ -1155,7 +1155,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * 6 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +67a (+50) · Floor Break · 6 chip damage on block"
     },
     {
       "id": "Shaheen-SNK.2",
@@ -1171,7 +1171,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>On counterhit"
+      "notes": "Balcony Break · On counterhit"
     },
     {
       "id": "Shaheen-SNK.3",
@@ -1187,7 +1187,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Hit throw which side switches </div>"
+      "notes": "Tornado · Hit throw which side switches"
     },
     {
       "id": "Shaheen-SNK.4",
@@ -1219,7 +1219,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Good left sidestep tracking </div>"
+      "notes": "Good left sidestep tracking"
     },
     {
       "id": "Shaheen-SNK.df+1,2",
@@ -1235,7 +1235,7 @@
       "damage": ",40",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * Combo from 1st hit with 10F delay * Interrupt with i1 from 1st block * Move can be delayed by 9F * Input can be delayed by 10F * Transition to attack throw on standing front hit </div>"
+      "notes": "Tornado · Removes Recoverable Health · Combo from 1st hit with 10F delay · Interrupt with i1 from 1st block · Move can be delayed by 9F · Input can be delayed by 10F · Transition to attack throw on standing front hit"
     },
     {
       "id": "Shaheen-SNK.df+1,3",
@@ -1251,7 +1251,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 1F delay * Interrupt with i8 from 1st block * Move can be delayed by 6F * Input can be delayed by 7F </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st hit with 1F delay · Interrupt with i8 from 1st block · Move can be delayed by 6F · Input can be delayed by 7F"
     },
     {
       "id": "Shaheen-SS.1+2",
@@ -1267,7 +1267,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sidestep takes 9f; effective startup i28 * 6 chip damage on block </div>"
+      "notes": "Sidestep takes 9f; effective startup i28 · 6 chip damage on block"
     },
     {
       "id": "Shaheen-SS.2",
@@ -1283,7 +1283,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sidestep takes 9f; effective startup i29 </div>"
+      "notes": "Sidestep takes 9f; effective startup i29"
     },
     {
       "id": "Shaheen-uf+1",
@@ -1299,7 +1299,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +67a (+50) </div> * 10 chip damage on block * Cancel to FC with input uf+1,D </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +67a (+50) · 10 chip damage on block · Cancel to FC with input uf+1,D"
     },
     {
       "id": "Shaheen-uf+1+2",
@@ -1315,7 +1315,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw escape: 1+2 * Opponent status on hit: FUFA * Side switch on hit </div>"
+      "notes": "Floor Break · Throw escape: 1+2 · Opponent status on hit: FUFA · Side switch on hit"
     },
     {
       "id": "Shaheen-uf+3",
@@ -1331,7 +1331,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input: ub+3 or u+3 </div>"
+      "notes": "Alternate input: ub+3 or u+3"
     },
     {
       "id": "Shaheen-uf+4",
@@ -1347,7 +1347,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input: ub+4 or u+4 </div>"
+      "notes": "Alternate input: ub+4 or u+4"
     },
     {
       "id": "Shaheen-uf,n,4",
@@ -1411,7 +1411,7 @@
       "damage": "9",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to -7, +4 SNK with DF </div>"
+      "notes": "Transition to -7, +4 SNK with DF"
     },
     {
       "id": "Shaheen-ws3,3",
@@ -1427,7 +1427,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block with ?F delay </div>"
+      "notes": "Tornado · Balcony Break · Jail from 1st block with ?F delay"
     },
     {
       "id": "Shaheen-ws4",

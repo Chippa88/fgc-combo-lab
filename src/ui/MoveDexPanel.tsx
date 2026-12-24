@@ -14,7 +14,9 @@ import {
   type MoveDexCategory,
   type MoveDexEntry,
 } from '../data/movedex'
+import { formatAdvantageValue } from '../data/advantageLabel'
 import { loadCoverage } from '../data/frameData'
+import { parseMoveFrames } from '../data/frameParse'
 import type { MasteryState, MasteryStatus } from '../storage/mastery'
 import { masteryTier } from '../data/masteryTier'
 import { characterWikiUrl, gameWikiUrl, moveClipSearchUrl } from '../data/wiki'
@@ -233,6 +235,23 @@ export function MoveDexPanel({ stealth, mastery, onDrill }: Props) {
                       {entry.name}
                     </strong>
                     <span>{entry.notation}</span>
+                    {entry.move && (() => {
+                      const parsed = parseMoveFrames(entry.move, entry.gameId)
+                      return (
+                        <span data-testid={`movedex-onhit-${entry.entryId}`}>
+                          {stealth ? 'Hit' : 'On Hit'} {formatAdvantageValue(parsed.onHitLabel)}
+                          {parsed.onHitDerived && (
+                            <i
+                              className="derived-badge"
+                              data-testid={`movedex-onhit-derived-${entry.entryId}`}
+                              title={parsed.onHitTooltip ?? undefined}
+                            >
+                              derived
+                            </i>
+                          )}
+                        </span>
+                      )
+                    })()}
                     <em data-testid={`movedex-rates-${entry.entryId}`}>{rates.label}</em>
                     {!stealth && (
                       <span className="wiki-row">

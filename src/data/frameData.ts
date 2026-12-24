@@ -1,5 +1,6 @@
 import type { GameId } from '../engine/types'
 import { publicAssetUrl } from './publicUrl'
+import { stripMoveNotesHtml } from './stripHtml'
 
 export type MoveCategory = 'normal' | 'unique' | 'special' | 'super' | 'throw'
 
@@ -101,7 +102,9 @@ export async function loadCharacterMoves(
     data.moves = data.moves.map((move) => {
       const count = (seen.get(move.id) ?? 0) + 1
       seen.set(move.id, count)
-      return count === 1 ? move : { ...move, id: `${move.id}~${count}` }
+      const notes = stripMoveNotesHtml(move.notes)
+      const next = notes === move.notes ? move : { ...move, notes }
+      return count === 1 ? next : { ...next, id: `${move.id}~${count}` }
     })
     moveCache.set(key, data)
     return data

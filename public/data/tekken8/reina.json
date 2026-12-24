@@ -51,7 +51,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +23g on hit, +14g without transition * Combo from 1st hit with 11f delay * Transition to SEN r29 on hit only * Cancel to r38 on hit with B (+2) </div> * +16a (+7) / +7a (-2) on BT hit </div>"
+      "notes": "Wall Crush +23g on hit, +14g without transition · Combo from 1st hit with 11f delay · Transition to SEN r29 on hit only · Cancel to r38 on hit with B (+2) · +16a (+7) / +7a (-2) on BT hit"
     },
     {
       "id": "Reina-1+2",
@@ -83,7 +83,7 @@
       "damage": ",6",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 4F delay * Combo from 1st hit with 4F delay </div>"
+      "notes": "Jail from 1st block with 4F delay · Combo from 1st hit with 4F delay"
     },
     {
       "id": "Reina-1,2,2",
@@ -99,7 +99,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 2nd block with 2F delay * Combo from 2nd hit with 2F delay * Combo from 2nd CH with 3F delay * Move can be delayed by 1F * Input can be delayed by 3F * Transition to UNS r26 with u_d (-7/+7) </div>"
+      "notes": "Jail from 2nd block with 2F delay · Combo from 2nd hit with 2F delay · Combo from 2nd CH with 3F delay · Move can be delayed by 1F · Input can be delayed by 3F · Transition to UNS r26 with u_d (-7/+7)"
     },
     {
       "id": "Reina-1,2,3",
@@ -115,7 +115,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 2nd CH with 3f delay * Input can be delayed 3f * Move can be delayed 2f </div>"
+      "notes": "Knee · Combo from 2nd CH with 3f delay · Input can be delayed 3f · Move can be delayed 2f"
     },
     {
       "id": "Reina-1+2+3+4",
@@ -147,7 +147,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * CH-confirmable from 2nd CH * Combo from 3rd hit with 5f delay * Input can be delayed 10f * Move can be delayed 8f * Interrupt with i5 from 3rd block </div>"
+      "notes": "Strong Aerial Tailspin · CH-confirmable from 2nd CH · Combo from 3rd hit with 5f delay · Input can be delayed 10f · Move can be delayed 8f · Interrupt with i5 from 3rd block"
     },
     {
       "id": "Reina-1+3",
@@ -163,7 +163,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Opponent recovery on hit: FUFA off-axis to the left </div>"
+      "notes": "Floor Break · Homing · Throw break 1 or 2 · Opponent recovery on hit: FUFA off-axis to the left"
     },
     {
       "id": "Reina-1+4",
@@ -179,7 +179,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to WGS with DF after 14 frames * Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF </div>"
+      "notes": "Transition to WGS with DF after 14 frames · Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF"
     },
     {
       "id": "Reina-2",
@@ -211,7 +211,7 @@
       "damage": "4,18",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Just frame if 2 is held for exactly one frame and then 1 on the next frame. Hits for 26 damage. * 5f input window * tracks to the left </div>"
+      "notes": "Balcony Break · Spike · Just frame if 2 is held for exactly one frame and then 1 on the next frame. Hits for 26 damage. · 5f input window · tracks to the left"
     },
     {
       "id": "Reina-2,2",
@@ -227,7 +227,7 @@
       "damage": ",5",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 1f delay * Combo from 1st hit with 1f delay </div>"
+      "notes": "Jail from 1st block with 1f delay · Combo from 1st hit with 1f delay"
     },
     {
       "id": "Reina-2,2,1",
@@ -243,7 +243,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * Hit-confirmable from 1st hit * Combo from 1st hit with 5f delay * Input can be delayed 10f * Move can be delayed 9f </div>"
+      "notes": "Balcony Break · Spike · Head · Hit-confirmable from 1st hit · Combo from 1st hit with 5f delay · Input can be delayed 10f · Move can be delayed 9f"
     },
     {
       "id": "Reina-2,2,2",
@@ -259,7 +259,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to WRA r30 with D (-6/+6) * Transition to WRA is safe (can be cancelled early enough with crouch dash) * Combo from 2nd hit only if the 2nd hit connects on i15, otherwise no combo * Input can be delayed 10f * Move can be delayed 9f * Interrupt with i11 from 2nd block </div>"
+      "notes": "Transition to WRA r30 with D (-6/+6) · Transition to WRA is safe (can be cancelled early enough with crouch dash) · Combo from 2nd hit only if the 2nd hit connects on i15, otherwise no combo · Input can be delayed 10f · Move can be delayed 9f · Interrupt with i11 from 2nd block"
     },
     {
       "id": "Reina-2,2,2,1",
@@ -275,7 +275,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 3rd hit with 1f delay * Input can be delayed 4f * Move can be delayed 3f * Evasive, can go under jabs </div>"
+      "notes": "Tornado · Combo from 3rd hit with 1f delay · Input can be delayed 4f · Move can be delayed 3f · Evasive, can go under jabs"
     },
     {
       "id": "Reina-2,2,2,2",
@@ -291,7 +291,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 3rd hit with 4f delay * Move can be delayed 3f * Blue spark with input qcf+2 for 5 more damage </div>"
+      "notes": "Balcony Break · Combo from 3rd hit with 4f delay · Move can be delayed 3f · Blue spark with input qcf+2 for 5 more damage"
     },
     {
       "id": "Reina-2+3",
@@ -307,7 +307,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Reina-2+3+4",
@@ -339,7 +339,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent recovery on hit: FUFA * Side switch on Hit or Throw break </div>"
+      "notes": "Homing · Throw break: 1 or 2 · Opponent recovery on hit: FUFA · Side switch on Hit or Throw break"
     },
     {
       "id": "Reina-3",
@@ -355,7 +355,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div>"
+      "notes": "Homing"
     },
     {
       "id": "Reina-3,2",
@@ -371,7 +371,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit </div>"
+      "notes": "Tornado · Combo from 1st hit"
     },
     {
       "id": "Reina-3+4",
@@ -387,7 +387,7 @@
       "damage": "5,10",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Reina-3,4",
@@ -435,7 +435,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit * Consumes 240F of remaining Heat time </div>"
+      "notes": "Balcony Break · Combo from 2nd hit · Consumes 240F of remaining Heat time"
     },
     {
       "id": "Reina-3,4,H.4",
@@ -451,7 +451,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Jail from 2nd block * Consumes 240F of remaining Heat time * 11 chip damage on block </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Jail from 2nd block · Consumes 240F of remaining Heat time · 11 chip damage on block"
     },
     {
       "id": "Reina-4",
@@ -467,7 +467,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Opponent is FUFA on CH </div>"
+      "notes": "Balcony Break · Opponent is FUFA on CH"
     },
     {
       "id": "Reina-b+1",
@@ -499,7 +499,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8F delay * Interrupt with i3 from 1st block * Move can be delayed by 10F * Input can be delayed by 12F</div>"
+      "notes": "Combo from 1st hit with 8F delay · Interrupt with i3 from 1st block · Move can be delayed by 10F · Input can be delayed by 12F"
     },
     {
       "id": "Reina-b+1,1,3",
@@ -515,7 +515,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN r18 with F (+0/+13) * Cannot block up to i14 on empty transition on block * Combo from 2nd CH * Jails from 2nd block</div>"
+      "notes": "Transition to SEN r18 with F (+0/+13) · Cannot block up to i14 on empty transition on block · Combo from 2nd CH · Jails from 2nd block"
     },
     {
       "id": "Reina-b+1,1,3,3",
@@ -547,7 +547,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * -8 frame advantage and 8 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · -8 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Reina-b+1+3",
@@ -563,7 +563,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parry mids and highs * Converts incoming damage to recoverable health * Transitions to WRA on successful parry with +(recv - 17) where recv is the recovery of the parried move </div>"
+      "notes": "Parry mids and highs · Converts incoming damage to recoverable health · Transitions to WRA on successful parry with +(recv - 17) where recv is the recovery of the parried move"
     },
     {
       "id": "Reina-b+1+4",
@@ -579,7 +579,7 @@
       "damage": "50",
       "guard": "ub(m)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Cancel to r40 with b,b at frame 40</div>"
+      "notes": "Balcony Break · Cancel to r40 with b,b at frame 40"
     },
     {
       "id": "Reina-b+2",
@@ -595,7 +595,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div>"
+      "notes": "Homing"
     },
     {
       "id": "Reina-b+3",
@@ -611,7 +611,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to UNS (Gen) * Transition to UNS (Kou) r18 with u+3_d+3 * Transition to SEN r14 with f+3 * Transition to WGS r1 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF * See also Unsoku Cancel </div>"
+      "notes": "Transition to UNS (Gen) · Transition to UNS (Kou) r18 with u+3_d+3 · Transition to SEN r14 with f+3 · Transition to WGS r1 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF · See also Unsoku Cancel"
     },
     {
       "id": "Reina-b+4",
@@ -627,7 +627,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Reina-Back throw",
@@ -643,7 +643,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: none * Opponent recovery on hit: FDFA </div>"
+      "notes": "Break: none · Opponent recovery on hit: FDFA"
     },
     {
       "id": "Reina-b,b,UB",
@@ -675,7 +675,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div>"
+      "notes": "Strong Aerial Tailspin"
     },
     {
       "id": "Reina-CH.df+3+4",
@@ -691,7 +691,7 @@
       "damage": "6,35",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Reina-d+1",
@@ -707,7 +707,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Reina-d+1+2",
@@ -723,7 +723,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r14 SEN with f+3 * Transition to r2 WGS with DF </div>"
+      "notes": "Transition to r14 SEN with f+3 · Transition to r2 WGS with DF"
     },
     {
       "id": "Reina-d+2",
@@ -739,7 +739,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Does not knockdown on counter hit after inputting d+2,H.1+2 </div>"
+      "notes": "Spike · Elbow · Does not knockdown on counter hit after inputting d+2,H.1+2"
     },
     {
       "id": "Reina-d+2,H.1+2",
@@ -755,7 +755,7 @@
       "damage": ",28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * Combo from 1st hit * Transition to UNS r34 on block (+5) * 5 chip damage on block * Consumes 300F of remaining Heat time </div>"
+      "notes": "Balcony Break · Jail from 1st block · Combo from 1st hit · Transition to UNS r34 on block (+5) · 5 chip damage on block · Consumes 300F of remaining Heat time"
     },
     {
       "id": "Reina-d+3",
@@ -771,7 +771,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to UNS (Kou, d) * Transition to UNS (Gou) r20 with b+3 * Transition to UNS (Kou) r18 with u+3 * Transition to SEN r14 with f+3 * Transition to WGS r1 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF * Punch parry, transitions to WGS on successful parry with +13 </div>"
+      "notes": "Transition to UNS (Kou, d) · Transition to UNS (Gou) r20 with b+3 · Transition to UNS (Kou) r18 with u+3 · Transition to SEN r14 with f+3 · Transition to WGS r1 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF · Punch parry, transitions to WGS on successful parry with +13"
     },
     {
       "id": "Reina-d+4",
@@ -787,7 +787,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Reina-db+2",
@@ -835,7 +835,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH even with delay * Can be delayed * CH-confirmable from 1st CH </div>"
+      "notes": "Balcony Break · Combo from 1st CH even with delay · Can be delayed · CH-confirmable from 1st CH"
     },
     {
       "id": "Reina-df+1",
@@ -851,7 +851,7 @@
       "damage": "8",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN r18 with F (-3/+4) * Cannot block up to i15 on empty transition on block </div>"
+      "notes": "Transition to SEN r18 with F (-3/+4) · Cannot block up to i15 on empty transition on block"
     },
     {
       "id": "Reina-df+1,1",
@@ -867,7 +867,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4F delay * Move can be delayed by 5F * Input can be delayed by 7F </div>"
+      "notes": "Combo from 1st hit with 4F delay · Move can be delayed by 5F · Input can be delayed by 7F"
     },
     {
       "id": "Reina-df+1,2",
@@ -883,7 +883,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * Combo from 1st hit with 2F delay * Move can be delayed by 5F * Input can be delayed by 7F </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Head · Combo from 1st hit with 2F delay · Move can be delayed by 5F · Input can be delayed by 7F"
     },
     {
       "id": "Reina-df+2",
@@ -899,7 +899,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +2 on hit on crouching opp. * +30a (+20) on CH on crouching opp. </div>"
+      "notes": "+2 on hit on crouching opp. · +30a (+20) on CH on crouching opp."
     },
     {
       "id": "Reina-df+3",
@@ -915,7 +915,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN with f+3 </div>"
+      "notes": "Transition to SEN with f+3"
     },
     {
       "id": "Reina-df+3+4",
@@ -963,7 +963,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-df+4,2",
@@ -979,7 +979,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to WRA r28 with D (-6/+8) * Combo from 1st hit </div>"
+      "notes": "Transition to WRA r28 with D (-6/+8) · Combo from 1st hit"
     },
     {
       "id": "Reina-df+4,2,3",
@@ -995,7 +995,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 2nd CH with 8F delay * Move can be delayed by 9F * Input can be delayed by 10F </div>"
+      "notes": "Tornado · Combo from 2nd CH with 8F delay · Move can be delayed by 9F · Input can be delayed by 10F"
     },
     {
       "id": "Reina-f+1+2",
@@ -1011,7 +1011,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +19g on hit </div> * Transition to SSH r20 with 3_uf_uf+3_uf+4 </div>"
+      "notes": "Wall Crush +19g on hit · Transition to SSH r20 with 3_uf_uf+3_uf+4"
     },
     {
       "id": "Reina-f+2",
@@ -1027,7 +1027,7 @@
       "damage": "8",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r16 UNS (+0/+6) with u_d </div>"
+      "notes": "Transition to r16 UNS (+0/+6) with u_d"
     },
     {
       "id": "Reina-f+2,3",
@@ -1043,7 +1043,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st hit without delay * Combo from 1st hit with 6F delay * Transition to SEN (-2/+9/+13) with input F * Cannot block up to i12 on empty transition on block * Can be delayed </div>"
+      "notes": "Jails from 1st hit without delay · Combo from 1st hit with 6F delay · Transition to SEN (-2/+9/+13) with input F · Cannot block up to i12 on empty transition on block · Can be delayed"
     },
     {
       "id": "Reina-f+3",
@@ -1075,7 +1075,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r24 FC at earliest with input DB/D/DF </div>"
+      "notes": "Cancel to r24 FC at earliest with input DB/D/DF"
     },
     {
       "id": "Reina-f+3+4*",
@@ -1091,7 +1091,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue guard-break\" >Guard Break</div> * Cancel to r24 FC at earliest with input DB/D/DF * 9 chip damage in heat </div>"
+      "notes": "Guard Break · Cancel to r24 FC at earliest with input DB/D/DF · 9 chip damage in heat"
     },
     {
       "id": "Reina-f+3+4,H.4",
@@ -1107,7 +1107,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit </div>"
+      "notes": "Balcony Break · Combo from 1st hit"
     },
     {
       "id": "Reina-f+3+4*,H.4",
@@ -1123,7 +1123,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st block * Airborne combo from 1st hit * does 19 damage if 1st connect on block or hit </div>"
+      "notes": "Balcony Break · Combo from 1st block · Airborne combo from 1st hit · does 19 damage if 1st connect on block or hit"
     },
     {
       "id": "Reina-f+4",
@@ -1139,7 +1139,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +13c on crouching hit * Opponent is FDFA on CH * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "+13c on crouching hit · Opponent is FDFA on CH · Spike"
     },
     {
       "id": "Reina-FC.d+3",
@@ -1155,7 +1155,7 @@
       "damage": "10",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-FC.df+3",
@@ -1171,7 +1171,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Can evade some mids </div>"
+      "notes": "Balcony Break · Can evade some mids"
     },
     {
       "id": "Reina-FC.df+4",
@@ -1187,7 +1187,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Reina-f,F+2",
@@ -1203,7 +1203,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN r22 with F (+2/+13) * Cannot block up to i12 on empty transition on block </div>"
+      "notes": "Transition to SEN r22 with F (+2/+13) · Cannot block up to i12 on empty transition on block"
     },
     {
       "id": "Reina-f,F+3",
@@ -1219,7 +1219,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +5, +67a (+50) · Spike"
     },
     {
       "id": "Reina-f,F+3+4",
@@ -1235,7 +1235,7 @@
       "damage": "22",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Forces tech backroll on hit"
     },
     {
       "id": "Reina-f,f,F+3",
@@ -1251,7 +1251,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block </div>"
+      "notes": "Balcony Break · 6 chip damage on block"
     },
     {
       "id": "Reina-f,f,F+4",
@@ -1267,7 +1267,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to WRA r29 with D (+8/+35a (+9)) * 4 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Homing · Transition to WRA r29 with D (+8/+35a (+9)) · 4 chip damage on block"
     },
     {
       "id": "Reina-f,n",
@@ -1283,7 +1283,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can transition to WGS with input DF * Punch parry, transitions to WGS on successful parry with +10 * Stance moves are unbufferable </div>"
+      "notes": "Can transition to WGS with input DF · Punch parry, transitions to WGS on successful parry with +10 · Stance moves are unbufferable"
     },
     {
       "id": "Reina-f,n,d,df${justFrame}2",
@@ -1299,7 +1299,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 4 chip damage on block </div>"
+      "notes": "4 chip damage on block"
     },
     {
       "id": "Reina-f,n,d,df${justFrame}3",
@@ -1315,7 +1315,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block </div>"
+      "notes": "Balcony Break · 4 chip damage on block"
     },
     {
       "id": "Reina-H.2+3",
@@ -1331,7 +1331,7 @@
       "damage": "20,35",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Alternate inputs: H.R1, H.WRA.2+3, H.WRA.R1 * Jails from 1st block * Transitions to attack throw on 1st hit for a total of 50 dmg * Transitions to r53 WRA on 2nd block, whiff or hit * +19a WRA if only second hit connects (25 dmg) * 7 chip damage on block </div>"
+      "notes": "Heat Smash · Balcony Break · Alternate inputs: H.R1, H.WRA.2+3, H.WRA.R1 · Jails from 1st block · Transitions to attack throw on 1st hit for a total of 50 dmg · Transitions to r53 WRA on 2nd block, whiff or hit · +19a WRA if only second hit connects (25 dmg) · 7 chip damage on block"
     },
     {
       "id": "Reina-H.WRA",
@@ -1347,7 +1347,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Automatically parries limb-based, non-airborne mids and highs * Deals 40 damage on successful parry * +1d on successful parry * Consumes 240F of remaining Heat time * Throws received are unbreakable </div>"
+      "notes": "Automatically parries limb-based, non-airborne mids and highs · Deals 40 damage on successful parry · +1d on successful parry · Consumes 240F of remaining Heat time · Throws received are unbreakable"
     },
     {
       "id": "Reina-H.WRA.d+3+4",
@@ -1363,7 +1363,7 @@
       "damage": "12,8,3,12",
       "guard": "l,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Alternate input: H.WRA.R1 * Jails if any hit is blocked * Transitions to attack throw on 1st hit for a total of 35 dmg * +4a (-5) if any hit after the 1st connects * Consumes 600F of remaining Heat time </div>"
+      "notes": "Spike · Floor Break · Alternate input: H.WRA.R1 · Jails if any hit is blocked · Transitions to attack throw on 1st hit for a total of 35 dmg · +4a (-5) if any hit after the 1st connects · Consumes 600F of remaining Heat time"
     },
     {
       "id": "Reina-Left throw",
@@ -1379,7 +1379,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Opponent recovery on hit: FUFA off-axis to the left </div>"
+      "notes": "Throw break: 1 · Opponent recovery on hit: FUFA off-axis to the left"
     },
     {
       "id": "Reina-OTG.d+4",
@@ -1411,7 +1411,7 @@
       "damage": ",17 (20)",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Blue spark with input OTG.d+4:1 on frames 15-18 for 20 (16) dmg * Jails from 1st block * Combo from 1st hit</div>"
+      "notes": "Blue spark with input OTG.d+4:1 on frames 15-18 for 20 (16) dmg · Jails from 1st block · Combo from 1st hit"
     },
     {
       "id": "Reina-qcb,f+2",
@@ -1427,7 +1427,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw break: 2 * Opponent recovery on hit: FUFT </div>"
+      "notes": "Balcony Break · Throw break: 2 · Opponent recovery on hit: FUFT"
     },
     {
       "id": "Reina-R.df+1+2",
@@ -1443,7 +1443,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Reina-Right throw",
@@ -1459,7 +1459,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * Opponent recovery on hit: FUFA </div>"
+      "notes": "Throw break 2 · Opponent recovery on hit: FUFA"
     },
     {
       "id": "Reina-SEN.1",
@@ -1475,7 +1475,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> -9 and 2 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "-9 and 2 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Reina-SEN.1+2",
@@ -1491,7 +1491,7 @@
       "damage": "13,17",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transitions to r32? WRA after recovery </div>"
+      "notes": "Tornado · Balcony Break · Transitions to r32? WRA after recovery"
     },
     {
       "id": "Reina-SEN.1,2",
@@ -1507,7 +1507,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Blue spark with input qcf+2 for 5 extra damage * Hit-confirmable from 1st hit or if attack was absorbed * Combo from 1st hit even with 9?F delay * Can be delayed by 10?F -9 and 7 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · Blue spark with input qcf+2 for 5 extra damage · Hit-confirmable from 1st hit or if attack was absorbed · Combo from 1st hit even with 9?F delay · Can be delayed by 10?F -9 and 7 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Reina-SEN.1+3",
@@ -1523,7 +1523,7 @@
       "damage": "12",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: none * Opponent recovery on hit: FUFA </div>"
+      "notes": "Throw break: none · Opponent recovery on hit: FUFA"
     },
     {
       "id": "Reina-SEN.2",
@@ -1539,7 +1539,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to WRA (-6/+8) with D * Transition to WRA is safe (can cancel WRA with crouch dash early enough) </div>"
+      "notes": "Tornado · Transition to WRA (-6/+8) with D · Transition to WRA is safe (can cancel WRA with crouch dash early enough)"
     },
     {
       "id": "Reina-SEN.3",
@@ -1555,7 +1555,7 @@
       "damage": "22",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * Deals chip damage on block </div>"
+      "notes": "Homing · Heat Engager · Heat Dash +5, +43d (+35) · Deals chip damage on block"
     },
     {
       "id": "Reina-SEN.3+4",
@@ -1571,7 +1571,7 @@
       "damage": "10,12",
       "guard": "L,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * -29 stagger block on 1st block * -11 on 2nd block </div>"
+      "notes": "Homing · -29 stagger block on 1st block · -11 on 2nd block"
     },
     {
       "id": "Reina-SEN.4",
@@ -1587,7 +1587,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Deals chip damage on block * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Deals chip damage on block · Spike"
     },
     {
       "id": "Reina-SS.4",
@@ -1619,7 +1619,7 @@
       "damage": "26",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * i42 effective startup </div>"
+      "notes": "i42 effective startup"
     },
     {
       "id": "Reina-SSH.CH.3",
@@ -1635,7 +1635,7 @@
       "damage": "33,18",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> </div>"
+      "notes": "Floor Break"
     },
     {
       "id": "Reina-SSH.uf",
@@ -1651,7 +1651,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-SSH.uf+3",
@@ -1667,7 +1667,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * i50~53 effective startup * 6 chip damage on block </div>"
+      "notes": "Balcony Break · i50~53 effective startup · 6 chip damage on block"
     },
     {
       "id": "Reina-SSH.uf+4",
@@ -1683,7 +1683,7 @@
       "damage": "28",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * i52~53 effective startup * 5 chip damage on block * Transition to WRA r29 with D (+8/+35a (+9)) </div>"
+      "notes": "Balcony Break · Homing · i52~53 effective startup · 5 chip damage on block · Transition to WRA r29 with D (+8/+35a (+9))"
     },
     {
       "id": "Reina-u+1+2",
@@ -1699,7 +1699,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to Wind God Step r36 with input DF ** Execute EWGF or EWGK by inputting 2/3 exactly one frame after transition </div>"
+      "notes": "Transition to Wind God Step r36 with input DF ** Execute EWGF or EWGK by inputting 2/3 exactly one frame after transition"
     },
     {
       "id": "Reina-u+3",
@@ -1715,7 +1715,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to UNS (Kou, u) * Transition to UNS (Gou) r20 with b+3 * Transition to UNS (Kou) r18 with d+3 * Transition to SEN r14 with f+3 * Transition to WGS r1 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF * Punch parry, transitions to WGS on successful parry with +13 </div>"
+      "notes": "Transition to UNS (Kou, u) · Transition to UNS (Gou) r20 with b+3 · Transition to UNS (Kou) r18 with d+3 · Transition to SEN r14 with f+3 · Transition to WGS r1 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after DF · Punch parry, transitions to WGS on successful parry with +13"
     },
     {
       "id": "Reina-ub+1+2",
@@ -1731,7 +1731,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to WGS r50 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after transition </div>"
+      "notes": "Transition to WGS r50 with DF ** Execute EWGF or EWGK by inputting 2 or 3 respectively exactly one frame after transition"
     },
     {
       "id": "Reina-ub+4",
@@ -1747,7 +1747,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Tornado · Balcony Break"
     },
     {
       "id": "Reina-uf+1",
@@ -1763,7 +1763,7 @@
       "damage": "15",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transitions to WRA (-/+8/+17) on hit </div>"
+      "notes": "Transitions to WRA (-/+8/+17) on hit"
     },
     {
       "id": "Reina-uf+1+2",
@@ -1779,7 +1779,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw break: 1+2 * Side switch on Throw break </div>"
+      "notes": "Balcony Break · Throw break: 1+2 · Side switch on Throw break"
     },
     {
       "id": "Reina-uf+2",
@@ -1795,7 +1795,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Normal hit offsets opponent slightly to the left of the axis and rotates them. * Counter hit pushes the opponent on axis like most moves and does not rotate the opponent. </div>"
+      "notes": "Normal hit offsets opponent slightly to the left of the axis and rotates them. · Counter hit pushes the opponent on axis like most moves and does not rotate the opponent."
     },
     {
       "id": "Reina-uf+3",
@@ -1811,7 +1811,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-uf+3,1",
@@ -1827,7 +1827,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +13c on crouching hit * Jails on 1st block * Combo from 1st hit </div>"
+      "notes": "+13c on crouching hit · Jails on 1st block · Combo from 1st hit"
     },
     {
       "id": "Reina-uf+3+4",
@@ -1843,7 +1843,7 @@
       "damage": "10,10",
       "guard": "mm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-uf+3+4,1+2",
@@ -1859,7 +1859,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit </div>"
+      "notes": "Combo from 1st hit"
     },
     {
       "id": "Reina-uf+4",
@@ -1875,7 +1875,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Reina-UNS.2",
@@ -1891,7 +1891,7 @@
       "damage": "15",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> </div>"
+      "notes": "Homing"
     },
     {
       "id": "Reina-UNS.4",
@@ -1907,7 +1907,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +62a (+42) </div> * 6 chip damage on block * Can be cancelled into crouch with DB/D/DF </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +5, +62a (+42) · 6 chip damage on block · Can be cancelled into crouch with DB/D/DF"
     },
     {
       "id": "Reina-UNS.d+4",
@@ -1923,7 +1923,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN on hit only * Transition to standing (+0/+10) on hit with B * WDS.4: Unbufferable. i22 effective startup </div>"
+      "notes": "Transition to SEN on hit only · Transition to standing (+0/+10) on hit with B · WDS.4: Unbufferable. i22 effective startup"
     },
     {
       "id": "Reina-WDS.3",
@@ -1939,7 +1939,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> - WDS.3: Unbufferable. i18 effective startup </div>"
+      "notes": "- WDS.3: Unbufferable. i18 effective startup"
     },
     {
       "id": "Reina-WGS.1",
@@ -1955,7 +1955,7 @@
       "damage": "24/26",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 26 dmg if manual CD</div>"
+      "notes": "26 dmg if manual CD"
     },
     {
       "id": "Reina-WGS.1,3",
@@ -1971,7 +1971,7 @@
       "damage": ",22 (15)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Airborne combo from 1st hit (+18d (-17)) * Interrupt with i9 from 1st block * 6 chip damage on block</div>"
+      "notes": "Spike · Airborne combo from 1st hit (+18d (-17)) · Interrupt with i9 from 1st block · 6 chip damage on block"
     },
     {
       "id": "Reina-WGS.1,4",
@@ -1987,7 +1987,7 @@
       "damage": ",26 (18)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +0c on block </div> * Airborne combo from 1st hit (+1a (+0)) * Interrupt with i2 from 1st block * 10 chip damage on block</div>"
+      "notes": "Balcony Break · Wall Crush +0c on block · Airborne combo from 1st hit (+1a (+0)) · Interrupt with i2 from 1st block · 10 chip damage on block"
     },
     {
       "id": "Reina-WGS.2",
@@ -2003,7 +2003,7 @@
       "damage": "15/20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Becomes Electric Wind God Fist during Heat (partially uses remaining Heat Time) ** 4 chip damage on block * 20dmg if manual CD</div>"
+      "notes": "Becomes Electric Wind God Fist during Heat (partially uses remaining Heat Time) ** 4 chip damage on block · 20dmg if manual CD"
     },
     {
       "id": "Reina-WGS.DF+3",
@@ -2019,7 +2019,7 @@
       "damage": "17/21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Becomes 22dmg Electric War God Kick during Heat (partially uses remaining Heat Time) ** 4 chip damage on block * 21dmg when performing f,n,d,DF+3/f,n,DF+3 without Heat </div>"
+      "notes": "Becomes 22dmg Electric War God Kick during Heat (partially uses remaining Heat Time) ** 4 chip damage on block · 21dmg when performing f,n,d,DF+3/f,n,DF+3 without Heat"
     },
     {
       "id": "Reina-WGS.DF+4",
@@ -2035,7 +2035,7 @@
       "damage": "6/8",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 8 dmg if manual CD </div>"
+      "notes": "8 dmg if manual CD"
     },
     {
       "id": "Reina-WGS.DF+4,2",
@@ -2051,7 +2051,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to WRA with D (-15/+6) * Combo from 1st hit </div>"
+      "notes": "Transition to WRA with D (-15/+6) · Combo from 1st hit"
     },
     {
       "id": "Reina-WGS.DF+4,4",
@@ -2067,7 +2067,7 @@
       "damage": ",16",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit </div>"
+      "notes": "Combo from 1st hit"
     },
     {
       "id": "Reina-WRA.1",
@@ -2083,7 +2083,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to SEN with F (+0/+12/+18c) * Cannot block up to i13 on empty transition on block * Transition to UNS with u_d (+0/+12/+18c) </div>"
+      "notes": "Homing · Transition to SEN with F (+0/+12/+18c) · Cannot block up to i13 on empty transition on block · Transition to UNS with u_d (+0/+12/+18c)"
     },
     {
       "id": "Reina-WRA.1+2",
@@ -2099,7 +2099,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Opponent recovers crouching on hit * -1 frame advantage and 12 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · Opponent recovers crouching on hit · -1 frame advantage and 12 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Reina-WRA.1+3",
@@ -2115,7 +2115,7 @@
       "damage": "20",
       "guard": "t(h)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable * Opponent recovery on hit: FUFT * Does 35 damage on wall hit * +22d (-17?) on wall hit </div>"
+      "notes": "Unbreakable · Opponent recovery on hit: FUFT · Does 35 damage on wall hit · +22d (-17?) on wall hit"
     },
     {
       "id": "Reina-WRA.1,4",
@@ -2131,7 +2131,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 6F delay * Interrupt with i6 from 1st block * Move cannot be delayed * Input can be delayed by 6F * 6 chip damage on block </div>"
+      "notes": "Balcony Break · Spike · Combo from 1st hit with 6F delay · Interrupt with i6 from 1st block · Move cannot be delayed · Input can be delayed by 6F · 6 chip damage on block"
     },
     {
       "id": "Reina-WRA.2",
@@ -2147,7 +2147,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * 9 chip damage on block </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +5, +36a (+26) · 9 chip damage on block"
     },
     {
       "id": "Reina-WRA.3",
@@ -2163,7 +2163,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 3 chip damage on block </div>"
+      "notes": "Balcony Break · 3 chip damage on block"
     },
     {
       "id": "Reina-WRA.3+4",
@@ -2179,7 +2179,7 @@
       "damage": "26",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 7 chip damage on block * Opponent is FDFA on normal hit </div>"
+      "notes": "Spike · 7 chip damage on block · Opponent is FDFA on normal hit"
     },
     {
       "id": "Reina-WRA.3,4",
@@ -2195,7 +2195,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jails from 1st block with 1F delay * Combo from 1st hit with 1F delay * 8 chip damage on block (11 total) * Transition to WRA with D (+8/+19a (+18)) * gives wallsplat at specific distances from the wall * can hard wall break if 1st hit connect close to the wall * Available only on 1st hit or block * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Balcony Break · Jails from 1st block with 1F delay · Combo from 1st hit with 1F delay · 8 chip damage on block (11 total) · Transition to WRA with D (+8/+19a (+18)) · gives wallsplat at specific distances from the wall · can hard wall break if 1st hit connect close to the wall · Available only on 1st hit or block · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Reina-WRA.4",
@@ -2211,7 +2211,7 @@
       "damage": "6,8",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> ** on 2nd hit * Combo from 1st CH * Both hits jail on block </div>"
+      "notes": "Spike · on 2nd hit · Combo from 1st CH · Both hits jail on block"
     },
     {
       "id": "Reina-WRA.4,2",
@@ -2227,7 +2227,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 2nd block with 4F delay * Combo from 1st CH or 2nd hit with 14F delay * Move can be delayed by 10F * Input can be delayed by 14F </div>"
+      "notes": "Jails from 2nd block with 4F delay · Combo from 1st CH or 2nd hit with 14F delay · Move can be delayed by 10F · Input can be delayed by 14F"
     },
     {
       "id": "Reina-WRA.4,2,2",
@@ -2243,7 +2243,7 @@
       "damage": ",4",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st block with 4F delay * Combo from 1st CH or 2nd hit with 10F delay </div>"
+      "notes": "Jails from 1st block with 4F delay · Combo from 1st CH or 2nd hit with 10F delay"
     },
     {
       "id": "Reina-WRA.4,2,2,1+2",
@@ -2259,7 +2259,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Blue spark with input qcf+1+2 for 6 extra damage * Jail from 1st block with 1F delay * Combo from 1st CH or 2nd hit with 1F delay * Move can be delayed by 15F </div>"
+      "notes": "Balcony Break · Blue spark with input qcf+1+2 for 6 extra damage · Jail from 1st block with 1F delay · Combo from 1st CH or 2nd hit with 1F delay · Move can be delayed by 15F"
     },
     {
       "id": "Reina-WRA.d+4",
@@ -2291,7 +2291,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 15F delay * Input can be delayed 16F * Move can be delayed 13F </div>"
+      "notes": "Combo from 1st CH with 15F delay · Input can be delayed 16F · Move can be delayed 13F"
     },
     {
       "id": "Reina-ws1",
@@ -2323,7 +2323,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Reina-ws3",
@@ -2339,7 +2339,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-ws3+4",
@@ -2355,7 +2355,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Reina-ws3,4",
@@ -2371,7 +2371,7 @@
       "damage": ",19",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8F delay * Move can be delayed by 10F * Input can be delayed by 12F </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Combo from 1st hit with 8F delay · Move can be delayed by 10F · Input can be delayed by 12F"
     },
     {
       "id": "Reina-ws4",
@@ -2403,7 +2403,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Jails from 1st block with 2F delay * Transition to WRA r29 with D (-10/+6) * Move can be delayed by 6F * Input can be delayed by 7F </div>"
+      "notes": "Combo from 1st hit with 7F delay · Jails from 1st block with 2F delay · Transition to WRA r29 with D (-10/+6) · Move can be delayed by 6F · Input can be delayed by 7F"
     }
   ]
 }

@@ -31,7 +31,7 @@ Open **Display** on the trainer page to toggle every HUD element independently. 
 
 - **Training Dummy Stage** — HTML5 canvas training view with original mannequin silhouettes, hit/block confirms, and P1/P2 mirroring
 - **Coach Mascot** — optional corner badge / trial-clear stamp, on by default, stored in `localStorage`, and hidden in Stealth Mode
-- **Frame Meter** — SF6-style cell meter: Startup (green, `S-1` cells), Active (magenta from frame `S`), Recovery (blue), and opponent stun, plus On-Hit / On-Block advantage. Missing wiki fields stay hatched or `—`.
+- **Frame Meter** — SF6-style cell meter: Startup (green, `S-1` cells), Active (SF6 red from frame `S`), Recovery (blue), and opponent stun, plus **On Hit** / **On Block** advantage pills. Missing wiki fields stay hatched or `—`. Unknown Tekken 8 active frames render as a hatched `?`. Derived BBCF/DBFZ On Hit values are marked `derived`.
 - **Attack & Frame Data Strip** — move name, notation, guard level, startup, active, recovery, on-hit, on-block, damage, and cancel properties
 - **Input History** — 60 Hz scrolling feed with frame hold counts
 - **Virtual Controller / Hitbox** — live directions and buttons

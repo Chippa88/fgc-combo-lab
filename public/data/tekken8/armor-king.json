@@ -35,7 +35,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Transition to r15 BT with B (-10/+0) </div>"
+      "notes": "Elbow · Transition to r15 BT with B (-10/+0)"
     },
     {
       "id": "Armor King-1,2",
@@ -51,7 +51,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2F delay * Jail from 1st block with 2F delay * Recovers 1F faster on hit (t41 r21)</div>"
+      "notes": "Combo from 1st hit with 2F delay · Jail from 1st block with 2F delay · Recovers 1F faster on hit (t41 r21)"
     },
     {
       "id": "Armor King-1,2,1",
@@ -67,7 +67,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 3F delay * Interrupt with i4 from 2nd block * Move can be delayed by 10F * Cancel to r38 BAD with F (-19/-11) at frame 13</div>"
+      "notes": "Combo from 2nd CH with 3F delay · Interrupt with i4 from 2nd block · Move can be delayed by 10F · Cancel to r38 BAD with F (-19/-11) at frame 13"
     },
     {
       "id": "Armor King-1+2,2",
@@ -83,7 +83,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 11F delay * Interrupt with i2 from 1st block * Move cannot be delayed * Input can be delayed by 11F</div>"
+      "notes": "Combo from 1st hit with 11F delay · Interrupt with i2 from 1st block · Move cannot be delayed · Input can be delayed by 11F"
     },
     {
       "id": "Armor King-1+2,4",
@@ -99,7 +99,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 11F delay * Interrupt with i3 from 1st block * Move cannot be delayed * Input can be delayed by 11F</div>"
+      "notes": "Combo from 1st hit with 11F delay · Interrupt with i3 from 1st block · Move cannot be delayed · Input can be delayed by 11F"
     },
     {
       "id": "Armor King-1+3",
@@ -115,7 +115,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * f+1+3: Extended range, i15~17, t50 r33 * Opponent left FUFA </div>"
+      "notes": "Homing · Throw break 1 or 2 · f+1+3: Extended range, i15~17, t50 r33 · Opponent left FUFA"
     },
     {
       "id": "Armor King-1+3+4",
@@ -131,7 +131,7 @@
       "damage": "25",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Extremely high hitbox </div>"
+      "notes": "Extremely high hitbox"
     },
     {
       "id": "Armor King-2",
@@ -163,7 +163,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i3 from 1st block * Recovers 2F faster on hit (t53 r19) </div>"
+      "notes": "Combo from 1st hit · Interrupt with i3 from 1st block · Recovers 2F faster on hit (t53 r19)"
     },
     {
       "id": "Armor King-2+3",
@@ -179,7 +179,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Armor King-2+4",
@@ -195,7 +195,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * f+2+4: Extended range, i15~17, t50 r33 * Opponent left FUFA </div>"
+      "notes": "Homing · Throw break 1 or 2 · f+2+4: Extended range, i15~17, t50 r33 · Opponent left FUFA"
     },
     {
       "id": "Armor King-2+4,d+1+2",
@@ -211,7 +211,7 @@
       "damage": "38",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Unbreakable throw extension * Input d+1+2 by frame 101 * Opponent left FUFA </div>"
+      "notes": "Floor Break · Unbreakable throw extension · Input d+1+2 by frame 101 · Opponent left FUFA"
     },
     {
       "id": "Armor King-3",
@@ -227,7 +227,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Has good right sidestep tracking </div>"
+      "notes": "Has good right sidestep tracking"
     },
     {
       "id": "Armor King-3+4",
@@ -243,7 +243,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * BT.3+4 spins backwards and recovers frontfacing </div>"
+      "notes": "BT.3+4 spins backwards and recovers frontfacing"
     },
     {
       "id": "Armor King-3+4*",
@@ -259,7 +259,7 @@
       "damage": ",40",
       "guard": ",t (h)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Shift to attack throw on front grounded hit * Interrupt with i24 from 1st block * Interrupt with i14 from 1st hit * Whiffs vs SS, SW from 1st block or hit * Cannot throw break * Opponent is left FUFL</div>"
+      "notes": "Floor Break · Shift to attack throw on front grounded hit · Interrupt with i24 from 1st block · Interrupt with i14 from 1st hit · Whiffs vs SS, SW from 1st block or hit · Cannot throw break · Opponent is left FUFL"
     },
     {
       "id": "Armor King-3,4",
@@ -275,7 +275,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Move cannot be interrupted * Move can be delayed by 7F * Input can be delayed by 8F </div>"
+      "notes": "Combo from 1st hit with 7F delay · Move cannot be interrupted · Move can be delayed by 7F · Input can be delayed by 8F"
     },
     {
       "id": "Armor King-3+4,1",
@@ -291,7 +291,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i6 from 1st block * Transition to BAD r28 with F (-8/+8) </div>"
+      "notes": "Combo from 1st hit · Interrupt with i6 from 1st block · Transition to BAD r28 with F (-8/+8)"
     },
     {
       "id": "Armor King-3,4,1",
@@ -307,7 +307,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 2nd CH with 14F delay * Move can be delayed by 13F * Input can be delayed by 16F * Trade with i1? * i17 r17 cancel with B (-14/-2)</div>"
+      "notes": "Balcony Break · Shoulder · Combo from 2nd CH with 14F delay · Move can be delayed by 13F · Input can be delayed by 16F · Trade with i1? · i17 r17 cancel with B (-14/-2)"
     },
     {
       "id": "Armor King-3+4,1+2",
@@ -323,7 +323,7 @@
       "damage": ",25,5",
       "guard": ",M,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to attack throw on close range front hit * +2c~+12c on mid hit * Interrupt with i13 from 1st block * Whiffs vs SS, SW from 1st block * Opponent left FUFA * Armor King recovers FUFL on hit, and FDFL on block</div>"
+      "notes": "Transition to attack throw on close range front hit · +2c~+12c on mid hit · Interrupt with i13 from 1st block · Whiffs vs SS, SW from 1st block · Opponent left FUFA · Armor King recovers FUFL on hit, and FDFL on block"
     },
     {
       "id": "Armor King-3+4,2",
@@ -339,7 +339,7 @@
       "damage": ",25",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit * Opponent recovers FDFA; opponent cannot tech roll * Interrupt with i8 from 1st block * Whiffs vs SSR, SWR from 1st block * AK recovers standing on hit (t136 r62)</div>"
+      "notes": "Balcony Break · Elbow · Combo from 1st hit · Opponent recovers FDFA; opponent cannot tech roll · Interrupt with i8 from 1st block · Whiffs vs SSR, SWR from 1st block · AK recovers standing on hit (t136 r62)"
     },
     {
       "id": "Armor King-4",
@@ -371,7 +371,7 @@
       "damage": ",18",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on 2nd CH * Combo from 1st hit with 5F delay * Combo from 1st CH with 5F delay (+23a (+16)) * Interrupt with i5 from 1st block * Whiffs vs SSR, SWR from 1st block * i18 r17 cancel with B (-16/-5) * Move can be delayed by 6F </div>"
+      "notes": "Balcony Break · on 2nd CH · Combo from 1st hit with 5F delay · Combo from 1st CH with 5F delay (+23a (+16)) · Interrupt with i5 from 1st block · Whiffs vs SSR, SWR from 1st block · i18 r17 cancel with B (-16/-5) · Move can be delayed by 6F"
     },
     {
       "id": "Armor King-AIR.BAD.2+4",
@@ -387,7 +387,7 @@
       "damage": "45",
       "guard": "t(a)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot throw break * Opponent recovers in FDFA. </div>"
+      "notes": "Cannot throw break · Opponent recovers in FDFA."
     },
     {
       "id": "Armor King-AIR.f,f,F+2+4",
@@ -403,7 +403,7 @@
       "damage": "50(55)",
       "guard": "t(a)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Cannot throw break. * Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage). * Opponent recovers in FUFT. </div>"
+      "notes": "Floor Break · Cannot throw break. · Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage). · Opponent recovers in FUFT."
     },
     {
       "id": "Armor King-AIR.f,hcf+1",
@@ -419,7 +419,7 @@
       "damage": "40(45)",
       "guard": "t(a)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Cannot throw break. * Input all 6 directions of throw, press df for 1-3F, at most 1F of f followed by f+1 for blue spark (+5 damage). * AIR.BAD1+3: i14 startup. Cannot execute blue spark variant * Opponent recovers in FDFA. * Side switch </div>"
+      "notes": "Floor Break · Cannot throw break. · Input all 6 directions of throw, press df for 1-3F, at most 1F of f followed by f+1 for blue spark (+5 damage). · AIR.BAD1+3: i14 startup. Cannot execute blue spark variant · Opponent recovers in FDFA. · Side switch"
     },
     {
       "id": "Armor King-b+1",
@@ -467,7 +467,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 11F delay * Jail from 1st block with 2F delay * Transition to r30 BAD with F (-12/+8/+11) * Move can be delayed by 10F * Input can be delayed by 11F </div>"
+      "notes": "Combo from 1st hit with 11F delay · Jail from 1st block with 2F delay · Transition to r30 BAD with F (-12/+8/+11) · Move can be delayed by 10F · Input can be delayed by 11F"
     },
     {
       "id": "Armor King-b+1+3",
@@ -483,7 +483,7 @@
       "damage": "25",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Reverses High or Mid punches only * Opponent recovers FUFA when parrying a left punch * Opponent recovers FDFL when parrying a right punch * Has a followup on whiff only </div>"
+      "notes": "Reverses High or Mid punches only · Opponent recovers FUFA when parrying a left punch · Opponent recovers FDFL when parrying a right punch · Has a followup on whiff only"
     },
     {
       "id": "Armor King-b+1+3,2",
@@ -499,7 +499,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * i38 effective startup (b+1+3 takes 21 frames) * On CH transition to True Dark Smash </div>"
+      "notes": "i38 effective startup (b+1+3 takes 21 frames) · On CH transition to True Dark Smash"
     },
     {
       "id": "Armor King-b+2",
@@ -531,7 +531,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Move cannot be interrupted * Move is delayed 2f * Move cannot be delayed * Input cannot be delayed </div>"
+      "notes": "Combo from 1st hit · Move cannot be interrupted · Move is delayed 2f · Move cannot be delayed · Input cannot be delayed"
     },
     {
       "id": "Armor King-b+2,1,2",
@@ -547,7 +547,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st or 2nd CH with 5F delay * Interrupt with i5 from 2nd block * Move can be delayed by 20F </div>"
+      "notes": "Balcony Break · Combo from 1st or 2nd CH with 5F delay · Interrupt with i5 from 2nd block · Move can be delayed by 20F"
     },
     {
       "id": "Armor King-b+3",
@@ -563,7 +563,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Balcony Break · Tornado"
     },
     {
       "id": "Armor King-b+3+4",
@@ -579,7 +579,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Armor King-b+4",
@@ -611,7 +611,7 @@
       "damage": ",20",
       "guard": ",t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw only comes out on front hit * Input 1+2 during frames 1-17 of b+4 </div>"
+      "notes": "Throw only comes out on front hit · Input 1+2 during frames 1-17 of b+4"
     },
     {
       "id": "Armor King-Back Throw",
@@ -627,7 +627,7 @@
       "damage": "60",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable throw * Opponent left FUFA </div>"
+      "notes": "Unbreakable throw · Opponent left FUFA"
     },
     {
       "id": "Armor King-(Back to wall).b,​b,​UB",
@@ -643,7 +643,7 @@
       "damage": "40",
       "guard": "h!,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Shift to attack throw on hit * Opponent recovers FUFR? </div>"
+      "notes": "Floor Break · Shift to attack throw on hit · Opponent recovers FUFR?"
     },
     {
       "id": "Armor King-BAD.1",
@@ -659,7 +659,7 @@
       "damage": "13",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Armor King-BAD.1+2",
@@ -675,7 +675,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * 4f timestop on CH * 6 chip damage on block</div>"
+      "notes": "Head · 4f timestop on CH · 6 chip damage on block"
     },
     {
       "id": "Armor King-BAD.1,2",
@@ -691,7 +691,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 6F delay * Interrupt with i5 from 1st block * 20f timestop on hit * Input can be delayed by 6F * Move can be delayed by 1F </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Combo from 1st hit with 6F delay · Interrupt with i5 from 1st block · 20f timestop on hit · Input can be delayed by 6F · Move can be delayed by 1F"
     },
     {
       "id": "Armor King-BAD.1,4",
@@ -707,7 +707,7 @@
       "damage": ",22",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT * Combo from 1st hit with 6F delay * Interrupt with i3 from 1st block * Input can be delayed by 6F * Move can be delayed by 1F </div>"
+      "notes": "Transition to BT · Combo from 1st hit with 6F delay · Interrupt with i3 from 1st block · Input can be delayed by 6F · Move can be delayed by 1F"
     },
     {
       "id": "Armor King-BAD.2",
@@ -723,7 +723,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Armor King-BAD.2,3",
@@ -739,7 +739,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 7F delay * Interrupt with i6 from 1st block * Input can be delayed by 8F * Move can be delayed by 5F * Forces crouching on hit</div>"
+      "notes": "Balcony Break · Tornado · Combo from 1st hit with 7F delay · Interrupt with i6 from 1st block · Input can be delayed by 8F · Move can be delayed by 5F · Forces crouching on hit"
     },
     {
       "id": "Armor King-BAD.2+4",
@@ -755,7 +755,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> during Heat * Throw break 2 * Opponent recovers in FDFT. </div>"
+      "notes": "Homing · during Heat · Throw break 2 · Opponent recovers in FDFT."
     },
     {
       "id": "Armor King-BAD.2,4",
@@ -771,7 +771,7 @@
       "damage": ",15,20",
       "guard": ",m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8F delay * Interrupt with i2 from 1st block * Input can be delayed by 8F * Move can be delayed by 5F * Transitions to attack throw on front hit only * Opponent left FUFT </div>"
+      "notes": "Combo from 1st hit with 8F delay · Interrupt with i2 from 1st block · Input can be delayed by 8F · Move can be delayed by 5F · Transitions to attack throw on front hit only · Opponent left FUFT"
     },
     {
       "id": "Armor King-BAD.3",
@@ -787,7 +787,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Has good right sidestep tracking * Power up if an attack is absorbed ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> ** 8 chip damage on block ** -9 on block</div>"
+      "notes": "Balcony Break · Has good right sidestep tracking · Power up if an attack is absorbed ** Reversal Break · 8 chip damage on block ** -9 on block"
     },
     {
       "id": "Armor King-BAD.3,H.2",
@@ -803,7 +803,7 @@
       "damage": "15,25",
       "guard": "m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * Opponent left FDFA * Consumes 240F of remaining Heat time * 11 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · Jail from 1st block · Opponent left FDFA · Consumes 240F of remaining Heat time · 11 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Armor King-BAD.4",
@@ -819,7 +819,7 @@
       "damage": "23",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Armor King-BAD.db+1+2",
@@ -835,7 +835,7 @@
       "damage": "18,15",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Shift to attack throw on grounded, airborne, and backturn hit * Recovers standing r66 on hit * Opponent is left FUFT on hit</div>"
+      "notes": "Shift to attack throw on grounded, airborne, and backturn hit · Recovers standing r66 on hit · Opponent is left FUFT on hit"
     },
     {
       "id": "Armor King-b,B+2+3",
@@ -851,7 +851,7 @@
       "damage": "50",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r45 FC with D at frame 36 </div>"
+      "notes": "Cancel to r45 FC with D at frame 36"
     },
     {
       "id": "Armor King-BM.2,1,2,1",
@@ -867,7 +867,7 @@
       "damage": "5,5,5,15",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1) * Throw break the 1st/4th hit by input the opposite to King's 1st/4th button. * Opponent recovers FDFT * AK recovers FUFA on throw break </div>"
+      "notes": "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1) · Throw break the 1st/4th hit by input the opposite to King's 1st/4th button. · Opponent recovers FDFT · AK recovers FUFA on throw break"
     },
     {
       "id": "Armor King-BT.1+4",
@@ -883,7 +883,7 @@
       "damage": "20",
       "guard": "M!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Armor King recovers FDFR on close hit on frames 41~42 (t91 r49 fs43~91), and FUFT on far hit (frames 43 to 47) or whiff </div>"
+      "notes": "Armor King recovers FDFR on close hit on frames 41~42 (t91 r49 fs43~91), and FUFT on far hit (frames 43 to 47) or whiff"
     },
     {
       "id": "Armor King-BT.3",
@@ -899,7 +899,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Unparryable by traditional kick parries (bug?) </div>"
+      "notes": "Tornado · Unparryable by traditional kick parries (bug?)"
     },
     {
       "id": "Armor King-BT.4",
@@ -915,7 +915,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Armor King-CH.ws2,2",
@@ -931,7 +931,7 @@
       "damage": "20,22 (15) / 25 (17)",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Power up with input f,d,df+2 in a 20f sequence * Can input during frames 25-74 </div>"
+      "notes": "Power up with input f,d,df+2 in a 20f sequence · Can input during frames 25-74"
     },
     {
       "id": "Armor King-d+1",
@@ -947,7 +947,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Armor King-d+1+3",
@@ -963,7 +963,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Unbreakable * Opponent recovers FUFA </div>"
+      "notes": "Floor Break · Unbreakable · Opponent recovers FUFA"
     },
     {
       "id": "Armor King-d+1,4",
@@ -979,7 +979,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Jail from 1st block * Combo from 1st CH </div>"
+      "notes": "Knee · Jail from 1st block · Combo from 1st CH"
     },
     {
       "id": "Armor King-d+2",
@@ -1011,7 +1011,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Elbow · Spike"
     },
     {
       "id": "Armor King-d+2+4",
@@ -1027,7 +1027,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * Unable to Heat Dash * Unbreakable * Opponent recovers FUFA </div>"
+      "notes": "Heat Engager · Unable to Heat Dash · Unbreakable · Opponent recovers FUFA"
     },
     {
       "id": "Armor King-d+2,4",
@@ -1043,7 +1043,7 @@
       "damage": ",13",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i1 from 1st block * Move is delayed 2F * Input cannot be delayed </div>"
+      "notes": "Interrupt with i1 from 1st block · Move is delayed 2F · Input cannot be delayed"
     },
     {
       "id": "Armor King-d+2,4,3",
@@ -1059,7 +1059,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd hit * Interrupt with i10 from 2nd block * Jab evasion</div>"
+      "notes": "Combo from 2nd hit · Interrupt with i10 from 2nd block · Jab evasion"
     },
     {
       "id": "Armor King-d+3",
@@ -1091,7 +1091,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can be done from Crouch Level 1 * Recovers 3F faster on hit (r32 t49) </div>"
+      "notes": "Can be done from Crouch Level 1 · Recovers 3F faster on hit (r32 t49)"
     },
     {
       "id": "Armor King-d+3+4,1",
@@ -1107,7 +1107,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 8F delay * Interrupt with i8 from 1st block * Whiffs vs SSR, SWR from 1st block (inconsistent) * Move cannot be delayed * Input can be delayed by 8F</div>"
+      "notes": "Balcony Break · Combo from 1st CH with 8F delay · Interrupt with i8 from 1st block · Whiffs vs SSR, SWR from 1st block (inconsistent) · Move cannot be delayed · Input can be delayed by 8F"
     },
     {
       "id": "Armor King-d+3+4,3",
@@ -1123,7 +1123,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st CH with 8F delay * Interrupt with i11 from 1st block * Whiffs vs SSR, SWL, SWR from 1st block (SSL less consistent) * Move cannot be delayed * Input can be delayed by 8F * Opponent recovers FDFA</div>"
+      "notes": "Balcony Break · Tornado · Combo from 1st CH with 8F delay · Interrupt with i11 from 1st block · Whiffs vs SSR, SWL, SWR from 1st block (SSL less consistent) · Move cannot be delayed · Input can be delayed by 8F · Opponent recovers FDFA"
     },
     {
       "id": "Armor King-d+4",
@@ -1139,7 +1139,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Armor King-db+1+2",
@@ -1155,7 +1155,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * Side switch on hit * Opponent left FUFA * Armor King recovers FUFA on hit </div>"
+      "notes": "Throw break 1+2 · Side switch on hit · Opponent left FUFA · Armor King recovers FUFA on hit"
     },
     {
       "id": "Armor King-db+2",
@@ -1187,7 +1187,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i6 from 1st block * Whiffs vs SSL and SWL from 1st block (inconsistent, character & range dependent) </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i6 from 1st block · Whiffs vs SSL and SWL from 1st block (inconsistent, character & range dependent)"
     },
     {
       "id": "Armor King-db+2,4",
@@ -1203,7 +1203,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on airborne hit * Combo from 1st hit * Move cannot be interrupted (can be parried by Raven b+1+3) </div>"
+      "notes": "Balcony Break · on airborne hit · Combo from 1st hit · Move cannot be interrupted (can be parried by Raven b+1+3)"
     },
     {
       "id": "Armor King-db+2,4,2",
@@ -1219,7 +1219,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 5F delay * Interrupt with i5 from 2nd block * Move can be delayed by 4F * Input can be delayed by 5F </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 5F delay · Interrupt with i5 from 2nd block · Move can be delayed by 4F · Input can be delayed by 5F"
     },
     {
       "id": "Armor King-db+2,H.1",
@@ -1235,7 +1235,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i5 from 1st block * Consumes 240F of remaining Heat time</div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i5 from 1st block · Consumes 240F of remaining Heat time"
     },
     {
       "id": "Armor King-db+3",
@@ -1251,7 +1251,7 @@
       "damage": "26",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> </div>"
+      "notes": "Homing"
     },
     {
       "id": "Armor King-db+3+4",
@@ -1267,7 +1267,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block * Opponent recovers crouching * Hit vs BT +13a (+4) </div>"
+      "notes": "Tornado · Balcony Break · 4 chip damage on block · Opponent recovers crouching · Hit vs BT +13a (+4)"
     },
     {
       "id": "Armor King-db+4",
@@ -1283,7 +1283,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Opponent recovers FDFA * Transitions to FDFT * Transitions to r41 FC on hit (t71 r41 fs30~34, cs35~71) </div>"
+      "notes": "Opponent recovers FDFA · Transitions to FDFT · Transitions to r41 FC on hit (t71 r41 fs30~34, cs35~71)"
     },
     {
       "id": "Armor King-db,n,f+2+4",
@@ -1299,7 +1299,7 @@
       "damage": "53",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break 2 * Opponent left FUFA </div>"
+      "notes": "Floor Break · Throw break 2 · Opponent left FUFA"
     },
     {
       "id": "Armor King-df+1",
@@ -1315,7 +1315,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 1F faster on hit (t33 r19) * Jab evasion? </div>"
+      "notes": "Recovers 1F faster on hit (t33 r19) · Jab evasion?"
     },
     {
       "id": "Armor King-df+1,2",
@@ -1331,7 +1331,7 @@
       "damage": ",19",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo on 1st CH with 8F delay * 4f timestop on CH * Interrupt with i1 from 1st block * Move can be delayed 8F * Input can be delayed 9F</div>"
+      "notes": "Tornado · Combo on 1st CH with 8F delay · 4f timestop on CH · Interrupt with i1 from 1st block · Move can be delayed 8F · Input can be delayed 9F"
     },
     {
       "id": "Armor King-df+2",
@@ -1363,7 +1363,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Transition to BAD r25 with F (+0/+8/+11) * Interrupt with i1 from 1st block * Move is delayed 5f * Move cannot be delayed * Input cannot be delayed * No KND on 1st CH * Links to 10-hit strings</div>"
+      "notes": "Combo from 1st hit · Transition to BAD r25 with F (+0/+8/+11) · Interrupt with i1 from 1st block · Move is delayed 5f · Move cannot be delayed · Input cannot be delayed · No KND on 1st CH · Links to 10-hit strings"
     },
     {
       "id": "Armor King-df+2+3",
@@ -1379,7 +1379,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break 2 * Opponent left FUFT </div>"
+      "notes": "Floor Break · Throw break 2 · Opponent left FUFT"
     },
     {
       "id": "Armor King-df+3",
@@ -1395,7 +1395,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * 4f timestop on CH </div>"
+      "notes": "Knee · 4f timestop on CH"
     },
     {
       "id": "Armor King-df+3+4",
@@ -1411,7 +1411,7 @@
       "damage": "15,30",
       "guard": "SM,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw only when opponent standing close. * Cannot throw break. * Transition to BT r129? after attack throw</div>"
+      "notes": "Throw only when opponent standing close. · Cannot throw break. · Transition to BT r129? after attack throw"
     },
     {
       "id": "Armor King-df+4",
@@ -1443,7 +1443,7 @@
       "damage": "20 (25)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1 break * Power up with input 2+4,1+2 * 40/45 total damage * Opponent recovers FDFA * Side switch on hit or break</div>"
+      "notes": "1 break · Power up with input 2+4,1+2 · 40/45 total damage · Opponent recovers FDFA · Side switch on hit or break"
     },
     {
       "id": "Armor King-DMD.1+2",
@@ -1459,7 +1459,7 @@
       "damage": "10 (15)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1+2 break * Power up with input 2,1,1+2 * 30/35 total damage * Opponent recovers FDFA * Side switch on break</div>"
+      "notes": "1+2 break · Power up with input 2,1,1+2 · 30/35 total damage · Opponent recovers FDFA · Side switch on break"
     },
     {
       "id": "Armor King-DMD.1+2,1",
@@ -1475,7 +1475,7 @@
       "damage": ",20 (25)",
       "guard": ",t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1 break * Power up with input 4,3,4,1+2 * 50/60 total damage * Opponent recovers FDFL? * AK recovers FUFA on break * Side switch on break </div>"
+      "notes": "1 break · Power up with input 4,3,4,1+2 · 50/60 total damage · Opponent recovers FDFL? · AK recovers FUFA on break · Side switch on break"
     },
     {
       "id": "Armor King-DMD.1+2,2",
@@ -1491,7 +1491,7 @@
       "damage": ",25 (30)",
       "guard": ",t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 2 break * Power up with input 2,1,1,1+2 * 55/65 total damage * Opponent recovers FDFR? * AK recovers FUFA on break * Side switch on break </div>"
+      "notes": "2 break · Power up with input 2,1,1,1+2 · 55/65 total damage · Opponent recovers FDFR? · AK recovers FUFA on break · Side switch on break"
     },
     {
       "id": "Armor King-DMD.2",
@@ -1507,7 +1507,7 @@
       "damage": "10 (15)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 2 break * Power up with input 3+4,1+2 * 30/35 total damage * Opponent recovers FDFR? * Side switch on break</div>"
+      "notes": "2 break · Power up with input 3+4,1+2 · 30/35 total damage · Opponent recovers FDFR? · Side switch on break"
     },
     {
       "id": "Armor King-DMD.2,1",
@@ -1523,7 +1523,7 @@
       "damage": ",15 (20)",
       "guard": ",t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1 break * Power up with input 1,1,1+2 * 45/55 total damage * Opponent recovers FDFR? * AK recovers FUFA on break * Side switch on break </div>"
+      "notes": "1 break · Power up with input 1,1,1+2 · 45/55 total damage · Opponent recovers FDFR? · AK recovers FUFA on break · Side switch on break"
     },
     {
       "id": "Armor King-DMD.2,2",
@@ -1539,7 +1539,7 @@
       "damage": ",20 (25)",
       "guard": ",t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 2 break * Power up with input 3,4,1+2 * 50/60 total damage * Opponent recovers FDFL? * AK recovers FUFA on break * Side switch on break </div>"
+      "notes": "2 break · Power up with input 3,4,1+2 · 50/60 total damage · Opponent recovers FDFL? · AK recovers FUFA on break · Side switch on break"
     },
     {
       "id": "Armor King-f+1+2",
@@ -1555,7 +1555,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Transition to BAD r28 on hit only with F (+26g) * -6 frame advantage and 8 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Strong Aerial Tailspin · Transition to BAD r28 on hit only with F (+26g) · -6 frame advantage and 8 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Armor King-f+1+4",
@@ -1571,7 +1571,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> </div>"
+      "notes": "Balcony Break · Shoulder"
     },
     {
       "id": "Armor King-f+2",
@@ -1587,7 +1587,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div>"
+      "notes": "Elbow"
     },
     {
       "id": "Armor King-f+2,1",
@@ -1603,7 +1603,7 @@
       "damage": ",25",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 5F delay * Combo from 1st CH with 11F delay * Trade with i1? * Move can be delayed by 10F * Input can be delayed by 11F * Opponent recovers in FDFA </div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · Combo from 1st hit with 5F delay · Combo from 1st CH with 11F delay · Trade with i1? · Move can be delayed by 10F · Input can be delayed by 11F · Opponent recovers in FDFA"
     },
     {
       "id": "Armor King-f+3",
@@ -1635,7 +1635,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4F delay * Move cannot be interrupted * Transition to CD r19 with DF (-1/+15)</div>"
+      "notes": "Combo from 1st hit with 4F delay · Move cannot be interrupted · Transition to CD r19 with DF (-1/+15)"
     },
     {
       "id": "Armor King-f+3,2,1",
@@ -1651,7 +1651,7 @@
       "damage": ",19",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 4F delay * Opponent recovers crouching on hit * Recovers 1F faster on hit (t98 r32) * Interrupt with i8 from 2nd block * Whiffs vs SSL from 2nd block * Move can be delayed by 8F * Input can be delayed by 11F </div>"
+      "notes": "Tornado · Balcony Break · Combo from 2nd CH with 4F delay · Opponent recovers crouching on hit · Recovers 1F faster on hit (t98 r32) · Interrupt with i8 from 2nd block · Whiffs vs SSL from 2nd block · Move can be delayed by 8F · Input can be delayed by 11F"
     },
     {
       "id": "Armor King-f+3+4",
@@ -1667,7 +1667,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BAD * Parries mid and high punches * Cannot block in stance * Stance moves can be delayed by 25f </div>"
+      "notes": "Transition to BAD · Parries mid and high punches · Cannot block in stance · Stance moves can be delayed by 25f"
     },
     {
       "id": "Armor King-f+3+4,P",
@@ -1683,7 +1683,7 @@
       "damage": "[5]",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * On successful parry, gives a special stun that makes throws unbreakable for the stun duration * Cannot K.O </div>"
+      "notes": "On successful parry, gives a special stun that makes throws unbreakable for the stun duration · Cannot K.O"
     },
     {
       "id": "Armor King-f+4",
@@ -1699,7 +1699,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Armor King-FC.df+2",
@@ -1715,7 +1715,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 6 chip damage on block * 20f timestop on hit </div>"
+      "notes": "6 chip damage on block · 20f timestop on hit"
     },
     {
       "id": "Armor King-FDFA.db+1+3",
@@ -1731,7 +1731,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1 * Opponent recovers FUFT </div>"
+      "notes": "Throw break 1 · Opponent recovers FUFT"
     },
     {
       "id": "Armor King-FDFL.db+1+3",
@@ -1747,7 +1747,7 @@
       "damage": "0",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1 or 2 throw break, depending on Armor King's input. * Transitions to Back Mount (BM), which has the Ultimate Punch followup * Opponent recovers in FDFT. </div>"
+      "notes": "1 or 2 throw break, depending on Armor King's input. · Transitions to Back Mount (BM), which has the Ultimate Punch followup · Opponent recovers in FDFT."
     },
     {
       "id": "Armor King-FDFT.db+1+3",
@@ -1763,7 +1763,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1 * Opponent recovers FUFT </div>"
+      "notes": "Throw break 1 · Opponent recovers FUFT"
     },
     {
       "id": "Armor King-f,F+2",
@@ -1795,7 +1795,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * 6 chip damage on block </div>"
+      "notes": "Balcony Break · Homing · 6 chip damage on block"
     },
     {
       "id": "Armor King-f,F+3+4",
@@ -1811,7 +1811,7 @@
       "damage": "35",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech back roll on hit * 10 chip damage on block </div>"
+      "notes": "Balcony Break · Forces tech back roll on hit · 10 chip damage on block"
     },
     {
       "id": "Armor King-f,F+4",
@@ -1827,7 +1827,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech back roll on hit </div>"
+      "notes": "Heat Engager · Heat Dash +36a (+26) · Balcony Break · Forces tech back roll on hit"
     },
     {
       "id": "Armor King-f,f,F+2+4",
@@ -1843,7 +1843,7 @@
       "damage": "40 (45)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> during heat * Throw break 1+2 * Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage). * i13 startup for Bluespark throw with buffered input * Opponent left FUFT * Armor King recovers FUFT on hit </div>"
+      "notes": "Balcony Break · Homing · during heat · Throw break 1+2 · Input n,f,F+2+4 within 6 frames after dash startup (f,n,f) to execute \"blue spark\" (+5 damage). · i13 startup for Bluespark throw with buffered input · Opponent left FUFT · Armor King recovers FUFT on hit"
     },
     {
       "id": "Armor King-f,f,F+3",
@@ -1859,7 +1859,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block * Forces tech backroll on hit * Recovers 1F faster on hit (t49 r24) </div>"
+      "notes": "Balcony Break · 9 chip damage on block · Forces tech backroll on hit · Recovers 1F faster on hit (t49 r24)"
     },
     {
       "id": "Armor King-f,f,F+3+4",
@@ -1875,7 +1875,7 @@
       "damage": "40",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Forces tech backroll on hit"
     },
     {
       "id": "Armor King-f,f,n,2",
@@ -1891,7 +1891,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BAD r29 on hit with F (+8/+13) </div>"
+      "notes": "Transition to BAD r29 on hit with F (+8/+13)"
     },
     {
       "id": "Armor King-f,hcf+1",
@@ -1907,7 +1907,7 @@
       "damage": "40(45)/70,5",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> during Heat * Throw break 1 * Perform tech ukemi to reduce 5 damage. * Side switch * 70 damage on wall splat regardless of input. * Input all directions, df for 1-3F, f for 0-1F, and f+1 to execute bluespark. * f,b,d,f are required inputs for normal throw * i11 startup for Bluespark throw with buffered input * BAD.1+3: i14 startup (t43). Cannot execute blue spark variant * Opponent recovers in FDFT. </div>"
+      "notes": "Homing · during Heat · Throw break 1 · Perform tech ukemi to reduce 5 damage. · Side switch · 70 damage on wall splat regardless of input. · Input all directions, df for 1-3F, f for 0-1F, and f+1 to execute bluespark. · f,b,d,f are required inputs for normal throw · i11 startup for Bluespark throw with buffered input · BAD.1+3: i14 startup (t43). Cannot execute blue spark variant · Opponent recovers in FDFT."
     },
     {
       "id": "Armor King-f,n,d,df",
@@ -1923,7 +1923,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot be buffered * Stance moves can be buffered out of heat dash * Recovers in FC at frame 20 * Cancel to SS with u * Cancel to standing block with b from frames 1 to 9</div>"
+      "notes": "Cannot be buffered · Stance moves can be buffered out of heat dash · Recovers in FC at frame 20 · Cancel to SS with u · Cancel to standing block with b from frames 1 to 9"
     },
     {
       "id": "Armor King-f,n,d,df+1",
@@ -1939,7 +1939,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 6 chip damage on block * 20f timestop on hit * Recovers 8F faster on hit (t38 r22) * Opponent left FDFA on hit</div>"
+      "notes": "6 chip damage on block · 20f timestop on hit · Recovers 8F faster on hit (t38 r22) · Opponent left FDFA on hit"
     },
     {
       "id": "Armor King-f,n,d,df+1+2",
@@ -1955,7 +1955,7 @@
       "damage": "[5]",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> *On hit, gives a special stun that makes throws unbreakable for the stun duration *Comes out faster in heat *Cannot K.O </div>"
+      "notes": "*On hit, gives a special stun that makes throws unbreakable for the stun duration *Comes out faster in heat *Cannot K.O"
     },
     {
       "id": "Armor King-f,n,d,df+1+3",
@@ -1971,7 +1971,7 @@
       "damage": "20",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1 or 2 break depending on Armor King's input ** 1 for CD1+3/1+4, 2 for CD2+4/2+3 * Transition to DMD * i20 fastest possible startup in neutral (f,n,d,df,1+3_2+4) ** df and 1+3_2+4 cannot be input on the same frame * Opponent recovers FDFT * Side switch on hit or break</div>"
+      "notes": "1 or 2 break depending on Armor King's input ** 1 for CD1+3/1+4, 2 for CD2+4/2+3 · Transition to DMD · i20 fastest possible startup in neutral (f,n,d,df,1+3_2+4) ** df and 1+3_2+4 cannot be input on the same frame · Opponent recovers FDFT · Side switch on hit or break"
     },
     {
       "id": "Armor King-f,n,d,df+2",
@@ -1987,7 +1987,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can also be performed with f,n,df#2 (i13+) * Recovers 1F faster on hit(t39 r27) </div>"
+      "notes": "Can also be performed with f,n,df#2 (i13+) · Recovers 1F faster on hit(t39 r27)"
     },
     {
       "id": "Armor King-f,n,d,DF+3",
@@ -2003,7 +2003,7 @@
       "damage": "30",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Cancel to r41 standing with B at frame 19 * 20f timestop on hit</div>"
+      "notes": "Balcony Break · Cancel to r41 standing with B at frame 19 · 20f timestop on hit"
     },
     {
       "id": "Armor King-f,n,d,DF+4",
@@ -2019,7 +2019,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div></div>"
+      "notes": "Balcony Break · Tornado · Knee"
     },
     {
       "id": "Armor King-FUFA.db+1+3",
@@ -2035,7 +2035,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Can wall splat * Throw break 1 * Opponent recovers FDFT </div>"
+      "notes": "Balcony Break · Can wall splat · Throw break 1 · Opponent recovers FDFT"
     },
     {
       "id": "Armor King-FUFL.db+1+3",
@@ -2051,7 +2051,7 @@
       "damage": "0",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1 or 2 throw break, depending on Armor King's input. * Opponent recovers in FDFL/FDFR. </div>"
+      "notes": "1 or 2 throw break, depending on Armor King's input. · Opponent recovers in FDFL/FDFR."
     },
     {
       "id": "Armor King-FUFT.b+3+4",
@@ -2067,7 +2067,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Faster than normal spring kick and knocks down. </div>"
+      "notes": "Balcony Break · Faster than normal spring kick and knocks down."
     },
     {
       "id": "Armor King-FUFT.db+1+3",
@@ -2083,7 +2083,7 @@
       "damage": "30",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw break 1 * 7F throw break window on NH or CH (throw escape cannot be buffered or held) * Side swap * Can wall splat * Opponent recovers FDFT </div>"
+      "notes": "Balcony Break · Throw break 1 · 7F throw break window on NH or CH (throw escape cannot be buffered or held) · Side swap · Can wall splat · Opponent recovers FDFT"
     },
     {
       "id": "Armor King-H.2+3",
@@ -2099,7 +2099,7 @@
       "damage": "54",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Can also be done during BAD * Transition to attack throw on hit * 2nd hit 16dmg and +13a (-4) on hit after 1st whiff * Opponent left FUFT after attack throw * 5 chip damage on block</div>"
+      "notes": "Heat Smash · Balcony Break · Can also be done during BAD · Transition to attack throw on hit · 2nd hit 16dmg and +13a (-4) on hit after 1st whiff · Opponent left FUFT after attack throw · 5 chip damage on block"
     },
     {
       "id": "Armor King-hFC.1",
@@ -2115,7 +2115,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Armor King-hFC.1+2",
@@ -2131,7 +2131,7 @@
       "damage": "0",
       "guard": "t(s)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1+2 throw break (except from behind). * Catches standing and crouching opponent from all directions. * Can be done from Crouch Level 1 </div>"
+      "notes": "1+2 throw break (except from behind). · Catches standing and crouching opponent from all directions. · Can be done from Crouch Level 1"
     },
     {
       "id": "Armor King-hFC.2",
@@ -2147,7 +2147,7 @@
       "damage": "8",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +7c on crouching hit </div>"
+      "notes": "+7c on crouching hit"
     },
     {
       "id": "Armor King-hFC.3",
@@ -2179,7 +2179,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Armor King-H.f,n,d,df+1+2",
@@ -2195,7 +2195,7 @@
       "damage": "[10]",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * On hit, gives a special stun that makes throws unbreakable for the stun duration * Consumes 600F of remaining Heat time * Only deals recoverable damage * Cannot K.O </div>"
+      "notes": "On hit, gives a special stun that makes throws unbreakable for the stun duration · Consumes 600F of remaining Heat time · Only deals recoverable damage · Cannot K.O"
     },
     {
       "id": "Armor King-H.ub+1",
@@ -2211,7 +2211,7 @@
       "damage": "25",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Instant Tornado * Transition to r26 BAD with F (+5/+75a(+59)) ** Cancel 2nd active frame * Consumes 150F of remaining Heat time * 7 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Homing · Balcony Break · Instant Tornado · Transition to r26 BAD with F (+5/+75a(+59)) ** Cancel 2nd active frame · Consumes 150F of remaining Heat time · 7 chip damage on block"
     },
     {
       "id": "Armor King-H.ub+1+2*",
@@ -2227,7 +2227,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Can also be done during BAD * Consumes 240F of remaining Heat time * 8 chip damage on block </div>"
+      "notes": "Tornado · Can also be done during BAD · Consumes 240F of remaining Heat time · 8 chip damage on block"
     },
     {
       "id": "Armor King-Left Throw",
@@ -2243,7 +2243,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw break 1 * Opponent left FDFA </div>"
+      "notes": "Balcony Break · Throw break 1 · Opponent left FDFA"
     },
     {
       "id": "Armor King-OTG.d+4",
@@ -2259,7 +2259,7 @@
       "damage": "18",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -5 on hit when opponent is standing * -5c on crouching hit </div>"
+      "notes": "-5 on hit when opponent is standing · -5c on crouching hit"
     },
     {
       "id": "Armor King-OTG.d+4,4",
@@ -2275,7 +2275,7 @@
       "damage": ",8 (5)",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Scaled combo from 1st hit on grounded opponent * -5 on hit when opponent is standing * -5c on crouching hit </div>"
+      "notes": "Floor Break · Scaled combo from 1st hit on grounded opponent · -5 on hit when opponent is standing · -5c on crouching hit"
     },
     {
       "id": "Armor King-OTG.d+4,4,3+4",
@@ -2291,7 +2291,7 @@
       "damage": ",20",
       "guard": ",SM",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st hit on grounded opponent * +5 on hit when opponent is standing </div>"
+      "notes": "Combos from 1st hit on grounded opponent · +5 on hit when opponent is standing"
     },
     {
       "id": "Armor King-OTG.d+4,4,4",
@@ -2307,7 +2307,7 @@
       "damage": ",6 (3)",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> (Airborne) * Scaled combo from 1st hit on grounded opponent * -5 on hit when opponent is standing </div>"
+      "notes": "Floor Break · (Airborne) · Scaled combo from 1st hit on grounded opponent · -5 on hit when opponent is standing"
     },
     {
       "id": "Armor King-OTG.db+2+4",
@@ -2323,7 +2323,7 @@
       "damage": "0",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * 7F throw break window on NH or CH (throw escape cannot be buffered or held) * Opponent recovers standing (+12) * Opponent can be FUFT,FUFA,FDFT,FDFA * If opponent was FUFA or FDFA, opponent recovers BT (+9) </div>"
+      "notes": "Throw break 2 · 7F throw break window on NH or CH (throw escape cannot be buffered or held) · Opponent recovers standing (+12) · Opponent can be FUFT,FUFA,FDFT,FDFA · If opponent was FUFA or FDFA, opponent recovers BT (+9)"
     },
     {
       "id": "Armor King-qcb+1+2",
@@ -2339,7 +2339,7 @@
       "damage": "40(45)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> during heat * Opponent takes 5 additional damage when they hit the ground * Opponent takes 4 additional damage when they hit a wall * Throw break 1+2 * Opponent left FUFA </div>"
+      "notes": "Balcony Break · Homing · during heat · Opponent takes 5 additional damage when they hit the ground · Opponent takes 4 additional damage when they hit a wall · Throw break 1+2 · Opponent left FUFA"
     },
     {
       "id": "Armor King-R.df+1+2",
@@ -2355,7 +2355,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Armor King-Right Throw",
@@ -2371,7 +2371,7 @@
       "damage": null,
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * Opponent left FDFA </div>"
+      "notes": "Throw break 2 · Opponent left FDFA"
     },
     {
       "id": "Armor King-SS.2",
@@ -2387,7 +2387,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * BT.d+2: cs4~50 </div>"
+      "notes": "BT.d+2: cs4~50"
     },
     {
       "id": "Armor King-SS.4",
@@ -2403,7 +2403,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * +13a (+4) on side or backturned hit * 5f timestop on CH </div>"
+      "notes": "Balcony Break · +13a (+4) on side or backturned hit · 5f timestop on CH"
     },
     {
       "id": "Armor King-u+1+2",
@@ -2451,7 +2451,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * 6 chip damage on block * Powered up during Heat * +19d on BT hit </div>"
+      "notes": "Balcony Break · Homing · 6 chip damage on block · Powered up during Heat · +19d on BT hit"
     },
     {
       "id": "Armor King-ub+1+2",
@@ -2467,7 +2467,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Sidesteps to the right * +13d on BT hit </div>"
+      "notes": "Balcony Break · Sidesteps to the right · +13d on BT hit"
     },
     {
       "id": "Armor King-ub+1+2*",
@@ -2483,7 +2483,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 7 chip damage on block * Sidesteps to the right * Opponent recovers FUFA * Powered up during Heat </div>"
+      "notes": "Tornado · 7 chip damage on block · Sidesteps to the right · Opponent recovers FUFA · Powered up during Heat"
     },
     {
       "id": "Armor King-ub+4",
@@ -2499,7 +2499,7 @@
       "damage": "15",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * No forward momentum * Recovers 2f faster on hit (t46 r29) </div>"
+      "notes": "Balcony Break · No forward momentum · Recovers 2f faster on hit (t46 r29)"
     },
     {
       "id": "Armor King-uf+1",
@@ -2515,7 +2515,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block * +18a (+9) on BT hit </div>"
+      "notes": "Balcony Break · 6 chip damage on block · +18a (+9) on BT hit"
     },
     {
       "id": "Armor King-uf+1+2",
@@ -2531,7 +2531,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break 1+2 * Opponent left FUFA </div>"
+      "notes": "Floor Break · Throw break 1+2 · Opponent left FUFA"
     },
     {
       "id": "Armor King-uf+2",
@@ -2563,7 +2563,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 1F delay * Interrupt with i7 * May whiff vs SSR from 1st block (inconsistent) * Move cannot be delayed * Input can be delayed by 1F * +50a (+38) on BT hit </div>"
+      "notes": "Floor Break · Elbow · Combo from 1st hit with 1F delay · Interrupt with i7 · May whiff vs SSR from 1st block (inconsistent) · Move cannot be delayed · Input can be delayed by 1F · +50a (+38) on BT hit"
     },
     {
       "id": "Armor King-uf+3",
@@ -2579,7 +2579,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Armor King-uf+3+4",
@@ -2595,7 +2595,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can tech roll * -17 on tech roll * Ukemi input timing 6F </div>"
+      "notes": "Can tech roll · -17 on tech roll · Ukemi input timing 6F"
     },
     {
       "id": "Armor King-uf+4",
@@ -2643,7 +2643,7 @@
       "damage": "25",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 1+2 throw break. * Can also input at 3rd hit of Ultimate Punch. * Opponent recovers in FUFR. </div>"
+      "notes": "1+2 throw break. · Can also input at 3rd hit of Ultimate Punch. · Opponent recovers in FUFR."
     },
     {
       "id": "Armor King-UT.2,1,2,1",
@@ -2659,7 +2659,7 @@
       "damage": "5,5,5,15",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1) * Throw break the 1st/4th hit by input the opposite to King's 1st/4th button. </div>"
+      "notes": "Could be any 1/2 combination (e.g. 1,1,1,1 / 1,2,2,1) · Throw break the 1st/4th hit by input the opposite to King's 1st/4th button."
     },
     {
       "id": "Armor King-WALL.1+3",
@@ -2675,7 +2675,7 @@
       "damage": "65?",
       "guard": "t(w)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Cannot throw break. * Opponent recovers in FUFT. </div>"
+      "notes": "Homing · Cannot throw break. · Opponent recovers in FUFT."
     },
     {
       "id": "Armor King-wr4",
@@ -2691,7 +2691,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Armor King-ws1",
@@ -2707,7 +2707,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Recovers 2F faster on hit (t44 r29) </div>"
+      "notes": "Elbow · Recovers 2F faster on hit (t44 r29)"
     },
     {
       "id": "Armor King-ws2",
@@ -2723,7 +2723,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * On CH can shift to True Dark Smash with 2 or f,d,df+2 * 4f timestop on CH </div>"
+      "notes": "On CH can shift to True Dark Smash with 2 or f,d,df+2 · 4f timestop on CH"
     },
     {
       "id": "Armor King-ws3",
@@ -2739,7 +2739,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Armor King-ws3,1",
@@ -2755,7 +2755,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 6F delay * Interrupt with i6 from 1st block * Whiffs vs SSR from 1st block (Not possible with big bodies) * Move can be delayed by 5F * Input can be delayed by 6F </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st hit with 6F delay · Interrupt with i6 from 1st block · Whiffs vs SSR from 1st block (Not possible with big bodies) · Move can be delayed by 5F · Input can be delayed by 6F"
     },
     {
       "id": "Armor King-ws4",
