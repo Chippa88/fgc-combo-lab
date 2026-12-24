@@ -20,7 +20,7 @@ export interface Settings {
   gameId: GameId
   characterId: string
   trialId: string
-  mode: 'trials' | 'lab' | 'custom'
+  mode: 'trials' | 'lab' | 'custom' | 'moves'
   preset: PresetId
   wasdUp: boolean
   socd: SocdMode

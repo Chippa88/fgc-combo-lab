@@ -13,6 +13,7 @@ interface Props {
   socdX: boolean
   socdY: boolean
   airborne?: boolean
+  showCancel?: boolean
 }
 
 const DIRS: { dir: Dir; label: string; cls: string }[] = [
@@ -39,6 +40,7 @@ export function ControllerViz({
   socdX,
   socdY,
   airborne,
+  showCancel = true,
 }: Props) {
   const back = chargeAvailable(charge, 'back')
   const down = chargeAvailable(charge, 'down')
@@ -117,15 +119,19 @@ export function ControllerViz({
             </div>
           </>
         )}
-        <label>
-          {stealth ? 'Window' : 'Cancel window'}
-          <b>
-            {cancelElapsed === null ? '—' : `${cancelElapsed}f / ${cancelMax}f`}
-          </b>
-        </label>
-        <div className="bar window" data-testid="cancel-bar">
-          <i style={{ width: `${cancelPct}%` }} />
-        </div>
+        {showCancel && (
+          <>
+            <label>
+              {stealth ? 'Window' : 'Cancel window'}
+              <b>
+                {cancelElapsed === null ? '—' : `${cancelElapsed}f / ${cancelMax}f`}
+              </b>
+            </label>
+            <div className="bar window" data-testid="cancel-bar">
+              <i style={{ width: `${cancelPct}%` }} />
+            </div>
+          </>
+        )}
         {(socdX || socdY) && (
           <p className="socd-flag" data-testid="socd-flag">
             SOCD overlap cleaned

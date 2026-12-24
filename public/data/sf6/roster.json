@@ -1,0 +1,199 @@
+{
+  "game": "sf6",
+  "source": "SuperCombo Wiki SF6_FrameData / SF6_CharacterData",
+  "fetchedAt": "2026-12-24T01:41:07.837Z",
+  "characters": [
+    {
+      "id": "aki",
+      "name": "A.K.I.",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "akuma",
+      "name": "Akuma",
+      "moveCount": 91,
+      "framedMoves": 91
+    },
+    {
+      "id": "alex",
+      "name": "Alex",
+      "moveCount": 76,
+      "framedMoves": 76
+    },
+    {
+      "id": "arjun",
+      "name": "Arjun",
+      "moveCount": 62,
+      "framedMoves": 62
+    },
+    {
+      "id": "blanka",
+      "name": "Blanka",
+      "moveCount": 85,
+      "framedMoves": 85
+    },
+    {
+      "id": "c-viper",
+      "name": "C.Viper",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "cammy",
+      "name": "Cammy",
+      "moveCount": 74,
+      "framedMoves": 74
+    },
+    {
+      "id": "chun-li",
+      "name": "Chun-Li",
+      "moveCount": 79,
+      "framedMoves": 79
+    },
+    {
+      "id": "dee-jay",
+      "name": "Dee Jay",
+      "moveCount": 98,
+      "framedMoves": 98
+    },
+    {
+      "id": "dhalsim",
+      "name": "Dhalsim",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "e-honda",
+      "name": "E.Honda",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "ed",
+      "name": "Ed",
+      "moveCount": 65,
+      "framedMoves": 65
+    },
+    {
+      "id": "elena",
+      "name": "Elena",
+      "moveCount": 82,
+      "framedMoves": 82
+    },
+    {
+      "id": "guile",
+      "name": "Guile",
+      "moveCount": 67,
+      "framedMoves": 67
+    },
+    {
+      "id": "ingrid",
+      "name": "Ingrid",
+      "moveCount": 83,
+      "framedMoves": 83
+    },
+    {
+      "id": "jamie",
+      "name": "Jamie",
+      "moveCount": 115,
+      "framedMoves": 115
+    },
+    {
+      "id": "jp",
+      "name": "JP",
+      "moveCount": 64,
+      "framedMoves": 64
+    },
+    {
+      "id": "juri",
+      "name": "Juri",
+      "moveCount": 87,
+      "framedMoves": 87
+    },
+    {
+      "id": "ken",
+      "name": "Ken",
+      "moveCount": 75,
+      "framedMoves": 75
+    },
+    {
+      "id": "kimberly",
+      "name": "Kimberly",
+      "moveCount": 84,
+      "framedMoves": 84
+    },
+    {
+      "id": "lily",
+      "name": "Lily",
+      "moveCount": 76,
+      "framedMoves": 76
+    },
+    {
+      "id": "luke",
+      "name": "Luke",
+      "moveCount": 74,
+      "framedMoves": 74
+    },
+    {
+      "id": "m-bison",
+      "name": "M.Bison",
+      "moveCount": 75,
+      "framedMoves": 75
+    },
+    {
+      "id": "mai",
+      "name": "Mai",
+      "moveCount": 87,
+      "framedMoves": 87
+    },
+    {
+      "id": "manon",
+      "name": "Manon",
+      "moveCount": 60,
+      "framedMoves": 60
+    },
+    {
+      "id": "marisa",
+      "name": "Marisa",
+      "moveCount": 90,
+      "framedMoves": 90
+    },
+    {
+      "id": "rashid",
+      "name": "Rashid",
+      "moveCount": 79,
+      "framedMoves": 79
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "moveCount": 77,
+      "framedMoves": 77
+    },
+    {
+      "id": "sagat",
+      "name": "Sagat",
+      "moveCount": 69,
+      "framedMoves": 69
+    },
+    {
+      "id": "terry",
+      "name": "Terry",
+      "moveCount": 66,
+      "framedMoves": 66
+    },
+    {
+      "id": "yasmine",
+      "name": "Yasmine",
+      "moveCount": 71,
+      "framedMoves": 71
+    },
+    {
+      "id": "zangief",
+      "name": "Zangief",
+      "moveCount": 68,
+      "framedMoves": 68
+    }
+  ]
+}

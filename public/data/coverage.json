@@ -1,0 +1,40 @@
+{
+  "fetchedAt": "2026-12-24T01:42:54.981Z",
+  "games": {
+    "sf6": {
+      "source": "SuperCombo Wiki SF6_FrameData / SF6_CharacterData",
+      "characters": 32,
+      "moves": 2445,
+      "movesWithFrameData": 2445,
+      "missingCharacters": []
+    },
+    "tekken8": {
+      "source": "Wavu Wiki Move cargo (TekkenDocs roster)",
+      "characters": 43,
+      "moves": 6681,
+      "movesWithFrameData": 6587,
+      "missingCharacters": []
+    },
+    "2xko": {
+      "source": "2XKO Wiki Module:FrameData/* and champion MoveInfo templates",
+      "characters": 18,
+      "moves": 688,
+      "movesWithFrameData": 682,
+      "missingCharacters": []
+    },
+    "strive": {
+      "source": "Dustloop Wiki MoveData_GGST / ggstCharacters",
+      "characters": 35,
+      "moves": 1652,
+      "movesWithFrameData": 1615,
+      "missingCharacters": []
+    },
+    "cotw": {
+      "source": "Dream Cancel Wiki MoveData_COTW (SuperCombo has no CotW cargo tables; SuperCombo links out to Dream Cancel)",
+      "characters": 35,
+      "moves": 2305,
+      "movesWithFrameData": 2268,
+      "missingCharacters": []
+    }
+  }
+}
