@@ -102,6 +102,20 @@ export class TrainerEngine {
     }
   }
 
+  forceClear() {
+    const trial = this.activeTrial
+    if (!trial || this.trial.status !== 'running') return
+    this.trial.stepIndex = trial.steps.length
+    this.trial.status = 'success'
+    this.emit({ kind: 'success', text: trialClear(trial.name), frame: this.frame })
+    this.onTrialEnd?.(true, this.lastJustFrame)
+  }
+
+  forceFail(message = 'Dropped the sequence') {
+    if (!this.activeTrial || this.trial.status !== 'running') return
+    this.failTrial(message, this.frame)
+  }
+
   resetTrial(idle: boolean) {
     this.trial = {
       status: idle || !this.activeTrial ? 'idle' : 'running',

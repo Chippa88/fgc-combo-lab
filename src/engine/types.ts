@@ -77,13 +77,35 @@ export interface TrialStep {
   dash?: boolean
 }
 
+export type TrialDifficulty =
+  | 'Beginner'
+  | 'Easy'
+  | 'Medium'
+  | 'Hard'
+  | 'BnB'
+  | 'Master'
+  | 'Legendary'
+  | 'Godlike'
+
+export type LegendaryTier = 'Master' | 'Legendary' | 'Godlike'
+
+export type TrackKind = 'bnb' | 'legendary'
+
 export interface TrialDef {
   id: string
   name: string
-  difficulty: 'Beginner' | 'Easy' | 'Medium' | 'Hard' | 'BnB'
+  difficulty: TrialDifficulty
   summary: string
   steps: TrialStep[]
   streakGoal?: number
+  trackKind?: TrackKind
+  gameId?: GameId
+  characterId?: string
+  characterName?: string
+  legendaryTier?: LegendaryTier
+  originNote?: string
+  youtubeQuery?: string
+  wikiSource?: string
 }
 
 export interface CharacterDef {

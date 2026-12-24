@@ -412,6 +412,77 @@ body.stealth, .app.is-stealth {
 .app.is-stealth .meter-track { background: #fff; }
 .app.is-stealth .meter-track .playhead { background: #222; }
 
+.rehearsal-tracker, .gauntlet-hud, .legendary-meta, .leaderboard, .boss-lobby section {
+  background: var(--bg-3);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+}
+.rehearsal-tracker, .gauntlet-hud {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+.rehearsal-tracker span, .gauntlet-hud span, .leaderboard span, .legendary-meta em {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.legendary-meta { display: flex; flex-direction: column; gap: 8px; }
+.tier-row { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.tier { font-weight: 700; }
+.yt-ref {
+  display: inline-flex;
+  width: fit-content;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 10px;
+  color: var(--accent);
+  text-decoration: none;
+}
+.boss-lobby { display: flex; flex-direction: column; gap: 14px; }
+.boss-lobby h2, .leaderboard h2 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.boss-lobby button, .leaderboard button, .rush-result button {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+.rush-meta, .rush-actions, .lb-profile { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+.date-badge, .stamp {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.stamp { border-color: var(--ok); color: var(--ok); }
+.rush-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin-bottom: 10px; }
+.rush-card { display: flex; flex-direction: column; gap: 6px; }
+.challenge-picks { display: flex; flex-wrap: wrap; gap: 6px; max-height: 180px; overflow: auto; margin: 8px 0; }
+.challenge-picks button.on, .legendary-filters button.on { border-color: var(--accent); color: var(--accent); }
+.share-link { word-break: break-all; color: var(--muted); font-size: 12px; }
+.leaderboard ol { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.leaderboard li { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; background: var(--bg-2); border-radius: 8px; padding: 8px; }
+.lb-profile input, .lb-profile select, .boss-lobby input {
+  background: #15131c;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+.legendary-filters { margin-bottom: 8px; }
+.app.is-stealth .rehearsal-tracker,
+.app.is-stealth .gauntlet-hud,
+.app.is-stealth .legendary-meta,
+.app.is-stealth .leaderboard,
+.app.is-stealth .boss-lobby section,
+.app.is-stealth .lb-profile input,
+.app.is-stealth .lb-profile select {
+  background: #f6f6f6;
+  color: var(--text);
+}
+.app.is-stealth .yt-ref { color: var(--text); }
+
 @media (max-width: 1100px) {
   .layout, .layout.with-moves { grid-template-columns: 1fr; }
   .history ol, .move-table { max-height: 240px; }

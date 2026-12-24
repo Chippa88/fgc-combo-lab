@@ -1,12 +1,27 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { playTone } from './audio/sfx'
+import {
+  applyStageResult,
+  findStageTrial,
+  readChallengeFromLocation,
+  runConsistency,
+  startRun,
+  todayStamp,
+  type ChallengePayload,
+  type RushRunState,
+} from './data/bossRush'
 import { loadCharacterMoves, loadRoster, type MoveData } from './data/frameData'
 import { GAMES, ROSTER, getGame } from './data/games'
 import { generateTrials, mergeRoster } from './data/generateTrials'
 import { motionLabTrials } from './data/motionLab'
 import { parseMoveStep } from './data/notation'
+import {
+  resolveGameBnb,
+  resolveGameLegendary,
+  trackCharacterIds,
+} from './data/resolveTracks'
 import { startFixedLoop, TrainerEngine, type TrainerSnapshot } from './engine/trainer'
-import type { CharacterDef, GameId, TrialDef } from './engine/types'
+import type { CharacterDef, GameId, LegendaryTier, TrialDef } from './engine/types'
 import { GamepadState, mergeInputs, type PadLive } from './input/gamepad'
 import { KeyboardState } from './input/keyboard'
 import {
@@ -39,15 +54,35 @@ import {
   type ProgressState,
   type Settings,
 } from './storage/persist'
+import {
+  leaderboardAdapter,
+  loadProfile,
+} from './storage/leaderboard'
+import {
+  emptyRehearsal,
+  loadRehearsal,
+  recordRehearsal,
+  rehearsalKey,
+  saveRehearsal,
+  type RehearsalState,
+} from './storage/rehearsal'
 import { AttackStrip } from './ui/AttackStrip'
+import { BossRushPanel } from './ui/BossRushPanel'
 import { CharacterPicker } from './ui/CharacterPicker'
 import { ControllerViz } from './ui/ControllerViz'
 import { CustomBuilder } from './ui/CustomBuilder'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
 import { FrameMeter } from './ui/FrameMeter'
+import { GauntletHud } from './ui/GauntletHud'
 import { InputConfigPanel } from './ui/InputConfigPanel'
 import { InputHistory } from './ui/InputHistory'
+import { LeaderboardPanel } from './ui/LeaderboardPanel'
+import { LegendaryMeta } from './ui/LegendaryMeta'
 import { MoveList } from './ui/MoveList'
+import { RehearsalTracker } from './ui/RehearsalTracker'
+
+const DAILY_STAMP_KEY = 'combo-lab-daily-stamp'
+const E2E = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('e2e') === '1'
 
 const EMPTY_SNAP: TrainerSnapshot | null = null
 
@@ -74,7 +109,15 @@ export default function App() {
   const [movesLoading, setMovesLoading] = useState(false)
   const [activeMove, setActiveMove] = useState<MoveData | null>(null)
   const [meterPlayhead, setMeterPlayhead] = useState<number | null>(null)
+  const [trackMoves, setTrackMoves] = useState<Record<string, MoveData[]>>({})
+  const [rehearsal, setRehearsal] = useState<RehearsalState>(() => loadRehearsal())
+  const [legendaryFilter, setLegendaryFilter] = useState<LegendaryTier | 'all'>('all')
+  const [rush, setRush] = useState<RushRunState | null>(null)
+  const [rushNow, setRushNow] = useState(() => Date.now())
+  const [lbTick, setLbTick] = useState(0)
+  const [dailyStamp, setDailyStamp] = useState(() => localStorage.getItem(DAILY_STAMP_KEY) ?? '')
   const bindsGameRef = useRef(settings.gameId)
+  const rushRef = useRef<RushRunState | null>(null)
 
   const game = getGame(settings.gameId)
   const tuned = ROSTER[settings.gameId]
@@ -85,6 +128,38 @@ export default function App() {
   const character = roster.find((c) => c.id === settings.characterId) ?? roster[0] ?? tuned[0]
   const lab = useMemo(() => motionLabTrials(settings.gameId), [settings.gameId])
   const characterMoves = movesById[character?.id ?? ''] ?? []
+  const gameTrackMoves = useMemo(() => {
+    const out: Record<string, MoveData[]> = {}
+    for (const id of trackCharacterIds(settings.gameId)) {
+      out[id] = trackMoves[`${settings.gameId}:${id}`] ?? movesById[id] ?? []
+    }
+    return out
+  }, [settings.gameId, trackMoves, movesById])
+  const bnbTrials = useMemo(
+    () => resolveGameBnb(game, gameTrackMoves),
+    [game, gameTrackMoves],
+  )
+  const legendaryTrials = useMemo(
+    () => resolveGameLegendary(game, gameTrackMoves),
+    [game, gameTrackMoves],
+  )
+  const filteredLegendary = legendaryTrials.filter(
+    (t) => legendaryFilter === 'all' || t.legendaryTier === legendaryFilter,
+  )
+  const rushStage = rush && !rush.finished ? rush.stages[rush.stageIndex] : null
+  const rushTrial = rushStage
+    ? findStageTrial(
+        rushStage,
+        resolveGameBnb(getGame(rushStage.gameId), {
+          [rushStage.characterId]:
+            trackMoves[`${rushStage.gameId}:${rushStage.characterId}`] ?? [],
+        }),
+        resolveGameLegendary(getGame(rushStage.gameId), {
+          [rushStage.characterId]:
+            trackMoves[`${rushStage.gameId}:${rushStage.characterId}`] ?? [],
+        }),
+      )
+    : null
 
   const moveTrial: TrialDef | null = useMemo(() => {
     if (!activeMove) return null
@@ -106,8 +181,19 @@ export default function App() {
           ? moveTrial
             ? [moveTrial]
             : character?.trials ?? []
-          : character?.trials ?? []
-  const activeTrial = trials.find((t) => t.id === settings.trialId) ?? trials[0] ?? null
+          : settings.mode === 'rehearsal'
+            ? bnbTrials
+            : settings.mode === 'legendary'
+              ? filteredLegendary
+              : settings.mode === 'boss'
+                ? rushTrial
+                  ? [rushTrial]
+                  : []
+                : character?.trials ?? []
+  const activeTrial =
+    settings.mode === 'boss'
+      ? rushTrial
+      : trials.find((t) => t.id === settings.trialId) ?? trials[0] ?? null
 
   const engineRef = useRef(new TrainerEngine(game))
   const keyRef = useRef(new KeyboardState(keyboard))
@@ -132,6 +218,41 @@ export default function App() {
   useEffect(() => {
     saveProgress(progress)
   }, [progress])
+
+  useEffect(() => {
+    saveRehearsal(rehearsal)
+  }, [rehearsal])
+
+  useEffect(() => {
+    rushRef.current = rush
+  }, [rush])
+
+  useEffect(() => {
+    if (!rush || rush.finished) return
+    const id = window.setInterval(() => setRushNow(Date.now()), 50)
+    return () => window.clearInterval(id)
+  }, [rush])
+
+  useEffect(() => {
+    let cancelled = false
+    const games: GameId[] = ['sf6', 'tekken8', 'strive', 'cotw', '2xko']
+    Promise.all(
+      games.flatMap((gameId) =>
+        trackCharacterIds(gameId).map(async (characterId) => {
+          const file = await loadCharacterMoves(gameId, characterId)
+          return { key: `${gameId}:${characterId}`, moves: file?.moves ?? [] }
+        }),
+      ),
+    ).then((rows) => {
+      if (cancelled) return
+      const next: Record<string, MoveData[]> = {}
+      for (const row of rows) next[row.key] = row.moves
+      setTrackMoves(next)
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   useEffect(() => {
     saveCustom(custom)
@@ -204,7 +325,7 @@ export default function App() {
     const engine = engineRef.current
     engine.armTrial(activeTrial)
     setMeterPlayhead(null)
-  }, [activeTrial?.id])
+  }, [activeTrial?.id, rush?.stageIndex, rush?.finished])
 
   useEffect(() => {
     const engine = engineRef.current
@@ -247,6 +368,54 @@ export default function App() {
         }
         return next
       })
+      if (s.mode === 'rehearsal' && trial.characterId) {
+        const rk = rehearsalKey(s.gameId, trial.characterId, trial.id)
+        setRehearsal((prev) => recordRehearsal(prev, rk, ok))
+      }
+      const activeRush = rushRef.current
+      if (s.mode === 'boss' && activeRush && !activeRush.finished) {
+        const nextRush = applyStageResult(activeRush, ok)
+        rushRef.current = nextRush
+        setRush(nextRush)
+        if (nextRush.finished && !nextRush.failed) {
+          const profile = loadProfile()
+          const timeMs = Date.now() - nextRush.startedAt
+          const consistency = runConsistency(nextRush)
+          const base = {
+            boardId: nextRush.boardId,
+            tag: profile.tag,
+            controller: profile.controller,
+            date: todayStamp(),
+            timeMs,
+            attempts: nextRush.attempts,
+            cleanClears: nextRush.cleanClears,
+            stages: nextRush.stages.length,
+            consistency,
+            rules: nextRush.rules,
+          }
+          void leaderboardAdapter.submit({
+            ...base,
+            id: `${Date.now()}-time`,
+            metric: 'time',
+          })
+          void leaderboardAdapter.submit({
+            ...base,
+            id: `${Date.now()}-con`,
+            metric: 'consistency',
+          })
+          setLbTick((n) => n + 1)
+          if (nextRush.kind === 'daily' && nextRush.date) {
+            localStorage.setItem(DAILY_STAMP_KEY, nextRush.date)
+            setDailyStamp(nextRush.date)
+          }
+        }
+        playTone(ok ? 'clear' : 'fail', s.audio && displayRef.current.audio)
+        if (ok) setMeterPlayhead(0)
+        window.setTimeout(() => {
+          if (!nextRush.finished) engineRef.current.armTrial(engineRef.current.activeTrial)
+        }, ok ? 700 : 1100)
+        return
+      }
       playTone(ok ? 'clear' : 'fail', s.audio && displayRef.current.audio)
       if (ok) setMeterPlayhead(0)
       window.setTimeout(() => {
@@ -299,10 +468,15 @@ export default function App() {
         settings.gameId,
         settings.mode === 'trials' || settings.mode === 'moves'
           ? settings.characterId
-          : settings.mode,
+          : activeTrial.characterId ?? settings.mode,
         activeTrial.id,
       )
     : ''
+  const rehearsalStats =
+    activeTrial?.characterId
+      ? rehearsal[rehearsalKey(settings.gameId, activeTrial.characterId, activeTrial.id)] ??
+        emptyRehearsal()
+      : emptyRehearsal()
   const stats = progress.trials[pKey] ?? emptyTrialProgress()
   const ewgf = progress.ewgf[`${settings.gameId}:${settings.characterId}`]
   const ewgfPct =
@@ -321,14 +495,81 @@ export default function App() {
 
   const pickGame = (id: GameId) => {
     const first = ROSTER[id][0]
+    setRush(null)
     setSettings((s) => ({
       ...s,
       gameId: id,
       characterId: first.id,
       trialId: first.trials[0].id,
-      mode: 'trials',
+      mode: s.mode === 'boss' || s.mode === 'rehearsal' || s.mode === 'legendary' ? s.mode : 'trials',
     }))
   }
+
+  const beginRush = (payload: ChallengePayload) => {
+    const run = startRun(
+      payload.kind,
+      payload.stages,
+      payload.rules,
+      payload.maxAttempts,
+      payload.gameId,
+      payload.date,
+    )
+    const first = payload.stages[0]
+    setRush(run)
+    setRushNow(Date.now())
+    setSettings((s) => ({
+      ...s,
+      mode: 'boss',
+      gameId: first.gameId,
+      characterId: first.characterId,
+      trialId: first.trialId,
+    }))
+  }
+
+  useEffect(() => {
+    const payload = readChallengeFromLocation()
+    if (payload) beginRush(payload)
+    // Challenge links should start once on first load.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  useEffect(() => {
+    if (!rush || rush.finished) return
+    const stage = rush.stages[rush.stageIndex]
+    if (!stage) return
+    setSettings((s) =>
+      s.gameId === stage.gameId && s.characterId === stage.characterId && s.trialId === stage.trialId
+        ? s
+        : {
+            ...s,
+            mode: 'boss',
+            gameId: stage.gameId,
+            characterId: stage.characterId,
+            trialId: stage.trialId,
+          },
+    )
+  }, [rush])
+
+  useEffect(() => {
+    if (settings.mode === 'rehearsal' && bnbTrials[0] && !bnbTrials.some((t) => t.id === settings.trialId)) {
+      setSettings((s) => ({
+        ...s,
+        trialId: bnbTrials[0].id,
+        characterId: bnbTrials[0].characterId ?? s.characterId,
+      }))
+    }
+    if (
+      settings.mode === 'legendary' &&
+      filteredLegendary[0] &&
+      !filteredLegendary.some((t) => t.id === settings.trialId)
+    ) {
+      setSettings((s) => ({
+        ...s,
+        trialId: filteredLegendary[0].id,
+        characterId: filteredLegendary[0].characterId ?? s.characterId,
+      }))
+    }
+  }, [settings.mode, settings.trialId, bnbTrials, filteredLegendary])
 
   const pickCharacter = (id: string) => {
     const next = roster.find((c) => c.id === id)
@@ -475,6 +716,51 @@ export default function App() {
           >
             {stealth ? 'Actions' : 'Moves'}
           </button>
+          <button
+            type="button"
+            data-testid="mode-rehearsal"
+            className={settings.mode === 'rehearsal' ? 'on' : ''}
+            onClick={() => {
+              setRush(null)
+              setSettings((s) => ({
+                ...s,
+                mode: 'rehearsal',
+                characterId: bnbTrials[0]?.characterId ?? s.characterId,
+                trialId: bnbTrials[0]?.id ?? '',
+              }))
+            }}
+          >
+            {stealth ? 'Drill set' : 'Rehearsal'}
+          </button>
+          <button
+            type="button"
+            data-testid="mode-legendary"
+            className={settings.mode === 'legendary' ? 'on' : ''}
+            onClick={() => {
+              setRush(null)
+              setSettings((s) => ({
+                ...s,
+                mode: 'legendary',
+                characterId: legendaryTrials[0]?.characterId ?? s.characterId,
+                trialId: legendaryTrials[0]?.id ?? '',
+              }))
+            }}
+          >
+            {stealth ? 'Advanced' : 'Legendary'}
+          </button>
+          <button
+            type="button"
+            data-testid="mode-boss"
+            className={settings.mode === 'boss' ? 'on' : ''}
+            onClick={() =>
+              setSettings((s) => ({
+                ...s,
+                mode: 'boss',
+              }))
+            }
+          >
+            {stealth ? 'Sequence run' : 'Boss Rush'}
+          </button>
           <DisplaySettingsPanel
             open={displayOpen}
             settings={display}
@@ -516,6 +802,21 @@ export default function App() {
               />
             </>
           )}
+          {settings.mode === 'legendary' && (
+            <div className="seg legendary-filters" data-testid="legendary-filters">
+              {(['all', 'Master', 'Legendary', 'Godlike'] as const).map((tier) => (
+                <button
+                  key={tier}
+                  type="button"
+                  data-testid={`filter-${tier}`}
+                  className={legendaryFilter === tier ? 'on' : ''}
+                  onClick={() => setLegendaryFilter(tier)}
+                >
+                  {tier === 'all' ? (stealth ? 'All' : 'All tiers') : tier}
+                </button>
+              ))}
+            </div>
+          )}
           <h2>
             {stealth
               ? 'Scripts'
@@ -523,15 +824,28 @@ export default function App() {
                 ? 'Motion Lab'
                 : settings.mode === 'moves'
                   ? 'Move drill'
-                  : 'Trials'}
+                  : settings.mode === 'rehearsal'
+                    ? 'Top 10 Rehearsal'
+                    : settings.mode === 'legendary'
+                      ? 'Legendary Trials'
+                      : settings.mode === 'boss'
+                        ? 'Boss Rush'
+                        : 'Trials'}
           </h2>
+          {settings.mode === 'rehearsal' && (
+            <p className="hint" data-testid="rehearsal-track-label">
+              {stealth
+                ? 'Top 10 drill tracks'
+                : 'Top 10 Characters — Rehearsed Performance (BnB) Track'}
+            </p>
+          )}
           <div className="list" data-testid="trial-list">
             {trials.map((t) => {
               const key = progressKey(
                 settings.gameId,
                 settings.mode === 'trials' || settings.mode === 'moves'
                   ? settings.characterId
-                  : settings.mode,
+                  : t.characterId ?? settings.mode,
                 t.id,
               )
               const cleared = progress.trials[key]?.cleared
@@ -541,10 +855,17 @@ export default function App() {
                   type="button"
                   data-testid={`trial-${t.id}`}
                   className={activeTrial?.id === t.id ? 'on' : ''}
-                  onClick={() => setSettings((s) => ({ ...s, trialId: t.id }))}
+                  onClick={() =>
+                    setSettings((s) => ({
+                      ...s,
+                      trialId: t.id,
+                      characterId: t.characterId ?? s.characterId,
+                    }))
+                  }
                 >
                   <span>
                     {cleared ? '✓ ' : ''}
+                    {t.characterName ? `${t.characterName}: ` : ''}
                     {t.name}
                   </span>
                   <em>{t.difficulty}</em>
@@ -568,12 +889,46 @@ export default function App() {
         </aside>
 
         <main className="stage">
+          {settings.mode === 'boss' && (!rush || rush.finished) && (
+            <>
+              {rush?.finished && (
+                <div className="rush-result" data-testid="rush-result">
+                  <h1>{rush.failed ? (stealth ? 'Run ended' : 'Boss Rush failed') : stealth ? 'Run clear' : 'Boss Rush clear'}</h1>
+                  <p>
+                    {rush.stages.length} stages · {rush.attempts} attempts · {runConsistency(rush)}% consistency
+                  </p>
+                  <LeaderboardPanel boardId={rush.boardId} stealth={stealth} refreshKey={lbTick} />
+                  <button type="button" data-testid="rush-again" onClick={() => setRush(null)}>
+                    {stealth ? 'Back' : 'Back to Boss Rush lobby'}
+                  </button>
+                </div>
+              )}
+              {!rush && (
+                <BossRushPanel
+                  stealth={stealth}
+                  gameId={settings.gameId}
+                  dailyDone={dailyStamp === todayStamp()}
+                  refreshKey={lbTick}
+                  onStart={beginRush}
+                />
+              )}
+            </>
+          )}
+          {(settings.mode !== 'boss' || (rush && !rush.finished)) && (
+          <>
+          {rush && !rush.finished && <GauntletHud run={rush} now={rushNow} stealth={stealth} />}
           <div className="trial-head">
             <div>
               <p className="kicker">
                 {stealth
                   ? 'Active script'
-                  : `${game.name} · ${settings.mode === 'trials' || settings.mode === 'moves' ? character.name : settings.mode}`}
+                  : `${game.name} · ${
+                      settings.mode === 'rehearsal' || settings.mode === 'legendary' || settings.mode === 'boss'
+                        ? activeTrial?.characterName ?? character.name
+                        : settings.mode === 'trials' || settings.mode === 'moves'
+                          ? character.name
+                          : settings.mode
+                    }`}
               </p>
               <h1 data-testid="trial-name">{activeTrial?.name ?? 'No trial selected'}</h1>
               <p className="summary">{activeTrial?.summary}</p>
@@ -602,6 +957,12 @@ export default function App() {
             </div>
           </div>
 
+          {settings.mode === 'rehearsal' && (
+            <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
+          )}
+          {activeTrial?.trackKind === 'legendary' && (
+            <LegendaryMeta trial={activeTrial} stealth={stealth} />
+          )}
           {display.attackStrip && <AttackStrip move={hudMove} stealth={stealth} />}
           {display.frameMeter && (
             <FrameMeter move={hudMove} playhead={meterPlayhead} stealth={stealth} />
@@ -649,6 +1010,24 @@ export default function App() {
             >
               Retry
             </button>
+            {E2E && (
+              <>
+                <button
+                  type="button"
+                  data-testid="e2e-clear"
+                  onClick={() => engineRef.current?.forceClear()}
+                >
+                  E2E clear
+                </button>
+                <button
+                  type="button"
+                  data-testid="e2e-fail"
+                  onClick={() => engineRef.current?.forceFail()}
+                >
+                  E2E fail
+                </button>
+              </>
+            )}
           </div>
 
           {snap && display.controller && (
@@ -679,6 +1058,8 @@ export default function App() {
                 }}
               />
             </div>
+          )}
+          </>
           )}
         </main>
 
