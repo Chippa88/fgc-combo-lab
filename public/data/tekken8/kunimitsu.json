@@ -35,7 +35,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2f delay * Interrupt with i2 from 1st block * Move can be delayed 2f * Enter KAT -7 +4 r26 with 1+2 </div>"
+      "notes": "Combo from 1st hit with 2f delay · Interrupt with i2 from 1st block · Move can be delayed 2f · Enter KAT -7 +4 r26 with 1+2"
     },
     {
       "id": "Kunimitsu-1,1,1",
@@ -51,7 +51,7 @@
       "damage": ",18",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 9f delay * Interrupt with i10 from 2nd block * Input can be delayed 9f * Move cannot be delayed * Available on hit or block only </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Combo from 2nd CH with 9f delay · Interrupt with i10 from 2nd block · Input can be delayed 9f · Move cannot be delayed · Available on hit or block only"
     },
     {
       "id": "Kunimitsu-1,1,2",
@@ -67,7 +67,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 9f delay * Available on hit or block only * Interrupt with i8 from 2nd block * Whiffs vs SSR, SWR from 2nd block * Input can be delayed 9f * Move cannot be delayed </div>"
+      "notes": "Balcony Break · Weapon · Combo from 2nd CH with 9f delay · Available on hit or block only · Interrupt with i8 from 2nd block · Whiffs vs SSR, SWR from 2nd block · Input can be delayed 9f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-1,1,4",
@@ -83,7 +83,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Interrupt with i15 from 2nd block * Whiffs vs SS, SW from 2nd block * Input can be delayed 9f * Move cannot be delayed * Available on hit or block only * 4 chip damage on block </div>"
+      "notes": "Spike · Interrupt with i15 from 2nd block · Whiffs vs SS, SW from 2nd block · Input can be delayed 9f · Move cannot be delayed · Available on hit or block only · 4 chip damage on block"
     },
     {
       "id": "Kunimitsu-1+2",
@@ -99,7 +99,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Actionable after 17f * Stance moves can be delayed by 18F * Transition to r22 BT with B * Transition to r14 SET with F </div>"
+      "notes": "Actionable after 17f · Stance moves can be delayed by 18F · Transition to r22 BT with B · Transition to r14 SET with F"
     },
     {
       "id": "Kunimitsu-1,2",
@@ -115,7 +115,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st attack with 2f delay * Move can be delayed 2f </div>"
+      "notes": "Jail from 1st attack with 2f delay · Move can be delayed 2f"
     },
     {
       "id": "Kunimitsu-1,2,2",
@@ -131,7 +131,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Move cannot be interrupted * Transition to BT with B </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Combo from 1st hit · Move cannot be interrupted · Transition to BT with B"
     },
     {
       "id": "Kunimitsu-1+2+3+4",
@@ -147,7 +147,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can't block for 5 seconds * CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' * 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' * Attacks taken will be CH for 5 seconds </div>"
+      "notes": "Can't block for 5 seconds · CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' · 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' · Attacks taken will be CH for 5 seconds"
     },
     {
       "id": "Kunimitsu-1,2,4",
@@ -163,7 +163,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 3F delay * Interrupt with i3 from 1st block * Hit vs BT +9d </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 3F delay · Interrupt with i3 from 1st block · Hit vs BT +9d"
     },
     {
       "id": "Kunimitsu-1+3",
@@ -179,7 +179,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent recovers in FUFL. </div>"
+      "notes": "Homing · Throw break: 1 or 2 · Opponent recovers in FUFL."
     },
     {
       "id": "Kunimitsu-1+3+4",
@@ -211,7 +211,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Kunimitsu-2,2",
@@ -227,7 +227,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st block with 5f delay * Combo from 1st hit with 5f delay * Transition to KAT -6 +5 r26 with 1+2 * Input can be delayed 5f * Move cannot be delayed </div>"
+      "notes": "Weapon · Jail from 1st block with 5f delay · Combo from 1st hit with 5f delay · Transition to KAT -6 +5 r26 with 1+2 · Input can be delayed 5f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-2,2,2",
@@ -243,7 +243,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 4f delay * Interrupt with i4 from 2nd block * Enter SET -4 +7 r27 with F * Input can be delayed 4f * Move is delayed 7f * Move cannot be delayed </div>"
+      "notes": "Weapon · Combo from 2nd CH with 4f delay · Interrupt with i4 from 2nd block · Enter SET -4 +7 r27 with F · Input can be delayed 4f · Move is delayed 7f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-2,2,2,2",
@@ -259,7 +259,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 3rd block with 5F delay * Combo from 2nd CH or 3rd hit with 5f delay * Input can be delayed 5f * Move cannot be delayed </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Jail from 3rd block with 5F delay · Combo from 2nd CH or 3rd hit with 5f delay · Input can be delayed 5f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-2,2,2,2,2",
@@ -275,7 +275,7 @@
       "damage": ",18",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Move cannot be interrupted * Move cannot be delayed * Input can be delayed 7f </div>"
+      "notes": "Tornado · Weapon · Move cannot be interrupted · Move cannot be delayed · Input can be delayed 7f"
     },
     {
       "id": "Kunimitsu-2+3",
@@ -291,7 +291,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * Cancel to r45 with b,b on frame 42 * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · Cancel to r45 with b,b on frame 42 · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Kunimitsu-2+3+4",
@@ -323,7 +323,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Side switch * Opponent recovers in FDFA. </div>"
+      "notes": "Floor Break · Homing · Throw break: 1 or 2 · Side switch · Opponent recovers in FDFA."
     },
     {
       "id": "Kunimitsu-3",
@@ -339,7 +339,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> </div>"
+      "notes": "Homing · Balcony Break (airborne)"
     },
     {
       "id": "Kunimitsu-3+4",
@@ -355,7 +355,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break"
     },
     {
       "id": "Kunimitsu-3,4",
@@ -371,7 +371,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Combo from 1st hit with 10f delay * Interrupt with i9 from 1st block * Whiffs vs SSR, SWR from 1st block * Input can be delayed 10f * Move cannot be delayed </div>"
+      "notes": "Balcony Break (airborne) · Combo from 1st hit with 10f delay · Interrupt with i9 from 1st block · Whiffs vs SSR, SWR from 1st block · Input can be delayed 10f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-4",
@@ -403,7 +403,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to BT * Jail from 1st attack with 1F delay * Combo from 1st hit with 1F delay * Input can be delayed 1f * Move cannot be delayed </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Transition to BT · Jail from 1st attack with 1F delay · Combo from 1st hit with 1F delay · Input can be delayed 1f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-(Airborne).ub+3+4",
@@ -419,7 +419,7 @@
       "damage": "15,15",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transitions to attack throw on front airborne hit * Does not transition on BT hit * Hit vs BT +36a (+26) * 17 total scaled damage </div>"
+      "notes": "Balcony Break · Transitions to attack throw on front airborne hit · Does not transition on BT hit · Hit vs BT +36a (+26) · 17 total scaled damage"
     },
     {
       "id": "Kunimitsu-b+1",
@@ -451,7 +451,7 @@
       "damage": ",9",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit </div>"
+      "notes": "Combo from 1st hit"
     },
     {
       "id": "Kunimitsu-b+1,1,1",
@@ -467,7 +467,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Combo from 2nd hit </div>"
+      "notes": "Combo from 1st hit · Combo from 2nd hit"
     },
     {
       "id": "Kunimitsu-b+1,1,1,1",
@@ -483,7 +483,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd CH </div>"
+      "notes": "Combo from 3rd CH"
     },
     {
       "id": "Kunimitsu-b+1,1,1,1,1",
@@ -499,7 +499,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 4th hit * Combo from 3rd CH </div>"
+      "notes": "Combo from 4th hit · Combo from 3rd CH"
     },
     {
       "id": "Kunimitsu-b+1,1,1,1,1,1",
@@ -515,7 +515,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 4th hit * Combo from 3rd CH </div>"
+      "notes": "Combo from 4th hit · Combo from 3rd CH"
     },
     {
       "id": "Kunimitsu-b+1+2",
@@ -531,7 +531,7 @@
       "damage": "13,25",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Transitions to attack throw on grounded hit automatically * Does not transition on BT hit * Hit vs BT +9 </div>"
+      "notes": "Balcony Break (airborne) · Transitions to attack throw on grounded hit automatically · Does not transition on BT hit · Hit vs BT +9"
     },
     {
       "id": "Kunimitsu-b+1+3",
@@ -547,7 +547,7 @@
       "damage": "25",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Parry mid and high punches and kicks </div>"
+      "notes": "Spike · Parry mid and high punches and kicks"
     },
     {
       "id": "Kunimitsu-b+2",
@@ -563,7 +563,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Balcony Break (airborne) · Weapon"
     },
     {
       "id": "Kunimitsu-b+3",
@@ -579,7 +579,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div>"
+      "notes": "Floor Break"
     },
     {
       "id": "Kunimitsu-b+3+4",
@@ -611,7 +611,7 @@
       "damage": ",23",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Move is delayed 1f * Steel pedal </div>"
+      "notes": "Combo from 1st hit · Move is delayed 1f · Steel pedal"
     },
     {
       "id": "Kunimitsu-b+4",
@@ -643,7 +643,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 8f delay * Input can be delayed 8f * Move cannot be delayed * Steel pedal </div>"
+      "notes": "Tornado · Combo from 1st hit with 8f delay · Input can be delayed 8f · Move cannot be delayed · Steel pedal"
     },
     {
       "id": "Kunimitsu-Back Throw",
@@ -659,7 +659,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable * Opponent recovers FDFT </div>"
+      "notes": "Unbreakable · Opponent recovers FDFT"
     },
     {
       "id": "Kunimitsu-(Back to wall).b,​b,​UB",
@@ -675,7 +675,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Floor Break · Weapon"
     },
     {
       "id": "Kunimitsu-BT.1",
@@ -691,7 +691,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Kunimitsu-BT.1+2",
@@ -707,7 +707,7 @@
       "damage": "10,15",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Balcony Break (airborne) · Weapon"
     },
     {
       "id": "Kunimitsu-BT.1,2",
@@ -723,7 +723,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 8f delay * Input can be delayed 8f * Move can be delayed 4f * Interrupt with i5 from 1st block * Transition to KAT -8 +3 r28 with 1+2 </div>"
+      "notes": "Weapon · Combo from 1st hit with 8f delay · Input can be delayed 8f · Move can be delayed 4f · Interrupt with i5 from 1st block · Transition to KAT -8 +3 r28 with 1+2"
     },
     {
       "id": "Kunimitsu-BT.1,2,1",
@@ -739,7 +739,7 @@
       "damage": ",18",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Available on hit or block only * Combo from 2nd hit CH with 10f delay * Interrupt with i10 from 2nd block * Whiffs vs SSR from 2nd block (Inconsistent w/ all body types) * Input can be delayed 10f * Move cannot be delayed </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Available on hit or block only · Combo from 2nd hit CH with 10f delay · Interrupt with i10 from 2nd block · Whiffs vs SSR from 2nd block (Inconsistent w/ all body types) · Input can be delayed 10f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-BT.1,2,2",
@@ -755,7 +755,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Available on hit or block only * Combo from 2nd hit CH with 10f delay * Interrupt with i8 from 2nd block * Input can be delayed 10f * Move cannot be delayed </div>"
+      "notes": "Balcony Break · Weapon · Available on hit or block only · Combo from 2nd hit CH with 10f delay · Interrupt with i8 from 2nd block · Input can be delayed 10f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-BT.1,2,4",
@@ -771,7 +771,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Available on hit or block only * Interrupt with i15 from 2nd block * Whiffs vs SS, SW from 2nd block * Input can be delayed 10f * Move cannot be delayed * 4 chip damage on block </div>"
+      "notes": "Spike · Available on hit or block only · Interrupt with i15 from 2nd block · Whiffs vs SS, SW from 2nd block · Input can be delayed 10f · Move cannot be delayed · 4 chip damage on block"
     },
     {
       "id": "Kunimitsu-BT.1,3",
@@ -787,7 +787,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st hit with 8f delay * Interrupt with i6 from 1st block * Input can be delayed 8f * Move can be delayed 4f * Transition to SET -1 +6 +15 r19 with F </div>"
+      "notes": "Knee · Combo from 1st hit with 8f delay · Interrupt with i6 from 1st block · Input can be delayed 8f · Move can be delayed 4f · Transition to SET -1 +6 +15 r19 with F"
     },
     {
       "id": "Kunimitsu-BT.1+4",
@@ -803,7 +803,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Opponent recovers in FDFA </div>"
+      "notes": "Throw break: 1+2 · Opponent recovers in FDFA"
     },
     {
       "id": "Kunimitsu-BT.1,4",
@@ -819,7 +819,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8f delay * Interrupt with i5 from 2nd block * Input can be delayed 8f * Move can be delayed 4f * Forces tech backroll on hit * 4 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Combo from 1st hit with 8f delay · Interrupt with i5 from 2nd block · Input can be delayed 8f · Move can be delayed 4f · Forces tech backroll on hit · 4 chip damage on block"
     },
     {
       "id": "Kunimitsu-BT.2",
@@ -835,7 +835,7 @@
       "damage": "10,20",
       "guard": "h,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transitions to attack throw on front standing hit * Hit vs BT/Side +5 * Chip damage and +0 block advantage on successful attack absorption </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Transitions to attack throw on front standing hit · Hit vs BT/Side +5 · Chip damage and +0 block advantage on successful attack absorption"
     },
     {
       "id": "Kunimitsu-BT.3",
@@ -851,7 +851,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> </div>"
+      "notes": "Floor Break"
     },
     {
       "id": "Kunimitsu-BT.3+4",
@@ -867,7 +867,7 @@
       "damage": "25",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Parry mid and high punches and kicks </div>"
+      "notes": "Spike · Parry mid and high punches and kicks"
     },
     {
       "id": "Kunimitsu-BT.4",
@@ -883,7 +883,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to SET +6 +35d r31 with F * 6 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Homing · Balcony Break · Transition to SET +6 +35d r31 with F · 6 chip damage on block"
     },
     {
       "id": "Kunimitsu-BT.d+2",
@@ -899,7 +899,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to FC with D </div>"
+      "notes": "Floor Break · Weapon · Transition to FC with D"
     },
     {
       "id": "Kunimitsu-BT.d+4",
@@ -915,7 +915,7 @@
       "damage": "10,18",
       "guard": "L,L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st attack </div>"
+      "notes": "Jail from 1st attack"
     },
     {
       "id": "Kunimitsu-BT.f+1+2",
@@ -931,7 +931,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Hit vs BT +9a (+0) </div>"
+      "notes": "Tornado · Balcony Break (airborne) · Weapon · Hit vs BT +9a (+0)"
     },
     {
       "id": "Kunimitsu-CH.SET.2",
@@ -947,7 +947,7 @@
       "damage": "20,10",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Attack Throw * Instant tornado </div>"
+      "notes": "Weapon · Attack Throw · Instant tornado"
     },
     {
       "id": "Kunimitsu-d+1",
@@ -963,7 +963,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Spike"
     },
     {
       "id": "Kunimitsu-d+1+2",
@@ -979,7 +979,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Recovers 3f faster on hit (t50 r30) </div>"
+      "notes": "Weapon · Recovers 3f faster on hit (t50 r30)"
     },
     {
       "id": "Kunimitsu-d+2",
@@ -995,7 +995,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Does not floor break if string is continued </div>"
+      "notes": "Floor Break · Weapon · Does not floor break if string is continued"
     },
     {
       "id": "Kunimitsu-d+2,1",
@@ -1011,7 +1011,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st CH * Input cannot be delayed </div>"
+      "notes": "Jail from 1st block · Combo from 1st CH · Input cannot be delayed"
     },
     {
       "id": "Kunimitsu-d+2,1,2",
@@ -1027,7 +1027,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st block with 1f delay * Combo from 2nd hit with 1f delay * Input can be delayed 1f * Move cannot be delayed </div>"
+      "notes": "Weapon · Jail from 1st block with 1f delay · Combo from 2nd hit with 1f delay · Input can be delayed 1f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-d+2,1,2,1+2",
@@ -1043,7 +1043,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * Combo from 3rd CH * Hitstop 20f on hit </div>"
+      "notes": "Balcony Break · Jail from 1st block · Combo from 3rd CH · Hitstop 20f on hit"
     },
     {
       "id": "Kunimitsu-d+3",
@@ -1075,7 +1075,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * On successful attack absorption shift to Wrathful Bloom: ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> ** -9 on block ** 8 chip damage on block ** Two additional mid hits (i9~12 i7~10) ** 28 damage in total </div>"
+      "notes": "Balcony Break · Weapon · On successful attack absorption shift to Wrathful Bloom: ** Reversal Break · -9 on block ** 8 chip damage on block ** Two additional mid hits (i9~12 i7~10) ** 28 damage in total"
     },
     {
       "id": "Kunimitsu-d+3,4",
@@ -1091,7 +1091,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 7f delay * Interrupt with i3 from 1st block * Input can be delayed 7f * Move can be delayed 6f </div>"
+      "notes": "Combo from 1st CH with 7f delay · Interrupt with i3 from 1st block · Input can be delayed 7f · Move can be delayed 6f"
     },
     {
       "id": "Kunimitsu-d+3,4,1",
@@ -1107,7 +1107,7 @@
       "damage": ",10,28",
       "guard": ",sm,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd hit with 1f delay * Combo from 1st CH * Interrupt with i6 from 2nd block * Input can be delayed 1f * Move cannot be delayed * Recovers 11f faster on block (t115 r38) * Transitions to attack throw automatically on hit * 15 scaled damage on attack throw * Shift to Piercing Kunai Throw with F (Side switch on hit) </div>"
+      "notes": "Weapon · Combo from 2nd hit with 1f delay · Combo from 1st CH · Interrupt with i6 from 2nd block · Input can be delayed 1f · Move cannot be delayed · Recovers 11f faster on block (t115 r38) · Transitions to attack throw automatically on hit · 15 scaled damage on attack throw · Shift to Piercing Kunai Throw with F (Side switch on hit)"
     },
     {
       "id": "Kunimitsu-db+2",
@@ -1123,7 +1123,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Kunimitsu-db+2,4",
@@ -1139,7 +1139,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Combo from 1st hit with 7f delay * Input can be delayed 7f * Move can be delayed 6f * Interrupt with i3 from 1st block </div>"
+      "notes": "Balcony Break (airborne) · Combo from 1st hit with 7f delay · Input can be delayed 7f · Move can be delayed 6f · Interrupt with i3 from 1st block"
     },
     {
       "id": "Kunimitsu-db+2,4,2",
@@ -1155,7 +1155,7 @@
       "damage": ",23",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Input can be delayed 1f * Move cannot be delayed * Interrupt with i17 from 2nd block </div>"
+      "notes": "Weapon · Input can be delayed 1f · Move cannot be delayed · Interrupt with i17 from 2nd block"
     },
     {
       "id": "Kunimitsu-db+3",
@@ -1187,7 +1187,7 @@
       "damage": ",7",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st attack </div>"
+      "notes": "Jail from 1st attack"
     },
     {
       "id": "Kunimitsu-db+3,3,3",
@@ -1203,7 +1203,7 @@
       "damage": ",7",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 2nd CH * Interrupt with i13 from 2nd block </div>"
+      "notes": "Jail from 1st block · Combo from 2nd CH · Interrupt with i13 from 2nd block"
     },
     {
       "id": "Kunimitsu-db+3,3,3,3",
@@ -1219,7 +1219,7 @@
       "damage": ",5",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 3rd CH </div>"
+      "notes": "Jail from 1st block · Combo from 3rd CH"
     },
     {
       "id": "Kunimitsu-db+3,3,3,3,3",
@@ -1235,7 +1235,7 @@
       "damage": ",5",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 4th CH </div>"
+      "notes": "Jail from 1st block · Combo from 4th CH"
     },
     {
       "id": "Kunimitsu-db+3,3,3,3,3,3",
@@ -1251,7 +1251,7 @@
       "damage": ",5",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 5th CH </div>"
+      "notes": "Jail from 1st block · Combo from 5th CH"
     },
     {
       "id": "Kunimitsu-db+3,3,3,3,3,4",
@@ -1267,7 +1267,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Same animation as ws4 * Can be performed following any number of db+3 lows except the first and last </div>"
+      "notes": "Balcony Break · Same animation as ws4 · Can be performed following any number of db+3 lows except the first and last"
     },
     {
       "id": "Kunimitsu-db+4",
@@ -1315,7 +1315,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH with 7f delay * Input can be delayed 9f * Move can be delayed 8f * Move cannot be interrupted </div>"
+      "notes": "Weapon · Combo from 1st CH with 7f delay · Input can be delayed 9f · Move can be delayed 8f · Move cannot be interrupted"
     },
     {
       "id": "Kunimitsu-df+1,2,2",
@@ -1331,7 +1331,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd hit with 1f delay * Input can be delayed 1f * Move cannot be delayed * Interrupt with i2 from 2nd block * Combo from 1st CH * Chip damage on block </div>"
+      "notes": "Balcony Break · Spike · Combo from 2nd hit with 1f delay · Input can be delayed 1f · Move cannot be delayed · Interrupt with i2 from 2nd block · Combo from 1st CH · Chip damage on block"
     },
     {
       "id": "Kunimitsu-df+1,3",
@@ -1347,7 +1347,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st Ch with 4f delay * Input can be delayed 9f * Move can be delayed 8f * Interrupt with i3 from 1st block </div>"
+      "notes": "Tornado · Combo from 1st Ch with 4f delay · Input can be delayed 9f · Move can be delayed 8f · Interrupt with i3 from 1st block"
     },
     {
       "id": "Kunimitsu-df+2",
@@ -1363,7 +1363,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Can launch crouching opponent * Recovers 5f faster on hit </div>"
+      "notes": "Weapon · Can launch crouching opponent · Recovers 5f faster on hit"
     },
     {
       "id": "Kunimitsu-df+3",
@@ -1395,7 +1395,7 @@
       "damage": ",20",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Cancel to FC -13 -5 -3 r34 with D * Interrupt with i6 from 1st block </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Combo from 1st CH · Cancel to FC -13 -5 -3 r34 with D · Interrupt with i6 from 1st block"
     },
     {
       "id": "Kunimitsu-df+3+4",
@@ -1411,7 +1411,7 @@
       "damage": "8,12",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Transition to BT * Can hit grounded when off-axis * High evasion at frame 5? </div>"
+      "notes": "Floor Break · Transition to BT · Can hit grounded when off-axis · High evasion at frame 5?"
     },
     {
       "id": "Kunimitsu-df+4",
@@ -1443,7 +1443,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +45a (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 4 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +5, +45a (+35) · Balcony Break · Weapon · 4 chip damage on block"
     },
     {
       "id": "Kunimitsu-f+1+4",
@@ -1459,7 +1459,7 @@
       "damage": "38",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Side switch * Kunimitsu and the opponent recover in BT on break * Opponent recovers in FUFA * SET.1+4: i15 (t43 r28) </div>"
+      "notes": "Throw break: 1 · Side switch · Kunimitsu and the opponent recover in BT on break · Opponent recovers in FUFA · SET.1+4: i15 (t43 r28)"
     },
     {
       "id": "Kunimitsu-f+2",
@@ -1491,7 +1491,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8f delay * Input can be delayed 8f * Move can be delayed 3f </div>"
+      "notes": "Combo from 1st hit with 8f delay · Input can be delayed 8f · Move can be delayed 3f"
     },
     {
       "id": "Kunimitsu-f+3",
@@ -1507,7 +1507,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r16 FC with D * Cancel to r25 with B (can block mids or highs on frame 12~) </div>"
+      "notes": "Transition to r16 FC with D · Cancel to r25 with B (can block mids or highs on frame 12~)"
     },
     {
       "id": "Kunimitsu-f+3+4",
@@ -1523,7 +1523,7 @@
       "damage": "10,13",
       "guard": "m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * BT transition is -11 </div>"
+      "notes": "Balcony Break · BT transition is -11"
     },
     {
       "id": "Kunimitsu-f+4",
@@ -1539,7 +1539,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Enter SET +3 +7 +15 r19 with F </div>"
+      "notes": "Knee · Enter SET +3 +7 +15 r19 with F"
     },
     {
       "id": "Kunimitsu-f,d,df+2",
@@ -1555,7 +1555,7 @@
       "damage": "15,21",
       "guard": "M,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 2nd hit available only as combo from 1st hit * Bufferable * 29 total scaled damage * 3 chip damage on block </div>"
+      "notes": "Tornado · Weapon · 2nd hit available only as combo from 1st hit · Bufferable · 29 total scaled damage · 3 chip damage on block"
     },
     {
       "id": "Kunimitsu-f,F+2",
@@ -1571,7 +1571,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Tornado · Balcony Break · Weapon"
     },
     {
       "id": "Kunimitsu-f,F+4",
@@ -1587,7 +1587,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Kunimitsu-f,F+4,2",
@@ -1603,7 +1603,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st attack with 1f delay * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Spike · Weapon · Jail from 1st attack with 1f delay · Forces tech backroll on hit"
     },
     {
       "id": "Kunimitsu-f,f,F+2",
@@ -1619,7 +1619,7 @@
       "damage": "20,20",
       "guard": "h,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transitions to attack throw on front standing hit * 4 chip damage on block * Side switch on hit * Hit vs Side +15a * Hit vs BT +15a (+6) </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Transitions to attack throw on front standing hit · 4 chip damage on block · Side switch on hit · Hit vs Side +15a · Hit vs BT +15a (+6)"
     },
     {
       "id": "Kunimitsu-f,f,F+3",
@@ -1635,7 +1635,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Hit vs BT +15d * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Hit vs BT +15d · Forces tech backroll on hit"
     },
     {
       "id": "Kunimitsu-H.2+3",
@@ -1651,7 +1651,7 @@
       "damage": "50",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to attack throw on hit * 10 chip damage on block * High evasion at frame 6? </div>"
+      "notes": "Heat Smash · Reversal Break · Balcony Break · Transition to attack throw on hit · 10 chip damage on block · High evasion at frame 6?"
     },
     {
       "id": "Kunimitsu-H.db+1+2",
@@ -1667,7 +1667,7 @@
       "damage": "10,15",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Instant Tornado on normal hit * Consumes 600F of remaining Heat Time * 5 chip damage on block * Steel pedal </div>"
+      "notes": "Tornado · Weapon · Instant Tornado on normal hit · Consumes 600F of remaining Heat Time · 5 chip damage on block · Steel pedal"
     },
     {
       "id": "Kunimitsu-hFC.1",
@@ -1683,7 +1683,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Kunimitsu-hFC.1+2",
@@ -1699,7 +1699,7 @@
       "damage": "8,15",
       "guard": "l,sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Can hit grounded when off-axis * Transition to BT on hit </div>"
+      "notes": "Weapon · Can hit grounded when off-axis · Transition to BT on hit"
     },
     {
       "id": "Kunimitsu-hFC.2",
@@ -1763,7 +1763,7 @@
       "damage": "8,8,14",
       "guard": "L,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Consumes 600F of remaining Heat Time * 6 chip damage on block </div>"
+      "notes": "Weapon · Consumes 600F of remaining Heat Time · 6 chip damage on block"
     },
     {
       "id": "Kunimitsu-H.u+1+2",
@@ -1779,7 +1779,7 @@
       "damage": "8,10,20",
       "guard": "m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Consumes 240F of remaining Heat Time * 7 chip damage on block </div>"
+      "notes": "Balcony Break · Weapon · Consumes 240F of remaining Heat Time · 7 chip damage on block"
     },
     {
       "id": "Kunimitsu-KAT.1",
@@ -1795,7 +1795,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Has good left sidestep tracking </div>"
+      "notes": "Has good left sidestep tracking"
     },
     {
       "id": "Kunimitsu-KAT.1+2",
@@ -1827,7 +1827,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 11f delay * Interrupt with i3 from 1st block * Input can be delayed 11f * Move can be delayed 7f * Cancel to FC -14 -3 r31 with D on frame 12 (cs7~) </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Weapon · Combo from 1st hit with 11f delay · Interrupt with i3 from 1st block · Input can be delayed 11f · Move can be delayed 7f · Cancel to FC -14 -3 r31 with D on frame 12 (cs7~)"
     },
     {
       "id": "Kunimitsu-KAT.2",
@@ -1843,7 +1843,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to FC with D </div>"
+      "notes": "Spike · Weapon · Transition to FC with D"
     },
     {
       "id": "Kunimitsu-KAT.3",
@@ -1859,7 +1859,7 @@
       "damage": "8",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Evasive, can go over mids and some highs </div>"
+      "notes": "Floor Break · Evasive, can go over mids and some highs"
     },
     {
       "id": "Kunimitsu-KAT.3,2",
@@ -1875,7 +1875,7 @@
       "damage": ",8",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 3f delay * Interrupt with i9 from 1st block * Whiffs vs SSR or SWR from 1st block (inconsistent) * Input can be delayed 3f * Move cannot be delayed * Steel pedal </div>"
+      "notes": "Weapon · Combo from 1st hit with 3f delay · Interrupt with i9 from 1st block · Whiffs vs SSR or SWR from 1st block (inconsistent) · Input can be delayed 3f · Move cannot be delayed · Steel pedal"
     },
     {
       "id": "Kunimitsu-KAT.4",
@@ -1907,7 +1907,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH with 2f delay * Interrupt with i11 from 1st block * Whiffs vs SSL from 1st block * Input can be delayed 2f * Move cannot be delayed </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Weapon · Combo from 1st CH with 2f delay · Interrupt with i11 from 1st block · Whiffs vs SSL from 1st block · Input can be delayed 2f · Move cannot be delayed"
     },
     {
       "id": "Kunimitsu-KAT.U",
@@ -1923,7 +1923,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Kunimitsu teleports upwards and lands in place </div>"
+      "notes": "Kunimitsu teleports upwards and lands in place"
     },
     {
       "id": "Kunimitsu-Left Throw",
@@ -1939,7 +1939,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Opponent recovers FUFA </div>"
+      "notes": "Throw break: 1 · Opponent recovers FUFA"
     },
     {
       "id": "Kunimitsu-MUS.2",
@@ -1955,7 +1955,7 @@
       "damage": "25",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div>"
+      "notes": "Weapon"
     },
     {
       "id": "Kunimitsu-MUS.3+4",
@@ -1971,7 +1971,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Initial uf+3+4 jump takes 35f * Evasive jump, can side switch </div>"
+      "notes": "Initial uf+3+4 jump takes 35f · Evasive jump, can side switch"
     },
     {
       "id": "Kunimitsu-MUS.4",
@@ -1987,7 +1987,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Massive pushback, difficult to punish without walls </div>"
+      "notes": "Floor Break · Massive pushback, difficult to punish without walls"
     },
     {
       "id": "Kunimitsu-qcf+1",
@@ -2003,7 +2003,7 @@
       "damage": "10,28",
       "guard": "sm,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Bufferable * Block advantage is always -13 * Transitions to attack throw on hit * 25 total scaled damage </div>"
+      "notes": "Weapon · Bufferable · Block advantage is always -13 · Transitions to attack throw on hit · 25 total scaled damage"
     },
     {
       "id": "Kunimitsu-qcf+1+2",
@@ -2019,7 +2019,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Bufferable * 5 chip damage on block </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Bufferable · 5 chip damage on block"
     },
     {
       "id": "Kunimitsu-qcf+1,F",
@@ -2035,7 +2035,7 @@
       "damage": "10,28",
       "guard": "sm,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Bufferable * Block advantage is always -13 * Transitions to attack throw on hit * 25 total scaled damage * Available on hit only * Side switch on hit </div>"
+      "notes": "Weapon · Bufferable · Block advantage is always -13 · Transitions to attack throw on hit · 25 total scaled damage · Available on hit only · Side switch on hit"
     },
     {
       "id": "Kunimitsu-qcf+2",
@@ -2051,7 +2051,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Bufferable * 2 chip damage on block * Hit vs BT +3d </div>"
+      "notes": "Balcony Break · Spike · Weapon · Bufferable · 2 chip damage on block · Hit vs BT +3d"
     },
     {
       "id": "Kunimitsu-R.df+1+2",
@@ -2067,7 +2067,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation and on hit * Restores recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation and on hit · Restores recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Kunimitsu-Right Throw",
@@ -2083,7 +2083,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 2 * Randomly side switches * Opponent recovers FDFT or FDFR on side switch </div>"
+      "notes": "Throw break: 2 · Randomly side switches · Opponent recovers FDFT or FDFR on side switch"
     },
     {
       "id": "Kunimitsu-SET.1",
@@ -2099,7 +2099,7 @@
       "damage": "8",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Kunimitsu-SET.1+2",
@@ -2115,7 +2115,7 @@
       "damage": "8,18",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +45a (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Heat Engager · Heat Dash +5, +45a (+35) · Balcony Break · Weapon"
     },
     {
       "id": "Kunimitsu-SET.1,2",
@@ -2131,7 +2131,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 12f delay * Jail from 1st attack with 3f delay * Input can be delayed 12f * Move can be delayed 10f * Transition to BT with B </div>"
+      "notes": "Weapon · Combo from 1st hit with 12f delay · Jail from 1st attack with 3f delay · Input can be delayed 12f · Move can be delayed 10f · Transition to BT with B"
     },
     {
       "id": "Kunimitsu-SET.1,2,1",
@@ -2147,7 +2147,7 @@
       "damage": ",18",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 10f delay * Input can be delayed 10f * Move cannot be delayed * Available on hit or block only * Interrupt with i10 from 1st block </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Combo from 2nd CH with 10f delay · Input can be delayed 10f · Move cannot be delayed · Available on hit or block only · Interrupt with i10 from 1st block"
     },
     {
       "id": "Kunimitsu-SET.1,2,2",
@@ -2163,7 +2163,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 10f delay * Input can be delayed 10f * Move cannot be delayed * Available on hit or block only * Interrupt with i8 from 1st block * Whiffs vs SSR, SWR from 1st block </div>"
+      "notes": "Balcony Break · Weapon · Combo from 2nd CH with 10f delay · Input can be delayed 10f · Move cannot be delayed · Available on hit or block only · Interrupt with i8 from 1st block · Whiffs vs SSR, SWR from 1st block"
     },
     {
       "id": "Kunimitsu-SET.1,2,3",
@@ -2179,7 +2179,7 @@
       "damage": ",23",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Combo from 2nd CH * Interrupt with i12 from 1st block * Whiffs vs SS, SW from 1st block * Available on hit or block only </div>"
+      "notes": "Floor Break · Combo from 2nd CH · Interrupt with i12 from 1st block · Whiffs vs SS, SW from 1st block · Available on hit or block only"
     },
     {
       "id": "Kunimitsu-SET.1,2,4",
@@ -2195,7 +2195,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Input can be delayed 10f * Move cannot be delayed * Available on hit or block only * Interrupt with i15 from 1st block * Whiffs vs SS, SW from 1st block * 4 chip damage on block </div>"
+      "notes": "Spike · Input can be delayed 10f · Move cannot be delayed · Available on hit or block only · Interrupt with i15 from 1st block · Whiffs vs SS, SW from 1st block · 4 chip damage on block"
     },
     {
       "id": "Kunimitsu-SET.1+4",
@@ -2227,7 +2227,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Shifts to Attack Throw \"Souenzan\" on CH from the front on standing opponent * Instant Tornado on CH </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Shifts to Attack Throw \"Souenzan\" on CH from the front on standing opponent · Instant Tornado on CH"
     },
     {
       "id": "Kunimitsu-SET.3",
@@ -2275,7 +2275,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 9f delay * Input can be delayed 9f * Move can be delayed 5f * Interrupt with i5 from 1st block </div>"
+      "notes": "Spike · Combo from 1st hit with 9f delay · Input can be delayed 9f · Move can be delayed 5f · Interrupt with i5 from 1st block"
     },
     {
       "id": "Kunimitsu-SET.B",
@@ -2291,7 +2291,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancels to standing block (blocks at frame 12) </div>"
+      "notes": "Cancels to standing block (blocks at frame 12)"
     },
     {
       "id": "Kunimitsu-SET.uf+1+2",
@@ -2323,7 +2323,7 @@
       "damage": "8,16",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Shift to Attack Throw when hit from the front * Hit vs BT/Side +8a (+1) </div>"
+      "notes": "Floor Break · Shift to Attack Throw when hit from the front · Hit vs BT/Side +8a (+1)"
     },
     {
       "id": "Kunimitsu-SS.2",
@@ -2339,7 +2339,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Sidestep adds 9f, effective startup i26~27 </div>"
+      "notes": "Floor Break · Weapon · Sidestep adds 9f, effective startup i26~27"
     },
     {
       "id": "Kunimitsu-SS.2,1+2",
@@ -2355,7 +2355,7 @@
       "damage": ",10,20",
       "guard": ",M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit CH * Interrupt with i4 from 1st block * Sidestep adds 9f, effective startup i31~32 * Move is delayed 1f </div>"
+      "notes": "Floor Break · Weapon · Combo from 1st hit CH · Interrupt with i4 from 1st block · Sidestep adds 9f, effective startup i31~32 · Move is delayed 1f"
     },
     {
       "id": "Kunimitsu-SS.4",
@@ -2371,7 +2371,7 @@
       "damage": "16",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Clean Hit +13d * Clean Hit damage 20 * Sidestep adds 9f, effective startup i29~31 * Stagger on block </div>"
+      "notes": "Clean Hit +13d · Clean Hit damage 20 · Sidestep adds 9f, effective startup i29~31 · Stagger on block"
     },
     {
       "id": "Kunimitsu-u+2",
@@ -2387,7 +2387,7 @@
       "damage": "25",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Cancel to r47 FC with D </div>"
+      "notes": "Weapon · Cancel to r47 FC with D"
     },
     {
       "id": "Kunimitsu-u+3+4",
@@ -2403,7 +2403,7 @@
       "damage": "10,12",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Kunimitsu is invisible on frames 12~29, but can still be hit </div>"
+      "notes": "Spike · Kunimitsu is invisible on frames 12~29, but can still be hit"
     },
     {
       "id": "Kunimitsu-ub+2",
@@ -2419,7 +2419,7 @@
       "damage": "21",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Hitstop 20f on hit </div>"
+      "notes": "Floor Break · Weapon · Hitstop 20f on hit"
     },
     {
       "id": "Kunimitsu-ub+3",
@@ -2451,7 +2451,7 @@
       "damage": "15,7,13",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transitions to attack throw on front hit * Does not transition on BT hit * Hit vs BT +36a (+26) </div>"
+      "notes": "Tornado · Transitions to attack throw on front hit · Does not transition on BT hit · Hit vs BT +36a (+26)"
     },
     {
       "id": "Kunimitsu-uf+1",
@@ -2467,7 +2467,7 @@
       "damage": "22,20",
       "guard": "h,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Only hits airborne opponents * Transitions to attack throw on airborne hit * Does not transition on BT hit or after Tornado * Hit vs BT or after Tornado +15a (+8) * 25 total scaled damage </div>"
+      "notes": "Tornado · Weapon · Only hits airborne opponents · Transitions to attack throw on airborne hit · Does not transition on BT hit or after Tornado · Hit vs BT or after Tornado +15a (+8) · 25 total scaled damage"
     },
     {
       "id": "Kunimitsu-uf+1+2",
@@ -2483,7 +2483,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Side switch * Opponent recovers in FDFT * SET.uf+1+2: i16 (t44 r28) </div>"
+      "notes": "Throw break: 1+2 · Side switch · Opponent recovers in FDFT · SET.uf+1+2: i16 (t44 r28)"
     },
     {
       "id": "Kunimitsu-uf+2",
@@ -2499,7 +2499,7 @@
       "damage": "9,20",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Floor Break · Weapon"
     },
     {
       "id": "Kunimitsu-uf+3",
@@ -2515,7 +2515,7 @@
       "damage": "13,20",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * 2nd hit available on hit or block only * 27 total scaled damage </div>"
+      "notes": "Knee · 2nd hit available on hit or block only · 27 total scaled damage"
     },
     {
       "id": "Kunimitsu-uf+3+4",
@@ -2531,7 +2531,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Actionable after 18f * Transition to FC on frame 40~ </div>"
+      "notes": "Actionable after 18f · Transition to FC on frame 40~"
     },
     {
       "id": "Kunimitsu-uf+4",
@@ -2547,7 +2547,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div>"
+      "notes": "Balcony Break (airborne)"
     },
     {
       "id": "Kunimitsu-uf,n,3",
@@ -2563,7 +2563,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Kunimitsu-uf,n,4",
@@ -2579,7 +2579,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Kunimitsu-ws1",
@@ -2611,7 +2611,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Combo from 1st hit with 10f delay * Combo from 1st CH with 15f delay * Interrupt with i2 from 1st block * Input can be delayed 15f * Move can be delayed 8f </div>"
+      "notes": "Floor Break · Combo from 1st hit with 10f delay · Combo from 1st CH with 15f delay · Interrupt with i2 from 1st block · Input can be delayed 15f · Move can be delayed 8f"
     },
     {
       "id": "Kunimitsu-ws2",
@@ -2627,7 +2627,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Kunimitsu-ws2,1",
@@ -2643,7 +2643,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 9f delay * Interrupt with i1 from 1st block * Input can be delayed 9f * Move can be delayed 6f </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Weapon · Combo from 1st hit with 9f delay · Interrupt with i1 from 1st block · Input can be delayed 9f · Move can be delayed 6f"
     },
     {
       "id": "Kunimitsu-ws3",

@@ -7,6 +7,7 @@ import { spawn, spawnSync } from 'node:child_process'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { stripMoveNotesHtml } from './strip-move-notes.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = path.join(ROOT, 'public', 'data')
@@ -561,7 +562,7 @@ async function syncTekken() {
         onBlock: row.block,
         damage: row.damage,
         guard: row.target,
-        notes: row.notes,
+        notes: stripMoveNotesHtml(row.notes),
       })
     })
     return { id, name: c.displayName || wavuName, moves }

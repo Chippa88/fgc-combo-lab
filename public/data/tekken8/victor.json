@@ -35,7 +35,7 @@
       "damage": ",5",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 2F delay * Jail from 1st block with 2F delay </div>"
+      "notes": "Weapon · Combo from 1st hit with 2F delay · Jail from 1st block with 2F delay"
     },
     {
       "id": "Victor-1,1,2",
@@ -51,7 +51,7 @@
       "damage": ",5,7",
       "guard": ",h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Jail from 1st block * Transition to r27 PRF with F (-8/+7) </div>"
+      "notes": "Weapon · Combo from 1st hit · Jail from 1st block · Transition to r27 PRF with F (-8/+7)"
     },
     {
       "id": "Victor-1+2",
@@ -67,7 +67,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-1,2",
@@ -83,7 +83,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 2F delay * Jail from 1st block with 2F delay </div>"
+      "notes": "Weapon · Combo from 1st hit with 2F delay · Jail from 1st block with 2F delay"
     },
     {
       "id": "Victor-1,2,1",
@@ -99,7 +99,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 4F delay * Move can be delayed by 12F </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Combo from 2nd CH with 4F delay · Move can be delayed by 12F"
     },
     {
       "id": "Victor-1+2+3+4",
@@ -115,7 +115,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-1+3",
@@ -131,7 +131,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent recovery on hit: FDFT </div>"
+      "notes": "Homing · Throw break: 1 or 2 · Opponent recovery on hit: FDFT"
     },
     {
       "id": "Victor-1,3",
@@ -147,7 +147,7 @@
       "damage": ",11",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2F delay * -1c on crouching hit </div>"
+      "notes": "Combo from 1st hit with 2F delay · -1c on crouching hit"
     },
     {
       "id": "Victor-2",
@@ -163,7 +163,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-2,1",
@@ -179,7 +179,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 6F delay * Transition to PRF with F (-4/+7) * Move cannot be delayed * Input can be delayed by 6F </div>"
+      "notes": "Weapon · Combo from 1st hit with 6F delay · Transition to PRF with F (-4/+7) · Move cannot be delayed · Input can be delayed by 6F"
     },
     {
       "id": "Victor-2,2",
@@ -195,7 +195,7 @@
       "damage": ",5,5",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 6F delay * Move cannot be delayed * Input can be delayed by 6F * -10 if last hit whiffs </div>"
+      "notes": "Weapon · Combo from 1st hit with 6F delay · Move cannot be delayed · Input can be delayed by 6F · -10 if last hit whiffs"
     },
     {
       "id": "Victor-2,2,2",
@@ -211,7 +211,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +12g on hit </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile (unparryable) * Combo from 2nd hit with 8F delay * Transitions to IAI on hit or block * Move cannot be delayed * Input can be delayed by 8F * 4 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Wall Crush +12g on hit · Weapon · Projectile (unparryable) · Combo from 2nd hit with 8F delay · Transitions to IAI on hit or block · Move cannot be delayed · Input can be delayed by 8F · 4 chip damage on block"
     },
     {
       "id": "Victor-2+3",
@@ -227,7 +227,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * Cancel to r45 with b,b on frame 42 * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · Cancel to r45 with b,b on frame 42 · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Victor-2+3+4",
@@ -243,7 +243,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-2+4",
@@ -259,7 +259,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent recovery on hit: opp. side FDFT off-axis to the right </div>"
+      "notes": "Homing · Throw break: 1 or 2 · Opponent recovery on hit: opp. side FDFT off-axis to the right"
     },
     {
       "id": "Victor-3",
@@ -275,7 +275,7 @@
       "damage": "11",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-3,1+2",
@@ -291,7 +291,7 @@
       "damage": ",9,10",
       "guard": ",h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 6F delay </div>"
+      "notes": "Combo from 1st hit with 6F delay"
     },
     {
       "id": "Victor-3+4",
@@ -307,7 +307,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Stays indefinitely in stance * Cancel to FC r20 with db ** i11 stand guard </div>"
+      "notes": "Stays indefinitely in stance · Cancel to FC r20 with db ** i11 stand guard"
     },
     {
       "id": "Victor-4",
@@ -323,7 +323,7 @@
       "damage": "15",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-4,3",
@@ -339,7 +339,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Move can be delayed by 7F * Input can be delayed by 8F </div>"
+      "notes": "Combo from 1st hit with 7F delay · Move can be delayed by 7F · Input can be delayed by 8F"
     },
     {
       "id": "Victor-4,3,2",
@@ -355,7 +355,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 10F delay * 7 chip damage on block * Move can be delayed by 9F * Input can be delayed by 10F </div>"
+      "notes": "Balcony Break · Weapon · Combo from 2nd CH with 10F delay · 7 chip damage on block · Move can be delayed by 9F · Input can be delayed by 10F"
     },
     {
       "id": "Victor-b+1",
@@ -371,7 +371,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to PRF r25 with F (-5/+5) with 9F delay </div>"
+      "notes": "Weapon · Transition to PRF r25 with F (-5/+5) with 9F delay"
     },
     {
       "id": "Victor-b+1+2",
@@ -387,7 +387,7 @@
       "damage": "25",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Forces tech back roll on hit * 7 chip damage on block * +0 and 10 chip damage on block after attack absorption </div>"
+      "notes": "Balcony Break · Weapon · Forces tech back roll on hit · 7 chip damage on block · +0 and 10 chip damage on block after attack absorption"
     },
     {
       "id": "Victor-b+1,2",
@@ -403,7 +403,7 @@
       "damage": ",16(15)",
       "guard": ",h,th",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 10F delay * Move cannot be interrupted * Move can be delayed by 9F * Input can be delayed by 10F * Side switch after attack throw connects </div>"
+      "notes": "Combo from 1st CH with 10F delay · Move cannot be interrupted · Move can be delayed by 9F · Input can be delayed by 10F · Side switch after attack throw connects"
     },
     {
       "id": "Victor-b+1+4",
@@ -419,7 +419,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * ~i5-6 backsway </div>"
+      "notes": "Weapon · ~i5-6 backsway"
     },
     {
       "id": "Victor-b+2",
@@ -435,7 +435,7 @@
       "damage": "5",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Deals recoverable damage only; cannot cause a K.O. </div>"
+      "notes": "Weapon · Deals recoverable damage only; cannot cause a K.O."
     },
     {
       "id": "Victor-b+3",
@@ -451,7 +451,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-b+3,1",
@@ -467,7 +467,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 7F delay * Interrupt with i2 from 1st block </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit with 7F delay · Interrupt with i2 from 1st block"
     },
     {
       "id": "Victor-b+4",
@@ -483,7 +483,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block </div>"
+      "notes": "Homing · Balcony Break · 6 chip damage on block"
     },
     {
       "id": "Victor-Back throw",
@@ -499,7 +499,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: none * Opponent recovery on hit: FUFA </div>"
+      "notes": "Throw break: none · Opponent recovery on hit: FUFA"
     },
     {
       "id": "Victor-b,B+2+3",
@@ -515,7 +515,7 @@
       "damage": "50",
       "guard": "ub(m)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Victor-CH.d+4",
@@ -531,7 +531,7 @@
       "damage": "12,18",
       "guard": "L,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-CH.db+4",
@@ -547,7 +547,7 @@
       "damage": "20,4",
       "guard": "l,th",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-d+1",
@@ -563,7 +563,7 @@
       "damage": "7",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Cannot be parried (weapon low) </div>"
+      "notes": "Weapon · Cannot be parried (weapon low)"
     },
     {
       "id": "Victor-d+1,1",
@@ -579,7 +579,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Jail on 1st hit * -26 on 1st block </div>"
+      "notes": "Weapon · Combo from 1st CH · Jail on 1st hit · -26 on 1st block"
     },
     {
       "id": "Victor-d+1+2",
@@ -595,7 +595,7 @@
       "damage": "21",
       "guard": "SM",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * 6 chip damage on block </div>"
+      "notes": "Tornado · Weapon · Projectile · 6 chip damage on block"
     },
     {
       "id": "Victor-d+2",
@@ -611,7 +611,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +5, +67a (+50) · Weapon · 6 chip damage on block"
     },
     {
       "id": "Victor-d+3",
@@ -627,7 +627,7 @@
       "damage": "11",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-d+4",
@@ -643,7 +643,7 @@
       "damage": "10",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Perform Guilty Mariko on counter hit </div>"
+      "notes": "Perform Guilty Mariko on counter hit"
     },
     {
       "id": "Victor-db+1",
@@ -659,7 +659,7 @@
       "damage": "9",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-db+1,1",
@@ -675,7 +675,7 @@
       "damage": ",9",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to PRF with F (-5/+4) * Combo from 1st hit </div>"
+      "notes": "Weapon · Transition to PRF with F (-5/+4) · Combo from 1st hit"
     },
     {
       "id": "Victor-db+2",
@@ -707,7 +707,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Tornado · Balcony Break"
     },
     {
       "id": "Victor-db+4",
@@ -723,7 +723,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-df+1",
@@ -739,7 +739,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-df+1,1",
@@ -755,7 +755,7 @@
       "damage": ",7,7",
       "guard": ",h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i1 from 1st block </div>"
+      "notes": "Weapon · Combo from 1st hit · Interrupt with i1 from 1st block"
     },
     {
       "id": "Victor-df+2",
@@ -771,7 +771,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Recovers 3f faster on hit (t48 r32) </div>"
+      "notes": "Weapon · Recovers 3f faster on hit (t48 r32)"
     },
     {
       "id": "Victor-df+3",
@@ -787,7 +787,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-df+3+4",
@@ -803,7 +803,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> </div>"
+      "notes": "Balcony Break · Shoulder"
     },
     {
       "id": "Victor-df+3,4",
@@ -819,7 +819,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st CH * Interrupt with i1 </div>"
+      "notes": "Knee · Combo from 1st CH · Interrupt with i1"
     },
     {
       "id": "Victor-df+3,4,2",
@@ -835,7 +835,7 @@
       "damage": ",23",
       "guard": ",sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Interrupt with i12 from 2nd block * 6 chip damage on block </div>"
+      "notes": "Tornado · Weapon · Projectile · Interrupt with i12 from 2nd block · 6 chip damage on block"
     },
     {
       "id": "Victor-df+4",
@@ -851,7 +851,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> </div>"
+      "notes": "Knee"
     },
     {
       "id": "Victor-df+4,2",
@@ -867,7 +867,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +12cg on hit, 3 chip damage on block </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Combo from 1st hit * 6 chip damage on block * Interrupt with i1 * Available on hit or block only * Transitions to IAI r36 (cannot cancel) </div>"
+      "notes": "Strong Aerial Tailspin · Wall Crush +12cg on hit, 3 chip damage on block · Weapon · Projectile · Combo from 1st hit · 6 chip damage on block · Interrupt with i1 · Available on hit or block only · Transitions to IAI r36 (cannot cancel)"
     },
     {
       "id": "Victor-f+1+2",
@@ -883,7 +883,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 9 chip damage on block </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +5, +67a (+50) · Weapon · 9 chip damage on block"
     },
     {
       "id": "Victor-f+2",
@@ -899,7 +899,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-f+2,2",
@@ -915,7 +915,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit </div>"
+      "notes": "Weapon · Combo from 1st hit"
     },
     {
       "id": "Victor-f+2,2,1",
@@ -931,7 +931,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH </div>"
+      "notes": "Weapon · Combo from 2nd CH"
     },
     {
       "id": "Victor-f+2,2,1,1",
@@ -947,7 +947,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 3rd hit * Combo from 2nd CH * Hit confirmable if (f22)1 is ch </div>"
+      "notes": "Balcony Break · Weapon · Combo from 3rd hit · Combo from 2nd CH · Hit confirmable if (f22)1 is ch"
     },
     {
       "id": "Victor-f+2,2,2",
@@ -963,7 +963,7 @@
       "damage": ",7,5,20",
       "guard": ",h,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH </div>"
+      "notes": "Balcony Break · Weapon · Combo from 2nd CH"
     },
     {
       "id": "Victor-f+3",
@@ -979,7 +979,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot block in stance * Cancel to r20 cs5~ FC with df ** Block 2F faster with FC cancel * Punch parry only * +15~+20 PRF on successful parry * Can perform Heat Burst and Heat Smash from stance </div>"
+      "notes": "Cannot block in stance · Cancel to r20 cs5~ FC with df ** Block 2F faster with FC cancel · Punch parry only · +15~+20 PRF on successful parry · Can perform Heat Burst and Heat Smash from stance"
     },
     {
       "id": "Victor-f+4",
@@ -995,7 +995,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-f+4,1",
@@ -1011,7 +1011,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +5, +43d (+35) · Weapon · Combo from 1st hit"
     },
     {
       "id": "Victor-f+4,2",
@@ -1027,7 +1027,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * CH on last hit or wallhit causes FDFA knockdown * Transition to IAI (-12/+5c/+7a) with D or 3+4 </div>"
+      "notes": "Weapon · Combo from 1st hit · CH on last hit or wallhit causes FDFA knockdown · Transition to IAI (-12/+5c/+7a) with D or 3+4"
     },
     {
       "id": "Victor-f,F+2",
@@ -1043,7 +1043,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 7 chip damage on block * Jab evasion from frame 6 to 17? </div>"
+      "notes": "Tornado · Weapon · 7 chip damage on block · Jab evasion from frame 6 to 17?"
     },
     {
       "id": "Victor-f,f,F+1+2",
@@ -1059,7 +1059,7 @@
       "damage": "10,14",
       "guard": "L,L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to IAI r29 on hit (+4/+15g) * Unparryable (weapon low) </div>"
+      "notes": "Weapon · Transition to IAI r29 on hit (+4/+15g) · Unparryable (weapon low)"
     },
     {
       "id": "Victor-f,f,F+2",
@@ -1075,7 +1075,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to IAI r36 with d or 3+4 (+5/+11cg/+64a (+48a)) * Forces tech back roll on hit * 6 chip damage on block </div>"
+      "notes": "Balcony Break · Weapon · Transition to IAI r36 with d or 3+4 (+5/+11cg/+64a (+48a)) · Forces tech back roll on hit · 6 chip damage on block"
     },
     {
       "id": "Victor-H.2+3",
@@ -1091,7 +1091,7 @@
       "damage": "39,(25)",
       "guard": "L,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Shift to attack throw on 1st hit (39dmg) * +7a (-3) from 2nd hit * Alternate input: H.R1 * 8 chip damage on block </div>"
+      "notes": "Heat Smash · Balcony Break · Shift to attack throw on 1st hit (39dmg) · +7a (-3) from 2nd hit · Alternate input: H.R1 · 8 chip damage on block"
     },
     {
       "id": "Victor-H.db+1+2",
@@ -1107,7 +1107,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to IAI * 9 chip damage on block * Consumes 270F of remaining Heat time </div>"
+      "notes": "Weapon · Transition to IAI · 9 chip damage on block · Consumes 270F of remaining Heat time"
     },
     {
       "id": "Victor-hFC.1+2",
@@ -1123,7 +1123,7 @@
       "damage": "10,10",
       "guard": "l,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Not parryable (weapon low and weapon high) * Can be done from Crouch Level 1 * Transition to PRF (-17 / +6) with F </div>"
+      "notes": "Weapon · Not parryable (weapon low and weapon high) · Can be done from Crouch Level 1 · Transition to PRF (-17 / +6) with F"
     },
     {
       "id": "Victor-H.IAI.d+2",
@@ -1139,7 +1139,7 @@
       "damage": "45",
       "guard": "M,M,M,SM,SM",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Transition to IAI * 10 chip damage on block * Consumes 210F of remaining Heat time </div>"
+      "notes": "Weapon · Projectile · Transition to IAI · 10 chip damage on block · Consumes 210F of remaining Heat time"
     },
     {
       "id": "Victor-H.u+1+2",
@@ -1155,7 +1155,7 @@
       "damage": "46",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Victor teleports overhead on frame 10 and descends downward for the rest of the startup; evades some highs and mids but vulnerable on descent (lows, throws, etc. hit) * 15 chip damage on block * Consumes 450F of remaining Heat time </div>"
+      "notes": "Balcony Break · Weapon · Victor teleports overhead on frame 10 and descends downward for the rest of the startup; evades some highs and mids but vulnerable on descent (lows, throws, etc. hit) · 15 chip damage on block · Consumes 450F of remaining Heat time"
     },
     {
       "id": "Victor-IAI.1",
@@ -1171,7 +1171,7 @@
       "damage": "9",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-IAI.1,1",
@@ -1187,7 +1187,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 9F delay * Move can be delayed by 10F * Input can be delayed by 11F * Opponent recovers crouching on hit * Transition to PRF with F (-10/+19gc) * Cancel to IAI with D or 3+4 (-9/+4) </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Combo from 1st hit with 9F delay · Move can be delayed by 10F · Input can be delayed by 11F · Opponent recovers crouching on hit · Transition to PRF with F (-10/+19gc) · Cancel to IAI with D or 3+4 (-9/+4)"
     },
     {
       "id": "Victor-IAI.1,1+2",
@@ -1203,7 +1203,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Deals 9 chip damage on block * Hit confirmable 11F * Opponent is FUFA on CH </div>"
+      "notes": "Homing · Weapon · Combo from 1st hit · Deals 9 chip damage on block · Hit confirmable 11F · Opponent is FUFA on CH"
     },
     {
       "id": "Victor-IAI.1+2",
@@ -1219,7 +1219,7 @@
       "damage": "30",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 12 chip damage on block * Opponent is FUFA on CH </div>"
+      "notes": "Homing · Weapon · 12 chip damage on block · Opponent is FUFA on CH"
     },
     {
       "id": "Victor-IAI.1,2",
@@ -1235,7 +1235,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Hit Confirmable 11F * 6 chip damage on block </div>"
+      "notes": "Weapon · Combo from 1st hit · Hit Confirmable 11F · 6 chip damage on block"
     },
     {
       "id": "Victor-IAI.1,2,2",
@@ -1251,7 +1251,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * 9 chip damage on block </div>"
+      "notes": "Spike · Weapon · Combo from 1st hit · 9 chip damage on block"
     },
     {
       "id": "Victor-IAI.2",
@@ -1267,7 +1267,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 9 chip damage on block * FUFA knockdown on CH </div>"
+      "notes": "Balcony Break · Tornado · Weapon · 9 chip damage on block · FUFA knockdown on CH"
     },
     {
       "id": "Victor-IAI.3",
@@ -1283,7 +1283,7 @@
       "damage": "13 (25)",
       "guard": "m,th(m)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> </div>"
+      "notes": "Knee"
     },
     {
       "id": "Victor-IAI.4",
@@ -1299,7 +1299,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-IAI.4,2",
@@ -1315,7 +1315,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Jail from 1st hit * Interrupt with i7 from 1st block * 8 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Weapon · Combo from 1st CH · Jail from 1st hit · Interrupt with i7 from 1st block · 8 chip damage on block"
     },
     {
       "id": "Victor-IAI.b",
@@ -1331,7 +1331,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-IAI.d",
@@ -1347,7 +1347,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-IAI.d+1",
@@ -1363,7 +1363,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +42a (+27) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 7 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +5, +42a (+27) · Balcony Break · Weapon · 7 chip damage on block"
     },
     {
       "id": "Victor-IAI.d+1+2",
@@ -1379,7 +1379,7 @@
       "damage": "10,20",
       "guard": "l,l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Unparryable (weapon low,low) </div>"
+      "notes": "Weapon · Unparryable (weapon low,low)"
     },
     {
       "id": "Victor-IAI.d+2",
@@ -1395,7 +1395,7 @@
       "damage": "31",
       "guard": "M,M,SM",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Transition to IAI * Deals 6 chip damage on block </div>"
+      "notes": "Weapon · Projectile · Transition to IAI · Deals 6 chip damage on block"
     },
     {
       "id": "Victor-IAI.f",
@@ -1411,7 +1411,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries low attacks </div>"
+      "notes": "Parries low attacks"
     },
     {
       "id": "Victor-IAI.P.f",
@@ -1427,7 +1427,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Balcony Break · Tornado"
     },
     {
       "id": "Victor-IAI.u",
@@ -1443,7 +1443,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-Left throw",
@@ -1459,7 +1459,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Opponent recovery on hit: FDFT </div>"
+      "notes": "Throw break: 1 · Opponent recovery on hit: FDFT"
     },
     {
       "id": "Victor-PRF.1",
@@ -1475,7 +1475,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Unparryable (weapon low) </div>"
+      "notes": "Weapon · Unparryable (weapon low)"
     },
     {
       "id": "Victor-PRF.1+2",
@@ -1491,7 +1491,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 7 chip damage on block * Transition to IAI (+6/+14a) on hit or block with D </div>"
+      "notes": "Balcony Break · Weapon · 7 chip damage on block · Transition to IAI (+6/+14a) on hit or block with D"
     },
     {
       "id": "Victor-PRF.2",
@@ -1507,7 +1507,7 @@
       "damage": "9",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-PRF.2,2",
@@ -1523,7 +1523,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Transition to IAI (Cannot cancel) </div>"
+      "notes": "Weapon · Combo from 1st hit · Transition to IAI (Cannot cancel)"
     },
     {
       "id": "Victor-PRF.2,2,1",
@@ -1539,7 +1539,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Weapon · Combo from 2nd CH"
     },
     {
       "id": "Victor-PRF.2,2,1+2",
@@ -1555,7 +1555,7 @@
       "damage": ",31",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH </div>"
+      "notes": "Weapon · Combo from 2nd CH"
     },
     {
       "id": "Victor-PRF.3",
@@ -1571,7 +1571,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Forces tech backroll on hit </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Knee · Forces tech backroll on hit"
     },
     {
       "id": "Victor-PRF.3+4",
@@ -1587,7 +1587,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10?f of intangibility on transition </div>"
+      "notes": "10?f of intangibility on transition"
     },
     {
       "id": "Victor-PRF.4",
@@ -1603,7 +1603,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block </div>"
+      "notes": "Homing · Balcony Break · 6 chip damage on block"
     },
     {
       "id": "Victor-PRF.b+2",
@@ -1619,7 +1619,7 @@
       "damage": "5",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Deals recoverable damage only; cannot cause a K.O. </div>"
+      "notes": "Weapon · Deals recoverable damage only; cannot cause a K.O."
     },
     {
       "id": "Victor-PRF.df",
@@ -1635,7 +1635,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers crouched </div>"
+      "notes": "Recovers crouched"
     },
     {
       "id": "Victor-qcf+2",
@@ -1651,7 +1651,7 @@
       "damage": "16",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +12g on hit </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Transition to IAI * Deals 6 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Wall Crush +12g on hit · Weapon · Projectile · Transition to IAI · Deals 6 chip damage on block"
     },
     {
       "id": "Victor-R.df+1+2",
@@ -1667,7 +1667,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Victor-Right throw",
@@ -1683,7 +1683,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 2 * Opponent recovery on hit: opp. side FDFT off-axis to the right </div>"
+      "notes": "Throw break: 2 · Opponent recovery on hit: opp. side FDFT off-axis to the right"
     },
     {
       "id": "Victor-SS.1+2",
@@ -1699,7 +1699,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Victor-u+1+2",
@@ -1715,7 +1715,7 @@
       "damage": "32",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 9 chip damage on block * Victor teleports overhead on frame 10 and descends downward for the rest of the startup; evades some highs and mids but vulnerable on descent (lows, throws, etc. hit) </div>"
+      "notes": "Weapon · 9 chip damage on block · Victor teleports overhead on frame 10 and descends downward for the rest of the startup; evades some highs and mids but vulnerable on descent (lows, throws, etc. hit)"
     },
     {
       "id": "Victor-ub+2",
@@ -1731,7 +1731,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Can be charged * Has good right sidestep tracking * Transition to PRF -4 +9 with F </div>"
+      "notes": "Weapon · Balcony Break · Can be charged · Has good right sidestep tracking · Transition to PRF -4 +9 with F"
     },
     {
       "id": "Victor-ub+2*",
@@ -1747,7 +1747,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Tornado on CH * Has good right sidestep tracking * Transition to PRF +4 +33a with F </div>"
+      "notes": "Weapon · Balcony Break · Tornado on CH · Has good right sidestep tracking · Transition to PRF +4 +33a with F"
     },
     {
       "id": "Victor-ub,b",
@@ -1763,7 +1763,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-uf+1",
@@ -1779,7 +1779,7 @@
       "damage": "9",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-uf+1,1",
@@ -1795,7 +1795,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 8F delay * Opponent recovers crouching on hit * Transition to PRF (-10/+19gc) with F * Cancel to IAI (-9/+4) with D or 3+4 </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Combo from 1st hit with 8F delay · Opponent recovers crouching on hit · Transition to PRF (-10/+19gc) with F · Cancel to IAI (-9/+4) with D or 3+4"
     },
     {
       "id": "Victor-uf+1+2",
@@ -1811,7 +1811,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break: 1+2 * Opponent recovery on hit: FUFA </div>"
+      "notes": "Floor Break · Throw break: 1+2 · Opponent recovery on hit: FUFA"
     },
     {
       "id": "Victor-uf+2",
@@ -1827,7 +1827,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Homing · Weapon"
     },
     {
       "id": "Victor-uf+3",
@@ -1843,7 +1843,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-uf+4",
@@ -1859,7 +1859,7 @@
       "damage": "12,16",
       "guard": "m,sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Followup available only on 1st hit </div>"
+      "notes": "Tornado · Followup available only on 1st hit"
     },
     {
       "id": "Victor-ws1",
@@ -1875,7 +1875,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-ws1+2",
@@ -1891,7 +1891,7 @@
       "damage": "10,12",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to PRF (-8/+8) with F </div>"
+      "notes": "Weapon · Transition to PRF (-8/+8) with F"
     },
     {
       "id": "Victor-ws2",
@@ -1907,7 +1907,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Victor-ws3",
@@ -1923,7 +1923,7 @@
       "damage": "16",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Victor-ws3,2",
@@ -1939,7 +1939,7 @@
       "damage": ",23",
       "guard": ",sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Combo from 1st hit * 6 chip damage on block </div>"
+      "notes": "Tornado · Weapon · Projectile · Combo from 1st hit · 6 chip damage on block"
     },
     {
       "id": "Victor-ws4",
@@ -1955,7 +1955,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     }
   ]
 }

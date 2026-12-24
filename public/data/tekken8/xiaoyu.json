@@ -35,7 +35,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-1,2",
@@ -51,7 +51,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4F delay * Jail from 1st block with 4F delay</div>"
+      "notes": "Combo from 1st hit with 4F delay · Jail from 1st block with 4F delay"
     },
     {
       "id": "Xiaoyu-1,2,1",
@@ -67,7 +67,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 10F delay * Jail from 2nd block with 3F delay </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 10F delay · Jail from 2nd block with 3F delay"
     },
     {
       "id": "Xiaoyu-1+2+3+4",
@@ -99,7 +99,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2</div>"
+      "notes": "Homing · Throw break 1 or 2"
     },
     {
       "id": "Xiaoyu-1+3+4",
@@ -131,7 +131,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 5F delay * Interrupt with i1 from 1st block * 3rd and 4th active frames are inactive when transitioning to BT or HYP (i20~21 actual startup) * Move can be delayed by 10F * Transition to standing t53 r20 with 1,D+2 or F_DF_DB_U_UF (-4/+7/+9) * Transition to HYP r20 with B_UB (-2/+9/+11) </div>"
+      "notes": "Combo from 1st hit with 5F delay · Interrupt with i1 from 1st block · 3rd and 4th active frames are inactive when transitioning to BT or HYP (i20~21 actual startup) · Move can be delayed by 10F · Transition to standing t53 r20 with 1,D+2 or F_DF_DB_U_UF (-4/+7/+9) · Transition to HYP r20 with B_UB (-2/+9/+11)"
     },
     {
       "id": "Xiaoyu-1,d+2,1+2",
@@ -147,7 +147,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd hit CH * Interrupt with i11 from 2nd block * Whiffs vs SSL, SWL from 2nd block</div>"
+      "notes": "Combo from 2nd hit CH · Interrupt with i11 from 2nd block · Whiffs vs SSL, SWL from 2nd block"
     },
     {
       "id": "Xiaoyu-2",
@@ -163,7 +163,7 @@
       "damage": "8",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-2,1",
@@ -179,7 +179,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Jail from 1st block * Transition to standing by holding any direction (-4, +7)</div>"
+      "notes": "Combo from 1st CH · Jail from 1st block · Transition to standing by holding any direction (-4, +7)"
     },
     {
       "id": "Xiaoyu-2+3",
@@ -195,7 +195,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Xiaoyu-2+3+4",
@@ -227,7 +227,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Side swap</div>"
+      "notes": "Homing · Throw break 1 or 2 · Side swap"
     },
     {
       "id": "Xiaoyu-3",
@@ -243,7 +243,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-3+4",
@@ -259,7 +259,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to AOP r30 with D (+0/+4c/+20a) ** AOP transition is r32 on whiff</div>"
+      "notes": "Spike · Transition to AOP r30 with D (+0/+4c/+20a) ** AOP transition is r32 on whiff"
     },
     {
       "id": "Xiaoyu-4",
@@ -275,7 +275,7 @@
       "damage": "15",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on CH </div>"
+      "notes": "Balcony Break · on CH"
     },
     {
       "id": "Xiaoyu-AOP.1",
@@ -291,7 +291,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to HYP r21 with B (-2/+9) * +6c on crouching hit</div>"
+      "notes": "Transition to HYP r21 with B (-2/+9) · +6c on crouching hit"
     },
     {
       "id": "Xiaoyu-AOP.1+2",
@@ -307,7 +307,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Tornado · Balcony Break"
     },
     {
       "id": "Xiaoyu-AOP.1,2",
@@ -323,7 +323,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 9F delay * Interrupt with i2 from 1st block * Move can be delayed by 11F * Input can be delayed by 12F</div>"
+      "notes": "Combo from 1st hit with 9F delay · Interrupt with i2 from 1st block · Move can be delayed by 11F · Input can be delayed by 12F"
     },
     {
       "id": "Xiaoyu-AOP.1+3",
@@ -339,7 +339,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Actual startup: i32 * AOP.1+3: Xiaoyu rolls to her left and throws (Throw break 1) * AOP.2+4: Xiaoyu rolls to her right and throws (Throw break 2) * Cancel to r40 FC with D at frame 30</div>"
+      "notes": "Actual startup: i32 · AOP.1+3: Xiaoyu rolls to her left and throws (Throw break 1) · AOP.2+4: Xiaoyu rolls to her right and throws (Throw break 2) · Cancel to r40 FC with D at frame 30"
     },
     {
       "id": "Xiaoyu-AOP.1,4",
@@ -355,7 +355,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 5F delay * Interrupt with i6 from 1st block * Move can be delayed by 11F * Input can be delayed by 12F</div>"
+      "notes": "Tornado · Balcony Break · Combo from 1st hit with 5F delay · Interrupt with i6 from 1st block · Move can be delayed by 11F · Input can be delayed by 12F"
     },
     {
       "id": "Xiaoyu-AOP.2",
@@ -371,7 +371,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-AOP.2,1",
@@ -387,7 +387,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8F delay * Interrupt with i2 from 1st block * Move can be delayed by 12F * Cancel to BT r32 with B at frame 19 (-14/-3) </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st hit with 8F delay · Interrupt with i2 from 1st block · Move can be delayed by 12F · Cancel to BT r32 with B at frame 19 (-14/-3)"
     },
     {
       "id": "Xiaoyu-AOP.3",
@@ -403,7 +403,7 @@
       "damage": "19",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 4f timestop on CH</div>"
+      "notes": "4f timestop on CH"
     },
     {
       "id": "Xiaoyu-AOP.3+4",
@@ -419,7 +419,7 @@
       "damage": "22",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC r53 on hit </div>"
+      "notes": "Transition to FC r53 on hit"
     },
     {
       "id": "Xiaoyu-AOP.4",
@@ -435,7 +435,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Inconsistent grounded hit (more consistent on side hit)</div>"
+      "notes": "Inconsistent grounded hit (more consistent on side hit)"
     },
     {
       "id": "Xiaoyu-AOP.d",
@@ -451,7 +451,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Xiaoyu ducks lower * will evade most mids especially at frames 6~21 </div>"
+      "notes": "Xiaoyu ducks lower · will evade most mids especially at frames 6~21"
     },
     {
       "id": "Xiaoyu-AOP.d+1",
@@ -467,7 +467,7 @@
       "damage": "13",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Shift to attack throw on CH</div>"
+      "notes": "Floor Break · Shift to attack throw on CH"
     },
     {
       "id": "Xiaoyu-AOP.d+1+2",
@@ -483,7 +483,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-AOP.f+2",
@@ -499,7 +499,7 @@
       "damage": "8",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC BT with DF_D_DB</div>"
+      "notes": "Transition to FC BT with DF_D_DB"
     },
     {
       "id": "Xiaoyu-AOP.f+2,1",
@@ -515,7 +515,7 @@
       "damage": ",10",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Jail from 1st block with ?F delay * Transition to FC BT with DF_D_DB</div>"
+      "notes": "Combo from 1st hit · Jail from 1st block with ?F delay · Transition to FC BT with DF_D_DB"
     },
     {
       "id": "Xiaoyu-AOP.f+3+4",
@@ -531,7 +531,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP r44 with D</div>"
+      "notes": "Transition to AOP r44 with D"
     },
     {
       "id": "Xiaoyu-AOP.f+4",
@@ -547,7 +547,7 @@
       "damage": "13",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP * i18~19 when AOP.f+4,4 is input. </div>"
+      "notes": "Transition to AOP · i18~19 when AOP.f+4,4 is input."
     },
     {
       "id": "Xiaoyu-AOP.f+4,4",
@@ -563,7 +563,7 @@
       "damage": ",13",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i8 from 1st block </div>"
+      "notes": "Combo from 1st CH · Interrupt with i8 from 1st block"
     },
     {
       "id": "Xiaoyu-AOP.uf",
@@ -579,7 +579,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input AOP.ub AOP.u </div>"
+      "notes": "Alternate input AOP.ub AOP.u"
     },
     {
       "id": "Xiaoyu-AOP.uf+3",
@@ -595,7 +595,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input AOP.ub+3, AOP.u+3 * AOP.u+3: No forward momentum * AOP.ub+3: Backwards momentum</div>"
+      "notes": "Alternate input AOP.ub+3, AOP.u+3 · AOP.u+3: No forward momentum · AOP.ub+3: Backwards momentum"
     },
     {
       "id": "Xiaoyu-AOP.uf+3,1",
@@ -611,7 +611,7 @@
       "damage": ",22 (15)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Airborne combo from 1st hit with 5F delay (+9a) * Interrupt with i8 from 1st block </div>"
+      "notes": "Spike · Airborne combo from 1st hit with 5F delay (+9a) · Interrupt with i8 from 1st block"
     },
     {
       "id": "Xiaoyu-AOP.uf+3,4",
@@ -627,7 +627,7 @@
       "damage": ",17",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input AOP.ub+3,4 AOP.u+3,4 * Interrupt with i6 from 1st block</div>"
+      "notes": "Alternate input AOP.ub+3,4 AOP.u+3,4 · Interrupt with i6 from 1st block"
     },
     {
       "id": "Xiaoyu-AOP.uf+4",
@@ -643,7 +643,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP with D (-12, +0) * Transition to BT with B (-15, -3) * Alternate input AOP.u+4 </div>"
+      "notes": "Transition to AOP with D (-12, +0) · Transition to BT with B (-15, -3) · Alternate input AOP.u+4"
     },
     {
       "id": "Xiaoyu-AOP.uf+4,4",
@@ -659,7 +659,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit only AOP.uf+4 connects on frame 21 or later * Interrupt with i14 from 1st block * Alternate input AOP.u+4,4 </div>"
+      "notes": "Combo from 1st hit only AOP.uf+4 connects on frame 21 or later · Interrupt with i14 from 1st block · Alternate input AOP.u+4,4"
     },
     {
       "id": "Xiaoyu-AOP.While in the Air 3",
@@ -675,7 +675,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to AOP with D (-3, +28) * Typically connects on frame 14 at -2/+29d * Jump for 6~15F</div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Transition to AOP with D (-3, +28) · Typically connects on frame 14 at -2/+29d · Jump for 6~15F"
     },
     {
       "id": "Xiaoyu-b+1",
@@ -691,7 +691,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT r29 on hit * Transition to standing r26 on hit with B+1 (-1~+4) </div>"
+      "notes": "Transition to BT r29 on hit · Transition to standing r26 on hit with B+1 (-1~+4)"
     },
     {
       "id": "Xiaoyu-b+1+2",
@@ -707,7 +707,7 @@
       "damage": "8,12",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 2F faster on hit (t53 r30) * Pseudo homing (strong realign properties)</div>"
+      "notes": "Recovers 2F faster on hit (t53 r30) · Pseudo homing (strong realign properties)"
     },
     {
       "id": "Xiaoyu-b+1+3",
@@ -723,7 +723,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT r39 on successful parry * Alternate input b+2+4 * Also possible during HYP and BT</div>"
+      "notes": "Transition to BT r39 on successful parry · Alternate input b+2+4 · Also possible during HYP and BT"
     },
     {
       "id": "Xiaoyu-b+2",
@@ -739,7 +739,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to BT * +5c on crouching hit </div>"
+      "notes": "Homing · Transition to BT · +5c on crouching hit"
     },
     {
       "id": "Xiaoyu-b+2,2",
@@ -755,7 +755,7 @@
       "damage": ",15",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT * Combo from 1st hit with 8F delay * Interrupt with i6 from 1st block * +4c on crouching hit * i25~26 effective startup * Move can be delayed by 6F * Input can be delayed by 10F </div>"
+      "notes": "Transition to BT · Combo from 1st hit with 8F delay · Interrupt with i6 from 1st block · +4c on crouching hit · i25~26 effective startup · Move can be delayed by 6F · Input can be delayed by 10F"
     },
     {
       "id": "Xiaoyu-b+3",
@@ -771,7 +771,7 @@
       "damage": "22",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT * Unparryable by standard kick parries (backturned heel?) * 6 chip damage on block </div>"
+      "notes": "Transition to BT · Unparryable by standard kick parries (backturned heel?) · 6 chip damage on block"
     },
     {
       "id": "Xiaoyu-b+3+4",
@@ -787,7 +787,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT * BT.b+3+4: t40 r25 BT (spins backwards) * AOP.b+3+4: t25 r15 BT cs1~15 </div>"
+      "notes": "Transition to BT · BT.b+3+4: t40 r25 BT (spins backwards) · AOP.b+3+4: t25 r15 BT cs1~15"
     },
     {
       "id": "Xiaoyu-b+4",
@@ -803,7 +803,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-b+4,1",
@@ -819,7 +819,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 7F delay * Interrupt with i3 from 1st block * Forces tech back roll on hit * i29~30 effective startup * Move can be delayed by 5F * Input can be delayed by 7F</div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st hit with 7F delay · Interrupt with i3 from 1st block · Forces tech back roll on hit · i29~30 effective startup · Move can be delayed by 5F · Input can be delayed by 7F"
     },
     {
       "id": "Xiaoyu-Back Throw",
@@ -835,7 +835,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable</div>"
+      "notes": "Unbreakable"
     },
     {
       "id": "Xiaoyu-(back to wall).b,b,UB",
@@ -867,7 +867,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Jab evasion * Transition to BT</div>"
+      "notes": "Elbow · Jab evasion · Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.1+2",
@@ -883,7 +883,7 @@
       "damage": "6,6",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-BT.1,2",
@@ -899,7 +899,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i6 from 1st block * i26~27 effective startup * Move is delayed 2F * Move cannot be delayed * Cancel to FC r33 with D at frame 18 (-16/-7/+53a) </div>"
+      "notes": "Tornado · Balcony Break · Combo from 1st hit · Interrupt with i6 from 1st block · i26~27 effective startup · Move is delayed 2F · Move cannot be delayed · Cancel to FC r33 with D at frame 18 (-16/-7/+53a)"
     },
     {
       "id": "Xiaoyu-BT.1+2,1+2",
@@ -915,7 +915,7 @@
       "damage": ",6,6",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 15F delay * Move cannot be interrupted * Move can be delayed by 8F * Input can be delayed by 15F </div>"
+      "notes": "Combo from 1st hit with 15F delay · Move cannot be interrupted · Move can be delayed by 8F · Input can be delayed by 15F"
     },
     {
       "id": "Xiaoyu-BT.1+2,4",
@@ -931,7 +931,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +62a (+42) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 14F delay * Interrupt with i6 from 1st block * Whiffs vs SSR from 1st block * Move can be delayed by 8F * Input can be delayed by 15F * 6 chip damage on block * Transition to BT</div>"
+      "notes": "Heat Engager · Heat Dash +62a (+42) · Balcony Break · Combo from 1st hit with 14F delay · Interrupt with i6 from 1st block · Whiffs vs SSR from 1st block · Move can be delayed by 8F · Input can be delayed by 15F · 6 chip damage on block · Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.2",
@@ -947,7 +947,7 @@
       "damage": "9",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT</div>"
+      "notes": "Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.2,1",
@@ -963,7 +963,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to HYP r41 with B (-2, +5) * Combo from 1st hit * Jail from 1st block</div>"
+      "notes": "Transition to HYP r41 with B (-2, +5) · Combo from 1st hit · Jail from 1st block"
     },
     {
       "id": "Xiaoyu-BT.2,1,4",
@@ -979,7 +979,7 @@
       "damage": ",15",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 11F delay * Jail from 2nd block with no delay * Move can be delayed by 14F</div>"
+      "notes": "Combo from 2nd CH with 11F delay · Jail from 2nd block with no delay · Move can be delayed by 14F"
     },
     {
       "id": "Xiaoyu-BT.2,2",
@@ -995,7 +995,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combos from 1st CH * Interrupt with i1 from 1st block * Transition to BT</div>"
+      "notes": "Combos from 1st CH · Interrupt with i1 from 1st block · Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.2,2,1",
@@ -1011,7 +1011,7 @@
       "damage": ",7,7,7",
       "guard": ",m,M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC * Transition to AOP with D (-10, +5c) * Combos from 2nd hit * Frame advantage on block is character-dependent (-13 on bigger characters down to -10 on smaller ones) * -11 on block and +4c on hit on average * Jail from 2nd block with ?F delay * This move can become more minus if the final hit whiffs ** Standing (-20~-18/-7~-5)) ** AOP (-17~-15/-6~-4)</div>"
+      "notes": "Transition to FC · Transition to AOP with D (-10, +5c) · Combos from 2nd hit · Frame advantage on block is character-dependent (-13 on bigger characters down to -10 on smaller ones) · -11 on block and +4c on hit on average · Jail from 2nd block with ?F delay · This move can become more minus if the final hit whiffs ** Standing (-20~-18/-7~-5)) ** AOP (-17~-15/-6~-4)"
     },
     {
       "id": "Xiaoyu-BT.3",
@@ -1027,7 +1027,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +21d on backturned hit * Transition to BT </div>"
+      "notes": "+21d on backturned hit · Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.3+4",
@@ -1043,7 +1043,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to BT</div>"
+      "notes": "Balcony Break · Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.4",
@@ -1059,7 +1059,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-BT.b+1+2",
@@ -1075,7 +1075,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * -9 and 10 chip damage on block after attack absorption </div>"
+      "notes": "Balcony Break · Shoulder · -9 and 10 chip damage on block after attack absorption"
     },
     {
       "id": "Xiaoyu-BT.b+1+3",
@@ -1091,7 +1091,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT on successful parry * Alternate input BT.b+2+4 * Also possible front-facing and during HYP</div>"
+      "notes": "Transition to BT on successful parry · Alternate input BT.b+2+4 · Also possible front-facing and during HYP"
     },
     {
       "id": "Xiaoyu-BT.d+1+3",
@@ -1107,7 +1107,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Low Parry from BT * Alternate input BT.d+2+4</div>"
+      "notes": "Low Parry from BT · Alternate input BT.d+2+4"
     },
     {
       "id": "Xiaoyu-BT.d+3",
@@ -1123,7 +1123,7 @@
       "damage": "12",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-BT.d+3+4",
@@ -1139,7 +1139,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Xiaoyu spins and steps to the right * Alternate input BT.u+3+4 (steps to the left)</div>"
+      "notes": "Xiaoyu spins and steps to the right · Alternate input BT.u+3+4 (steps to the left)"
     },
     {
       "id": "Xiaoyu-BT.d+3,4",
@@ -1155,7 +1155,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 12F delay * Interrupt with i1 from 1st block * i21~22 effective startup * Move is delayed 2F * Move can be delayed by 10F * Input can be delayed by 12F</div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Combo from 1st CH with 12F delay · Interrupt with i1 from 1st block · i21~22 effective startup · Move is delayed 2F · Move can be delayed by 10F · Input can be delayed by 12F"
     },
     {
       "id": "Xiaoyu-BT.d+4",
@@ -1171,7 +1171,7 @@
       "damage": "19",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Instant Tornado * Clean hit damage: 20 * +27d on clean hit</div>"
+      "notes": "Instant Tornado · Clean hit damage: 20 · +27d on clean hit"
     },
     {
       "id": "Xiaoyu-BT.db+4",
@@ -1187,7 +1187,7 @@
       "damage": "0",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input BT.df+4</div>"
+      "notes": "Alternate input BT.df+4"
     },
     {
       "id": "Xiaoyu-BT.f+1+2",
@@ -1203,7 +1203,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sabaki punch parry ** 50 damage, +20d ** Transition to BT</div>"
+      "notes": "Sabaki punch parry ** 50 damage, +20d ** Transition to BT"
     },
     {
       "id": "Xiaoyu-BT.f+1+3",
@@ -1219,7 +1219,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw Break 1 * Alternate input BT.f+2+4 (Throw Break 2) * Cancel to r40 FC with D </div>"
+      "notes": "Homing · Throw Break 1 · Alternate input BT.f+2+4 (Throw Break 2) · Cancel to r40 FC with D"
     },
     {
       "id": "Xiaoyu-BT.f+2+3",
@@ -1235,7 +1235,7 @@
       "damage": "20",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw Break 1+2 * 16 additional damage on wall splat * Cancel to r40 FC with D </div>"
+      "notes": "Homing · Balcony Break · Throw Break 1+2 · 16 additional damage on wall splat · Cancel to r40 FC with D"
     },
     {
       "id": "Xiaoyu-BT.f+3+4",
@@ -1251,7 +1251,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC BT</div>"
+      "notes": "Transition to FC BT"
     },
     {
       "id": "Xiaoyu-BT.f+3+4,3+4",
@@ -1267,7 +1267,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * \"Cali Roll\"</div>"
+      "notes": "\"Cali Roll\""
     },
     {
       "id": "Xiaoyu-BT.f,F+3+4",
@@ -1283,7 +1283,7 @@
       "damage": "23 (20)",
       "guard": "M (t)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Shift to unbreakable attack throw (+0d) when connecting at close range on front standing block/hit (i44+?) ** Sideswitch ** Opponent recovers FDFT * Typically connects on i43~48 at +1~+6 on block and +42a~+47a * +2 to +4? on block on average * Transition to BT FC r1 with D at frame 55 * 9 chip damage on block </div>"
+      "notes": "Spike · Shift to unbreakable attack throw (+0d) when connecting at close range on front standing block/hit (i44+?) ** Sideswitch ** Opponent recovers FDFT · Typically connects on i43~48 at +1~+6 on block and +42a~+47a · +2 to +4? on block on average · Transition to BT FC r1 with D at frame 55 · 9 chip damage on block"
     },
     {
       "id": "Xiaoyu-BT.uf+1",
@@ -1299,7 +1299,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP * Cancel to FC r42 with D at frame 27 </div>"
+      "notes": "Transition to AOP · Cancel to FC r42 with D at frame 27"
     },
     {
       "id": "Xiaoyu-CH AOP.d+1",
@@ -1315,7 +1315,7 @@
       "damage": "40",
       "guard": "L,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Attack throw on CH * i19~20 on CH</div>"
+      "notes": "Floor Break · Attack throw on CH · i19~20 on CH"
     },
     {
       "id": "Xiaoyu-d+1",
@@ -1331,7 +1331,7 @@
       "damage": "7,7,7",
       "guard": "m,m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP r26 cs4~ with D+1 (-13~-7/+3c~+9c) * Typically -8~-6 on block and +8c on hit * This move can become more minus if the final hit whiffs ** Standing (-14~-12/-3c~-1c) ** AOP (-18~-16/-7c~-1c)</div>"
+      "notes": "Transition to AOP r26 cs4~ with D+1 (-13~-7/+3c~+9c) · Typically -8~-6 on block and +8c on hit · This move can become more minus if the final hit whiffs ** Standing (-14~-12/-3c~-1c) ** AOP (-18~-16/-7c~-1c)"
     },
     {
       "id": "Xiaoyu-d+1+2",
@@ -1347,7 +1347,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP * Stays in stance indefinitely * Cannot block in stance * Transition to r10 FC with AOP.u ** i11 block * Can move forwards or backwards with f or b * Transition to r5 BT when performing an action while facing away from the opponent * BT.d+1+2: r20 AOP</div>"
+      "notes": "Transition to AOP · Stays in stance indefinitely · Cannot block in stance · Transition to r10 FC with AOP.u ** i11 block · Can move forwards or backwards with f or b · Transition to r5 BT when performing an action while facing away from the opponent · BT.d+1+2: r20 AOP"
     },
     {
       "id": "Xiaoyu-d+2",
@@ -1363,7 +1363,7 @@
       "damage": "8",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +7c on crouching hit </div>"
+      "notes": "+7c on crouching hit"
     },
     {
       "id": "Xiaoyu-d+3",
@@ -1379,7 +1379,7 @@
       "damage": "12",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-d+3+4",
@@ -1395,7 +1395,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sidesteps to the foreground * u+3+4: Sidesteps to the background</div>"
+      "notes": "Sidesteps to the foreground · u+3+4: Sidesteps to the background"
     },
     {
       "id": "Xiaoyu-d+3,4",
@@ -1411,7 +1411,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 1F delay * Interrupt with i9 from 1st block * Whiffs vs SSR, SWR from 1st block * i29~30 effective startup * Move is delayed 4F * Move cannot be delayed * Input can be delayed by 1F</div>"
+      "notes": "Balcony Break · Combo from 1st CH with 1F delay · Interrupt with i9 from 1st block · Whiffs vs SSR, SWR from 1st block · i29~30 effective startup · Move is delayed 4F · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Xiaoyu-d+4",
@@ -1427,7 +1427,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Xiaoyu-db+1",
@@ -1443,7 +1443,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Clean hit damage: 30 * 20f timeestop on hit</div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · Clean hit damage: 30 · 20f timeestop on hit"
     },
     {
       "id": "Xiaoyu-db+1+2",
@@ -1459,7 +1459,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to HYP * db+1+2: perform Hypnotist right * ub+1+2: perform Hypnotist left * Actionable for 70F * Stance move properties change with amount of time spent in stance: ** 1 step: 20~25F ** 2 steps: 45~50F ** 3 steps: 70~90F * Cannot block during stance * Transition to r1 standing with b_db_u_uf_f_df or 1 at frame 40 * Transition to HYP r20 (reverse direction) with 1+2 ** Can be performed at frame 25 of manual stance transition * Punch parry (+9 HYP, opponent BT) * Alternate input ub+1+2</div>"
+      "notes": "Transition to HYP · db+1+2: perform Hypnotist right · ub+1+2: perform Hypnotist left · Actionable for 70F · Stance move properties change with amount of time spent in stance: ** 1 step: 20~25F ** 2 steps: 45~50F ** 3 steps: 70~90F · Cannot block during stance · Transition to r1 standing with b_db_u_uf_f_df or 1 at frame 40 · Transition to HYP r20 (reverse direction) with 1+2 ** Can be performed at frame 25 of manual stance transition · Punch parry (+9 HYP, opponent BT) · Alternate input ub+1+2"
     },
     {
       "id": "Xiaoyu-db+2",
@@ -1475,7 +1475,7 @@
       "damage": "13",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> *</div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-db+3",
@@ -1491,7 +1491,7 @@
       "damage": "0",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-db+4",
@@ -1507,7 +1507,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * This move is +20 on a traded hit</div>"
+      "notes": "This move is +20 on a traded hit"
     },
     {
       "id": "Xiaoyu-df+1",
@@ -1523,7 +1523,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r23 by holding any direction (-4/+7)</div>"
+      "notes": "Transition to standing r23 by holding any direction (-4/+7)"
     },
     {
       "id": "Xiaoyu-df+2",
@@ -1539,7 +1539,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-df+2,1+2",
@@ -1555,7 +1555,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 1st hit with 7F delay * Interrupt with i7 from 1st block * Move can be delayed by 6F * Input can be delayed by 9F </div>"
+      "notes": "Balcony Break · Shoulder · Combo from 1st hit with 7F delay · Interrupt with i7 from 1st block · Move can be delayed by 6F · Input can be delayed by 9F"
     },
     {
       "id": "Xiaoyu-df+2,3",
@@ -1571,7 +1571,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Cancel to r32 FC with DB, D, or DF at frame 15 (-3, -16) * Combo from 1st hit with 8F delay * Interrupt with i6 from 1st block * Move can be delayed by 6F * Input can be delayed by 9F </div>"
+      "notes": "Balcony Break · Cancel to r32 FC with DB, D, or DF at frame 15 (-3, -16) · Combo from 1st hit with 8F delay · Interrupt with i6 from 1st block · Move can be delayed by 6F · Input can be delayed by 9F"
     },
     {
       "id": "Xiaoyu-df+2+4",
@@ -1587,7 +1587,7 @@
       "damage": "38",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw Break 2 * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Side Swap </div>"
+      "notes": "Throw Break 2 · Floor Break · Side Swap"
     },
     {
       "id": "Xiaoyu-df+3",
@@ -1603,7 +1603,7 @@
       "damage": "23",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Instant Tornado * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Cancel to BT r31 with B at frame 16 * Transition to AOP r32 cs1~ with D at frame 32 on hit or whiff * Snake Edge</div>"
+      "notes": "Tornado · Instant Tornado · Homing · Cancel to BT r31 with B at frame 16 · Transition to AOP r32 cs1~ with D at frame 32 on hit or whiff · Snake Edge"
     },
     {
       "id": "Xiaoyu-df+4",
@@ -1619,7 +1619,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-f+1+2",
@@ -1635,7 +1635,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> </div>"
+      "notes": "Balcony Break · Shoulder"
     },
     {
       "id": "Xiaoyu-f+2",
@@ -1651,7 +1651,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-f+2,1",
@@ -1667,7 +1667,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit * Transition to HYP r21 with B (+0/+11/+13) ** r19 +0/+11 when performing HYP.2 ** -2/+9/+11 effective frame advantage when performing other stance actions (framedata display bug?) </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit · Transition to HYP r21 with B (+0/+11/+13) ** r19 +0/+11 when performing HYP.2 ** -2/+9/+11 effective frame advantage when performing other stance actions (framedata display bug?)"
     },
     {
       "id": "Xiaoyu-f+2,1,4",
@@ -1683,7 +1683,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 6F delay * Interrupt with i6 from 1st block * Whiffs vs SWL from 1st block * Move can be delayed by 10F</div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 6F delay · Interrupt with i6 from 1st block · Whiffs vs SWL from 1st block · Move can be delayed by 10F"
     },
     {
       "id": "Xiaoyu-f+2,1,H.2",
@@ -1699,7 +1699,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Consumes 240F of remaining Heat time * Combo from 1st hit with no delay * Combo from 2nd CH with 6F delay * Interrupt with i6 from 1st block * Whiffs vs SSR, SWR from 1st block * Move can be delayed by 10F (Cannot be delayed by 1-4F) * Transition to standing r27 with F (+4/+21a/+47a) ** js9~27, fs28~30 * 6 chip damage on block</div>"
+      "notes": "Balcony Break · Spike · Consumes 240F of remaining Heat time · Combo from 1st hit with no delay · Combo from 2nd CH with 6F delay · Interrupt with i6 from 1st block · Whiffs vs SSR, SWR from 1st block · Move can be delayed by 10F (Cannot be delayed by 1-4F) · Transition to standing r27 with F (+4/+21a/+47a) ** js9~27, fs28~30 · 6 chip damage on block"
     },
     {
       "id": "Xiaoyu-f+2+3",
@@ -1715,7 +1715,7 @@
       "damage": "20",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw Break 1+2 * 16 additional damage on wall splat * Side Swap</div>"
+      "notes": "Balcony Break · Throw Break 1+2 · 16 additional damage on wall splat · Side Swap"
     },
     {
       "id": "Xiaoyu-f+3",
@@ -1731,7 +1731,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Doesn't hit grounded if opponent is on-axis in FUFT</div>"
+      "notes": "Knee · Doesn't hit grounded if opponent is on-axis in FUFT"
     },
     {
       "id": "Xiaoyu-f+3,1",
@@ -1747,7 +1747,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i3 from 1st block</div>"
+      "notes": "Combo from 1st hit · Interrupt with i3 from 1st block"
     },
     {
       "id": "Xiaoyu-f+3,1,1+2",
@@ -1763,7 +1763,7 @@
       "damage": ",6,20",
       "guard": ",m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd CH * Jail from 2nd block with ?F delay</div>"
+      "notes": "Spike · Combo from 2nd CH · Jail from 2nd block with ?F delay"
     },
     {
       "id": "Xiaoyu-f+3,1,4",
@@ -1779,7 +1779,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Instant Tornado * Combo from 2nd hit CH * Interrupt with i8 from 2nd block</div>"
+      "notes": "Tornado · Instant Tornado · Combo from 2nd hit CH · Interrupt with i8 from 2nd block"
     },
     {
       "id": "Xiaoyu-f+3+4",
@@ -1795,7 +1795,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP with D</div>"
+      "notes": "Transition to AOP with D"
     },
     {
       "id": "Xiaoyu-f+3+4,3+4",
@@ -1811,7 +1811,7 @@
       "damage": "8,8,14",
       "guard": "m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-f+4",
@@ -1827,7 +1827,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Chip on block [4]</div>"
+      "notes": "Homing · Chip on block [4]"
     },
     {
       "id": "Xiaoyu-FC.db+3+4",
@@ -1843,7 +1843,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT FC </div>"
+      "notes": "Transition to BT FC"
     },
     {
       "id": "Xiaoyu-FC.df+2",
@@ -1859,7 +1859,7 @@
       "damage": "8",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC BT with DF_D_DB</div>"
+      "notes": "Transition to FC BT with DF_D_DB"
     },
     {
       "id": "Xiaoyu-FC.df+2,1",
@@ -1875,7 +1875,7 @@
       "damage": ",10",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Jail from 1st block with ?F delay * Transition to FC BT with DF_D_DB</div>"
+      "notes": "Combo from 1st hit · Jail from 1st block with ?F delay · Transition to FC BT with DF_D_DB"
     },
     {
       "id": "Xiaoyu-FC.df+4",
@@ -1891,7 +1891,7 @@
       "damage": "13",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP * Alternate input AOP.f+4</div>"
+      "notes": "Transition to AOP · Alternate input AOP.f+4"
     },
     {
       "id": "Xiaoyu-FC.df+4,4",
@@ -1907,7 +1907,7 @@
       "damage": ",13",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit CH * Interrupt with i8 from 1st block * Alternate input AOP.f+4,4</div>"
+      "notes": "Combo from 1st hit CH · Interrupt with i8 from 1st block · Alternate input AOP.f+4,4"
     },
     {
       "id": "Xiaoyu-f,F+1",
@@ -1923,7 +1923,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to AOP r24 cs1~ with D (-5/+13c)</div>"
+      "notes": "Spike · Transition to AOP r24 cs1~ with D (-5/+13c)"
     },
     {
       "id": "Xiaoyu-f,F+1+2",
@@ -1939,7 +1939,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-f,F+1+2,1+2",
@@ -1955,7 +1955,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 6F delay * Jail from 1st block with no delay * Move can be delayed by 14F </div>"
+      "notes": "Spike · Combo from 1st hit with 6F delay · Jail from 1st block with no delay · Move can be delayed by 14F"
     },
     {
       "id": "Xiaoyu-f,F+1,3",
@@ -1971,7 +1971,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i1 from 1st block * i21~22 effective startup * Move is delayed 3F</div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i1 from 1st block · i21~22 effective startup · Move is delayed 3F"
     },
     {
       "id": "Xiaoyu-f,F+1,4",
@@ -1987,7 +1987,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i4 from 1st block * i24~25 effective startup * Move is delayed 3F</div>"
+      "notes": "Combo from 1st CH · Interrupt with i4 from 1st block · i24~25 effective startup · Move is delayed 3F"
     },
     {
       "id": "Xiaoyu-f,F+1,H.2",
@@ -2003,7 +2003,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i9 from 1st block * Whiffs vs SSR, SWR from 1st block * Typically +24a from 1st hit * i29~30 effective startup * Move is delayed 3F * Transition to standing r27 with F (+4/+21a/+47a) ** js9~27, fs28~30 * Consumes 240F of remaining Heat time * 6 chip damage on block</div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i9 from 1st block · Whiffs vs SSR, SWR from 1st block · Typically +24a from 1st hit · i29~30 effective startup · Move is delayed 3F · Transition to standing r27 with F (+4/+21a/+47a) ** js9~27, fs28~30 · Consumes 240F of remaining Heat time · 6 chip damage on block"
     },
     {
       "id": "Xiaoyu-f,F+2",
@@ -2019,7 +2019,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-f,F+2,1",
@@ -2035,7 +2035,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 3F delay * Interrupt with i7 from 1st block * 20f timestop on hit * Move can be delayed by 12F * Cancel to BT r38 with B (-19/-8) at frame 25</div>"
+      "notes": "Balcony Break · Combo from 1st hit with 3F delay · Interrupt with i7 from 1st block · 20f timestop on hit · Move can be delayed by 12F · Cancel to BT r38 with B (-19/-8) at frame 25"
     },
     {
       "id": "Xiaoyu-f,F+3",
@@ -2051,7 +2051,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +6c~+7c on crouching hit </div>"
+      "notes": "+6c~+7c on crouching hit"
     },
     {
       "id": "Xiaoyu-f,F+3+4",
@@ -2067,7 +2067,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Typically -5~-2 on block and +37a~+39a on hit * 9 chip damage on block</div>"
+      "notes": "Spike · Typically -5~-2 on block and +37a~+39a on hit · 9 chip damage on block"
     },
     {
       "id": "Xiaoyu-f,F+4",
@@ -2083,7 +2083,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to HYP r34 on hit or block ** r30 when performing HYP.2+3 (+13/+17cg) * 6 chip damage on block</div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Transition to HYP r34 on hit or block ** r30 when performing HYP.2+3 (+13/+17cg) · 6 chip damage on block"
     },
     {
       "id": "Xiaoyu-f,f,F+3",
@@ -2099,7 +2099,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to AOP * 6 chip damage on block </div>"
+      "notes": "Balcony Break · Transition to AOP · 6 chip damage on block"
     },
     {
       "id": "Xiaoyu-H.2+3",
@@ -2115,7 +2115,7 @@
       "damage": "8,10,12,20 (50)",
       "guard": "m,m,m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Shift to attack throw on 1st hit (50 damage) * +9a (-8) BT or +5a (-12) standing from 2nd hit * 20f timestop on 4th hit * Transition to standing r42 with F_B_U_D (+5 oB) * 7 chip damage on block</div>"
+      "notes": "Heat Smash · Balcony Break · Shift to attack throw on 1st hit (50 damage) · +9a (-8) BT or +5a (-12) standing from 2nd hit · 20f timestop on 4th hit · Transition to standing r42 with F_B_U_D (+5 oB) · 7 chip damage on block"
     },
     {
       "id": "Xiaoyu-H.BT.2+3",
@@ -2131,7 +2131,7 @@
       "damage": "7,7,7,30",
       "guard": "m,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to HYP 2nd step * 20f timestop on hit * Can be +10 on block against smaller characters * Transition to standing r48 with F (+3/+5) ** Opponent blockstun extended by 9F (r46 -> r55) * 7 chip damage on block</div>"
+      "notes": "Heat Smash · Spike · Transition to HYP 2nd step · 20f timestop on hit · Can be +10 on block against smaller characters · Transition to standing r48 with F (+3/+5) ** Opponent blockstun extended by 9F (r46 -> r55) · 7 chip damage on block"
     },
     {
       "id": "Xiaoyu-hFC.1",
@@ -2147,7 +2147,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-hFC.2",
@@ -2163,7 +2163,7 @@
       "damage": "8",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-hFC.3",
@@ -2179,7 +2179,7 @@
       "damage": "11",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-hFC.3,2",
@@ -2195,7 +2195,7 @@
       "damage": ",6",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit CH * Interrupt with i3 from 1st block * Whiffs vs SSL, SWL from 1st block</div>"
+      "notes": "Combo from 1st hit CH · Interrupt with i3 from 1st block · Whiffs vs SSL, SWL from 1st block"
     },
     {
       "id": "Xiaoyu-hFC.3,2,1",
@@ -2211,7 +2211,7 @@
       "damage": ",6",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to HYP with B (-2, +5) * Combo from 2nd hit * Jail from 2nd block with ?F delay</div>"
+      "notes": "Transition to HYP with B (-2, +5) · Combo from 2nd hit · Jail from 2nd block with ?F delay"
     },
     {
       "id": "Xiaoyu-hFC.3,2,1,4",
@@ -2227,7 +2227,7 @@
       "damage": ",12",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd hit CH with 11F delay * Jail from 3rd block with no delay * Move can be delayed by 14F</div>"
+      "notes": "Combo from 3rd hit CH with 11F delay · Jail from 3rd block with no delay · Move can be delayed by 14F"
     },
     {
       "id": "Xiaoyu-hFC.4",
@@ -2243,7 +2243,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-HYP.1+2",
@@ -2259,7 +2259,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Starts taking steps in the opposite direction ** Can be performed at frame 25 of manual stance transition</div>"
+      "notes": "Starts taking steps in the opposite direction ** Can be performed at frame 25 of manual stance transition"
     },
     {
       "id": "Xiaoyu-HYP.2",
@@ -2275,7 +2275,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <span class=\"tooltip-label\">Powered Up</span><span class=\"tooltip-body\" style=\"display: none\">Based on the number of steps taken in HYP:<span class=\"tooltip-hr\"></span>HYP.2 damage increases and becomes plus on block. See the charts in th HYP section for more details.</span> up when in Heat or based on the number of steps taken. * Consumes 240?F of heat timer during heat * 9 chip damage on block (2 steps) * 14 chip damage on block (3 steps)</div>"
+      "notes": "Heat Engager · Heat Dash +36a (+26) · Balcony Break · Powered Up · Based on the number of steps taken in HYP: · HYP.2 damage increases and becomes plus on block. See the charts in th HYP section for more details. · up when in Heat or based on the number of steps taken. · Consumes 240?F of heat timer during heat · 9 chip damage on block (2 steps) · 14 chip damage on block (3 steps)"
     },
     {
       "id": "Xiaoyu-HYP.2+3",
@@ -2291,7 +2291,7 @@
       "damage": "40",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unblockable * High evasion * 20F timestop on hit * Cancel to BT FC r56 with b,b at frame 30 ** Cannot buffer stance moves</div>"
+      "notes": "Unblockable · High evasion · 20F timestop on hit · Cancel to BT FC r56 with b,b at frame 30 ** Cannot buffer stance moves"
     },
     {
       "id": "Xiaoyu-HYP.3",
@@ -2307,7 +2307,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <span class=\"tooltip-label\">Powered Up</span><span class=\"tooltip-body\" style=\"display: none\">Based on the number of steps taken in HYP:<span class=\"tooltip-hr\"></span>HYP.3 damage increases and becomes more plus on hit. See the charts in th HYP section for more details.</span> up when in Heat or based on the number of steps taken. * Consumes 600F of heat timer during heat </div>"
+      "notes": "Homing · Powered Up · Based on the number of steps taken in HYP: · HYP.3 damage increases and becomes more plus on hit. See the charts in th HYP section for more details. · up when in Heat or based on the number of steps taken. · Consumes 600F of heat timer during heat"
     },
     {
       "id": "Xiaoyu-HYP.3+4",
@@ -2323,7 +2323,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Cancel to BT r40 (js1~8 fs9~11) with B at frame 19 * 8 chip damage on block</div>"
+      "notes": "Strong Aerial Tailspin · Cancel to BT r40 (js1~8 fs9~11) with B at frame 19 · 8 chip damage on block"
     },
     {
       "id": "Xiaoyu-HYP.4",
@@ -2339,7 +2339,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Xiaoyu-Left Throw",
@@ -2355,7 +2355,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1</div>"
+      "notes": "Throw break 1"
     },
     {
       "id": "Xiaoyu-R.df+1+2",
@@ -2371,7 +2371,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Xiaoyu-Right Throw",
@@ -2387,7 +2387,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2</div>"
+      "notes": "Throw break 2"
     },
     {
       "id": "Xiaoyu-ss4",
@@ -2403,7 +2403,7 @@
       "damage": "19",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-u+1+2",
@@ -2419,7 +2419,7 @@
       "damage": "5,5",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-u+1+2,2",
@@ -2435,7 +2435,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i7 from 1st block</div>"
+      "notes": "Combo from 1st CH · Interrupt with i7 from 1st block"
     },
     {
       "id": "Xiaoyu-u+1+2,2,1",
@@ -2451,7 +2451,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit * Combo from 1st CH * Interrupt with i7 from 1st block * Cancel to BT r38 with B (-19/-8) at frame 25</div>"
+      "notes": "Balcony Break · Combo from 2nd hit · Combo from 1st CH · Interrupt with i7 from 1st block · Cancel to BT r38 with B (-19/-8) at frame 25"
     },
     {
       "id": "Xiaoyu-u+4",
@@ -2467,7 +2467,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to FC with D (-7, +4c, +24a) * Transition with AOP with d+1+2 (-9, +2c, +22)</div>"
+      "notes": "Spike · Transition to FC with D (-7, +4c, +24a) · Transition with AOP with d+1+2 (-9, +2c, +22)"
     },
     {
       "id": "Xiaoyu-u+4,1",
@@ -2483,7 +2483,7 @@
       "damage": ",4",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Xiaoyu-u+4,1,2",
@@ -2499,7 +2499,7 @@
       "damage": ",7",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 2nd hit * Jail from 2nd block </div>"
+      "notes": "10-hit combo string · Combo from 2nd hit · Jail from 2nd block"
     },
     {
       "id": "Xiaoyu-ub+3",
@@ -2515,7 +2515,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to AOP</div>"
+      "notes": "Tornado · Transition to AOP"
     },
     {
       "id": "Xiaoyu-ub+4",
@@ -2531,7 +2531,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * -9 and 5 chip damage on block after attack absorption </div>"
+      "notes": "Tornado · Balcony Break · -9 and 5 chip damage on block after attack absorption"
     },
     {
       "id": "Xiaoyu-uf+1",
@@ -2547,7 +2547,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to AOP * Cancel to FC r42 with D at frame 27 </div>"
+      "notes": "Transition to AOP · Cancel to FC r42 with D at frame 27"
     },
     {
       "id": "Xiaoyu-uf+1+2",
@@ -2563,7 +2563,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw Break 1+2 * Side swap</div>"
+      "notes": "Throw Break 1+2 · Side swap"
     },
     {
       "id": "Xiaoyu-uf+2",
@@ -2579,7 +2579,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to standing with F (+4, +5c, +47a) * Alternate input u+2 * Chip on block [6]</div>"
+      "notes": "Spike · Transition to standing with F (+4, +5c, +47a) · Alternate input u+2 · Chip on block [6]"
     },
     {
       "id": "Xiaoyu-uf+3",
@@ -2595,7 +2595,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-uf+3+4",
@@ -2611,7 +2611,7 @@
       "damage": "8,10,12",
       "guard": "m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to BT on block or whiff * Transition to standing on hit</div>"
+      "notes": "Balcony Break · Spike · Transition to BT on block or whiff · Transition to standing on hit"
     },
     {
       "id": "Xiaoyu-uf+4",
@@ -2627,7 +2627,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to FC with D (-7, +4c, +24a) * Transition with AOP with d+1+2 (-9, +2c, +22)</div>"
+      "notes": "Spike · Transition to FC with D (-7, +4c, +24a) · Transition with AOP with d+1+2 (-9, +2c, +22)"
     },
     {
       "id": "Xiaoyu-uf,n,4",
@@ -2643,7 +2643,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-While in the air 4",
@@ -2659,7 +2659,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jump for 6~15F</div>"
+      "notes": "Balcony Break · Jump for 6~15F"
     },
     {
       "id": "Xiaoyu-While landing 3",
@@ -2675,7 +2675,7 @@
       "damage": "19",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * i46 effective startup (Jump takes 31F) * Jump for 16~31F</div>"
+      "notes": "i46 effective startup (Jump takes 31F) · Jump for 16~31F"
     },
     {
       "id": "Xiaoyu-ws1",
@@ -2707,7 +2707,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Xiaoyu-ws+1+2,1+2",
@@ -2723,7 +2723,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 6F delay * Jail from 1st block with no delay * Move can be delayed by 14F </div>"
+      "notes": "Spike · Combo from 1st hit with 6F delay · Jail from 1st block with no delay · Move can be delayed by 14F"
     },
     {
       "id": "Xiaoyu-ws1,4",
@@ -2739,7 +2739,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 7F delay * Interrupt with i3 from 1st block * Move can be delayed by 7F * Input can be delayed by 8F</div>"
+      "notes": "Balcony Break · Combo from 1st hit with 7F delay · Interrupt with i3 from 1st block · Move can be delayed by 7F · Input can be delayed by 8F"
     },
     {
       "id": "Xiaoyu-ws2",
@@ -2755,7 +2755,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r22 standing by holding down any direction (-4, +6, +37a (+27))</div>"
+      "notes": "Transition to r22 standing by holding down any direction (-4, +6, +37a (+27))"
     },
     {
       "id": "Xiaoyu-ws2*",
@@ -2771,7 +2771,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r22 standing by holding down any direction (-4, +37a (+27))</div>"
+      "notes": "Transition to r22 standing by holding down any direction (-4, +37a (+27))"
     },
     {
       "id": "Xiaoyu-ws3",
@@ -2787,7 +2787,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC +3 +6c with D </div>"
+      "notes": "Transition to FC +3 +6c with D"
     },
     {
       "id": "Xiaoyu-ws4",
@@ -2803,7 +2803,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     }
   ]
 }

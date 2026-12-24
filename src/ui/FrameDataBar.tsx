@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react'
+import { advantagePillLabel, formatAdvantageValue } from '../data/advantageLabel'
 import { dash, type MoveData } from '../data/frameData'
 import { explainFrameField, type FrameField } from '../data/frameExplain'
 import { activeHeaderDisplay, findMoveForStep, parseMoveFrames, type FrameCell } from '../data/frameParse'
@@ -144,7 +145,12 @@ export function FrameDataBar({
               className={blockClass(parsed.onHitLabel)}
               title={parsed.onHitTooltip ?? undefined}
             >
-              {parsed.onHitLabel}
+              {formatAdvantageValue(parsed.onHitLabel)}
+              {parsed.onHitDerived && (
+                <i className="derived-badge" data-testid="onhit-derived" title={parsed.onHitTooltip ?? undefined}>
+                  derived
+                </i>
+              )}
             </b>
           </div>
           <div>
@@ -157,7 +163,7 @@ export function FrameDataBar({
               {stealth ? 'Block' : 'On Block'}
             </button>
             <b data-testid="strip-onblock" className={blockClass(parsed.onBlockLabel)}>
-              {parsed.onBlockLabel}
+              {formatAdvantageValue(parsed.onBlockLabel)}
             </b>
           </div>
           {parsed.cancelLabel && (
@@ -252,12 +258,22 @@ export function FrameDataBar({
             <span className="meter-legend">
               <i className="swatch stun" /> {stealth ? 'Stun' : 'Stun'}
             </span>
+            {parsed.unknownActive && (
+              <span className="meter-legend" title="Active frames not listed in wiki">
+                <i className="swatch unknown" /> {stealth ? '?' : 'Active ?'}
+              </span>
+            )}
             <span className="meter-adv-pill">
               <b data-testid="frame-adv-hit" className={blockClass(parsed.onHitLabel)} title={parsed.onHitTooltip ?? undefined}>
-                {p1Label} {parsed.onHitLabel}
+                {advantagePillLabel('hit', parsed.onHitLabel, stealth)}
+                {parsed.onHitDerived && (
+                  <i className="derived-badge" data-testid="meter-onhit-derived" title={parsed.onHitTooltip ?? undefined}>
+                    derived
+                  </i>
+                )}
               </b>
               <b data-testid="frame-adv-block" className={blockClass(parsed.onBlockLabel)}>
-                {p2Label} {parsed.onBlockLabel}
+                {advantagePillLabel('block', parsed.onBlockLabel, stealth)}
               </b>
             </span>
             {parsed.recoveryDerived && (

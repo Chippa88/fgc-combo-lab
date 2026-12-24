@@ -36,6 +36,7 @@ export interface ParsedMoveFrames {
   stunCells: FrameCell[]
   onHitLabel: string
   onHitDerived: boolean
+  onHitRaw: string | null
   onHitTooltip: string | null
   onBlockLabel: string
   cancelTags: string[]
@@ -53,12 +54,11 @@ export function activeHeaderDisplay(
   if (!move) return { label: '—', tooltip: null }
   const listed = move.active && move.active.trim() && move.active.trim() !== '-' ? move.active.trim() : null
   if (listed) return { label: listed, tooltip: null }
-  if (parsed.activeCells !== null && !parsed.unknownActive) {
-    const source = move.startup?.trim()
-    return {
-      label: String(parsed.activeCells),
-      tooltip: source ? `Derived from ${source}` : 'Derived from startup',
-    }
+  if (parsed.unknownActive) {
+    return { label: '?', tooltip: 'Active frames not listed in wiki' }
+  }
+  if (parsed.activeCells !== null) {
+    return { label: String(parsed.activeCells), tooltip: null }
   }
   return { label: '—', tooltip: null }
 }
@@ -160,26 +160,10 @@ function isUnknownActiveToken(active: string): boolean {
   return /until\s*(land|landing|hit|l)\b|^p$|^projectile$/i.test(active.trim())
 }
 
-function tekkenActiveFromStartup(startup: string | null): { cells: FrameCell[]; exact: number } | null {
-  if (!startup) return null
-  const match = startup.match(/i\s*(\d+)(?:\s*[~～]\s*(\d+))?/i)
-  if (!match) return null
-  const start = Number(match[1])
-  const end = match[2] ? Number(match[2]) : start
-  if (!Number.isFinite(start) || !Number.isFinite(end) || end < start) return null
-  const count = end - start + 1
-  return {
-    cells: repeat(count, 'active', false, undefined, 'from iN~M'),
-    exact: count,
-  }
-}
-
 function parseAttackLevel(move: MoveData, gameId?: GameId): number | null {
   if (gameId !== 'bbcf' && gameId !== 'dbfz') return null
-  const blob = `${move.notes ?? ''} ${move.guard ?? ''} ${move.cancel ?? ''} ${move.name ?? ''}`
-  const match =
-    blob.match(/\battack\s*level\s*[:.]?\s*(?:lv\.?\s*)?([0-5])\b/i) ??
-    blob.match(/\blv\.?\s*([0-5])\b/i)
+  const blob = `${move.notes ?? ''} ${move.guard ?? ''} ${move.cancel ?? ''}`
+  const match = blob.match(/\battack\s*level\s*[:.]?\s*(?:lv\.?\s*)?([0-5])\b/i)
   if (!match) return null
   const level = Number(match[1])
   if (gameId === 'bbcf' && level >= 0 && level <= 5) return level
@@ -192,38 +176,49 @@ function formatAdvantage(n: number): string {
   return String(n)
 }
 
-function deriveOnHit(move: MoveData, gameId?: GameId): { label: string; derived: boolean; tooltip: string | null } {
+function rawWikiText(value: string | null | undefined): string | null {
+  if (value == null) return null
+  const text = String(value).trim()
+  return text ? text : null
+}
+
+function deriveOnHit(
+  move: MoveData,
+  gameId?: GameId,
+): { label: string; derived: boolean; raw: string | null; tooltip: string | null } {
+  const raw = rawWikiText(move.onHit)
   const listed = listedAdvantage(move.onHit)
-  if (listed !== '—') return { label: listed, derived: false, tooltip: null }
+  if (listed !== '—') return { label: listed, derived: false, raw, tooltip: null }
   const level = parseAttackLevel(move, gameId)
   const block = advantageNumber(move.onBlock)
-  if (level === null || block === null) return { label: '—', derived: false, tooltip: null }
+  if (level === null || block === null) return { label: '—', derived: false, raw, tooltip: null }
+  const wiki = raw ?? '—'
   if (gameId === 'bbcf') {
-    return { label: formatAdvantage(block + 1), derived: true, tooltip: 'derived from Attack Level' }
+    return {
+      label: formatAdvantage(block + 1),
+      derived: true,
+      raw,
+      tooltip: `Derived from Attack Level ${level} and On Block ${move.onBlock}. Wiki On Hit: ${wiki}`,
+    }
   }
   if (gameId === 'dbfz') {
     const deltas = [3, 5, 3, 5, 7]
     return {
       label: formatAdvantage(block + (deltas[level] ?? 0)),
       derived: true,
-      tooltip: 'derived from Attack Level',
+      raw,
+      tooltip: `Derived from Attack Level ${level} and On Block ${move.onBlock}. Wiki On Hit: ${wiki}`,
     }
   }
-  return { label: '—', derived: false, tooltip: null }
+  return { label: '—', derived: false, raw, tooltip: null }
 }
 
 function parseActive(
   active: string | null,
-  gameId?: GameId,
-  startup?: string | null,
 ): { cells: FrameCell[]; exact: number | null; unknown: boolean } {
   if (active == null || !String(active).trim() || String(active).trim() === '-') {
-    if (gameId === 'tekken8') {
-      const derived = tekkenActiveFromStartup(startup ?? null)
-      if (derived) return { cells: derived.cells, exact: derived.exact, unknown: false }
-    }
     return {
-      cells: repeat(2, 'unknown', true, '?', 'active frames not listed'),
+      cells: repeat(2, 'unknown', true, '?', 'Active frames not listed in wiki'),
       exact: null,
       unknown: true,
     }
@@ -439,6 +434,7 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
       stunCells: [],
       onHitLabel: '—',
       onHitDerived: false,
+      onHitRaw: null,
       onHitTooltip: null,
       onBlockLabel: '—',
       cancelTags: [],
@@ -451,7 +447,7 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
   }
 
   const startup = parseStartup(move.startup, gameId)
-  const active = parseActive(move.active, gameId, move.startup)
+  const active = parseActive(move.active)
   const recovery = parseRecovery(move.recovery, move.total, startup.listed, active.exact)
   const cells = [...startup.cells, ...active.cells, ...recovery.cells]
   const firstActiveIndex = startup.cells.length
@@ -484,6 +480,7 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
     stunCells,
     onHitLabel,
     onHitDerived: derivedHit.derived,
+    onHitRaw: derivedHit.raw,
     onHitTooltip: derivedHit.tooltip,
     onBlockLabel,
     cancelTags,

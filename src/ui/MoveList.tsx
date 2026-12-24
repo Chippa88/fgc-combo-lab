@@ -1,5 +1,8 @@
 import { useMemo, useState } from 'react'
+import { formatAdvantageValue } from '../data/advantageLabel'
 import { dash, MOVE_CATEGORIES, type MoveData } from '../data/frameData'
+import { parseMoveFrames } from '../data/frameParse'
+import { stripMoveNotesHtml } from '../data/stripHtml'
 import { masteryKey, recordRates, type MasteryState } from '../storage/mastery'
 import type { GameDef, GameId } from '../engine/types'
 import { NotationChips } from './NotationChips'
@@ -41,7 +44,7 @@ export function MoveList({
     return moves.filter((m) => {
       if (category !== 'all' && m.category !== category) return false
       if (!q) return true
-      return `${m.name} ${m.notation} ${m.notes ?? ''}`.toLowerCase().includes(q)
+      return `${m.name} ${m.notation} ${stripMoveNotesHtml(m.notes) ?? ''}`.toLowerCase().includes(q)
     })
   }, [moves, query, category])
 
@@ -82,7 +85,9 @@ export function MoveList({
         ))}
       </div>
       <div className="move-table" data-testid="move-table">
-        {filtered.map((move) => (
+        {filtered.map((move) => {
+          const parsed = parseMoveFrames(move, gameId)
+          return (
           <button
             key={move.id}
             type="button"
@@ -95,13 +100,25 @@ export function MoveList({
               {stealth ? 'Input' : <NotationChips game={game} notation={move.notation} leverless={leverless} />}
             </em>
             <span>
-              {dash(move.startup)} / {dash(move.onBlock)}
+              {dash(move.startup)} / {formatAdvantageValue(parsed.onHitLabel)}
+              {parsed.onHitDerived && (
+                <i
+                  className="derived-badge"
+                  data-testid={`move-onhit-derived-${move.id}`}
+                  title={parsed.onHitTooltip ?? undefined}
+                >
+                  derived
+                </i>
+              )}
+              {' / '}
+              {formatAdvantageValue(parsed.onBlockLabel)}
             </span>
             <span data-testid={`move-rates-${move.id}`}>
               {recordRates(mastery[masteryKey(gameId, characterId, 'move', move.id)]).label}
             </span>
           </button>
-        ))}
+          )
+        })}
         {!loading && filtered.length === 0 && (
           <p className="empty">No listed moves match this filter.</p>
         )}

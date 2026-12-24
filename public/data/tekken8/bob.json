@@ -35,7 +35,7 @@
       "damage": ",7",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st block with 1F delay * Combo from 1st hit with 3F delay </div>"
+      "notes": "Jails from 1st block with 1F delay · Combo from 1st hit with 3F delay"
     },
     {
       "id": "Bob-1,1,2",
@@ -51,7 +51,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st block * Combo from 1st hit </div>"
+      "notes": "Jails from 1st block · Combo from 1st hit"
     },
     {
       "id": "Bob-1+2",
@@ -67,7 +67,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to BAL r23 with F on hit or block (+1/+14c) ** FC r46 transition with no input (cannot block i22 moves after transition on block) </div>"
+      "notes": "Spike · Transition to BAL r23 with F on hit or block (+1/+14c) ** FC r46 transition with no input (cannot block i22 moves after transition on block)"
     },
     {
       "id": "Bob-1,2",
@@ -83,7 +83,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 3F delay * Combo from 1st hit with 3F delay </div>"
+      "notes": "Jail from 1st block with 3F delay · Combo from 1st hit with 3F delay"
     },
     {
       "id": "Bob-1+2,1+2",
@@ -99,7 +99,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 5F delay * Move cannot be interrupted * Move can be delayed by 16F * Input can be delayed by 20F </div>"
+      "notes": "Balcony Break · Combo from 1st hit with 5F delay · Move cannot be interrupted · Move can be delayed by 16F · Input can be delayed by 20F"
     },
     {
       "id": "Bob-1,2,2",
@@ -115,7 +115,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 3F delay * Interrupt with i1 from 1st block * Move can be delayed by 2F * Input can be delayed by 3F </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st CH with 3F delay · Interrupt with i1 from 1st block · Move can be delayed by 2F · Input can be delayed by 3F"
     },
     {
       "id": "Bob-1+2+3+4",
@@ -131,7 +131,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can't block for 5 seconds * CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' * 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' * Attacks taken will be CH for 5 seconds </div>"
+      "notes": "Can't block for 5 seconds · CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' · 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' · Attacks taken will be CH for 5 seconds"
     },
     {
       "id": "Bob-1+2+3+4*",
@@ -147,7 +147,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can't block for 5 seconds * CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' * 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' * Attacks taken will be CH for 5 seconds </div>"
+      "notes": "Can't block for 5 seconds · CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' · 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' · Attacks taken will be CH for 5 seconds"
     },
     {
       "id": "Bob-1+3",
@@ -163,7 +163,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Opponent recovers FDFT </div>"
+      "notes": "Homing · Throw break 1 or 2 · Opponent recovers FDFT"
     },
     {
       "id": "Bob-1,4",
@@ -179,7 +179,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st block with 2F delay * Combo from 1st hit with 3F delay </div>"
+      "notes": "Jails from 1st block with 2F delay · Combo from 1st hit with 3F delay"
     },
     {
       "id": "Bob-1,d+4",
@@ -195,7 +195,7 @@
       "damage": ",13",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 3F delay * Interrupt with i3 from 1st block * -1c on crouching hit </div>"
+      "notes": "Combo from 1st hit with 3F delay · Interrupt with i3 from 1st block · -1c on crouching hit"
     },
     {
       "id": "Bob-2",
@@ -211,7 +211,7 @@
       "damage": "8",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-2,1",
@@ -227,7 +227,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2F delay * Interrupt with i3 from 1st block * Move can be delayed by 7F </div>"
+      "notes": "Combo from 1st hit with 2F delay · Interrupt with i3 from 1st block · Move can be delayed by 7F"
     },
     {
       "id": "Bob-2,1,4",
@@ -243,7 +243,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd CH * Interrupt with i8 from 2nd block * Whiffs vs SSR, SWR from 2nd block </div>"
+      "notes": "Spike · Combo from 2nd CH · Interrupt with i8 from 2nd block · Whiffs vs SSR, SWR from 2nd block"
     },
     {
       "id": "Bob-2+4",
@@ -259,7 +259,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break 1 or 2 * Swaps sides on successful throw </div>"
+      "notes": "Floor Break · Throw break 1 or 2 · Swaps sides on successful throw"
     },
     {
       "id": "Bob-3",
@@ -275,7 +275,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-3,1",
@@ -291,7 +291,7 @@
       "damage": ",11",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Move cannot be interrupted </div>"
+      "notes": "Combo from 1st hit · Move cannot be interrupted"
     },
     {
       "id": "Bob-3,1,1",
@@ -307,7 +307,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd CH with 10F delay * Move cannot be interrupted * Move can be delayed by 9F * Input can be delayed by 10F </div>"
+      "notes": "Spike · Combo from 2nd CH with 10F delay · Move cannot be interrupted · Move can be delayed by 9F · Input can be delayed by 10F"
     },
     {
       "id": "Bob-3,2",
@@ -323,7 +323,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with no delay * Combo from 1st CH with 7F delay * Interrupt with i3 from 1st block * Instant Tornado on CH * Move can be delayed by 9F </div>"
+      "notes": "Balcony Break · Tornado · Combo from 1st hit with no delay · Combo from 1st CH with 7F delay · Interrupt with i3 from 1st block · Instant Tornado on CH · Move can be delayed by 9F"
     },
     {
       "id": "Bob-3,3",
@@ -339,7 +339,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH * Interrupt with i6 from 1st block </div>"
+      "notes": "Balcony Break · Combo from 1st CH · Interrupt with i6 from 1st block"
     },
     {
       "id": "Bob-3+4",
@@ -355,7 +355,7 @@
       "damage": "14, 14",
       "guard": "M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-3+4,4",
@@ -371,7 +371,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Interrupt with i8 from 1st block * Whiffs vs SS, SW from 1st block * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Spike · Interrupt with i8 from 1st block · Whiffs vs SS, SW from 1st block · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Bob-3+4,4,2",
@@ -387,7 +387,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Spike combo from 2nd hit (-4a (-16)) * Move cannot be interrupted * 20f timestop on hit </div>"
+      "notes": "Balcony Break · Spike combo from 2nd hit (-4a (-16)) · Move cannot be interrupted · 20f timestop on hit"
     },
     {
       "id": "Bob-4",
@@ -403,7 +403,7 @@
       "damage": "15",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-4,3",
@@ -419,7 +419,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2F delay * Airborne combo from 1st CH with 2F delay (+21a (+14)) * Interrupt with i1 from 1st block * Move cannot be delayed * Input can be delayed by 2F </div>"
+      "notes": "Combo from 1st hit with 2F delay · Airborne combo from 1st CH with 2F delay (+21a (+14)) · Interrupt with i1 from 1st block · Move cannot be delayed · Input can be delayed by 2F"
     },
     {
       "id": "Bob-4,3,4",
@@ -435,7 +435,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd CH with 6F delay * Airborne combo from 1st CH (-7d) * Interrupt with i6 from 1st block </div>"
+      "notes": "Spike · Combo from 2nd CH with 6F delay · Airborne combo from 1st CH (-7d) · Interrupt with i6 from 1st block"
     },
     {
       "id": "Bob-4,4",
@@ -451,7 +451,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Airborne combo from 1st CH with 2F delay (-7d) * Interrupt with i14 from 1st block * Whiffs vs SS, SW from 1st block </div>"
+      "notes": "Spike · Airborne combo from 1st CH with 2F delay (-7d) · Interrupt with i14 from 1st block · Whiffs vs SS, SW from 1st block"
     },
     {
       "id": "Bob-b+1",
@@ -467,7 +467,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Elbow · Spike"
     },
     {
       "id": "Bob-b+1+2",
@@ -483,7 +483,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> </div>"
+      "notes": "Spike · Head"
     },
     {
       "id": "Bob-b+1,2",
@@ -499,7 +499,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Jails attack inputs from 1st block (cannot CH) </div>"
+      "notes": "Combo from 1st hit · Jails attack inputs from 1st block (cannot CH)"
     },
     {
       "id": "Bob-b+1+2,1",
@@ -515,7 +515,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 8F delay * Interrupt with i5 from 1st block * Move can be delayed by 9F </div>"
+      "notes": "Combo from 1st CH with 8F delay · Interrupt with i5 from 1st block · Move can be delayed by 9F"
     },
     {
       "id": "Bob-b+1+2,1,2",
@@ -531,7 +531,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 2nd block with 9F delay * Combo from 1st CH or 2nd hit with 20F delay * 20F timestop on hit * Move can be delayed by 12F * Input can be delayed by 20F </div>"
+      "notes": "Balcony Break · Jail from 2nd block with 9F delay · Combo from 1st CH or 2nd hit with 20F delay · 20F timestop on hit · Move can be delayed by 12F · Input can be delayed by 20F"
     },
     {
       "id": "Bob-b+1+3",
@@ -547,7 +547,7 @@
       "damage": "[10],20 (25)",
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> (Perfect) * Parries high and mid punches * Attack performed on successful parry * Shift to Steak and Fries (FC.db+1+2) on successful parry ** Input 3 during frames 26 to 29 of 2nd hit to power up (+5 damage) </div>"
+      "notes": "Balcony Break · (Perfect) · Parries high and mid punches · Attack performed on successful parry · Shift to Steak and Fries (FC.db+1+2) on successful parry ** Input 3 during frames 26 to 29 of 2nd hit to power up (+5 damage)"
     },
     {
       "id": "Bob-b+2",
@@ -563,7 +563,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-b+2,1",
@@ -579,7 +579,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 1F delay * Transition to BAL r27 with F on hit (+12g) ** FC r50 transition with no input (Cannot block i11 moves) * Interrupt with i5 from 1st block * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Elbow · Spike · Combo from 1st hit with 1F delay · Transition to BAL r27 with F on hit (+12g) ** FC r50 transition with no input (Cannot block i11 moves) · Interrupt with i5 from 1st block · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Bob-b+2,2",
@@ -595,7 +595,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4F delay * Move cannot be interrupted * Move can be delayed by 3F * Input can be delayed by 4F </div>"
+      "notes": "Combo from 1st hit with 4F delay · Move cannot be interrupted · Move can be delayed by 3F · Input can be delayed by 4F"
     },
     {
       "id": "Bob-b+2,2,4",
@@ -611,7 +611,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combos from 2nd CH with 8F delay * Interrupt with i2 from 2nd block * Move can be delayed by 10F </div>"
+      "notes": "Knee · Combos from 2nd CH with 8F delay · Interrupt with i2 from 2nd block · Move can be delayed by 10F"
     },
     {
       "id": "Bob-b+2,2,4,4",
@@ -627,7 +627,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH or 3rd hit with 3F delay * Interrupt with i3 from 3rd block </div>"
+      "notes": "Balcony Break · Combo from 2nd CH or 3rd hit with 3F delay · Interrupt with i3 from 3rd block"
     },
     {
       "id": "Bob-b+3",
@@ -643,7 +643,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 3F faster on hit (t50 r32) </div>"
+      "notes": "Recovers 3F faster on hit (t50 r32)"
     },
     {
       "id": "Bob-b+3+4",
@@ -659,7 +659,7 @@
       "damage": "26",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Hip * 20F timestop on hit * 5 chip damage on block </div>"
+      "notes": "Balcony Break · Hip · 20F timestop on hit · 5 chip damage on block"
     },
     {
       "id": "Bob-b+4",
@@ -675,7 +675,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> </div>"
+      "notes": "Knee"
     },
     {
       "id": "Bob-b+4,3",
@@ -691,7 +691,7 @@
       "damage": ",16,20 (24)",
       "guard": ",m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st CH * Interrupt with i12 from 1st block * Whiffs vs SSR, SWR from 1st block * Transition to BAL r24 with F (-1/+25a (+8)) ** FC r47 transition with no input (Cannot block i24 moves on block transition) * Input 3 during frames 30~33 to power up (+4 damage) </div>"
+      "notes": "Balcony Break · Tornado · Combo from 1st CH · Interrupt with i12 from 1st block · Whiffs vs SSR, SWR from 1st block · Transition to BAL r24 with F (-1/+25a (+8)) ** FC r47 transition with no input (Cannot block i24 moves on block transition) · Input 3 during frames 30~33 to power up (+4 damage)"
     },
     {
       "id": "Bob-b+4,4",
@@ -707,7 +707,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i3 from 1st block * 4 chip damage on block </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i3 from 1st block · 4 chip damage on block"
     },
     {
       "id": "Bob-Back Throw",
@@ -723,7 +723,7 @@
       "damage": "50 (60)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable * Can fully wall splat (60 damage) * Opponent recovers FDFA </div>"
+      "notes": "Unbreakable · Can fully wall splat (60 damage) · Opponent recovers FDFA"
     },
     {
       "id": "Bob-(back to wall).b,b,UB",
@@ -755,7 +755,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-BAL.1,2",
@@ -771,7 +771,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8F delay * Move cannot be interrupted (crouch assist bufferable) </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Combo from 1st hit with 8F delay · Move cannot be interrupted (crouch assist bufferable)"
     },
     {
       "id": "Bob-BAL.1,H.4",
@@ -787,7 +787,7 @@
       "damage": ",11,20 (14)",
       "guard": ",m,m (t)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> +17a from 3rd hit * Shift to attack throw r86 on front hit * Combo from 1st hit with 8F delay * 25dmg with scaling from 2nd hit * Move cannot be interrupted * +22a (-13) on back hit * Consumes 240F of remaining Heat Time </div>"
+      "notes": "Floor Break · Balcony Break · +17a from 3rd hit · Shift to attack throw r86 on front hit · Combo from 1st hit with 8F delay · 25dmg with scaling from 2nd hit · Move cannot be interrupted · +22a (-13) on back hit · Consumes 240F of remaining Heat Time"
     },
     {
       "id": "Bob-BAL.2",
@@ -803,7 +803,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> </div>"
+      "notes": "Balcony Break · Homing · Strong Aerial Tailspin"
     },
     {
       "id": "Bob-BAL.3",
@@ -819,7 +819,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Balcony Break · Tornado"
     },
     {
       "id": "Bob-BAL.3+4",
@@ -835,7 +835,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Hip </div>"
+      "notes": "Floor Break · Hip"
     },
     {
       "id": "Bob-BAL.4",
@@ -851,7 +851,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to FC r32 on CH * Side switch on CH * 4f timestop on CH </div>"
+      "notes": "Transition to FC r32 on CH · Side switch on CH · 4f timestop on CH"
     },
     {
       "id": "Bob-b,B+1+4",
@@ -867,7 +867,7 @@
       "damage": "60",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 20f timestop on hit * Cancel to r47 FC with DB at frame 42 </div>"
+      "notes": "Spike · 20f timestop on hit · Cancel to r47 FC with DB at frame 42"
     },
     {
       "id": "Bob-b,B+1+4,2",
@@ -883,7 +883,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * i57~58 actual startup * Input 2 at frame 42 </div>"
+      "notes": "Balcony Break · Spike · i57~58 actual startup · Input 2 at frame 42"
     },
     {
       "id": "Bob-b,B+2+3",
@@ -899,7 +899,7 @@
       "damage": "25",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> </div>"
+      "notes": "Strong Aerial Tailspin"
     },
     {
       "id": "Bob-BT.d+2",
@@ -915,7 +915,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4f timestop on CH * Crumple stun +13F on CH </div>"
+      "notes": "Balcony Break · 4f timestop on CH · Crumple stun +13F on CH"
     },
     {
       "id": "Bob-d+1",
@@ -931,7 +931,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Recovers 4F faster on hit or block (t46 r27) </div>"
+      "notes": "Spike · Recovers 4F faster on hit or block (t46 r27)"
     },
     {
       "id": "Bob-d+1+2",
@@ -947,7 +947,7 @@
       "damage": "6,6",
       "guard": "h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-d+1+2,2",
@@ -963,7 +963,7 @@
       "damage": ",6",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit"
     },
     {
       "id": "Bob-d+1+2,2,1",
@@ -979,7 +979,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 4th hit with 9F delay * Transition to Ki Charge r53 with U on hit (-1d) * Move cannot be delayed * Input can be delayed by 9F </div>"
+      "notes": "Jail from 1st block · Combo from 4th hit with 9F delay · Transition to Ki Charge r53 with U on hit (-1d) · Move cannot be delayed · Input can be delayed by 9F"
     },
     {
       "id": "Bob-d+2",
@@ -995,7 +995,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-d+2,1",
@@ -1011,7 +1011,7 @@
       "damage": ",11",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 2F delay * Combo from 1st hit with 2F delay * Move can be delayed by 1F * Input can be delayed by 2F </div>"
+      "notes": "Jail from 1st block with 2F delay · Combo from 1st hit with 2F delay · Move can be delayed by 1F · Input can be delayed by 2F"
     },
     {
       "id": "Bob-d+2,1,2",
@@ -1027,7 +1027,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i3 from 1st block * Move can be delayed by 10F </div>"
+      "notes": "Interrupt with i3 from 1st block · Move can be delayed by 10F"
     },
     {
       "id": "Bob-d+2,1,2,2",
@@ -1043,7 +1043,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 3rd hit with 4F delay * Interrupt with i6 from 3rd block * Whiffs vs SSL, SWL from 3rd block * 20f timestop on hit * Move can be delayed by 10F </div>"
+      "notes": "Balcony Break · Combo from 3rd hit with 4F delay · Interrupt with i6 from 3rd block · Whiffs vs SSL, SWL from 3rd block · 20f timestop on hit · Move can be delayed by 10F"
     },
     {
       "id": "Bob-d+2,3",
@@ -1059,7 +1059,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Interrupt with i21 from 1st block * Interrupt with i10 from 1st hit * Whiffs vs SS, SW from 1st block * 4f timestop on CH * Crumple stun on CH * Move can be delayed by 2F </div>"
+      "notes": "Knee · Interrupt with i21 from 1st block · Interrupt with i10 from 1st hit · Whiffs vs SS, SW from 1st block · 4f timestop on CH · Crumple stun on CH · Move can be delayed by 2F"
     },
     {
       "id": "Bob-d+2,4",
@@ -1075,7 +1075,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block with 2F delay * Combo from 1st hit with 2F delay </div>"
+      "notes": "Balcony Break · Jail from 1st block with 2F delay · Combo from 1st hit with 2F delay"
     },
     {
       "id": "Bob-d+3",
@@ -1091,7 +1091,7 @@
       "damage": "12",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -7c on crouching hit </div>"
+      "notes": "-7c on crouching hit"
     },
     {
       "id": "Bob-d+3+4",
@@ -1107,7 +1107,7 @@
       "damage": "12,14",
       "guard": "M,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Slight jab evasion especially at range (frames 6 to 9?) * +3~+5 on second hit </div>"
+      "notes": "Slight jab evasion especially at range (frames 6 to 9?) · +3~+5 on second hit"
     },
     {
       "id": "Bob-d+3,4",
@@ -1123,7 +1123,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 4F delay </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 4F delay"
     },
     {
       "id": "Bob-d+4",
@@ -1139,7 +1139,7 @@
       "damage": "11",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -1c on crouching hit </div>"
+      "notes": "-1c on crouching hit"
     },
     {
       "id": "Bob-d+4,3",
@@ -1155,7 +1155,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i3 from 1st block </div>"
+      "notes": "Combo from 1st CH · Interrupt with i3 from 1st block"
     },
     {
       "id": "Bob-d+4,3,4",
@@ -1171,7 +1171,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH or 2nd hit * Move cannot be interrupted </div>"
+      "notes": "Balcony Break · Combo from 1st CH or 2nd hit · Move cannot be interrupted"
     },
     {
       "id": "Bob-db+1",
@@ -1187,7 +1187,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Bob-db+1+2",
@@ -1203,7 +1203,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Strong jab evasion (frames 5 to 13?) </div>"
+      "notes": "Strong jab evasion (frames 5 to 13?)"
     },
     {
       "id": "Bob-db+2",
@@ -1219,7 +1219,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Slight jab evasion especially with pushback or after certain hit reactions (stomach stuns? frames 3 to 7?) </div>"
+      "notes": "Slight jab evasion especially with pushback or after certain hit reactions (stomach stuns? frames 3 to 7?)"
     },
     {
       "id": "Bob-db+3",
@@ -1235,7 +1235,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-db+3+4",
@@ -1251,7 +1251,7 @@
       "damage": "10",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Stagger low </div>"
+      "notes": "Stagger low"
     },
     {
       "id": "Bob-db+3+4,4",
@@ -1267,7 +1267,7 @@
       "damage": ",18",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit * -9c if only the second hit connects </div>"
+      "notes": "Spike · Combo from 1st hit · -9c if only the second hit connects"
     },
     {
       "id": "Bob-db+4",
@@ -1283,7 +1283,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -1c on crouching hit </div>"
+      "notes": "-1c on crouching hit"
     },
     {
       "id": "Bob-db+4,4",
@@ -1299,7 +1299,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st CH * Interrupt with i6 from 1st block * Whiffs vs SSR, SWR from 1st block </div>"
+      "notes": "Spike · Combo from 1st CH · Interrupt with i6 from 1st block · Whiffs vs SSR, SWR from 1st block"
     },
     {
       "id": "Bob-db+4,4,3",
@@ -1315,7 +1315,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 2nd block * Combo from 2nd CH with 6F delay * Duckable * Move cannot be delayed * Input can be delayed by 6F </div>"
+      "notes": "Jails from 2nd block · Combo from 2nd CH with 6F delay · Duckable · Move cannot be delayed · Input can be delayed by 6F"
     },
     {
       "id": "Bob-db+4,4,3,3",
@@ -1331,7 +1331,7 @@
       "damage": ",18",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 3rd CH * Interrupt with i10 from 3rd block </div>"
+      "notes": "Spike · Combo from 3rd CH · Interrupt with i10 from 3rd block"
     },
     {
       "id": "Bob-df+1",
@@ -1347,7 +1347,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-df+1,2",
@@ -1363,7 +1363,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Jail from 1st block with 1F delay * Combo from 1st hit with 3F delay * Combo from 1st CH with 8F delay * Move can be delayed by 10F * Input can be delayed by 11F </div>"
+      "notes": "Elbow · Jail from 1st block with 1F delay · Combo from 1st hit with 3F delay · Combo from 1st CH with 8F delay · Move can be delayed by 10F · Input can be delayed by 11F"
     },
     {
       "id": "Bob-df+1,d+1",
@@ -1379,7 +1379,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st CH with 1F delay * Interrupt with i6 from 1st block * Recovers 4F faster on hit (t72 r32) * Move can be delayed by 7F * Input can be delayed by 8F </div>"
+      "notes": "Elbow · Spike · Combo from 1st CH with 1F delay · Interrupt with i6 from 1st block · Recovers 4F faster on hit (t72 r32) · Move can be delayed by 7F · Input can be delayed by 8F"
     },
     {
       "id": "Bob-df+2",
@@ -1395,7 +1395,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Slight jab evasion (frames 8 to 10?) </div>"
+      "notes": "Slight jab evasion (frames 8 to 10?)"
     },
     {
       "id": "Bob-df+3",
@@ -1411,7 +1411,7 @@
       "damage": "19",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Instant Tornado on CH * Recovers 2F faster on hit (t50 r30) </div>"
+      "notes": "Balcony Break · Tornado · Instant Tornado on CH · Recovers 2F faster on hit (t50 r30)"
     },
     {
       "id": "Bob-df+4",
@@ -1427,7 +1427,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-df+4,3",
@@ -1443,7 +1443,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 3F delay * Interrupt with i2 from 1st block * Transition to BAL r20 with F (+12g/+0) ** FC r37 transition with no input (Cannot block i17 moves when transitioning on block) * Move can be delayed by 2F * Input can be delayed by 3F </div>"
+      "notes": "Combo from 1st hit with 3F delay · Interrupt with i2 from 1st block · Transition to BAL r20 with F (+12g/+0) ** FC r37 transition with no input (Cannot block i17 moves when transitioning on block) · Move can be delayed by 2F · Input can be delayed by 3F"
     },
     {
       "id": "Bob-df+4,4",
@@ -1459,7 +1459,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st hit with 3F delay * Interrupt with i7 from 1st block * Whiffs vs SSR from 1st block (inconsistent; more consistent when using sidestep stance moves) * Move can be delayed by 2F * Input can be delayed by 3F </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Knee · Combo from 1st hit with 3F delay · Interrupt with i7 from 1st block · Whiffs vs SSR from 1st block (inconsistent; more consistent when using sidestep stance moves) · Move can be delayed by 2F · Input can be delayed by 3F"
     },
     {
       "id": "Bob-f+1+2",
@@ -1475,7 +1475,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Body slam * 9 chip damage and -9 on block after attack absorption * Recovers 1F faster on hit (t49 r32) </div>"
+      "notes": "Balcony Break · Body slam · 9 chip damage and -9 on block after attack absorption · Recovers 1F faster on hit (t49 r32)"
     },
     {
       "id": "Bob-f+2",
@@ -1491,7 +1491,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-f+2,3",
@@ -1507,7 +1507,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jails from 1st block with 6F delay * Combo from 1st hit with 10F delay * Move can be delayed by 5F * Input can be delayed by 10F * Recovers 3F faster on hit (t64 r32) </div>"
+      "notes": "Balcony Break · Jails from 1st block with 6F delay · Combo from 1st hit with 10F delay · Move can be delayed by 5F · Input can be delayed by 10F · Recovers 3F faster on hit (t64 r32)"
     },
     {
       "id": "Bob-f+2,H.1+2",
@@ -1523,7 +1523,7 @@
       "damage": ",10,10",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 5F delay * Jail from 1st block with 1F delay * Consumes 270F of remaining Heat Time * Move can be delayed by 4F * Input can be delayed by 5F </div>"
+      "notes": "Combo from 1st hit with 5F delay · Jail from 1st block with 1F delay · Consumes 270F of remaining Heat Time · Move can be delayed by 4F · Input can be delayed by 5F"
     },
     {
       "id": "Bob-f+2,H.1+2,1",
@@ -1539,7 +1539,7 @@
       "damage": ",20 (14)",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Combo from 1st hit * Jail from 3rd block * 14dmg with scaling from prev hit * 20F timestop on hit * +13d from 4th hit (impossible?) </div>"
+      "notes": "Floor Break · Combo from 1st hit · Jail from 3rd block · 14dmg with scaling from prev hit · 20F timestop on hit · +13d from 4th hit (impossible?)"
     },
     {
       "id": "Bob-f+3",
@@ -1555,7 +1555,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Spike"
     },
     {
       "id": "Bob-f+3+4",
@@ -1571,7 +1571,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BAL * Transition to FC r48 with no input * Stance moves can be delayed by 18F * Cannot block in stance </div>"
+      "notes": "Transition to BAL · Transition to FC r48 with no input · Stance moves can be delayed by 18F · Cannot block in stance"
     },
     {
       "id": "Bob-f+3,4",
@@ -1587,7 +1587,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 6F delay * Interrupt with i11 from 1st block * Interrupt with i5 from 1st hit * Whiffs vs SS, SW from 1st block * Whiffs vs SSR from 1st hit * 4f timestop on CH * Move cannot be delayed * Input can be delayed by 6F </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 6F delay · Interrupt with i11 from 1st block · Interrupt with i5 from 1st hit · Whiffs vs SS, SW from 1st block · Whiffs vs SSR from 1st hit · 4f timestop on CH · Move cannot be delayed · Input can be delayed by 6F"
     },
     {
       "id": "Bob-f+4",
@@ -1603,7 +1603,7 @@
       "damage": "20 (38)",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Shift to 14dmg throw on CH from the front </div>"
+      "notes": "Homing · Shift to 14dmg throw on CH from the front"
     },
     {
       "id": "Bob-FC.db+1+2",
@@ -1619,7 +1619,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 </div>"
+      "notes": "Throw break: 1+2"
     },
     {
       "id": "Bob-FC.db+1+2:3",
@@ -1635,7 +1635,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw break: 1+2 * Input 3 during frames 26 to 29 of 2nd hit </div>"
+      "notes": "Balcony Break · Throw break: 1+2 · Input 3 during frames 26 to 29 of 2nd hit"
     },
     {
       "id": "Bob-FC.df+2",
@@ -1651,7 +1651,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +3c on crouching hit </div>"
+      "notes": "+3c on crouching hit"
     },
     {
       "id": "Bob-FC.df+2,1",
@@ -1667,7 +1667,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i1 from 1st block * +4c on crouching hit </div>"
+      "notes": "Combo from 1st hit · Interrupt with i1 from 1st block · +4c on crouching hit"
     },
     {
       "id": "Bob-FC.df+2,1,1+2",
@@ -1683,7 +1683,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 4F delay * Interrupt with i6 from 1st block * Move can be delayed by 9F </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 4F delay · Interrupt with i6 from 1st block · Move can be delayed by 9F"
     },
     {
       "id": "Bob-FC.df+4",
@@ -1699,7 +1699,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-f,F+2",
@@ -1715,7 +1715,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break"
     },
     {
       "id": "Bob-f,F+3",
@@ -1731,7 +1731,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Transition to CD r26 with DF (+2/+40a) * Has good left sidestep tracking </div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · Transition to CD r26 with DF (+2/+40a) · Has good left sidestep tracking"
     },
     {
       "id": "Bob-f,F+4",
@@ -1747,7 +1747,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * +2c on crouching hit </div>"
+      "notes": "Homing · +2c on crouching hit"
     },
     {
       "id": "Bob-f,F+4,4",
@@ -1763,7 +1763,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Available on hit or block only * Input cannot be delayed </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Available on hit or block only · Input cannot be delayed"
     },
     {
       "id": "Bob-f,f,F+3",
@@ -1779,7 +1779,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block </div>"
+      "notes": "Balcony Break · 9 chip damage on block"
     },
     {
       "id": "Bob-f,f,F+3+4",
@@ -1795,7 +1795,7 @@
       "damage": "27",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech back roll on hit * 5 chip damage on block </div>"
+      "notes": "Balcony Break · Forces tech back roll on hit · 5 chip damage on block"
     },
     {
       "id": "Bob-f,n,d,df",
@@ -1811,7 +1811,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot be buffered * Stance moves can be buffered out of heat dash * Recovers in FC at frame 20 * Cancel to SS with u * Cancel to standing block with b from frames 1 to 9</div>"
+      "notes": "Cannot be buffered · Stance moves can be buffered out of heat dash · Recovers in FC at frame 20 · Cancel to SS with u · Cancel to standing block with b from frames 1 to 9"
     },
     {
       "id": "Bob-f,n,d,df+1",
@@ -1827,7 +1827,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Instant Tornado on hit * Can also be performed with f,n,df#1 (i15+) * 4 chip damage on block * Recovers 2F faster on hit or block (t36 r22) </div>"
+      "notes": "Balcony Break · Instant Tornado on hit · Can also be performed with f,n,df#1 (i15+) · 4 chip damage on block · Recovers 2F faster on hit or block (t36 r22)"
     },
     {
       "id": "Bob-f,n,d,df+1+2",
@@ -1843,7 +1843,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Can be charged to power up * i28 latest uncharged startup with max charge delay </div>"
+      "notes": "Balcony Break · Can be charged to power up · i28 latest uncharged startup with max charge delay"
     },
     {
       "id": "Bob-f,n,d,df+1+2*",
@@ -1859,7 +1859,7 @@
       "damage": "33",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Charge for 23-28F * 6 chip damage on block </div>"
+      "notes": "Balcony Break · Charge for 23-28F · 6 chip damage on block"
     },
     {
       "id": "Bob-f,n,d,df+2",
@@ -1875,7 +1875,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Parryable * Recovers 5F faster on hit (t60 r43) </div>"
+      "notes": "Tornado · Parryable · Recovers 5F faster on hit (t60 r43)"
     },
     {
       "id": "Bob-f,n,d,df+3",
@@ -1891,7 +1891,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> </div>"
+      "notes": "Knee"
     },
     {
       "id": "Bob-f,n,d,df+3,2",
@@ -1907,7 +1907,7 @@
       "damage": ",27 (18)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> (airborne) * Airborne combo from 1st hit (+24d (-11)) * Jails attack inputs from 1st block (crouch assist bufferable) * Transition to FC r30 with D (+3/+19a/+25a (-10)) * Duckable * 5 chip damage on block </div>"
+      "notes": "Balcony Break · Spike · (airborne) · Airborne combo from 1st hit (+24d (-11)) · Jails attack inputs from 1st block (crouch assist bufferable) · Transition to FC r30 with D (+3/+19a/+25a (-10)) · Duckable · 5 chip damage on block"
     },
     {
       "id": "Bob-f,n,d,df+3,4",
@@ -1923,7 +1923,7 @@
       "damage": ",30 (21)",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i1 from 1st block * 20f timestop on hit </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i1 from 1st block · 20f timestop on hit"
     },
     {
       "id": "Bob-f,n,d,DF+4",
@@ -1939,7 +1939,7 @@
       "damage": "16",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Stagger low </div>"
+      "notes": "Stagger low"
     },
     {
       "id": "Bob-f,n,d,DF+4,1+2",
@@ -1955,7 +1955,7 @@
       "damage": ",25 (17)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Airborne combo from 1st hit (+7a (+6)) </div>"
+      "notes": "Balcony Break · Airborne combo from 1st hit (+7a (+6))"
     },
     {
       "id": "Bob-H.2+3",
@@ -1971,7 +1971,7 @@
       "damage": "14,20 (50)",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to attack throw on hit (50dmg) * +10a (-7) on 2nd hit * Just frame input (H.2+3:3:4) for 5-10 total damage ** Input 3 during frames 53~55, input 4 during frames 94~96 </div>"
+      "notes": "Heat Smash · Reversal Break · Balcony Break · Transition to attack throw on hit (50dmg) · +10a (-7) on 2nd hit · Just frame input (H.2+3:3:4) for 5-10 total damage ** Input 3 during frames 53~55, input 4 during frames 94~96"
     },
     {
       "id": "Bob-H.df+3+4",
@@ -1987,7 +1987,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BAL r29 on hit ** FC r52 transition with no input (Cannot block i16 moves) * Consumes 300F of remaining Heat Time </div>"
+      "notes": "Transition to BAL r29 on hit ** FC r52 transition with no input (Cannot block i16 moves) · Consumes 300F of remaining Heat Time"
     },
     {
       "id": "Bob-hFC.1",
@@ -2003,7 +2003,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Bob-hFC.2",
@@ -2019,7 +2019,7 @@
       "damage": "8",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +7c on crouching hit </div>"
+      "notes": "+7c on crouching hit"
     },
     {
       "id": "Bob-hFC.3",
@@ -2051,7 +2051,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Bob-Left Throw",
@@ -2067,7 +2067,7 @@
       "damage": "40 (45)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Can fully wall splat (45 damage) * Opponent recovers FDFA </div>"
+      "notes": "Throw break: 1 · Can fully wall splat (45 damage) · Opponent recovers FDFA"
     },
     {
       "id": "Bob-R.df+1+2",
@@ -2083,7 +2083,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Bob-Right Throw",
@@ -2099,7 +2099,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Opponent recovers FUFT </div>"
+      "notes": "Throw break: 1 · Opponent recovers FUFT"
     },
     {
       "id": "Bob-SS.1+2",
@@ -2115,7 +2115,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * i24~25 effective startup (sidestep takes 9f) * Forces tech back roll on hit </div>"
+      "notes": "Balcony Break · i24~25 effective startup (sidestep takes 9f) · Forces tech back roll on hit"
     },
     {
       "id": "Bob-u+1+2",
@@ -2131,7 +2131,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * Slight jab evasion? * Transition to BAL r23 on hit or block with F (+0/+8) * FC r46 transition with no input (Cannot block i23 and i15 moves on block or hit transitions respectively) </div>"
+      "notes": "Head · Slight jab evasion? · Transition to BAL r23 on hit or block with F (+0/+8) · FC r46 transition with no input (Cannot block i23 and i15 moves on block or hit transitions respectively)"
     },
     {
       "id": "Bob-u+1+2,1+2",
@@ -2147,7 +2147,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Body slam * Combo from 1st hit with 13F delay * Interrupt with i7 from 1st block * Move can be delayed by 14F * Input can be delayed by 27F </div>"
+      "notes": "Balcony Break · Body slam · Combo from 1st hit with 13F delay · Interrupt with i7 from 1st block · Move can be delayed by 14F · Input can be delayed by 27F"
     },
     {
       "id": "Bob-u+1+2,4",
@@ -2163,7 +2163,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 13F delay * Interrupt with i7 from 1st block * Move cannot be delayed * Input can be delayed by 13F </div>"
+      "notes": "Tornado · Combo from 1st hit with 13F delay · Interrupt with i7 from 1st block · Move cannot be delayed · Input can be delayed by 13F"
     },
     {
       "id": "Bob-u+3",
@@ -2179,7 +2179,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to BAL r23 with F (+7/+12g/+16c) ** FC r49 transition with no input (Cannot block i16 and i11 moves after block and hit transitions respectively) </div>"
+      "notes": "Spike · Transition to BAL r23 with F (+7/+12g/+16c) ** FC r49 transition with no input (Cannot block i16 and i11 moves after block and hit transitions respectively)"
     },
     {
       "id": "Bob-u+3+4",
@@ -2195,7 +2195,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 4 chip damage on block </div>"
+      "notes": "Spike · 4 chip damage on block"
     },
     {
       "id": "Bob-ub+1",
@@ -2211,7 +2211,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Backswing blow * Recovers 6F faster on hit (t56 r30) </div>"
+      "notes": "Balcony Break · Backswing blow · Recovers 6F faster on hit (t56 r30)"
     },
     {
       "id": "Bob-ub+3+4",
@@ -2227,7 +2227,7 @@
       "damage": "6,6",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Slight jab evasion especially from crouching (frames 3 to 12?) </div>"
+      "notes": "Slight jab evasion especially from crouching (frames 3 to 12?)"
     },
     {
       "id": "Bob-ub+3+4,4",
@@ -2243,7 +2243,7 @@
       "damage": ",23 (16)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Airborne combo from 1st hit (+21a (+14)) * Interrupt with i6 from 1st block </div>"
+      "notes": "Balcony Break · Airborne combo from 1st hit (+21a (+14)) · Interrupt with i6 from 1st block"
     },
     {
       "id": "Bob-ub+4",
@@ -2259,7 +2259,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BAL r51 with F at frame 38 </div>"
+      "notes": "Transition to BAL r51 with F at frame 38"
     },
     {
       "id": "Bob-ub+4,1",
@@ -2275,7 +2275,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * i28~30 effective startup (ub+4 takes 17 frames) * 20f timestop on hit </div>"
+      "notes": "Balcony Break · i28~30 effective startup (ub+4 takes 17 frames) · 20f timestop on hit"
     },
     {
       "id": "Bob-uf+1",
@@ -2291,7 +2291,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Has good right sidestep tracking </div>"
+      "notes": "Has good right sidestep tracking"
     },
     {
       "id": "Bob-uf+1+2",
@@ -2307,7 +2307,7 @@
       "damage": "40 (45)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Opponent recovers FDFA * 45 damage on wall splat * Swaps sides on throw break </div>"
+      "notes": "Throw break: 1+2 · Opponent recovers FDFA · 45 damage on wall splat · Swaps sides on throw break"
     },
     {
       "id": "Bob-uf+1,2",
@@ -2323,7 +2323,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 6F delay * Interrupt with i1 from 1st block * Move can be delayed by 5F * Input can be delayed by 6F </div>"
+      "notes": "Combo from 1st hit with 6F delay · Interrupt with i1 from 1st block · Move can be delayed by 5F · Input can be delayed by 6F"
     },
     {
       "id": "Bob-uf+1,2,H.2",
@@ -2339,7 +2339,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i8 from 2nd block * Whiffs vs SSL, SWL from 2nd block * Consumes 300F of remaining Heat Time * 20F timestop on hit * Input cannot be delayed </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i8 from 2nd block · Whiffs vs SSL, SWL from 2nd block · Consumes 300F of remaining Heat Time · 20F timestop on hit · Input cannot be delayed"
     },
     {
       "id": "Bob-uf+3",
@@ -2355,7 +2355,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 2F faster on hit (t51 r31) </div>"
+      "notes": "Recovers 2F faster on hit (t51 r31)"
     },
     {
       "id": "Bob-uf+3+4",
@@ -2371,7 +2371,7 @@
       "damage": "10,12",
       "guard": "L,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-uf+3+4,4",
@@ -2387,7 +2387,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * Combo from 2nd CH * Jails attack inputs from 2nd block * Move cannot be interrupted from 1st hit * Duckable </div>"
+      "notes": "Balcony Break · Strong Aerial Tailspin · Combo from 2nd CH · Jails attack inputs from 2nd block · Move cannot be interrupted from 1st hit · Duckable"
     },
     {
       "id": "Bob-uf+4",
@@ -2403,7 +2403,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Spike"
     },
     {
       "id": "Bob-uf,n,4",
@@ -2419,7 +2419,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-ws1",
@@ -2435,7 +2435,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Bob-ws1+2",
@@ -2451,7 +2451,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-ws1,2",
@@ -2467,7 +2467,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 6F delay * Interrupt with i4 from 1st block * 20f timestop on hit * 4 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Elbow · Combo from 1st hit with 6F delay · Interrupt with i4 from 1st block · 20f timestop on hit · 4 chip damage on block"
     },
     {
       "id": "Bob-ws1,3",
@@ -2483,7 +2483,7 @@
       "damage": ",25",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Hip * Combo from 1st hit * Interrupt with i5 from 1st block </div>"
+      "notes": "Balcony Break · Hip · Combo from 1st hit · Interrupt with i5 from 1st block"
     },
     {
       "id": "Bob-ws2",
@@ -2499,7 +2499,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Bob-ws2,1",
@@ -2515,7 +2515,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 2F delay * Interrupt with i8 from 1st block * Whiffs vs SSL, SWL from 1st block </div>"
+      "notes": "Tornado · Combo from 1st hit with 2F delay · Interrupt with i8 from 1st block · Whiffs vs SSL, SWL from 1st block"
     },
     {
       "id": "Bob-ws2,2",
@@ -2531,7 +2531,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Interrupt with i7 from 1st block * Move can be delayed by 10F * Input can be delayed by 14F </div>"
+      "notes": "Combo from 1st hit with 7F delay · Interrupt with i7 from 1st block · Move can be delayed by 10F · Input can be delayed by 14F"
     },
     {
       "id": "Bob-ws3",
@@ -2547,7 +2547,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> </div>"
+      "notes": "Balcony Break · Homing"
     },
     {
       "id": "Bob-ws3,3+4",
@@ -2563,7 +2563,7 @@
       "damage": ",28 (19)",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Airborne combo from 1st hit (-8d) * Interrupt with i8 from 1st block </div>"
+      "notes": "Spike · Airborne combo from 1st hit (-8d) · Interrupt with i8 from 1st block"
     },
     {
       "id": "Bob-ws4",
@@ -2579,7 +2579,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     }
   ]
 }

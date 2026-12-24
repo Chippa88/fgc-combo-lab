@@ -35,7 +35,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Move can be delayed by 1f * Input can be delayed by 2f * Interrupt with i7 from 1st block * Transition to standing with B (t64 r28) * Restores 2 health and 2 recoverable on hit * Gain 6 Kazama Essence on normal hit and 5 on airborne hit </div>"
+      "notes": "Move can be delayed by 1f · Input can be delayed by 2f · Interrupt with i7 from 1st block · Transition to standing with B (t64 r28) · Restores 2 health and 2 recoverable on hit · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-1+2",
@@ -51,7 +51,7 @@
       "damage": "26",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * Gain 10 Kazama Essence on Heat activation </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +43d (+35) · Gain 10 Kazama Essence on Heat activation"
     },
     {
       "id": "Jun-1,2",
@@ -67,7 +67,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st attack with 2f delay * Combo from 1st hit with 2f delay * Transition to r16 SS with u_d (+1/-13, +10g/-4?) ** r16 when attacking in SS stance ** r30? when exiting SS stance </div>"
+      "notes": "Jail from 1st attack with 2f delay · Combo from 1st hit with 2f delay · Transition to r16 SS with u_d (+1/-13, +10g/-4?) ** r16 when attacking in SS stance ** r30? when exiting SS stance"
     },
     {
       "id": "Jun-1,2,2",
@@ -83,7 +83,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Combo from 2nd hit with 9F delay * Jails attack inputs with 1F delay (crouch assist bufferable) * Duckable * Restores 2 health on hit * Gain 6 Kazama Essence on normal hit and 5 on airborne hit</div>"
+      "notes": "Homing · Combo from 2nd hit with 9F delay · Jails attack inputs with 1F delay (crouch assist bufferable) · Duckable · Restores 2 health on hit · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-1+2+3+4",
@@ -99,7 +99,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can't block for 5 seconds * CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' * 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' * Attacks taken will be CH for 5 seconds </div>"
+      "notes": "Can't block for 5 seconds · CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' · 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' · Attacks taken will be CH for 5 seconds"
     },
     {
       "id": "Jun-1,2,4",
@@ -115,7 +115,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +17g on hit and 3 chip damage </div> * Not a true combo on 2nd hit or CH (bug? breaks neutral guard) * Interrupt with i5 from 1st block * Input can be delayed 9f</div>"
+      "notes": "Balcony Break (airborne) · Wall Crush +17g on hit and 3 chip damage · Not a true combo on 2nd hit or CH (bug? breaks neutral guard) · Interrupt with i5 from 1st block · Input can be delayed 9f"
     },
     {
       "id": "Jun-1+3",
@@ -131,7 +131,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2</div>"
+      "notes": "Homing · Throw break 1 or 2"
     },
     {
       "id": "Jun-1,3",
@@ -147,7 +147,7 @@
       "damage": ",12",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 2f delay * Interrupt with i5 from 1st block</div>"
+      "notes": "Combo from 1st CH with 2f delay · Interrupt with i5 from 1st block"
     },
     {
       "id": "Jun-1+4",
@@ -163,7 +163,7 @@
       "damage": "5,8",
       "guard": "SL,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -19 from 1st block * CH advantage listed is for the 2nd hit</div>"
+      "notes": "-19 from 1st block · CH advantage listed is for the 2nd hit"
     },
     {
       "id": "Jun-1+4,2",
@@ -179,7 +179,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Interrupt with i16 from 1st block * Move cannot be interrupted from 2nd block * Whiffs vs SS, SW from 1st block (SSR/SWR more consistent w/ big bodies) </div>"
+      "notes": "Combo from 2nd CH · Interrupt with i16 from 1st block · Move cannot be interrupted from 2nd block · Whiffs vs SS, SW from 1st block (SSR/SWR more consistent w/ big bodies)"
     },
     {
       "id": "Jun-1+4,2,4",
@@ -195,7 +195,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd CH * Interrupt with i4 from 3rd block </div>"
+      "notes": "Combo from 3rd CH · Interrupt with i4 from 3rd block"
     },
     {
       "id": "Jun-1+4,2,d+4",
@@ -211,7 +211,7 @@
       "damage": ",15",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd CH * Interrupt with i4 from 3rd block </div>"
+      "notes": "Combo from 3rd CH · Interrupt with i4 from 3rd block"
     },
     {
       "id": "Jun-1+4,3",
@@ -227,7 +227,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Interrupt with i19 from 1st block * Interrupt with i3 from 2nd block * Whiffs vs SS, SW from 1st block (SSR/SWR more consistent w/ big bodies) </div>"
+      "notes": "Combo from 2nd CH · Interrupt with i19 from 1st block · Interrupt with i3 from 2nd block · Whiffs vs SS, SW from 1st block (SSR/SWR more consistent w/ big bodies)"
     },
     {
       "id": "Jun-1+4,3,1",
@@ -243,7 +243,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i12 from 3rd block * Whiffs vs SWL from 3rd block </div>"
+      "notes": "Interrupt with i12 from 3rd block · Whiffs vs SWL from 3rd block"
     },
     {
       "id": "Jun-1+4,3,4",
@@ -259,7 +259,7 @@
       "damage": ",17",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd CH * Interrupt with i4 from 3rd block </div>"
+      "notes": "Combo from 3rd CH · Interrupt with i4 from 3rd block"
     },
     {
       "id": "Jun-2",
@@ -291,7 +291,7 @@
       "damage": ",9",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 9f delay * Interrupt with i1 from 1st block * Input can be delayed 10f</div>"
+      "notes": "Elbow · Combo from 1st hit with 9f delay · Interrupt with i1 from 1st block · Input can be delayed 10f"
     },
     {
       "id": "Jun-2,1,1+2",
@@ -307,7 +307,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 2nd CH with 9f delay * Interrupt with i6 from 2nd block * Forces tech backroll on hit</div>"
+      "notes": "Balcony Break · Elbow · Combo from 2nd CH with 9f delay · Interrupt with i6 from 2nd block · Forces tech backroll on hit"
     },
     {
       "id": "Jun-2,1,4",
@@ -323,7 +323,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Jail from 2nd block * Combo from 1st hit</div>"
+      "notes": "Knee · Jail from 2nd block · Combo from 1st hit"
     },
     {
       "id": "Jun-2,1,4,1",
@@ -339,7 +339,7 @@
       "damage": ",30",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> (Projectile) * Combo from 3rd CH * Move can be delayed 10f * Interrupt with i10 from 1st block * Whiffs vs SWL from 1st block * 9 chip damage on block * Deals 6 damage to self (4 recoverable) * Unparryable by traditional parries, Asuka, Nina, etc * Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit</div>"
+      "notes": "Balcony Break · Weapon · (Projectile) · Combo from 3rd CH · Move can be delayed 10f · Interrupt with i10 from 1st block · Whiffs vs SWL from 1st block · 9 chip damage on block · Deals 6 damage to self (4 recoverable) · Unparryable by traditional parries, Asuka, Nina, etc · Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
     },
     {
       "id": "Jun-2,1,4,3",
@@ -355,7 +355,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 3rd CH with 5F delay * Interrupt with i5 from 1st block * Input can be delayed 10f</div>"
+      "notes": "Balcony Break · Combo from 3rd CH with 5F delay · Interrupt with i5 from 1st block · Input can be delayed 10f"
     },
     {
       "id": "Jun-2+3",
@@ -371,7 +371,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * Cancel to r45 with b,b on frame 42 * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. * Gain 5 Kazama Essence on Heat Burst activation </div>"
+      "notes": "Heat Burst · Cancel to r45 with b,b on frame 42 · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O. · Gain 5 Kazama Essence on Heat Burst activation"
     },
     {
       "id": "Jun-2+4",
@@ -387,7 +387,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Side switch on hit</div>"
+      "notes": "Homing · Throw break 1 or 2 · Side switch on hit"
     },
     {
       "id": "Jun-3",
@@ -403,7 +403,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Jun-3,1",
@@ -419,7 +419,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 9F delay * Interrupt with i4 from 1st block * Forces tech back roll on hit * Move can be delayed by 6F * Input can be delayed by 9F * Gain 6 Kazama essence on normal hit and 5 on airborne hit </div>"
+      "notes": "Tornado · Balcony Break · Combo from 1st hit with 9F delay · Interrupt with i4 from 1st block · Forces tech back roll on hit · Move can be delayed by 6F · Input can be delayed by 9F · Gain 6 Kazama essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-3+4",
@@ -435,7 +435,7 @@
       "damage": "6,18,20",
       "guard": "m,M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 3rd hit available only as combo from 2nd hit * Transition to r22 FC with D on whiff or block * Deals 12 damage to self (8 recoverable) * Gain 12 Kazama Essence on normal hit and 6 on airborne hit</div>"
+      "notes": "Spike · 3rd hit available only as combo from 2nd hit · Transition to r22 FC with D on whiff or block · Deals 12 damage to self (8 recoverable) · Gain 12 Kazama Essence on normal hit and 6 on airborne hit"
     },
     {
       "id": "Jun-4",
@@ -467,7 +467,7 @@
       "damage": "19",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r39 FC with D on frame 25 * Transition to attack throw on CH, +22 damage, total 44 * Opponent recovers FDFA on CH</div>"
+      "notes": "Cancel to r39 FC with D on frame 25 · Transition to attack throw on CH, +22 damage, total 44 · Opponent recovers FDFA on CH"
     },
     {
       "id": "Jun-b+1+2",
@@ -483,7 +483,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter SS r16 with u_d * r30 when blocking after SS * Cancel to r15 with DB * Stays in stance indefinitely * Restores 3 recoverable health and gain Kazama Essence with each pulse </div>"
+      "notes": "Enter SS r16 with u_d · r30 when blocking after SS · Cancel to r15 with DB · Stays in stance indefinitely · Restores 3 recoverable health and gain Kazama Essence with each pulse"
     },
     {
       "id": "Jun-b+1+3",
@@ -499,7 +499,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries mid or high punches or kicks</div>"
+      "notes": "Parries mid or high punches or kicks"
     },
     {
       "id": "Jun-b+1+3,P",
@@ -515,7 +515,7 @@
       "damage": "25",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Opponent recovers FDFT</div>"
+      "notes": "Opponent recovers FDFT"
     },
     {
       "id": "Jun-b+2",
@@ -547,7 +547,7 @@
       "damage": ",7",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 15F delay * Interrupt with i4 from 1st block * Enter GEN +0 +11g r18 with F * Enter MIA +0 +11g r18 with B * Move can be delayed by 5F * Input can be delayed by 15F</div>"
+      "notes": "Elbow · Combo from 1st hit with 15F delay · Interrupt with i4 from 1st block · Enter GEN +0 +11g r18 with F · Enter MIA +0 +11g r18 with B · Move can be delayed by 5F · Input can be delayed by 15F"
     },
     {
       "id": "Jun-b+2,1,1",
@@ -563,7 +563,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 4f delay * Interrupt with i6 from 2nd block * Move can be delayed 14f</div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 4f delay · Interrupt with i6 from 2nd block · Move can be delayed 14f"
     },
     {
       "id": "Jun-b+2,1,2",
@@ -579,7 +579,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Combo from 2nd CH with 6F delay * Interrupt with i4 from 2nd block * 9 chip damage on block * Deals 12 damage to self (8 recoverable) * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit * Move can be delayed by 14f </div>"
+      "notes": "Tornado · Weapon · Projectile · Combo from 2nd CH with 6F delay · Interrupt with i4 from 2nd block · 9 chip damage on block · Deals 12 damage to self (8 recoverable) · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit · Move can be delayed by 14f"
     },
     {
       "id": "Jun-b+2,1,4",
@@ -595,7 +595,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 6f delay * Interrupt with i4 from 2nd block * Move can be delayed 14f * Forces tech back roll on hit</div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 6f delay · Interrupt with i4 from 2nd block · Move can be delayed 14f · Forces tech back roll on hit"
     },
     {
       "id": "Jun-b+2,2",
@@ -611,7 +611,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 15F delay * Interrupt with i5 from 1st block </div>"
+      "notes": "Combo from 1st hit with 15F delay · Interrupt with i5 from 1st block"
     },
     {
       "id": "Jun-b+3",
@@ -643,7 +643,7 @@
       "damage": ",22 (15)",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Projectile * Airborne combo from 1st hit with 25F delay (+67a (+51)) * Interrupt with i26 from 1st block * Whiffs vs SW from 1st block * Chip damage (8) on block * Deals 12 damage to self (8 recoverable) * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit * Move cannot be delayed</div>"
+      "notes": "Tornado · Weapon · Projectile · Airborne combo from 1st hit with 25F delay (+67a (+51)) · Interrupt with i26 from 1st block · Whiffs vs SW from 1st block · Chip damage (8) on block · Deals 12 damage to self (8 recoverable) · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit · Move cannot be delayed"
     },
     {
       "id": "Jun-b+3+4",
@@ -659,7 +659,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * -8 and 10 chip damage on block after attack absorption</div>"
+      "notes": "Balcony Break · -8 and 10 chip damage on block after attack absorption"
     },
     {
       "id": "Jun-b+3,4",
@@ -675,7 +675,7 @@
       "damage": ",14",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 25F delay * Interrupt with i26 from 1st block * Links to db+4 extensions * Transition in r28 FC with D * Move cannot be delayed</div>"
+      "notes": "Combo from 1st hit with 25F delay · Interrupt with i26 from 1st block · Links to db+4 extensions · Transition in r28 FC with D · Move cannot be delayed"
     },
     {
       "id": "Jun-b+4",
@@ -691,7 +691,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Jun-b+4,2",
@@ -707,7 +707,7 @@
       "damage": ",17",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8f delay * Move cannot be interrupted </div>"
+      "notes": "Combo from 1st hit with 8f delay · Move cannot be interrupted"
     },
     {
       "id": "Jun-Back throw",
@@ -723,7 +723,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable * Side switch</div>"
+      "notes": "Unbreakable · Side switch"
     },
     {
       "id": "Jun-(Back to wall).b,b,UB",
@@ -755,7 +755,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Chip damage (11) on block * Divine Aura: 12 chip damage on block * Divine Aura: +4 damage on hit (32) * Deals 12 damage to self (8 recoverable) * Unparryable (projectile) * Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit </div>"
+      "notes": "Tornado · Chip damage (11) on block · Divine Aura: 12 chip damage on block · Divine Aura: +4 damage on hit (32) · Deals 12 damage to self (8 recoverable) · Unparryable (projectile) · Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
     },
     {
       "id": "Jun-d+2",
@@ -771,7 +771,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Jun-d+3+4",
@@ -787,7 +787,7 @@
       "damage": "5,15",
       "guard": "l,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Jail from 1st attack * -25 if 1st hit is blocked </div>"
+      "notes": "Combo from 1st CH · Jail from 1st attack · -25 if 1st hit is blocked"
     },
     {
       "id": "Jun-d+4",
@@ -819,7 +819,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH * Interrupt with i6 from 1st block</div>"
+      "notes": "Balcony Break · Combo from 1st CH · Interrupt with i6 from 1st block"
     },
     {
       "id": "Jun-db+1",
@@ -851,7 +851,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit"
     },
     {
       "id": "Jun-db+1,1,1+2",
@@ -867,7 +867,7 @@
       "damage": ",5,5,20",
       "guard": ",m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block with 2F delay * Combo from 1st hit with 2F delay * Restores 4 health and 4 recoverable * Unparryable * Gain 10 Kazama Essence on normal hit and 7 on airborne hit * Move cannot be delayed * Input can be delayed by 2F</div>"
+      "notes": "Balcony Break · Jail from 1st block with 2F delay · Combo from 1st hit with 2F delay · Restores 4 health and 4 recoverable · Unparryable · Gain 10 Kazama Essence on normal hit and 7 on airborne hit · Move cannot be delayed · Input can be delayed by 2F"
     },
     {
       "id": "Jun-db+2",
@@ -931,7 +931,7 @@
       "damage": ",5 (3),8 (4)",
       "guard": ",sl,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 8F delay * Airborne combo from 2nd or 3rd CH with 8F delay (+29a (+22)) * Interrupt with i12 from any block * Links to 1+4 extensions * Alternate inputs: ** db+4,4,n,1+4 (t124) ** db+4,4,4,1+4 (t156) * Move cannot be delayed * Input can be delayed by 8F * CH advantage listed is for the last hit</div>"
+      "notes": "Combo from 1st CH with 8F delay · Airborne combo from 2nd or 3rd CH with 8F delay (+29a (+22)) · Interrupt with i12 from any block · Links to 1+4 extensions · Alternate inputs: ** db+4,4,n,1+4 (t124) ** db+4,4,4,1+4 (t156) · Move cannot be delayed · Input can be delayed by 8F · CH advantage listed is for the last hit"
     },
     {
       "id": "Jun-db+4,4",
@@ -947,7 +947,7 @@
       "damage": ",15",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i12 from 1st block * Slight mid evasion * Can be low parried from block or normal hit only * Transition to r28 FC with D</div>"
+      "notes": "Combo from 1st CH · Interrupt with i12 from 1st block · Slight mid evasion · Can be low parried from block or normal hit only · Transition to r28 FC with D"
     },
     {
       "id": "Jun-db+4,4,4",
@@ -963,7 +963,7 @@
       "damage": ",16 (11)",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Airborne combo from 2nd CH (+24a (+17)) * Transition to r28 FC with D * Interrupt with i12 from 2nd block * Can be low parried from block or normal hit only </div>"
+      "notes": "Airborne combo from 2nd CH (+24a (+17)) · Transition to r28 FC with D · Interrupt with i12 from 2nd block · Can be low parried from block or normal hit only"
     },
     {
       "id": "Jun-df+1",
@@ -995,7 +995,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i5 from 1st block </div>"
+      "notes": "Combo from 1st hit · Interrupt with i5 from 1st block"
     },
     {
       "id": "Jun-df+1,2",
@@ -1011,7 +1011,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 1F delay * Interrupt with i4 from 1st block * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Combo from 1st hit with 1F delay · Interrupt with i4 from 1st block · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Jun-df+2",
@@ -1027,7 +1027,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Launches crouching opponent * Increased tracking when f2,1+2's input is buffered late </div>"
+      "notes": "Launches crouching opponent · Increased tracking when f2,1+2's input is buffered late"
     },
     {
       "id": "Jun-df+2,1+2",
@@ -1043,7 +1043,7 @@
       "damage": ",12",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Chip damage (4) on block * First hit does 8dmg, 20dmg total * Deals 24 damage to self (16 recoverable) * Available only on hit or block * Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit</div>"
+      "notes": "Combo from 1st hit · Chip damage (4) on block · First hit does 8dmg, 20dmg total · Deals 24 damage to self (16 recoverable) · Available only on hit or block · Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
     },
     {
       "id": "Jun-df+2+3",
@@ -1059,7 +1059,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div></div>"
+      "notes": "Throw break 2 · Floor Break"
     },
     {
       "id": "Jun-df+3",
@@ -1075,7 +1075,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div></div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Jun-df+3+4",
@@ -1107,7 +1107,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i12 from 1st block * Whiffs vs SWL from 1st block </div>"
+      "notes": "Interrupt with i12 from 1st block · Whiffs vs SWL from 1st block"
     },
     {
       "id": "Jun-df+3+4,4",
@@ -1123,7 +1123,7 @@
       "damage": ",17",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i4 from 1st block </div>"
+      "notes": "Combo from 1st CH · Interrupt with i4 from 1st block"
     },
     {
       "id": "Jun-df+4",
@@ -1139,7 +1139,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Crumple stun launcher (+52a) on CH</div>"
+      "notes": "Tornado · Balcony Break (airborne) · Crumple stun launcher (+52a) on CH"
     },
     {
       "id": "Jun-f+1",
@@ -1155,7 +1155,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Restores 2 health and 2 recoverable on hit * Recover to standing with B (t48 r28) * Gain 6 Kazama Essence on normal hit and 5 on airborne hit </div>"
+      "notes": "Restores 2 health and 2 recoverable on hit · Recover to standing with B (t48 r28) · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-f+1+2",
@@ -1171,7 +1171,7 @@
       "damage": "(5)",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Transition to r20 MIA on hit only * Deals 5 recoverable damage * Cannot cause a K.O. * Deals 6 damage to self (4 recoverable) * Power up in Heat (ps5~12) * Unparryable * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Balcony Break (airborne) · Transition to r20 MIA on hit only · Deals 5 recoverable damage · Cannot cause a K.O. · Deals 6 damage to self (4 recoverable) · Power up in Heat (ps5~12) · Unparryable · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-f+2",
@@ -1187,7 +1187,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r26 FC with D * Increased tracking when f2,1+2's input is buffered late </div>"
+      "notes": "Cancel to r26 FC with D · Increased tracking when f2,1+2's input is buffered late"
     },
     {
       "id": "Jun-f+2,1+2",
@@ -1203,7 +1203,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +42a (+27) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st attack * Chip damage (8) on block * Deals 18 damage to self (12 recoverable) * Available only on hit or block * Gain 16 Kazama Essence on Heat activation * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Heat Engager · Heat Dash +5, +42a (+27) · Balcony Break · Jail from 1st attack · Chip damage (8) on block · Deals 18 damage to self (12 recoverable) · Available only on hit or block · Gain 16 Kazama Essence on Heat activation · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-f+2+3",
@@ -1219,7 +1219,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Punch sabaki * Crumple stun launcher (+51a) on parry effect</div>"
+      "notes": "Balcony Break (airborne) · Punch sabaki · Crumple stun launcher (+51a) on parry effect"
     },
     {
       "id": "Jun-f+3",
@@ -1235,7 +1235,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter SS -16 +14g r21 with u_d * r21 when attacking after SS * r35 when blocking after SS </div>"
+      "notes": "Enter SS -16 +14g r21 with u_d · r21 when attacking after SS · r35 when blocking after SS"
     },
     {
       "id": "Jun-f+3,2",
@@ -1251,7 +1251,7 @@
       "damage": ",17",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Combo from 1st hit with 10F delay * Interrupt with i5 from 1st block * Move can be delayed by 5F * Input can be delayed by 10F * Restores 2 health on hit * Gain 6 Kazama Essence on normal hit and 5 on airborne hit</div>"
+      "notes": "Homing · Combo from 1st hit with 10F delay · Interrupt with i5 from 1st block · Move can be delayed by 5F · Input can be delayed by 10F · Restores 2 health on hit · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-f+3+4",
@@ -1267,7 +1267,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r18 FC with D * Stance moves can be delayed by 24F * Parries low punches or kicks * Parries throws</div>"
+      "notes": "Transition to r18 FC with D · Stance moves can be delayed by 24F · Parries low punches or kicks · Parries throws"
     },
     {
       "id": "Jun-f+3,4",
@@ -1283,7 +1283,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 10F delay * Interrupt with i5 from 1st block * Move can be delayed by 5F * Input can be delayed by 10F</div>"
+      "notes": "Tornado · Combo from 1st hit with 10F delay · Interrupt with i5 from 1st block · Move can be delayed by 5F · Input can be delayed by 10F"
     },
     {
       "id": "Jun-f+4",
@@ -1299,7 +1299,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> </div>"
+      "notes": "Balcony Break (airborne) · Homing"
     },
     {
       "id": "Jun-FC.db+1+2",
@@ -1315,7 +1315,7 @@
       "damage": "15,15,15",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * Opponent can tech roll to reduce the landing damage</div>"
+      "notes": "Throw break 1+2 · Opponent can tech roll to reduce the landing damage"
     },
     {
       "id": "Jun-FC.df+1",
@@ -1331,7 +1331,7 @@
       "damage": "6,30",
       "guard": "sl,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Deals 18 damage to self (12 recoverable) * 2nd hit available only on hit or block * Recovery listed is for the 1st hit, t74 both hits * Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit</div>"
+      "notes": "Deals 18 damage to self (12 recoverable) · 2nd hit available only on hit or block · Recovery listed is for the 1st hit, t74 both hits · Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
     },
     {
       "id": "Jun-FC.df+2",
@@ -1363,7 +1363,7 @@
       "damage": "12",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Clean hit +10a, 15 damage * Opponent recovers FDFA on CL</div>"
+      "notes": "Clean hit +10a, 15 damage · Opponent recovers FDFA on CL"
     },
     {
       "id": "Jun-f,F+1+2",
@@ -1379,7 +1379,7 @@
       "damage": "32",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to +9, +26a (+16) GEN with F * Transition to +9, +26a (+16) MIA with B * 20?f hitstop on hit * 6 chip damage on block * Deals 6 damage to self (4 recoverable) * Non-limb attack, unparryable by Asuka, Nina, etc * Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit </div>"
+      "notes": "Balcony Break · Transition to +9, +26a (+16) GEN with F · Transition to +9, +26a (+16) MIA with B · 20?f hitstop on hit · 6 chip damage on block · Deals 6 damage to self (4 recoverable) · Non-limb attack, unparryable by Asuka, Nina, etc · Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
     },
     {
       "id": "Jun-f,F+2",
@@ -1395,7 +1395,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to GEN +1 +16g r18 with F on frame 21 with 10F delay * Transition to MIA +1 +16g r18 with B on frame 21 with 10F delay </div>"
+      "notes": "Transition to GEN +1 +16g r18 with F on frame 21 with 10F delay · Transition to MIA +1 +16g r18 with B on frame 21 with 10F delay"
     },
     {
       "id": "Jun-f,F+2,2",
@@ -1411,7 +1411,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 8f delay * Interrupt with i1 from 1st block * +7F crumple stun on CH </div>"
+      "notes": "Tornado · Balcony Break · Elbow · Combo from 1st hit with 8f delay · Interrupt with i1 from 1st block · +7F crumple stun on CH"
     },
     {
       "id": "Jun-f,F+2,3",
@@ -1427,7 +1427,7 @@
       "damage": ",22",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8f delay * Move cannot be interrupted </div>"
+      "notes": "Combo from 1st hit with 8f delay · Move cannot be interrupted"
     },
     {
       "id": "Jun-f,F+3",
@@ -1443,7 +1443,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> </div>"
+      "notes": "Homing · Balcony Break (airborne)"
     },
     {
       "id": "Jun-f,F+3,3+4",
@@ -1459,7 +1459,7 @@
       "damage": ",12,15",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 7 chip damage on block * Interrupt with i11 from 1st block * Interrupt with i5 from 1st hit * Whiffs vs SSR from 1st block * +14d on BT hit</div>"
+      "notes": "Spike · 7 chip damage on block · Interrupt with i11 from 1st block · Interrupt with i5 from 1st hit · Whiffs vs SSR from 1st block · +14d on BT hit"
     },
     {
       "id": "Jun-f,f,F+3",
@@ -1475,7 +1475,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 8 chip damage on block </div>"
+      "notes": "Balcony Break · 8 chip damage on block"
     },
     {
       "id": "Jun-GEN.1",
@@ -1491,7 +1491,7 @@
       "damage": "22",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Has good left sidestep tracking </div>"
+      "notes": "Has good left sidestep tracking"
     },
     {
       "id": "Jun-GEN.2",
@@ -1507,7 +1507,7 @@
       "damage": "16,32",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to attack throw on front standing or airborne hit * Deals 12 damage to self (8 recoverable) * Frame advantage is -9 if an attack is absorbed * Chip damage on block if an attack is absorbed * +10a (+1) and Balcony Break on BT hit * Gain 8 Kazama Essence on normal hit or airborne hit </div>"
+      "notes": "Transition to attack throw on front standing or airborne hit · Deals 12 damage to self (8 recoverable) · Frame advantage is -9 if an attack is absorbed · Chip damage on block if an attack is absorbed · +10a (+1) and Balcony Break on BT hit · Gain 8 Kazama Essence on normal hit or airborne hit"
     },
     {
       "id": "Jun-GEN.3",
@@ -1523,7 +1523,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Jun-GEN.3,2",
@@ -1539,7 +1539,7 @@
       "damage": ",16",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 8f delay * Move cannot be interrupted * Deals 12 damage to self (8 recoverable) * Unparryable * Move can be delayed by 10F * Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit</div>"
+      "notes": "Combo from 1st hit with 8f delay · Move cannot be interrupted · Deals 12 damage to self (8 recoverable) · Unparryable · Move can be delayed by 10F · Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
     },
     {
       "id": "Jun-GEN.4",
@@ -1555,7 +1555,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Jun-Gen.P (Low)",
@@ -1571,7 +1571,7 @@
       "damage": "20",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Restores 14 health and 14 recoverable * Opponent recovers FDFA * Gain 20 Kazama Essence </div>"
+      "notes": "Restores 14 health and 14 recoverable · Opponent recovers FDFA · Gain 20 Kazama Essence"
     },
     {
       "id": "Jun-GEN.P (Throw)",
@@ -1587,7 +1587,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Restores 8 health and 8 recoverable * Opponent recovers FUFA (sideways) * Gain 20 Kazama Essence </div>"
+      "notes": "Restores 8 health and 8 recoverable · Opponent recovers FUFA (sideways) · Gain 20 Kazama Essence"
     },
     {
       "id": "Jun-H.2+3",
@@ -1603,7 +1603,7 @@
       "damage": "20,30",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Restores 32 recoverable on hit (16 on block) * 10 chip damage on block * Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit </div>"
+      "notes": "Heat Smash · Balcony Break · Restores 32 recoverable on hit (16 on block) · 10 chip damage on block · Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
     },
     {
       "id": "Jun-H.f+1+2,P",
@@ -1619,7 +1619,7 @@
       "damage": "0",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sabaki, parries mid or high punches or kicks * Consumes 240F of remaining Heat time</div>"
+      "notes": "Sabaki, parries mid or high punches or kicks · Consumes 240F of remaining Heat time"
     },
     {
       "id": "Jun-hFC.3+4",
@@ -1635,7 +1635,7 @@
       "damage": "10,10",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r24 FC with D * Can be done from Crouch Level 1</div>"
+      "notes": "Transition to r24 FC with D · Can be done from Crouch Level 1"
     },
     {
       "id": "Jun-hFC.3+4,3",
@@ -1651,7 +1651,7 @@
       "damage": ",10,10",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r24 FC with D * Interrupt with i11 from 1st block * Whiffs vs SS, SW from 1st block</div>"
+      "notes": "Transition to r24 FC with D · Interrupt with i11 from 1st block · Whiffs vs SS, SW from 1st block"
     },
     {
       "id": "Jun-H.GEN.1,1+2",
@@ -1667,7 +1667,7 @@
       "damage": "14,26 (18)",
       "guard": "L,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * Airborne combo from 1st hit * Has good left sidestep tracking * Restores 6 recoverable (3 on block) * 5 chip damage on block * Consumes 600F of remaining Heat time * Gain 5 Kazama Essence on normal hit, airborne hit or block</div>"
+      "notes": "Reversal Break · Balcony Break · Jail from 1st block · Airborne combo from 1st hit · Has good left sidestep tracking · Restores 6 recoverable (3 on block) · 5 chip damage on block · Consumes 600F of remaining Heat time · Gain 5 Kazama Essence on normal hit, airborne hit or block"
     },
     {
       "id": "Jun-IZU.1",
@@ -1683,7 +1683,7 @@
       "damage": "7",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> Enter GEN -6, +5 r18 with F Enter MIA -6, +5 r18 with B</div>"
+      "notes": "Enter GEN -6, +5 r18 with F Enter MIA -6, +5 r18 with B"
     },
     {
       "id": "Jun-IZU.1,1",
@@ -1699,7 +1699,7 @@
       "damage": ",26",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 6f delay * Interrupt with i4 from 1st block * Restores 1 health on hit * Restores 1 additional recoverable on hit * Non-limb attack, unparryable by Asuka, Nina, etc * Gain 6 Kazama Essence on normal hit and 5 on airborne hit</div>"
+      "notes": "Balcony Break · Tornado · Combo from 1st hit with 6f delay · Interrupt with i4 from 1st block · Restores 1 health on hit · Restores 1 additional recoverable on hit · Non-limb attack, unparryable by Asuka, Nina, etc · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-IZU.1+2",
@@ -1715,7 +1715,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Frame advantage is -6c if an attack is absorbed</div>"
+      "notes": "Balcony Break · Spike · Frame advantage is -6c if an attack is absorbed"
     },
     {
       "id": "Jun-IZU.1,2",
@@ -1731,7 +1731,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 5F delay * Interrupt with i5 from 1st block * Move can be delayed by 6F</div>"
+      "notes": "Spike · Combo from 1st hit with 5F delay · Interrupt with i5 from 1st block · Move can be delayed by 6F"
     },
     {
       "id": "Jun-IZU.1+3",
@@ -1747,7 +1747,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * Restores 8 life and 12 recoverable * Gain 8 Kazama Essence on hit </div>"
+      "notes": "Throw break 1+2 · Restores 8 life and 12 recoverable · Gain 8 Kazama Essence on hit"
     },
     {
       "id": "Jun-IZU.2",
@@ -1763,7 +1763,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Chip damage (9) on block * Deals 12 damage to self (8 recoverable) * Unparryable * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Tornado · Chip damage (9) on block · Deals 12 damage to self (8 recoverable) · Unparryable · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-IZU.3",
@@ -1779,7 +1779,7 @@
       "damage": "10,16",
       "guard": "m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st attack * Gain 10 Kazama Essence on Heat activation</div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · Jail from 1st attack · Gain 10 Kazama Essence on Heat activation"
     },
     {
       "id": "Jun-IZU.4",
@@ -1811,7 +1811,7 @@
       "damage": ",21",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 2nd hit only available as combo from 1st hit * DA: +9 damage on hit (30) * Deals 18 damage to self (12 recoverable) * Unparryable * Gain 20 Kazama Essence on normal or airborne hit </div>"
+      "notes": "Balcony Break · 2nd hit only available as combo from 1st hit · DA: +9 damage on hit (30) · Deals 18 damage to self (12 recoverable) · Unparryable · Gain 20 Kazama Essence on normal or airborne hit"
     },
     {
       "id": "Jun-IZU.f+1+2",
@@ -1827,7 +1827,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Only i15 or faster attacks guaranteed on CH * Jab evasion * Gain 6 Kazama Essence on normal hit and 5 on airborne hit </div>"
+      "notes": "Homing · Balcony Break (airborne) · Only i15 or faster attacks guaranteed on CH · Jab evasion · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-Left throw",
@@ -1843,7 +1843,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1 </div>"
+      "notes": "Throw break 1"
     },
     {
       "id": "Jun-MIA.1",
@@ -1859,7 +1859,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 12 Chip damage on block * Deals 9 damage to self (8 recoverable) * Unparryable * Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit</div>"
+      "notes": "Tornado · 12 Chip damage on block · Deals 9 damage to self (8 recoverable) · Unparryable · Gain 8 Kazama Essence on normal hit and 6 on block or airborne hit"
     },
     {
       "id": "Jun-MIA.1+2",
@@ -1875,7 +1875,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on airborne hit * Transitions to IZU on hit or block * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Homing · Strong Aerial Tailspin · Balcony Break · on airborne hit · Transitions to IZU on hit or block · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-MIA.2",
@@ -1891,7 +1891,7 @@
       "damage": "28",
       "guard": "sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * DA: Range increases to 4.0 * Deals 8 (DA:11) chip damage on block * Deals 6 damage to self (4 recoverable) * Unparryable * Gain 16 Kazama Essence on Heat activation * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · DA: Range increases to 4.0 · Deals 8 (DA:11) chip damage on block · Deals 6 damage to self (4 recoverable) · Unparryable · Gain 16 Kazama Essence on Heat activation · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-MIA.F",
@@ -1907,7 +1907,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r18 FC with D * Stance moves can be delayed by 24F * Parries low punches or kicks * Parries throws</div>"
+      "notes": "Transition to r18 FC with D · Stance moves can be delayed by 24F · Parries low punches or kicks · Parries throws"
     },
     {
       "id": "Jun-R.df+1+2",
@@ -1923,7 +1923,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation and on hit * Restores recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation and on hit · Restores recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Jun-Right throw",
@@ -1939,7 +1939,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * Side switch on hit</div>"
+      "notes": "Throw break 2 · Side switch on hit"
     },
     {
       "id": "Jun-SS.1+2",
@@ -1955,7 +1955,7 @@
       "damage": "7,9,18",
       "guard": "h,h,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Jail from 1st attack * Combo from 1st or 2nd hit </div>"
+      "notes": "Homing · Spike · Jail from 1st attack · Combo from 1st or 2nd hit"
     },
     {
       "id": "Jun-SS.2",
@@ -1971,7 +1971,7 @@
       "damage": "27",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Restores 3 health and 3 recoverable on hit * Gain 6 Kazama Essence on normal hit and 5 on airborne hit </div>"
+      "notes": "Balcony Break · Tornado · Restores 3 health and 3 recoverable on hit · Gain 6 Kazama Essence on normal hit and 5 on airborne hit"
     },
     {
       "id": "Jun-SS.4",
@@ -1987,7 +1987,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Gain 10 Kazama Essence on Heat activation </div>"
+      "notes": "Heat Engager · Heat Dash +5, +67a (+50) · Spike · Gain 10 Kazama Essence on Heat activation"
     },
     {
       "id": "Jun-u+2",
@@ -2003,7 +2003,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Restores 2 health and 2 recoverable on hit * Gain 6 Kazama Essence on normal hit and 5 on airborne hit * Stance moves can be delayed by 15F </div>"
+      "notes": "Homing · Restores 2 health and 2 recoverable on hit · Gain 6 Kazama Essence on normal hit and 5 on airborne hit · Stance moves can be delayed by 15F"
     },
     {
       "id": "Jun-u+4",
@@ -2019,7 +2019,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> </div>"
+      "notes": "Balcony Break (airborne)"
     },
     {
       "id": "Jun-ub+1+2",
@@ -2035,7 +2035,7 @@
       "damage": "50",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Jun-UB,b",
@@ -2051,7 +2051,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Jun-uf+1",
@@ -2067,7 +2067,7 @@
       "damage": "6,30",
       "guard": "h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st attack * Deals 12 damage to self (8 recoverable) * 2nd hit available only on hit or block * Recovery listed is for the 1st hit * Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit</div>"
+      "notes": "Balcony Break · Jail from 1st attack · Deals 12 damage to self (8 recoverable) · 2nd hit available only on hit or block · Recovery listed is for the 1st hit · Gain 10 Kazama Essence on normal hit and 7 on block or airborne hit"
     },
     {
       "id": "Jun-uf+1+2",
@@ -2099,7 +2099,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 9 chip damage on block * Deals 12 damage to self (8 recoverable) * Unparryable * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Tornado · 9 chip damage on block · Deals 12 damage to self (8 recoverable) · Unparryable · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-uf+3",
@@ -2115,7 +2115,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div>"
+      "notes": "Balcony Break (airborne)"
     },
     {
       "id": "Jun-uf+3+4",
@@ -2131,7 +2131,7 @@
       "damage": "5,21",
       "guard": "m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Spike"
     },
     {
       "id": "Jun-uf+4",
@@ -2163,7 +2163,7 @@
       "damage": ",8,20",
       "guard": ",m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit * Whiffs vs SSR, SWR from 1st block * Interrupt with i8 from 1st block * Transition to MIA on hit only * 3rd hit available only as combo from 2nd hit * 3rd hit deals 12 damage to self (8 recoverable) * Gain 5 Kazama Essence on normal hit or airborne hit</div>"
+      "notes": "Tornado · Combo from 1st hit · Whiffs vs SSR, SWR from 1st block · Interrupt with i8 from 1st block · Transition to MIA on hit only · 3rd hit available only as combo from 2nd hit · 3rd hit deals 12 damage to self (8 recoverable) · Gain 5 Kazama Essence on normal hit or airborne hit"
     },
     {
       "id": "Jun-ws1",
@@ -2195,7 +2195,7 @@
       "damage": ",7",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 4F delay * Move cannot be interrupted * Enter GEN +0 +11g r18 with F * Enter MIA +0 +11g r18 with B * Move cannot be delayed * Input can be delayed by 4F </div>"
+      "notes": "Elbow · Combo from 1st hit with 4F delay · Move cannot be interrupted · Enter GEN +0 +11g r18 with F · Enter MIA +0 +11g r18 with B · Move cannot be delayed · Input can be delayed by 4F"
     },
     {
       "id": "Jun-ws1,1,1",
@@ -2211,7 +2211,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 4f delay * Interrupt with i6 from 2nd block * Move can be delayed by 14f</div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 4f delay · Interrupt with i6 from 2nd block · Move can be delayed by 14f"
     },
     {
       "id": "Jun-ws1,1,2",
@@ -2227,7 +2227,7 @@
       "damage": ",22",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 2nd CH with 6f delay * Interrupt with i4 from 2nd block * Move can be delayed by 14f * 8 chip damage on block * Deals recoverable self-damage when not in Heat * Unparryable * Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit</div>"
+      "notes": "Tornado · Combo from 2nd CH with 6f delay · Interrupt with i4 from 2nd block · Move can be delayed by 14f · 8 chip damage on block · Deals recoverable self-damage when not in Heat · Unparryable · Gain 6 Kazama Essence on normal hit and 5 on block or airborne hit"
     },
     {
       "id": "Jun-ws1,1,4",
@@ -2243,7 +2243,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 6f delay * Interrupt with i4 from 2nd block * Move can be delayed by 14f * +13d on BT hit * Forces tech backroll on hit</div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 6f delay · Interrupt with i4 from 2nd block · Move can be delayed by 14f · +13d on BT hit · Forces tech backroll on hit"
     },
     {
       "id": "Jun-ws1+2",
@@ -2259,7 +2259,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Cancel to r39 FC with D on frame 20 </div>"
+      "notes": "Elbow · Cancel to r39 FC with D on frame 20"
     },
     {
       "id": "Jun-ws1,4",
@@ -2275,7 +2275,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 7F delay * Interrupt with i5 from 1st block * Move can be delayed 10f * Input can be delayed 12f</div>"
+      "notes": "Spike · Combo from 1st hit with 7F delay · Interrupt with i5 from 1st block · Move can be delayed 10f · Input can be delayed 12f"
     },
     {
       "id": "Jun-ws1,4,1+2",
@@ -2291,7 +2291,7 @@
       "damage": ",28",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 2nd CH * Interrupt with i7 from 1st block * Whiffs vs SSL, SWL from 2nd block</div>"
+      "notes": "Balcony Break · Elbow · Combo from 2nd CH · Interrupt with i7 from 1st block · Whiffs vs SSL, SWL from 2nd block"
     },
     {
       "id": "Jun-ws1,4,2",
@@ -2307,7 +2307,7 @@
       "damage": ",17",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 2nd CH * Interrupt with i5 from 2nd block</div>"
+      "notes": "Spike · Combo from 2nd CH · Interrupt with i5 from 2nd block"
     },
     {
       "id": "Jun-ws2",
@@ -2339,7 +2339,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Interrupt with i3 from 1st block</div>"
+      "notes": "Balcony Break · Combo from 1st hit · Interrupt with i3 from 1st block"
     },
     {
       "id": "Jun-ws3",
@@ -2371,7 +2371,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div>"
+      "notes": "Tornado"
     },
     {
       "id": "Jun-ws4",

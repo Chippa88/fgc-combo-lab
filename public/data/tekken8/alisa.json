@@ -35,7 +35,7 @@
       "damage": ",18",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4f delay * Interrupt with i2 from 1st block * Input can be delayed 8f * Enter DES with 1+2 </div>"
+      "notes": "Combo from 1st hit with 4f delay · Interrupt with i2 from 1st block · Input can be delayed 8f · Enter DES with 1+2"
     },
     {
       "id": "Alisa-1+2",
@@ -51,7 +51,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a (+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * 6 chip damage on block * Hit vs BT +10d </div>"
+      "notes": "Heat Engager · Heat Dash +5, +67a (+50) · Balcony Break · Spike · Head · 6 chip damage on block · Hit vs BT +10d"
     },
     {
       "id": "Alisa-1,2",
@@ -83,7 +83,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH with 1f delay * Interrupt with i1 from 1st block * 6 chip damage on block </div>"
+      "notes": "Tornado · Balcony Break (airborne) · Weapon · Combo from 2nd CH with 1f delay · Interrupt with i1 from 1st block · 6 chip damage on block"
     },
     {
       "id": "Alisa-1+2+3",
@@ -115,7 +115,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot block for 5 seconds * CH state for 5 seconds * Transition to DES with 1+2 </div>"
+      "notes": "Cannot block for 5 seconds · CH state for 5 seconds · Transition to DES with 1+2"
     },
     {
       "id": "Alisa-1+2+4",
@@ -147,7 +147,7 @@
       "damage": ",17",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Interrupt with i8 from 1st block * Input can be delayed 8f * Move can be delayed 7f </div>"
+      "notes": "Combo from 2nd CH · Interrupt with i8 from 1st block · Input can be delayed 8f · Move can be delayed 7f"
     },
     {
       "id": "Alisa-1,2,d+2*",
@@ -163,7 +163,7 @@
       "damage": ",22",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i17 from 1st block * Input can be delayed 8f * Move can be delayed 7f </div>"
+      "notes": "Interrupt with i17 from 1st block · Input can be delayed 8f · Move can be delayed 7f"
     },
     {
       "id": "Alisa-1+3",
@@ -179,7 +179,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent recovery on hit: FDFT * Side switch on break </div>"
+      "notes": "Homing · Throw break: 1 or 2 · Opponent recovery on hit: FDFT · Side switch on break"
     },
     {
       "id": "Alisa-2",
@@ -211,7 +211,7 @@
       "damage": ",22",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jails attack inputs from 1st block with 1F delay * Combo from 1st hit with 2f delay * Duckable * 2nd hit available on hit or block only </div>"
+      "notes": "Balcony Break · Jails attack inputs from 1st block with 1F delay · Combo from 1st hit with 2f delay · Duckable · 2nd hit available on hit or block only"
     },
     {
       "id": "Alisa-2+3",
@@ -227,7 +227,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * Cancel to r45 with b,b on frame 42 * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · Cancel to r45 with b,b on frame 42 · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Alisa-2,3",
@@ -243,7 +243,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st CH with 2f delay * Interrupt with i2 from 1st block </div>"
+      "notes": "Knee · Combo from 1st CH with 2f delay · Interrupt with i2 from 1st block"
     },
     {
       "id": "Alisa-2,3,3",
@@ -259,7 +259,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit with 9f delay * Interrupt with i2 from 1st block * Input can be delayed 12f * Move can be delayed 11f </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Combo from 2nd hit with 9f delay · Interrupt with i2 from 1st block · Input can be delayed 12f · Move can be delayed 11f"
     },
     {
       "id": "Alisa-2,3,4",
@@ -275,7 +275,7 @@
       "damage": ",20",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Interrupt with i23 from 2nd block * Whiffs vs SS, SW from 2nd block </div>"
+      "notes": "Interrupt with i23 from 2nd block · Whiffs vs SS, SW from 2nd block"
     },
     {
       "id": "Alisa-2+4",
@@ -291,7 +291,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break: 1 or 2 * Opponent recovery on hit: FDFT * Side switch * Transition to DES with 1+2 </div>"
+      "notes": "Homing · Floor Break · Throw break: 1 or 2 · Opponent recovery on hit: FDFT · Side switch · Transition to DES with 1+2"
     },
     {
       "id": "Alisa-3",
@@ -323,7 +323,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i6 from 1st block * 6 chip damage on block * 10 chip damage on block in Heat * Does not transition to DES when using Heat Dash </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Homing · Balcony Break · Weapon · Combo from 1st hit · Interrupt with i6 from 1st block · 6 chip damage on block · 10 chip damage on block in Heat · Does not transition to DES when using Heat Dash"
     },
     {
       "id": "Alisa-3,f+2",
@@ -339,7 +339,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i4 from 1st block * 2 chip damage on block * 6 chip damage on block in Heat </div>"
+      "notes": "Weapon · Combo from 1st hit · Interrupt with i4 from 1st block · 2 chip damage on block · 6 chip damage on block in Heat"
     },
     {
       "id": "Alisa-4",
@@ -355,7 +355,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Enter DES with 1+2 * Hit vs BT +21a (+12) </div>"
+      "notes": "Homing · Balcony Break · Enter DES with 1+2 · Hit vs BT +21a (+12)"
     },
     {
       "id": "Alisa-b+1",
@@ -371,7 +371,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Alisa-b+1,1+2",
@@ -387,7 +387,7 @@
       "damage": ",1,30",
       "guard": ",SL,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * Input can be delayed 13f * 2nd hit combos into 3rd on CH only </div>"
+      "notes": "Tornado · Head · Input can be delayed 13f · 2nd hit combos into 3rd on CH only"
     },
     {
       "id": "Alisa-b+1+2",
@@ -403,7 +403,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 7 chip damage on block * 12 chip damage on block in Heat * 10 chip damage and -9 block advantage on attack absorption ** 12 chip damage in Heat </div>"
+      "notes": "Balcony Break · Weapon · 7 chip damage on block · 12 chip damage on block in Heat · 10 chip damage and -9 block advantage on attack absorption ** 12 chip damage in Heat"
     },
     {
       "id": "Alisa-b+1+3",
@@ -419,7 +419,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries all highs </div>"
+      "notes": "Parries all highs"
     },
     {
       "id": "Alisa-b+1+3,P",
@@ -435,7 +435,7 @@
       "damage": "25",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Interrupt with i2 or i19 mid extension after parry </div>"
+      "notes": "Balcony Break · Interrupt with i2 or i19 mid extension after parry"
     },
     {
       "id": "Alisa-b+2",
@@ -467,7 +467,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 7f delay * Move can be delayed 12f </div>"
+      "notes": "Spike · Combo from 1st hit with 7f delay · Move can be delayed 12f"
     },
     {
       "id": "Alisa-b+2,3",
@@ -483,7 +483,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 9f delay * Move can be delayed 12f </div>"
+      "notes": "Tornado · Balcony Break · Combo from 1st hit with 9f delay · Move can be delayed 12f"
     },
     {
       "id": "Alisa-b+2,4",
@@ -499,7 +499,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Enter DES with 1+2 * Combo from 1st hit with 12f delay * Jails attack inputs (movement buffering prioritized) * Duckable </div>"
+      "notes": "Balcony Break · Enter DES with 1+2 · Combo from 1st hit with 12f delay · Jails attack inputs (movement buffering prioritized) · Duckable"
     },
     {
       "id": "Alisa-b+3",
@@ -515,7 +515,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Alisa-b+3+4",
@@ -531,7 +531,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Alisa-b+3+4,3+4",
@@ -547,7 +547,7 @@
       "damage": ",37 (25)",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Aerial combo from 1st hit </div>"
+      "notes": "Spike · Aerial combo from 1st hit"
     },
     {
       "id": "Alisa-b+4",
@@ -563,7 +563,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Alisa-b+4,3",
@@ -579,7 +579,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit * Enter DES with 1+2 </div>"
+      "notes": "Spike · Combo from 1st hit · Enter DES with 1+2"
     },
     {
       "id": "Alisa-b+4,4",
@@ -595,7 +595,7 @@
       "damage": ",17",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit * Transition to SBT -19 +27a (+17) with input 3_4 * Transition to DBT -19 +27a (+17) with input f+3_f+4 </div>"
+      "notes": "Tornado · Combo from 1st hit · Transition to SBT -19 +27a (+17) with input 3_4 · Transition to DBT -19 +27a (+17) with input f+3_f+4"
     },
     {
       "id": "Alisa-Back throw",
@@ -611,7 +611,7 @@
       "damage": "55",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break: none * Opponent recovery on hit: FDFA * Side switch </div>"
+      "notes": "Floor Break · Throw break: none · Opponent recovery on hit: FDFA · Side switch"
     },
     {
       "id": "Alisa-(Back to wall).b,​b,​UB",
@@ -643,7 +643,7 @@
       "damage": "50",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Balcony Break · Weapon"
     },
     {
       "id": "Alisa-b,B+2+3",
@@ -659,7 +659,7 @@
       "damage": "50",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> </div>"
+      "notes": "Balcony Break · Head"
     },
     {
       "id": "Alisa-BKP.1",
@@ -675,7 +675,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block * Transition to SBT at +6/+29 (+3) with 3 or 4 * Transition to DBT at +6/+29 (+3) with f+3 or f+4 </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · 9 chip damage on block · Transition to SBT at +6/+29 (+3) with 3 or 4 · Transition to DBT at +6/+29 (+3) with f+3 or f+4"
     },
     {
       "id": "Alisa-BKP.1+2",
@@ -691,7 +691,7 @@
       "damage": "20,3",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Alisa-BKP.2",
@@ -707,7 +707,7 @@
       "damage": "34",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 6 chip damage on block </div>"
+      "notes": "Tornado · 6 chip damage on block"
     },
     {
       "id": "Alisa-BKP.3",
@@ -723,7 +723,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Alisa-BKP.4",
@@ -739,7 +739,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> </div>"
+      "notes": "Tornado · Knee"
     },
     {
       "id": "Alisa-BT.4",
@@ -755,7 +755,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Alisa-CLK.3",
@@ -771,7 +771,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Power up after 2 or more spins (i19?) * Interrupt with i8 from 1st block </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Combo from 1st hit · Power up after 2 or more spins (i19?) · Interrupt with i8 from 1st block"
     },
     {
       "id": "Alisa-CLK.d+3",
@@ -787,7 +787,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 8 chip damage on block </div>"
+      "notes": "8 chip damage on block"
     },
     {
       "id": "Alisa-CLK(Two spins).3",
@@ -803,7 +803,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Effective startup time is i32~33? * 8 chip damage on block </div>"
+      "notes": "Balcony Break · Effective startup time is i32~33? · 8 chip damage on block"
     },
     {
       "id": "Alisa-d+1+2",
@@ -819,7 +819,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r30 with db or d+1+2 * Transition to DBT with DES.f+3_f+4 </div>"
+      "notes": "Transition to r30 with db or d+1+2 · Transition to DBT with DES.f+3_f+4"
     },
     {
       "id": "Alisa-d+2",
@@ -835,7 +835,7 @@
       "damage": "8",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div>"
+      "notes": "Floor Break"
     },
     {
       "id": "Alisa-d+2,4",
@@ -851,7 +851,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Enter DES with 1+2 </div>"
+      "notes": "Combo from 1st hit · Enter DES with 1+2"
     },
     {
       "id": "Alisa-d+3",
@@ -883,7 +883,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Instant Tornado * Stagger on block * Enter DES with 1+2 </div>"
+      "notes": "Homing · Instant Tornado · Stagger on block · Enter DES with 1+2"
     },
     {
       "id": "Alisa-d+4",
@@ -915,7 +915,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * Jail from 1st attack * Combo from 1st CH </div>"
+      "notes": "Balcony Break · Head · Jail from 1st attack · Combo from 1st CH"
     },
     {
       "id": "Alisa-db+1",
@@ -931,7 +931,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Backsway * Transition to r9? FC with D or after d+3 BKP transition * Can perform WS moves after 24 frames </div>"
+      "notes": "Backsway · Transition to r9? FC with D or after d+3 BKP transition · Can perform WS moves after 24 frames"
     },
     {
       "id": "Alisa-db+2",
@@ -963,7 +963,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 12f delay * Input can be delayed 15f * Move can be delayed 14f * Enter DES with 1+2 </div>"
+      "notes": "Combo from 1st hit with 12f delay · Input can be delayed 15f · Move can be delayed 14f · Enter DES with 1+2"
     },
     {
       "id": "Alisa-db+3",
@@ -1011,7 +1011,7 @@
       "damage": "30",
       "guard": "h,h,h,h,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st attack * 3 chip damage on block * 12 chip damage on block in heat </div>"
+      "notes": "Weapon · Jail from 1st attack · 3 chip damage on block · 12 chip damage on block in heat"
     },
     {
       "id": "Alisa-DBT.1+2",
@@ -1027,7 +1027,7 @@
       "damage": "5,5,5,20",
       "guard": "m,m,M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st attack * 6 chip damage on block * 9 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Spike · Weapon · Jail from 1st attack · 6 chip damage on block · 9 chip damage on block in heat"
     },
     {
       "id": "Alisa-DBT.2",
@@ -1043,7 +1043,7 @@
       "damage": "25",
       "guard": "M,M,h,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st attack * 2 chip damage on block * 4 chip damage on block in heat </div>"
+      "notes": "Weapon · Jail from 1st attack · 2 chip damage on block · 4 chip damage on block in heat"
     },
     {
       "id": "Alisa-DBT.2,1",
@@ -1059,7 +1059,7 @@
       "damage": "45",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * -28 on whiff * -11c on block on average * 13 chip damage on block * 18 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Spike · -28 on whiff · -11c on block on average · 13 chip damage on block · 18 chip damage on block in heat"
     },
     {
       "id": "Alisa-DBT.3",
@@ -1075,7 +1075,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Frame advantage +8c~+12c on shallow hit, +32 on CH * fs9~20 on hit</div>"
+      "notes": "Frame advantage +8c~+12c on shallow hit, +32 on CH · fs9~20 on hit"
     },
     {
       "id": "Alisa-DBT.4",
@@ -1107,7 +1107,7 @@
       "damage": "49",
       "guard": "M,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to attack throw on front standing or airborne hit * 14 damage +3c vs BT opponent * 4 chip damage on block * 7 chip damage on block in heat </div>"
+      "notes": "Weapon · Transition to attack throw on front standing or airborne hit · 14 damage +3c vs BT opponent · 4 chip damage on block · 7 chip damage on block in heat"
     },
     {
       "id": "Alisa-DBT.f+1+2",
@@ -1123,7 +1123,7 @@
       "damage": "28",
       "guard": "m,m,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 8 chip damage on block </div>"
+      "notes": "Balcony Break · Weapon · 8 chip damage on block"
     },
     {
       "id": "Alisa-DBT.f+2",
@@ -1139,7 +1139,7 @@
       "damage": "13",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 3 chip damage on block * 5 chip damage on block in heat </div>"
+      "notes": "Weapon · 3 chip damage on block · 5 chip damage on block in heat"
     },
     {
       "id": "Alisa-DBT.f+2,2",
@@ -1155,7 +1155,7 @@
       "damage": ",25 (17)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * 7 chip damage on block * 10 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit · 7 chip damage on block · 10 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.1",
@@ -1171,7 +1171,7 @@
       "damage": "35",
       "guard": "m,m,h,h,h,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 3 chip damage on block * 7 chip damage on block in heat * Final hit available only on hit </div>"
+      "notes": "Weapon · 3 chip damage on block · 7 chip damage on block in heat · Final hit available only on hit"
     },
     {
       "id": "Alisa-DES.1+2",
@@ -1187,7 +1187,7 @@
       "damage": "7,7,20",
       "guard": "h,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block * 12 chip damage on block in heat * Jails </div>"
+      "notes": "Homing · Balcony Break · Weapon · 6 chip damage on block · 12 chip damage on block in heat · Jails"
     },
     {
       "id": "Alisa-DES.2",
@@ -1203,7 +1203,7 @@
       "damage": "5,5,5",
       "guard": "M,M,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jab evasion * 2 chip damage on block * 8 chip damage on block in heat </div>"
+      "notes": "Weapon · Jab evasion · 2 chip damage on block · 8 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.2,1",
@@ -1219,7 +1219,7 @@
       "damage": "20",
       "guard": ",h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Available only as a combo from 1st hit </div>"
+      "notes": "Tornado · Weapon · Available only as a combo from 1st hit"
     },
     {
       "id": "Alisa-DES.3",
@@ -1251,7 +1251,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 5 chip damage on block * 6 chip damage on block in heat </div>"
+      "notes": "Weapon · 5 chip damage on block · 6 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.b+2,1",
@@ -1267,7 +1267,7 @@
       "damage": ",8,5,5,5,5",
       "guard": ",m,SL,SL,SL,SL",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 17F delay * Move can be delayed by 10F * Input can be delayed by 23F * 3 chip damage on block * 7 chip damage on block in heat </div>"
+      "notes": "Spike · Weapon · Combo from 1st hit with 17F delay · Move can be delayed by 10F · Input can be delayed by 23F · 3 chip damage on block · 7 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.b+3",
@@ -1315,7 +1315,7 @@
       "damage": "4,4,4,4,4,4",
       "guard": "m,m,m,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from any hit * 1 chip damage on block * 11 chip damage on block in heat </div>"
+      "notes": "Weapon · Combo from any hit · 1 chip damage on block · 11 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.d+1",
@@ -1331,7 +1331,7 @@
       "damage": "17",
       "guard": "L,L,L,L,L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from any hit * Typically connects at i21? * 1 chip damage on block * 6 chip damage on block in heat </div>"
+      "notes": "Weapon · Combo from any hit · Typically connects at i21? · 1 chip damage on block · 6 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.d+2",
@@ -1347,7 +1347,7 @@
       "damage": "3,3,17",
       "guard": "L,L,L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from any hit * Transition to DBT (-22/+4) with 3_4 * 5 chip damage on block * 7 chip damage on block in heat </div>"
+      "notes": "Homing · Weapon · Combo from any hit · Transition to DBT (-22/+4) with 3_4 · 5 chip damage on block · 7 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.d+3",
@@ -1363,7 +1363,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * DES.d+3_4 goes to foreground, DES.u+3_4 goes to background * Transition to r20 DBT with 3_4 </div>"
+      "notes": "DES.d+3_4 goes to foreground, DES.u+3_4 goes to background · Transition to r20 DBT with 3_4"
     },
     {
       "id": "Alisa-DES.d+3,1",
@@ -1379,7 +1379,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 7 chip damage on block * 12 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Weapon · 7 chip damage on block · 12 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.f+1",
@@ -1395,7 +1395,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 1 chip damage on block * 7 chip damage on block in heat </div>"
+      "notes": "Weapon · 1 chip damage on block · 7 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.f+1+2",
@@ -1411,7 +1411,7 @@
       "damage": "29",
       "guard": "m,m,m,m,m,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from any hit * Transition to DBT (+4/+36a) with 3_4 * 5 chip damage on block * 8 chip damage on block in heat </div>"
+      "notes": "Weapon · Combo from any hit · Transition to DBT (+4/+36a) with 3_4 · 5 chip damage on block · 8 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.f+1+2,1+2",
@@ -1427,7 +1427,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block * 10 chip damage on block in heat </div>"
+      "notes": "Weapon · 6 chip damage on block · 10 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.f+2",
@@ -1443,7 +1443,7 @@
       "damage": "9",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Timestop on hit? * 2 chip damage on block * 3 chip damage on block in heat </div>"
+      "notes": "Weapon · Timestop on hit? · 2 chip damage on block · 3 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.f+2,1",
@@ -1459,7 +1459,7 @@
       "damage": ",9",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 1?F delay * Move cannot be delayed * Timestop on hit? * 2 chip damage on block * 3 chip damage on block in heat * During heat: Transition to r20 DBT at -6/+3 with 3_4 ** DBT transition consumes 150F of remaining Heat time </div>"
+      "notes": "Weapon · Combo from 1st hit with 1?F delay · Move cannot be delayed · Timestop on hit? · 2 chip damage on block · 3 chip damage on block in heat · During heat: Transition to r20 DBT at -6/+3 with 3_4 ** DBT transition consumes 150F of remaining Heat time"
     },
     {
       "id": "Alisa-DES.f+2,1,2",
@@ -1475,7 +1475,7 @@
       "damage": ",23",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +62a (+42) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st or 2nd CH with 3?F delay * Move cannot be delayed * 6 chip damage on block * 7 chip damage on block in heat </div>"
+      "notes": "Heat Engager · Heat Dash +5, +62a (+42) · Weapon · Combo from 1st or 2nd CH with 3?F delay · Move cannot be delayed · 6 chip damage on block · 7 chip damage on block in heat"
     },
     {
       "id": "Alisa-DES.f+3",
@@ -1491,7 +1491,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r33? standing block with DBT.B * Transition to r50? Evasive Action with DBT.u_d </div>"
+      "notes": "Cancel to r33? standing block with DBT.B · Transition to r50? Evasive Action with DBT.u_d"
     },
     {
       "id": "Alisa-DES.f,f",
@@ -1523,7 +1523,7 @@
       "damage": "27",
       "guard": "m,M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 2 chip damage on block * 6 chip damage on block in heat * Cancel to standing with DES.1+2 </div>"
+      "notes": "Spike · Weapon · 2 chip damage on block · 6 chip damage on block in heat · Cancel to standing with DES.1+2"
     },
     {
       "id": "Alisa-DES.uf+2",
@@ -1539,7 +1539,7 @@
       "damage": "5,5,5,5,5",
       "guard": "h,h,h,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Only hits airborne opponents </div>"
+      "notes": "Weapon · Only hits airborne opponents"
     },
     {
       "id": "Alisa-df+1",
@@ -1555,7 +1555,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +5c on hit against crouching opponent </div>"
+      "notes": "+5c on hit against crouching opponent"
     },
     {
       "id": "Alisa-df+1,1",
@@ -1571,7 +1571,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Combo from 1st CH with 2f delay * Interrupt with i12 from 1st block * Move cannot be delayed </div>"
+      "notes": "Balcony Break (airborne) · Combo from 1st CH with 2f delay · Interrupt with i12 from 1st block · Move cannot be delayed"
     },
     {
       "id": "Alisa-df+1,1,2",
@@ -1587,7 +1587,7 @@
       "damage": ",28",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd hit * 2 chip damage on block * 8 chip damage on block in heat </div>"
+      "notes": "Weapon · Combo from 2nd hit · 2 chip damage on block · 8 chip damage on block in heat"
     },
     {
       "id": "Alisa-df+1,4",
@@ -1603,7 +1603,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Combo from 1st CH * Interrupt with i7 from 1st block * Transition to DES with 1+2 </div>"
+      "notes": "Floor Break · Combo from 1st CH · Interrupt with i7 from 1st block · Transition to DES with 1+2"
     },
     {
       "id": "Alisa-df+2",
@@ -1619,7 +1619,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +7 on hit against crouching opponent * Does not launch crouching opponent except on CH </div>"
+      "notes": "+7 on hit against crouching opponent · Does not launch crouching opponent except on CH"
     },
     {
       "id": "Alisa-df+3",
@@ -1651,7 +1651,7 @@
       "damage": ",17",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Combo from 1st hit with 9f delay * Interrupt with i4 from 1st block * Input can be delayed 16f * Move can be delayed 12f </div>"
+      "notes": "Floor Break · Combo from 1st hit with 9f delay · Interrupt with i4 from 1st block · Input can be delayed 16f · Move can be delayed 12f"
     },
     {
       "id": "Alisa-df+4",
@@ -1683,7 +1683,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Enter SBT -16 +10g r25 with 3_4 * Enter DBT -16 +10g r25 with f+3_f+4 * Opponent recovers crouching </div>"
+      "notes": "Balcony Break · Enter SBT -16 +10g r25 with 3_4 · Enter DBT -16 +10g r25 with f+3_f+4 · Opponent recovers crouching"
     },
     {
       "id": "Alisa-f+2",
@@ -1699,7 +1699,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter DES with 1+2 </div>"
+      "notes": "Enter DES with 1+2"
     },
     {
       "id": "Alisa-f+2,1",
@@ -1715,7 +1715,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +62a (+42) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i5 * 6 chip damage on block * 10 chip damage on block in heat * Opponent recovers crouching on hit * Does not transition to DES when using Heat Dash </div>"
+      "notes": "Heat Engager · Heat Dash +5, +62a (+42) · Balcony Break · Weapon · Combo from 1st hit · Interrupt with i5 · 6 chip damage on block · 10 chip damage on block in heat · Opponent recovers crouching on hit · Does not transition to DES when using Heat Dash"
     },
     {
       "id": "Alisa-f+2,3",
@@ -1731,7 +1731,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * Combo from 1st CH with 1f delay * Interrupt with i4 from 1st block * Move cannot be delayed * Transition to r40 DES with 1+2 </div>"
+      "notes": "Balcony Break (airborne) · Combo from 1st CH with 1f delay · Interrupt with i4 from 1st block · Move cannot be delayed · Transition to r40 DES with 1+2"
     },
     {
       "id": "Alisa-f+2,3,3",
@@ -1747,7 +1747,7 @@
       "damage": ",22",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit * Interrupt with i6 </div>"
+      "notes": "Balcony Break · Combo from 2nd hit · Interrupt with i6"
     },
     {
       "id": "Alisa-f+3",
@@ -1779,7 +1779,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i5 from 1st block * 7 chip damage on block * 12 chip damage on block in heat * Hit vs BT +15a (+6) </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit · Interrupt with i5 from 1st block · 7 chip damage on block · 12 chip damage on block in heat · Hit vs BT +15a (+6)"
     },
     {
       "id": "Alisa-f+3,2",
@@ -1795,7 +1795,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i5 from 1st block * 6 chip damage on block * 10 chip damage on block in Heat </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit · Interrupt with i5 from 1st block · 6 chip damage on block · 10 chip damage on block in Heat"
     },
     {
       "id": "Alisa-f+3+4",
@@ -1827,7 +1827,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Enter DES with 1+2 </div>"
+      "notes": "Homing · Enter DES with 1+2"
     },
     {
       "id": "Alisa-f+4,1",
@@ -1843,7 +1843,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div> * Combo from 1st hit * Interrupt with i2 from 1st block </div>"
+      "notes": "Balcony Break · Head · Combo from 1st hit · Interrupt with i2 from 1st block"
     },
     {
       "id": "Alisa-f+4,1,4",
@@ -1859,7 +1859,7 @@
       "damage": ",24 (19)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Projectile * Airborne combo from 2nd hit (-9a~+29a (-17~+21)) * Move cannot be interrupted * Typically -12 on block from 2nd block * Typically -1a (-9) on hit from 2nd hit * Kick is i25~26 and projectile is i27~65 ** Kick is -14~-13/-1a~+0a r40 </div>"
+      "notes": "Projectile · Airborne combo from 2nd hit (-9a~+29a (-17~+21)) · Move cannot be interrupted · Typically -12 on block from 2nd block · Typically -1a (-9) on hit from 2nd hit · Kick is i25~26 and projectile is i27~65 ** Kick is -14~-13/-1a~+0a r40"
     },
     {
       "id": "Alisa-FC.d+1",
@@ -1939,7 +1939,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Opponent recovery on hit: FUFA * Side switch </div>"
+      "notes": "Throw break: 1+2 · Opponent recovery on hit: FUFA · Side switch"
     },
     {
       "id": "Alisa-f,F+1+2",
@@ -1971,7 +1971,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Alisa-f,F+2,3",
@@ -1987,7 +1987,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with ~7~8?F delay (character-dependent) * Input can be delayed 14F * Move can be delayed 8F </div>"
+      "notes": "Balcony Break · Combo from 1st hit with ~7~8?F delay (character-dependent) · Input can be delayed 14F · Move can be delayed 8F"
     },
     {
       "id": "Alisa-f,F+2,H.1+2",
@@ -2003,7 +2003,7 @@
       "damage": ",28",
       "guard": ",m,m,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Jail from 1st block * 7 chip damage on block * Consumes 210F of remaining Heat time </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit · Jail from 1st block · 7 chip damage on block · Consumes 210F of remaining Heat time"
     },
     {
       "id": "Alisa-f,F+3",
@@ -2035,7 +2035,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Jail from 1st block * Enter DES with 1+2 </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Jail from 1st block · Enter DES with 1+2"
     },
     {
       "id": "Alisa-f,F+3,4,4",
@@ -2051,7 +2051,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit * Enter DES with 1+2 </div>"
+      "notes": "Balcony Break · Combo from 2nd hit · Enter DES with 1+2"
     },
     {
       "id": "Alisa-f,F+4",
@@ -2067,7 +2067,7 @@
       "damage": "14,22",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Transition to attack throw on front hit only * +8a (-1) on BT hit * Just frame input: Input 1 during frames 16-19? to add 5 more dmg </div>"
+      "notes": "Balcony Break · Knee · Transition to attack throw on front hit only · +8a (-1) on BT hit · Just frame input: Input 1 during frames 16-19? to add 5 more dmg"
     },
     {
       "id": "Alisa-f,f,F+1+2",
@@ -2083,7 +2083,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Punishable with toekick on hit </div>"
+      "notes": "Balcony Break · Punishable with toekick on hit"
     },
     {
       "id": "Alisa-f,f,F+2",
@@ -2099,7 +2099,7 @@
       "damage": "30",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block * Enter DES with 1+2 </div>"
+      "notes": "Balcony Break · 9 chip damage on block · Enter DES with 1+2"
     },
     {
       "id": "Alisa-f,f,F+3",
@@ -2115,7 +2115,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> </div>"
+      "notes": "Balcony Break (airborne)"
     },
     {
       "id": "Alisa-f,f,F+3,4",
@@ -2131,7 +2131,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Jail from 1st block </div>"
+      "notes": "Balcony Break · Combo from 1st hit · Jail from 1st block"
     },
     {
       "id": "Alisa-FUFT.1+2",
@@ -2163,7 +2163,7 @@
       "damage": ",35",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Alisa-H.2+3",
@@ -2179,7 +2179,7 @@
       "damage": "50",
       "guard": "m,m,m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Shift to attack throw on 1st hit * -1a (-10) on last hit, +1a (-8) when transitioning to SBT/DBT * Transition to DES r55 with 1+2 (+8/-17d) * Transition to SBT r53 with 3_4 (+10/-15d) * Transition to DBT r53 with f+3_f+4 (+10/-15d) * 8 chip damage on block </div>"
+      "notes": "Heat Smash · Balcony Break · Shift to attack throw on 1st hit · -1a (-10) on last hit, +1a (-8) when transitioning to SBT/DBT · Transition to DES r55 with 1+2 (+8/-17d) · Transition to SBT r53 with 3_4 (+10/-15d) · Transition to DBT r53 with f+3_f+4 (+10/-15d) · 8 chip damage on block"
     },
     {
       "id": "Alisa-H.d+1+2",
@@ -2195,7 +2195,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to r30 with db * Consumes 60F of remaining Heat time * 75% damage reduction when absorbing attacks * Damage absorbed is recoverable * No hitstop during attack absorption * Automatic standing guard from frames 1 to 5 * Can standing or crouching guard starting at frame 31 </div>"
+      "notes": "Cancel to r30 with db · Consumes 60F of remaining Heat time · 75% damage reduction when absorbing attacks · Damage absorbed is recoverable · No hitstop during attack absorption · Automatic standing guard from frames 1 to 5 · Can standing or crouching guard starting at frame 31"
     },
     {
       "id": "Alisa-H.f+1+4",
@@ -2211,7 +2211,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Consumes 150F of remaining Heat time </div>"
+      "notes": "Consumes 150F of remaining Heat time"
     },
     {
       "id": "Alisa-hFC.1+2",
@@ -2227,7 +2227,7 @@
       "damage": "10,16",
       "guard": "L,L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter DES with n,1+2 * Can be done from Crouch Level 1 </div>"
+      "notes": "Enter DES with n,1+2 · Can be done from Crouch Level 1"
     },
     {
       "id": "Alisa-Left throw",
@@ -2243,7 +2243,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Opponent recovery on hit: FDFA * Can side switch on hit </div>"
+      "notes": "Throw break: 1 · Opponent recovery on hit: FDFA · Can side switch on hit"
     },
     {
       "id": "Alisa-OTG.db+1+2",
@@ -2259,7 +2259,7 @@
       "damage": "25",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Spike · Weapon"
     },
     {
       "id": "Alisa-R.df+1+2",
@@ -2275,7 +2275,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Alisa-Right throw",
@@ -2291,7 +2291,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Throw break: 2 * Opponent recovery on hit: FUFA perpendicular to Alisa </div>"
+      "notes": "Floor Break · Throw break: 2 · Opponent recovery on hit: FUFA perpendicular to Alisa"
     },
     {
       "id": "Alisa-SBT.1",
@@ -2323,7 +2323,7 @@
       "damage": "20",
       "guard": "h!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Balcony Break · Weapon"
     },
     {
       "id": "Alisa-SBT.1,2",
@@ -2339,7 +2339,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit with 1f delay * Rest of the string is natural on CH </div>"
+      "notes": "Spike · Combo from 1st hit with 1f delay · Rest of the string is natural on CH"
     },
     {
       "id": "Alisa-SBT.1,2,1",
@@ -2355,7 +2355,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Less safe on hit than on block without CH </div>"
+      "notes": "Combo from 2nd CH · Less safe on hit than on block without CH"
     },
     {
       "id": "Alisa-SBT.1,2,1,3+4",
@@ -2371,7 +2371,7 @@
       "damage": ",33",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 3rd hit * Combo from 2nd CH * Transition to DES with input SBT.1,2,1,3+4,1+2 </div>"
+      "notes": "Balcony Break · Combo from 3rd hit · Combo from 2nd CH · Transition to DES with input SBT.1,2,1,3+4,1+2"
     },
     {
       "id": "Alisa-SBT.2",
@@ -2387,7 +2387,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Transition to DES with SBT.1+2 * Hitstop 20f on hit </div>"
+      "notes": "Balcony Break · Elbow · Transition to DES with SBT.1+2 · Hitstop 20f on hit"
     },
     {
       "id": "Alisa-SBT.3",
@@ -2403,7 +2403,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Frame advantage +8c~+12c on shallow hit, +32 on CH * fs9~20 on hit</div>"
+      "notes": "Frame advantage +8c~+12c on shallow hit, +32 on CH · fs9~20 on hit"
     },
     {
       "id": "Alisa-SBT.4",
@@ -2435,7 +2435,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r32 BKP with B (Backswing) </div>"
+      "notes": "Transition to r32 BKP with B (Backswing)"
     },
     {
       "id": "Alisa-SS.4",
@@ -2467,7 +2467,7 @@
       "damage": ",5,5,5,5",
       "guard": ",h,h,h,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st CH </div>"
+      "notes": "Spike · Combo from 1st CH"
     },
     {
       "id": "Alisa-u+1+2",
@@ -2483,7 +2483,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> </div>"
+      "notes": "Spike"
     },
     {
       "id": "Alisa-ub+1",
@@ -2499,7 +2499,7 @@
       "damage": "9,9",
       "guard": "m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 2 chip damage on block </div>"
+      "notes": "Floor Break · Weapon · 2 chip damage on block"
     },
     {
       "id": "Alisa-ub+2",
@@ -2515,7 +2515,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block, +0 block advantage on attack absorption * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · 9 chip damage on block, +0 block advantage on attack absorption · Forces tech backroll on hit"
     },
     {
       "id": "Alisa-ub+3+4",
@@ -2531,7 +2531,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Alisa-ub+3+4,1+2",
@@ -2547,7 +2547,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Head</div>"
+      "notes": "Head"
     },
     {
       "id": "Alisa-ub+4",
@@ -2563,7 +2563,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Alisa-ub+4,1",
@@ -2579,7 +2579,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 1st CH </div>"
+      "notes": "10-hit combo string · Combo from 1st CH"
     },
     {
       "id": "Alisa-ub+4,1,1",
@@ -2595,7 +2595,7 @@
       "damage": ",9",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * 10-hit combo string * Combo from 1st CH or 2nd hit </div>"
+      "notes": "Elbow · 10-hit combo string · Combo from 1st CH or 2nd hit"
     },
     {
       "id": "Alisa-ub+4,1,1,2",
@@ -2611,7 +2611,7 @@
       "damage": ",5",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 1st CH or 3rd hit </div>"
+      "notes": "10-hit combo string · Combo from 1st CH or 3rd hit"
     },
     {
       "id": "Alisa-ub+4,1,1,2,1",
@@ -2627,7 +2627,7 @@
       "damage": ",5",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * 10-hit combo string </div>"
+      "notes": "Balcony Break (airborne) · 10-hit combo string"
     },
     {
       "id": "Alisa-ub+4,1,1,2,1,1",
@@ -2643,7 +2643,7 @@
       "damage": ",3,3,3",
       "guard": ",m,M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 10-hit combo string * Combo from 5th hit * 1 chip damage on block * 3 chip damage on block in heat </div>"
+      "notes": "Spike · Weapon · 10-hit combo string · Combo from 5th hit · 1 chip damage on block · 3 chip damage on block in heat"
     },
     {
       "id": "Alisa-ub+4,1,1,2,1,1,3+4",
@@ -2659,7 +2659,7 @@
       "damage": ",7",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Alisa-ub+4,1,1,2,1,1,3+4,3",
@@ -2675,7 +2675,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 7th hit </div>"
+      "notes": "10-hit combo string · Combo from 7th hit"
     },
     {
       "id": "Alisa-ub+4,1,1,2,1,1,3+4,3,2",
@@ -2691,7 +2691,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 8th hit * Available only as combo from previous hit </div>"
+      "notes": "10-hit combo string · Combo from 8th hit · Available only as combo from previous hit"
     },
     {
       "id": "Alisa-ub+4,1,1,2,1,1,3+4,3,2,2",
@@ -2707,7 +2707,7 @@
       "damage": ",2,2,2,20",
       "guard": ",M,M,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 10-hit combo string * Combo from 9th hit * Last chainsaw hit rarely connects because of its high hitbox, -17 if blocked * 1 chip damage on block * 3 chip damage on block in heat </div>"
+      "notes": "Weapon · 10-hit combo string · Combo from 9th hit · Last chainsaw hit rarely connects because of its high hitbox, -17 if blocked · 1 chip damage on block · 3 chip damage on block in heat"
     },
     {
       "id": "Alisa-ub,b",
@@ -2723,7 +2723,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Alisa-uf+1",
@@ -2739,7 +2739,7 @@
       "damage": "19,19,20",
       "guard": "m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to SBT on hit with 3_4 * Transition to DBT on hit with f+3_f+4 * 2nd and 3rd hit available only as combo from 1st hit </div>"
+      "notes": "Tornado · Transition to SBT on hit with 3_4 · Transition to DBT on hit with f+3_f+4 · 2nd and 3rd hit available only as combo from 1st hit"
     },
     {
       "id": "Alisa-uf+1+2",
@@ -2755,7 +2755,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Opponent recovery on hit: FUFT </div>"
+      "notes": "Throw break: 1+2 · Opponent recovery on hit: FUFT"
     },
     {
       "id": "Alisa-uf+2",
@@ -2771,7 +2771,7 @@
       "damage": "22",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block * 11 chip damage on block in heat </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Homing · Balcony Break · Weapon · 6 chip damage on block · 11 chip damage on block in heat"
     },
     {
       "id": "Alisa-uf+3",
@@ -2787,7 +2787,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SBT with input 3_4 * Transition to DBT with input f+3_f+4 </div>"
+      "notes": "Transition to SBT with input 3_4 · Transition to DBT with input f+3_f+4"
     },
     {
       "id": "Alisa-uf+3,2",
@@ -2803,7 +2803,7 @@
       "damage": ",30",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit * Available only as a combo from 1st hit * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Spike · Combo from 1st hit · Available only as a combo from 1st hit · Forces tech backroll on hit"
     },
     {
       "id": "Alisa-uf+3+4",
@@ -2819,7 +2819,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>"
+      "notes": "Spike"
     },
     {
       "id": "Alisa-uf+4",
@@ -2851,7 +2851,7 @@
       "damage": ",8",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Jail from 1st block * Move cannot be delayed </div>"
+      "notes": "Spike · Jail from 1st block · Move cannot be delayed"
     },
     {
       "id": "Alisa-ws1",
@@ -2867,7 +2867,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Alisa-ws1+2",
@@ -2883,7 +2883,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Hold input to power up </div>"
+      "notes": "Homing · Hold input to power up"
     },
     {
       "id": "Alisa-ws1+2*",
@@ -2899,7 +2899,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Hold input to power up </div>"
+      "notes": "Homing · Hold input to power up"
     },
     {
       "id": "Alisa-ws1+2**",
@@ -2915,7 +2915,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * 11 chip damage on block </div>"
+      "notes": "Homing · 11 chip damage on block"
     },
     {
       "id": "Alisa-ws1,2",
@@ -2931,7 +2931,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Enter DES with 1+2 </div>"
+      "notes": "Combo from 1st hit · Enter DES with 1+2"
     },
     {
       "id": "Alisa-ws1,2,3",
@@ -2947,7 +2947,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 5f delay * Input can be delayed 10f * Enter DES with 1+2 </div>"
+      "notes": "Combo from 2nd CH with 5f delay · Input can be delayed 10f · Enter DES with 1+2"
     },
     {
       "id": "Alisa-ws2",
@@ -2963,7 +2963,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to SBT 3_4 * Transition to DBT f+3_f+4 </div>"
+      "notes": "Tornado · Transition to SBT 3_4 · Transition to DBT f+3_f+4"
     },
     {
       "id": "Alisa-ws3",
@@ -2979,7 +2979,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel with B * Actionable after 15 frames </div>"
+      "notes": "Cancel with B · Actionable after 15 frames"
     },
     {
       "id": "Alisa-ws3,B",
@@ -2995,7 +2995,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel with B </div>"
+      "notes": "Cancel with B"
     },
     {
       "id": "Alisa-ws4",
@@ -3011,7 +3011,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     }
   ]
 }

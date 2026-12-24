@@ -35,7 +35,7 @@
       "damage": ",8",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit"
     },
     {
       "id": "Hwoarang-1,1,3",
@@ -51,7 +51,7 @@
       "damage": ",10",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH </div>"
+      "notes": "Combo from 2nd CH"
     },
     {
       "id": "Hwoarang-1,1,3,3",
@@ -67,7 +67,7 @@
       "damage": ",14",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 3rd hit with 1F delay * Move can be delayed by 10F </div>"
+      "notes": "Combo from 3rd hit with 1F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-1+2",
@@ -83,7 +83,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT </div>"
+      "notes": "Transition to BT"
     },
     {
       "id": "Hwoarang-1,2",
@@ -99,7 +99,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 4F delay * Combo from 1st hit with 4F delay * Transition to LFS with 3 (+3/+12g?/+12) * Transition to RFS with 4 (+3/+12g?/+12) </div>"
+      "notes": "Jail from 1st block with 4F delay · Combo from 1st hit with 4F delay · Transition to LFS with 3 (+3/+12g?/+12) · Transition to RFS with 4 (+3/+12g?/+12)"
     },
     {
       "id": "Hwoarang-1+2+3+4",
@@ -131,7 +131,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +21g on hit </div> * Combo from 2nd CH with 4F delay </div>"
+      "notes": "Wall Crush +21g on hit · Combo from 2nd CH with 4F delay"
     },
     {
       "id": "Hwoarang-1,2,f+4",
@@ -147,7 +147,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 3F delay * Move can be delayed by 4F </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 3F delay · Move can be delayed by 4F"
     },
     {
       "id": "Hwoarang-1+3",
@@ -163,7 +163,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Break: 1 or 2 * Opponent recovery on hit: FDFT * Sideswap on break </div>"
+      "notes": "Homing · Break: 1 or 2 · Opponent recovery on hit: FDFT · Sideswap on break"
     },
     {
       "id": "Hwoarang-2",
@@ -179,7 +179,7 @@
       "damage": "9",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LFS with 3 (+3/+11g/+12) * Transition to RFS with 4 (+3/+11g/+12) * +19, +27, +28 in framedata display (bug?) * 70% scaling on next hit </div>"
+      "notes": "Transition to LFS with 3 (+3/+11g/+12) · Transition to RFS with 4 (+3/+11g/+12) · +19, +27, +28 in framedata display (bug?) · 70% scaling on next hit"
     },
     {
       "id": "Hwoarang-2+3",
@@ -195,7 +195,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Hwoarang-2+4",
@@ -211,7 +211,7 @@
       "damage": "25",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Break: 1 or 2 * Opponent recovery on hit: FDFT off-axis to the left, sideswap </div>"
+      "notes": "Floor Break · Homing · Break: 1 or 2 · Opponent recovery on hit: FDFT off-axis to the left, sideswap"
     },
     {
       "id": "Hwoarang-2+4,B",
@@ -227,7 +227,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Break: 2 * Opponent recovery on hit: FUFA, sideswap * Transition to BT on hit </div>"
+      "notes": "Homing · Break: 2 · Opponent recovery on hit: FUFA, sideswap · Transition to BT on hit"
     },
     {
       "id": "Hwoarang-2,f+3",
@@ -243,7 +243,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +21g on hit </div> * Combo from 1st hit with 1F delay * Combo from 1st CH with 4F delay </div>"
+      "notes": "Wall Crush +21g on hit · Combo from 1st hit with 1F delay · Combo from 1st CH with 4F delay"
     },
     {
       "id": "Hwoarang-2,f+4",
@@ -259,7 +259,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 3F delay </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 3F delay"
     },
     {
       "id": "Hwoarang-3",
@@ -291,7 +291,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st CH * -7c on crouching hit * Transition to r17 LFS with F (+2/+8/+13) </div>"
+      "notes": "Jail from 1st block · Combo from 1st CH · -7c on crouching hit · Transition to r17 LFS with F (+2/+8/+13)"
     },
     {
       "id": "Hwoarang-3,3,2",
@@ -307,7 +307,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 8F delay * Move can be delayed by 10F </div>"
+      "notes": "Combo from 2nd CH with 8F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-3,3,3",
@@ -323,7 +323,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 8F delay * Move can be delayed by 10F </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 8F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-3,3,4",
@@ -339,7 +339,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFS * Combo from 2nd CH with 8F delay * Move can be delayed by 10F </div>"
+      "notes": "Transition to RFS · Combo from 2nd CH with 8F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-3,3,f+4",
@@ -355,7 +355,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * -1 on block on average. Frame advantage may range from -4~+2 on block * Combo from 2nd CH with 5F delay * Move can be delayed by 10F </div>"
+      "notes": "Balcony Break · -1 on block on average. Frame advantage may range from -4~+2 on block · Combo from 2nd CH with 5F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-3+4",
@@ -371,7 +371,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * Transition to r13? standing block with B </div>"
+      "notes": "Transition to RFF · Transition to r13? standing block with B"
     },
     {
       "id": "Hwoarang-3~4",
@@ -387,7 +387,7 @@
       "damage": "11,21",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Input 4 on frames 1 to 5 * Input 4 on frame 1 to power up ** 37dmg, +1 oB, +42a (+16) oH </div>"
+      "notes": "Balcony Break · Input 4 on frames 1 to 5 · Input 4 on frame 1 to power up ** 37dmg, +1 oB, +42a (+16) oH"
     },
     {
       "id": "Hwoarang-4",
@@ -419,7 +419,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on CH * Combo from 1st hit * +5c on crouching hit * Cancel the second hit and transition to r8 LFS with F (-6/+5) </div>"
+      "notes": "Balcony Break · on CH · Combo from 1st hit · +5c on crouching hit · Cancel the second hit and transition to r8 LFS with F (-6/+5)"
     },
     {
       "id": "Hwoarang-4,4",
@@ -435,7 +435,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit * Transition to RFS </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit · Transition to RFS"
     },
     {
       "id": "Hwoarang-4,4,3",
@@ -451,7 +451,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * Combo from 2nd CH </div>"
+      "notes": "Transition to RFF · Combo from 2nd CH"
     },
     {
       "id": "Hwoarang-4,4,4",
@@ -467,7 +467,7 @@
       "damage": ",17",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * Combo from 2nd CH with 1F delay * Cancel and transition to r15 RFS with F (-17/-6) * Input can be delayed by 1F * Move cannot be delayed </div>"
+      "notes": "Transition to RFF · Combo from 2nd CH with 1F delay · Cancel and transition to r15 RFS with F (-17/-6) · Input can be delayed by 1F · Move cannot be delayed"
     },
     {
       "id": "Hwoarang-4,4,4,4",
@@ -483,7 +483,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 3rd hit with 3F delay * Input can be delayed by 3F * Move cannot be delayed * 6 chip damage on block * Forces tech back roll on hit * Alternate input:(RFS.u+4),4 </div>"
+      "notes": "Balcony Break · Tornado · Combo from 3rd hit with 3F delay · Input can be delayed by 3F · Move cannot be delayed · 6 chip damage on block · Forces tech back roll on hit · Alternate input:(RFS.u+4),4"
     },
     {
       "id": "Hwoarang-AIR.ub+3+4",
@@ -499,7 +499,7 @@
       "damage": "26",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: none * Opponent recovery on hit: FUFA, sideswap * Also possible during RFF </div>"
+      "notes": "Break: none · Opponent recovery on hit: FUFA, sideswap · Also possible during RFF"
     },
     {
       "id": "Hwoarang-b+1",
@@ -515,7 +515,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Sidesteps to the right </div>"
+      "notes": "Spike · Sidesteps to the right"
     },
     {
       "id": "Hwoarang-b+1+3",
@@ -531,7 +531,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries high and mid punches. Pressing 4 on successful parry gives Shotgun Shuffle </div>"
+      "notes": "Parries high and mid punches. Pressing 4 on successful parry gives Shotgun Shuffle"
     },
     {
       "id": "Hwoarang-b+1+3,P.4",
@@ -547,7 +547,7 @@
       "damage": "10,8,10",
       "guard": "m,h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Pressing 4 after successful parry </div>"
+      "notes": "Balcony Break · Pressing 4 after successful parry"
     },
     {
       "id": "Hwoarang-b+2",
@@ -563,7 +563,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Good right sidestep tracking </div>"
+      "notes": "Elbow · Good right sidestep tracking"
     },
     {
       "id": "Hwoarang-b+3",
@@ -579,7 +579,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Hwoarang-b+4",
@@ -595,7 +595,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-Back throw",
@@ -611,7 +611,7 @@
       "damage": "60",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: none * Opponent recovery on hit: FUFA * Also possible during RFF </div>"
+      "notes": "Break: none · Opponent recovery on hit: FUFA · Also possible during RFF"
     },
     {
       "id": "Hwoarang-(Back to wall).b,​b,​UB",
@@ -643,7 +643,7 @@
       "damage": "40",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF * Cancel and transition to r24? LFS at frame 25? with b,b </div>"
+      "notes": "Also possible during RFF · Cancel and transition to r24? LFS at frame 25? with b,b"
     },
     {
       "id": "Hwoarang-BT.3",
@@ -675,7 +675,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-BT.d+3",
@@ -707,7 +707,7 @@
       "damage": "27",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 8 chip damage on block * Also possible during RFF * Transition to LFS </div>"
+      "notes": "Tornado · Balcony Break · 8 chip damage on block · Also possible during RFF · Transition to LFS"
     },
     {
       "id": "Hwoarang-CD.4",
@@ -723,7 +723,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Also possible during RFF </div>"
+      "notes": "Tornado · Also possible during RFF"
     },
     {
       "id": "Hwoarang-d+1",
@@ -739,7 +739,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Hwoarang-d+2",
@@ -755,7 +755,7 @@
       "damage": "8",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +7c on crouching hit </div>"
+      "notes": "+7c on crouching hit"
     },
     {
       "id": "Hwoarang-d+3",
@@ -787,7 +787,7 @@
       "damage": "18",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to LFS on hit </div>"
+      "notes": "Homing · Transition to LFS on hit"
     },
     {
       "id": "Hwoarang-d+3,4",
@@ -803,7 +803,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFS * Combo from 1st hit </div>"
+      "notes": "Transition to RFS · Combo from 1st hit"
     },
     {
       "id": "Hwoarang-d+4",
@@ -819,7 +819,7 @@
       "damage": "7",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-d+4,4",
@@ -835,7 +835,7 @@
       "damage": ",22",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Jail from 1st normal hit * Combo from 1st CH * Also possible during RFF </div>"
+      "notes": "Tornado · Jail from 1st normal hit · Combo from 1st CH · Also possible during RFF"
     },
     {
       "id": "Hwoarang-db+3",
@@ -851,7 +851,7 @@
       "damage": "12",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-db+4",
@@ -867,7 +867,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r20 RFS with F (-1/+3/+10) * Also possible during RFF </div>"
+      "notes": "Transition to r20 RFS with F (-1/+3/+10) · Also possible during RFF"
     },
     {
       "id": "Hwoarang-db+4,4",
@@ -883,7 +883,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH </div>"
+      "notes": "Combo from 1st CH"
     },
     {
       "id": "Hwoarang-df+1",
@@ -899,7 +899,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-df+1,3",
@@ -915,7 +915,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Transition to LFS </div>"
+      "notes": "Combo from 1st hit · Transition to LFS"
     },
     {
       "id": "Hwoarang-df+2",
@@ -931,7 +931,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +4s on crouching normal hit * Also possible during RFF </div>"
+      "notes": "+4s on crouching normal hit · Also possible during RFF"
     },
     {
       "id": "Hwoarang-df+3",
@@ -947,7 +947,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup * Power up if an attack is absorbed ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> ** 2 chip damage on block ** -9 on block </div>"
+      "notes": "Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup · Power up if an attack is absorbed ** Reversal Break · 2 chip damage on block ** -9 on block"
     },
     {
       "id": "Hwoarang-df+3+4",
@@ -963,7 +963,7 @@
       "damage": "7,4,17",
       "guard": "m,h,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * Jails * 5 chip damage on block * Also possible during RFF </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Jails · 5 chip damage on block · Also possible during RFF"
     },
     {
       "id": "Hwoarang-df+3,4",
@@ -979,7 +979,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Move can be delayed by 5F * Input can be delayed by 7F * Power up if an attack is absorbed by previous hit ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div>? ** 4 chip damage on block ** -9 on block</div>"
+      "notes": "Combo from 1st hit with 7F delay · Move can be delayed by 5F · Input can be delayed by 7F · Power up if an attack is absorbed by previous hit ** Reversal Break · ? ** 4 chip damage on block ** -9 on block"
     },
     {
       "id": "Hwoarang-df+4",
@@ -995,7 +995,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on CH * Transition to RFF * Wall splats </div>"
+      "notes": "Homing · Balcony Break · on CH · Transition to RFF · Wall splats"
     },
     {
       "id": "Hwoarang-f+1+2",
@@ -1011,7 +1011,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-f+2",
@@ -1027,7 +1027,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-f+2+3",
@@ -1043,7 +1043,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: 1+2 * Opponent recovery on hit: FUFA, sideswap * Sideswap on break * Possible in RFF, LFS and RFS </div>"
+      "notes": "Break: 1+2 · Opponent recovery on hit: FUFA, sideswap · Sideswap on break · Possible in RFF, LFS and RFS"
     },
     {
       "id": "Hwoarang-f+3",
@@ -1059,7 +1059,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LFS * Sidesteps to the right * Can move forwards and backwards with F and B * Can sidestep with U and D * Cannot block or crouch in stance </div>"
+      "notes": "Transition to LFS · Sidesteps to the right · Can move forwards and backwards with F and B · Can sidestep with U and D · Cannot block or crouch in stance"
     },
     {
       "id": "Hwoarang-f+3~3",
@@ -1075,7 +1075,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Sidesteps to the right </div>"
+      "notes": "Balcony Break · Sidesteps to the right"
     },
     {
       "id": "Hwoarang-f+4",
@@ -1091,7 +1091,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * +11~+17 guaranteed on CH depending on frame advantage * Transition to RFS </div>"
+      "notes": "+11~+17 guaranteed on CH depending on frame advantage · Transition to RFS"
     },
     {
       "id": "Hwoarang-f,F+3",
@@ -1107,7 +1107,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-f,F+4",
@@ -1123,7 +1123,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Also possible during RFF * Transition to RFF (does not transition on Heat activation or when using Heat Dash) </div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · Also possible during RFF · Transition to RFF (does not transition on Heat activation or when using Heat Dash)"
     },
     {
       "id": "Hwoarang-f,f,F+3",
@@ -1139,7 +1139,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block * Also possible during RFF </div>"
+      "notes": "Balcony Break · 9 chip damage on block · Also possible during RFF"
     },
     {
       "id": "Hwoarang-f,f,F+4",
@@ -1155,7 +1155,7 @@
       "damage": "28",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 11 chip damage on block * Also possible during RFF * Sideswaps and leaves opponent backturned on hit * Transition to BT on block </div>"
+      "notes": "11 chip damage on block · Also possible during RFF · Sideswaps and leaves opponent backturned on hit · Transition to BT on block"
     },
     {
       "id": "Hwoarang-f,n,4",
@@ -1171,7 +1171,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFS * Sidesteps to the left * Can move forwards and backwards with F and B * Can sidestep with U and D * Cannot block or crouch in stance </div>"
+      "notes": "Transition to RFS · Sidesteps to the left · Can move forwards and backwards with F and B · Can sidestep with U and D · Cannot block or crouch in stance"
     },
     {
       "id": "Hwoarang-f,n,d,df",
@@ -1187,7 +1187,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot be buffered * Stance moves can be buffered out of heat dash * Recovers in FC at frame 20 * Cancel to sidestep with u * Cancel to block with b </div>"
+      "notes": "Cannot be buffered · Stance moves can be buffered out of heat dash · Recovers in FC at frame 20 · Cancel to sidestep with u · Cancel to block with b"
     },
     {
       "id": "Hwoarang-f,n,df${justFrame}4",
@@ -1203,7 +1203,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * 3 chip damage on block * Also possible during RFF. * The 4 input can be delayed up to 10 frames after df input during RFF. </div>"
+      "notes": "Tornado · 3 chip damage on block · Also possible during RFF. · The 4 input can be delayed up to 10 frames after df input during RFF."
     },
     {
       "id": "Hwoarang-H.2+3",
@@ -1219,7 +1219,7 @@
       "damage": "13,(14,24), 12,25",
       "guard": "m,(t),m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jails * Transition to +13d attack throw on hit * 5 chip damage on block * Also possible during RFF and LFS * Transition to RFS </div>"
+      "notes": "Heat Smash · Balcony Break · Jails · Transition to +13d attack throw on hit · 5 chip damage on block · Also possible during RFF and LFS · Transition to RFS"
     },
     {
       "id": "Hwoarang-hFC.3",
@@ -1235,7 +1235,7 @@
       "damage": "10",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -6c on crouching hit </div>"
+      "notes": "-6c on crouching hit"
     },
     {
       "id": "Hwoarang-hFC.4",
@@ -1251,7 +1251,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Hwoarang-H.RFS.f+4",
@@ -1267,7 +1267,7 @@
       "damage": "8,10",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Remains in RFS * 2 chip damage on block </div>"
+      "notes": "Jail from 1st block · Remains in RFS · 2 chip damage on block"
     },
     {
       "id": "Hwoarang-H.RFS.f+4,4",
@@ -1283,7 +1283,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st or 2nd hit * Transition to RFF * Consumes 300F of remaining Heat time * Interrupt with i3 from 1st block * 2 chip damage on block </div>"
+      "notes": "Tornado · Combo from 1st or 2nd hit · Transition to RFF · Consumes 300F of remaining Heat time · Interrupt with i3 from 1st block · 2 chip damage on block"
     },
     {
       "id": "Hwoarang-Left throw",
@@ -1299,7 +1299,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: 1 * Opponent recovery on hit: FUFT off-axis to the left * Also possible during RFF </div>"
+      "notes": "Break: 1 · Opponent recovery on hit: FUFT off-axis to the left · Also possible during RFF"
     },
     {
       "id": "Hwoarang-LFS.1",
@@ -1331,7 +1331,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * </div>"
+      "notes": null
     },
     {
       "id": "Hwoarang-LFS.1+2,4",
@@ -1347,7 +1347,7 @@
       "damage": ",16",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combos from 1st hit </div>"
+      "notes": "Spike · Combos from 1st hit"
     },
     {
       "id": "Hwoarang-LFS.1+4",
@@ -1363,7 +1363,7 @@
       "damage": "80",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel with b,b </div>"
+      "notes": "Cancel with b,b"
     },
     {
       "id": "Hwoarang-LFS.2",
@@ -1379,7 +1379,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * Links to 10-hit string </div>"
+      "notes": "Transition to RFF · Links to 10-hit string"
     },
     {
       "id": "Hwoarang-LFS.2,2",
@@ -1395,7 +1395,7 @@
       "damage": ",7",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 1st hit </div>"
+      "notes": "10-hit combo string · Combo from 1st hit"
     },
     {
       "id": "Hwoarang-LFS.2,2,3",
@@ -1411,7 +1411,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 2nd hit (1st active frame only) * Combo from 2nd CH * Interrupt from 2nd block with i3 </div>"
+      "notes": "10-hit combo string · Combo from 2nd hit (1st active frame only) · Combo from 2nd CH · Interrupt from 2nd block with i3"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4",
@@ -1427,7 +1427,7 @@
       "damage": ",7",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string </div>"
+      "notes": "10-hit combo string"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4,3",
@@ -1443,7 +1443,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Interrupt from 4th block with i13 </div>"
+      "notes": "10-hit combo string · Interrupt from 4th block with i13"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4,3,4",
@@ -1459,7 +1459,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Combo from 5th hit </div>"
+      "notes": "10-hit combo string · Combo from 5th hit"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4,3,4,4",
@@ -1475,7 +1475,7 @@
       "damage": ",7",
       "guard": ",l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Interrupt from 6th block with i18 * Can be sidestepped </div>"
+      "notes": "10-hit combo string · Interrupt from 6th block with i18 · Can be sidestepped"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4,3,4,4,4",
@@ -1491,7 +1491,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Interrupt from 7th block with i3 </div>"
+      "notes": "10-hit combo string · Interrupt from 7th block with i3"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4,3,4,4,4,4",
@@ -1507,7 +1507,7 @@
       "damage": ",21 (14)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 10-hit combo string * Airborne combo from 8th hit * Interrupt from 8th block with i33 * Can be sidestepped </div>"
+      "notes": "10-hit combo string · Airborne combo from 8th hit · Interrupt from 8th block with i33 · Can be sidestepped"
     },
     {
       "id": "Hwoarang-LFS.2,2,3,4,3,4,4,4,4,3",
@@ -1523,7 +1523,7 @@
       "damage": ",42 (21)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 10-hit combo string * Airborne combo from 8th hit * Combo from 9th hit * Jail from 9th block </div>"
+      "notes": "Balcony Break · 10-hit combo string · Airborne combo from 8th hit · Combo from 9th hit · Jail from 9th block"
     },
     {
       "id": "Hwoarang-LFS.3",
@@ -1539,7 +1539,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r17 LFS with F (+2/+8/+13) * -7c on crouching hit </div>"
+      "notes": "Transition to r17 LFS with F (+2/+8/+13) · -7c on crouching hit"
     },
     {
       "id": "Hwoarang-LFS.3,2",
@@ -1555,7 +1555,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 9?F delay * Move can be delayed by 10F </div>"
+      "notes": "Combo from 1st CH with 9?F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-LFS.3,3",
@@ -1571,7 +1571,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 9?F delay * Move can be delayed by 10F </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 9?F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-LFS.3+4",
@@ -1587,7 +1587,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFS </div>"
+      "notes": "Transition to RFS"
     },
     {
       "id": "Hwoarang-LFS.3,4",
@@ -1603,7 +1603,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFS * Combo from 1st CH with 9?F delay * Move can be delayed by 10F </div>"
+      "notes": "Transition to RFS · Combo from 1st CH with 9?F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-LFS.3,f+4",
@@ -1619,7 +1619,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 6?F delay * -1 on block on average. Frame advantage may range from -4~+2 on block </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 6?F delay · -1 on block on average. Frame advantage may range from -4~+2 on block"
     },
     {
       "id": "Hwoarang-LFS.4",
@@ -1635,7 +1635,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to RFS </div>"
+      "notes": "Balcony Break · Transition to RFS"
     },
     {
       "id": "Hwoarang-LFS.4~3",
@@ -1651,7 +1651,7 @@
       "damage": "17,26",
       "guard": "h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 7 chip damage on block * Jail from 1st block * i20 actual startup: cancel takes 5f * Input 4 on frame 1 to power up ** 45dmg on hit, 8 chip damage on block </div>"
+      "notes": "Balcony Break · 7 chip damage on block · Jail from 1st block · i20 actual startup: cancel takes 5f · Input 4 on frame 1 to power up ** 45dmg on hit, 8 chip damage on block"
     },
     {
       "id": "Hwoarang-LFS.b+1",
@@ -1667,7 +1667,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sidesteps to the right </div>"
+      "notes": "Sidesteps to the right"
     },
     {
       "id": "Hwoarang-LFS.b+3",
@@ -1683,7 +1683,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Power up if an attack is absorbed ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> ** 9 chip damage on block ** -8 on block * Transition to RFF </div>"
+      "notes": "Balcony Break · Power up if an attack is absorbed ** Reversal Break · 9 chip damage on block ** -8 on block · Transition to RFF"
     },
     {
       "id": "Hwoarang-LFS.b+4",
@@ -1699,7 +1699,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-LFS.b+4,3",
@@ -1715,7 +1715,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH * Jail from 1st block * 6 chip damage on block * Transition to RFF </div>"
+      "notes": "Balcony Break · Combo from 1st CH · Jail from 1st block · 6 chip damage on block · Transition to RFF"
     },
     {
       "id": "Hwoarang-LFS.d+3",
@@ -1731,7 +1731,7 @@
       "damage": "7",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -6c on crouching hit </div>"
+      "notes": "-6c on crouching hit"
     },
     {
       "id": "Hwoarang-LFS.d+3,4",
@@ -1747,7 +1747,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 1F delay * Move cannot be delayed * Input can be delayed by 1F * Transition to RFS </div>"
+      "notes": "Combo from 1st hit with 1F delay · Move cannot be delayed · Input can be delayed by 1F · Transition to RFS"
     },
     {
       "id": "Hwoarang-LFS.d+4",
@@ -1763,7 +1763,7 @@
       "damage": "17",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-LFS.df+3",
@@ -1779,7 +1779,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup * Power up if an attack is absorbed ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> ** 2 chip damage on block ** -9 on block </div>"
+      "notes": "Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup · Power up if an attack is absorbed ** Reversal Break · 2 chip damage on block ** -9 on block"
     },
     {
       "id": "Hwoarang-LFS.df+3,4",
@@ -1795,7 +1795,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Move can be delayed by 5F * Input can be delayed by 7F * Power up if an attack is absorbed by previous hit ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div>? ** 4 chip damage on block ** -9 on block </div>"
+      "notes": "Combo from 1st hit with 7F delay · Move can be delayed by 5F · Input can be delayed by 7F · Power up if an attack is absorbed by previous hit ** Reversal Break · ? ** 4 chip damage on block ** -9 on block"
     },
     {
       "id": "Hwoarang-LFS.f+3",
@@ -1811,7 +1811,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * Remains in LFS (does not transition on Heat activation or when using Heat Dash) </div>"
+      "notes": "Balcony Break · Heat Engager · Heat Dash +5, +36a (+26) · Remains in LFS (does not transition on Heat activation or when using Heat Dash)"
     },
     {
       "id": "Hwoarang-LFS.f+4",
@@ -1827,7 +1827,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on CH </div>"
+      "notes": "Homing · Balcony Break · on CH"
     },
     {
       "id": "Hwoarang-LFS.uf+3",
@@ -1859,7 +1859,7 @@
       "damage": "10,8",
       "guard": "m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jails from 1st block * Transition to LFS with F (-2/+9) </div>"
+      "notes": "Jails from 1st block · Transition to LFS with F (-2/+9)"
     },
     {
       "id": "Hwoarang-LFS.uf+3,4",
@@ -1875,7 +1875,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Available on hit or block only * Jail from 1st block * Combo from 1st hit * Transition to RFS </div>"
+      "notes": "Available on hit or block only · Jail from 1st block · Combo from 1st hit · Transition to RFS"
     },
     {
       "id": "Hwoarang-LFS.uf+3,4,3",
@@ -1907,7 +1907,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Transition to RFF </div>"
+      "notes": "Combo from 1st hit · Transition to RFF"
     },
     {
       "id": "Hwoarang-LFS.uf+4",
@@ -1923,7 +1923,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Hwoarang-qcb+3",
@@ -1939,7 +1939,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Break: 1 * Opponent recovery on hit: FUFA, sideswap </div>"
+      "notes": "Floor Break · Break: 1 · Opponent recovery on hit: FUFA, sideswap"
     },
     {
       "id": "Hwoarang-R.df+1+2",
@@ -1955,7 +1955,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation and on hit * Restores recoverable health on hit * Transition to attack throw on hit * Consumes Rage * Possible during RFF, LFS and RFS</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation and on hit · Restores recoverable health on hit · Transition to attack throw on hit · Consumes Rage · Possible during RFF, LFS and RFS"
     },
     {
       "id": "Hwoarang-RFF.1",
@@ -1971,7 +1971,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Remains in RFF </div>"
+      "notes": "Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.1,1",
@@ -1987,7 +1987,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4F delay * Input can be delayed by 4F * Move can be delayed by 3F</div>"
+      "notes": "Combo from 1st hit with 4F delay · Input can be delayed by 4F · Move can be delayed by 3F"
     },
     {
       "id": "Hwoarang-RFF.1+3",
@@ -2003,7 +2003,7 @@
       "damage": "45",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: 1+2 * Opponent recovery on hit: FUFA, sideswap </div>"
+      "notes": "Break: 1+2 · Opponent recovery on hit: FUFA, sideswap"
     },
     {
       "id": "Hwoarang-RFF.2",
@@ -2019,7 +2019,7 @@
       "damage": "6",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Remains in RFF </div>"
+      "notes": "Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.2,1",
@@ -2035,7 +2035,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 2F delay * Combo from 1st hit with 2F delay * Remains in RFF </div>"
+      "notes": "Jail from 1st block with 2F delay · Combo from 1st hit with 2F delay · Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.2,1,1",
@@ -2051,7 +2051,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 4F delay * Input can be delayed by 4F * Move can be delayed by 3F </div>"
+      "notes": "Combo from 1st hit with 4F delay · Input can be delayed by 4F · Move can be delayed by 3F"
     },
     {
       "id": "Hwoarang-RFF.2,3",
@@ -2067,7 +2067,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Forces crouch on hit * Combo from 1st hit with 2F delay * Input can be delayed by 2F * Move cannot be delayed </div>"
+      "notes": "Balcony Break · Tornado · Forces crouch on hit · Combo from 1st hit with 2F delay · Input can be delayed by 2F · Move cannot be delayed"
     },
     {
       "id": "Hwoarang-RFF.2,4",
@@ -2083,7 +2083,7 @@
       "damage": ",9",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 2F delay * Combo from 1st hit with 2F delay * Input can be delayed by 2F * Move cannot be delayed * Remains in RFF * Transition to RFS with F_B_D_U (+4/+16g/+16) ** i14 RFS? guaranteed on CH </div>"
+      "notes": "Jail from 1st block with 2F delay · Combo from 1st hit with 2F delay · Input can be delayed by 2F · Move cannot be delayed · Remains in RFF · Transition to RFS with F_B_D_U (+4/+16g/+16) ** i14 RFS? guaranteed on CH"
     },
     {
       "id": "Hwoarang-RFF.2,4,3",
@@ -2099,7 +2099,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 2F delay * Move can be delayed by 10F * Remains in RFF </div>"
+      "notes": "Combo from 2nd CH with 2F delay · Move can be delayed by 10F · Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.2,4,4",
@@ -2115,7 +2115,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 2nd block with no delay ** Does not jail from 2nd hit * Combo from 2nd CH with 9F delay * Move can be delayed by 10F </div>"
+      "notes": "Balcony Break · Jail from 2nd block with no delay ** Does not jail from 2nd hit · Combo from 2nd CH with 9F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-RFF.3",
@@ -2147,7 +2147,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LFF </div>"
+      "notes": "Transition to LFF"
     },
     {
       "id": "Hwoarang-RFF.3,4",
@@ -2163,7 +2163,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Transition to RFS * Cancel and transition to r8? RFS with F (-12/-1) </div>"
+      "notes": "Combo from 1st hit · Transition to RFS · Cancel and transition to r8? RFS with F (-12/-1)"
     },
     {
       "id": "Hwoarang-RFF.3~4",
@@ -2179,7 +2179,7 @@
       "damage": "27",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Clean hit, 35dmg * Input 4 on frames 1~4 * 10 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Homing · Balcony Break · Clean hit, 35dmg · Input 4 on frames 1~4 · 10 chip damage on block"
     },
     {
       "id": "Hwoarang-RFF.4",
@@ -2195,7 +2195,7 @@
       "damage": "9",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Remains in RFF * Transition to RFS with F_B_D_U (+4/+16g/+16) ** i13 RFS followups guaranteed on CH? </div>"
+      "notes": "Remains in RFF · Transition to RFS with F_B_D_U (+4/+16g/+16) ** i13 RFS followups guaranteed on CH?"
     },
     {
       "id": "Hwoarang-RFF.4,3",
@@ -2211,7 +2211,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Remains in RFF * Combo from 1st CH with 2F delay * Move can be delayed by 10F </div>"
+      "notes": "Remains in RFF · Combo from 1st CH with 2F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-RFF.4,4",
@@ -2227,7 +2227,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block with no delay * Combo from 1st CH with 9F delay * Move can be delayed by 10F </div>"
+      "notes": "Balcony Break · Jail from 1st block with no delay · Combo from 1st CH with 9F delay · Move can be delayed by 10F"
     },
     {
       "id": "Hwoarang-RFF.b+1",
@@ -2243,7 +2243,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Has good left sidestep tracking </div>"
+      "notes": "Elbow · Has good left sidestep tracking"
     },
     {
       "id": "Hwoarang-RFF.b+2",
@@ -2259,7 +2259,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 5 chip damage on block * Remains in RFF </div>"
+      "notes": "5 chip damage on block · Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.b+3",
@@ -2275,7 +2275,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Sidesteps to the right </div>"
+      "notes": "Sidesteps to the right"
     },
     {
       "id": "Hwoarang-RFF.b+4",
@@ -2291,7 +2291,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Hwoarang-RFF.d+3",
@@ -2307,7 +2307,7 @@
       "damage": "10",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BT * +0c on crouching hit </div>"
+      "notes": "Transition to BT · +0c on crouching hit"
     },
     {
       "id": "Hwoarang-RFF.d+3+4",
@@ -2323,7 +2323,7 @@
       "damage": "19",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Remains in RFF </div>"
+      "notes": "Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.d+3,4",
@@ -2339,7 +2339,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Transition to RFS </div>"
+      "notes": "Combo from 1st hit · Transition to RFS"
     },
     {
       "id": "Hwoarang-RFF.df+2+3",
@@ -2355,7 +2355,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Power up if an attack is absorbed ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> ** 2 chip damage on block ** -9 on block * Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup </div>"
+      "notes": "Power up if an attack is absorbed ** Reversal Break · 2 chip damage on block ** -9 on block · Cancel and transition to r1 LFS with F_U_D at frame 20 of move startup"
     },
     {
       "id": "Hwoarang-RFF.df+2+3,4",
@@ -2371,7 +2371,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Power up if an attack is absorbed by previous hit ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div>? ** 4 chip damage on block ** -9 on block * Combo from 1st hit with 7F delay * Move can be delayed by 5F * Input can be delayed by 7F </div>"
+      "notes": "Power up if an attack is absorbed by previous hit ** Reversal Break · ? ** 4 chip damage on block ** -9 on block · Combo from 1st hit with 7F delay · Move can be delayed by 5F · Input can be delayed by 7F"
     },
     {
       "id": "Hwoarang-RFF.df+3",
@@ -2387,7 +2387,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Remains in RFF (transitions to LFF on Heat activation or when using Heat Dash) </div>"
+      "notes": "Homing · Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Remains in RFF (transitions to LFF on Heat activation or when using Heat Dash)"
     },
     {
       "id": "Hwoarang-RFF.df+4",
@@ -2403,7 +2403,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Remains in RFF * Transition to RFS with F_B_D_U (+4/+13g/+13) </div>"
+      "notes": "Remains in RFF · Transition to RFS with F_B_D_U (+4/+13g/+13)"
     },
     {
       "id": "Hwoarang-RFF.f+1",
@@ -2435,7 +2435,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with 4F delay * Combo from 1st hit with 4F delay </div>"
+      "notes": "Jail from 1st block with 4F delay · Combo from 1st hit with 4F delay"
     },
     {
       "id": "Hwoarang-RFF.f+3",
@@ -2451,7 +2451,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LFS * Transition to r44? BT with B (-11~-8/+0~+3) </div>"
+      "notes": "Transition to LFS · Transition to r44? BT with B (-11~-8/+0~+3)"
     },
     {
       "id": "Hwoarang-RFF.f+4",
@@ -2467,7 +2467,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFS </div>"
+      "notes": "Transition to RFS"
     },
     {
       "id": "Hwoarang-RFF.f+4~4",
@@ -2483,7 +2483,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Remains in RFF </div>"
+      "notes": "Tornado · Remains in RFF"
     },
     {
       "id": "Hwoarang-RFF.f,F+3",
@@ -2515,7 +2515,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Links to 10-hit string </div>"
+      "notes": "Links to 10-hit string"
     },
     {
       "id": "Hwoarang-RFS.2",
@@ -2531,7 +2531,7 @@
       "damage": "6",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * Links to RFF.2 extensions </div>"
+      "notes": "Transition to RFF · Links to RFF.2 extensions"
     },
     {
       "id": "Hwoarang-RFS.3",
@@ -2547,7 +2547,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to LFS * Sidesteps to the left * 7 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Transition to LFS · Sidesteps to the left · 7 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.3+4",
@@ -2563,7 +2563,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LFS * r24 LFS when canceling to movement in LFS </div>"
+      "notes": "Transition to LFS · r24 LFS when canceling to movement in LFS"
     },
     {
       "id": "Hwoarang-RFS.3~4",
@@ -2579,7 +2579,7 @@
       "damage": "11,21",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * 9 chip damage on block in heat * Input 4 on frames 1 to 7 * Input 4 on frame 1 to power up ** 37dmg on hit, +1 on block ** 14 chip damage on block in heat * +26a (+16) on 2nd hit </div>"
+      "notes": "Balcony Break · Jail from 1st block · 9 chip damage on block in heat · Input 4 on frames 1 to 7 · Input 4 on frame 1 to power up ** 37dmg on hit, +1 on block ** 14 chip damage on block in heat · +26a (+16) on 2nd hit"
     },
     {
       "id": "Hwoarang-RFS.4",
@@ -2595,7 +2595,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * 5 chip damage on block in heat </div>"
+      "notes": "Transition to RFF · 5 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.4,3",
@@ -2611,7 +2611,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to LFS * Combo from 1st CH with 1F delay * Combo from 1st hit during heat ** Does not combo when 3 is input on frame 14 or 15 (bug) * Move cannot be interrupted * Move cannot be delayed * Input can be delayed by 1F * 4 chip damage on block in heat * Consumes 180F of remaining Heat time </div>"
+      "notes": "Tornado · Balcony Break · Transition to LFS · Combo from 1st CH with 1F delay · Combo from 1st hit during heat ** Does not combo when 3 is input on frame 14 or 15 (bug) · Move cannot be interrupted · Move cannot be delayed · Input can be delayed by 1F · 4 chip damage on block in heat · Consumes 180F of remaining Heat time"
     },
     {
       "id": "Hwoarang-RFS.b+3",
@@ -2627,7 +2627,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +42a (+27) </div> * 6 chip damage on block in heat * Recovers 6F faster on hit (t42 r25) </div>"
+      "notes": "Heat Engager · Heat Dash +42a (+27) · 6 chip damage on block in heat · Recovers 6F faster on hit (t42 r25)"
     },
     {
       "id": "Hwoarang-RFS.b+4",
@@ -2643,7 +2643,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * -8 block advantage and 9 chip damage on block after attack absorption * 6 chip damage on block in heat * Recovers 5F slower on block (t54 r32) </div>"
+      "notes": "Balcony Break · -8 block advantage and 9 chip damage on block after attack absorption · 6 chip damage on block in heat · Recovers 5F slower on block (t54 r32)"
     },
     {
       "id": "Hwoarang-RFS.d+3",
@@ -2659,7 +2659,7 @@
       "damage": "13",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * 3 chip damage on block in heat * cs10~19 crush state when canceled into followup </div>"
+      "notes": "Transition to RFF · 3 chip damage on block in heat · cs10~19 crush state when canceled into followup"
     },
     {
       "id": "Hwoarang-RFS.d+3,3",
@@ -2675,7 +2675,7 @@
       "damage": ",28",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 4F delay * Opponent can buffer crouch assist on 1st normal hit (Input moves with df_d_db inputs) * Interrupt with i9 from 1st block * Whiffs vs SSR from 1st block * Move cannot be delayed * Input can be delayed by 4F * 11 chip damage on block * 14 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 4F delay · Opponent can buffer crouch assist on 1st normal hit (Input moves with df_d_db inputs) · Interrupt with i9 from 1st block · Whiffs vs SSR from 1st block · Move cannot be delayed · Input can be delayed by 4F · 11 chip damage on block · 14 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.d+4",
@@ -2691,7 +2691,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF * Stagger low * 4 chip damage on block during Heat </div>"
+      "notes": "Transition to RFF · Stagger low · 4 chip damage on block during Heat"
     },
     {
       "id": "Hwoarang-RFS.d+4,3",
@@ -2707,7 +2707,7 @@
       "damage": ",12 (8)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Airborne combo from 1st CH or 1st normal hit during Heat (+20a (+13)) * 3 chip damage on block during Heat </div>"
+      "notes": "Combo from 1st hit · Airborne combo from 1st CH or 1st normal hit during Heat (+20a (+13)) · 3 chip damage on block during Heat"
     },
     {
       "id": "Hwoarang-RFS.d+4,3,4",
@@ -2723,7 +2723,7 @@
       "damage": ",20 (10)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH * Airborne combo from 1st CH (+10a (+9)) * Interrupt with i4 from 2nd block * Power up in Heat: 25dmg and 7 chip damage on block </div>"
+      "notes": "Balcony Break · Combo from 2nd CH · Airborne combo from 1st CH (+10a (+9)) · Interrupt with i4 from 2nd block · Power up in Heat: 25dmg and 7 chip damage on block"
     },
     {
       "id": "Hwoarang-RFS.d+4,H.3",
@@ -2739,7 +2739,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Consumes 600F of remaining Heat time * Airborne combo from 1st hit in heat (+20a (+13)) * 3 chip damage on block in heat </div>"
+      "notes": "Consumes 600F of remaining Heat time · Airborne combo from 1st hit in heat (+20a (+13)) · 3 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.d+4,H.3,4",
@@ -2755,7 +2755,7 @@
       "damage": ",25 (12)",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit * Airborne combo from 1st hit (+10a (+9)) * Interrupt with i4 from 2nd block * 9 chip damage on block in heat </div>"
+      "notes": "Balcony Break · Combo from 2nd hit · Airborne combo from 1st hit (+10a (+9)) · Interrupt with i4 from 2nd block · 9 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.df+4",
@@ -2771,7 +2771,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 4 chip damage on block in heat </div>"
+      "notes": "4 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.f+3",
@@ -2787,7 +2787,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * 5 chip damage on block in heat </div>"
+      "notes": "Homing · 5 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.f+4",
@@ -2803,7 +2803,7 @@
       "damage": "8,8",
       "guard": "h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * +6 on 2nd CH * Remains in RFS * Power up during Heat (Loses CH launch property) * t40 r22 when canceling to movement in RFS </div>"
+      "notes": "Jail from 1st block · +6 on 2nd CH · Remains in RFS · Power up during Heat (Loses CH launch property) · t40 r22 when canceling to movement in RFS"
     },
     {
       "id": "Hwoarang-RFS.f+4,4",
@@ -2819,7 +2819,7 @@
       "damage": ",9",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st or 2nd CH * +39a on hit during heat * Interrupt with i3 from 1st block * Transition to RFF * 2 chip damage on block during Heat </div>"
+      "notes": "Tornado · Combo from 1st or 2nd CH · +39a on hit during heat · Interrupt with i3 from 1st block · Transition to RFF · 2 chip damage on block during Heat"
     },
     {
       "id": "Hwoarang-RFS.u+4",
@@ -2835,7 +2835,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to RFF * Link to LFF.(4,4,4),4 extension * 5 chip damage on block in heat </div>"
+      "notes": "Homing · Transition to RFF · Link to LFF.(4,4,4),4 extension · 5 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.u+4,4",
@@ -2851,7 +2851,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 3rd hit with 3F delay * Input can be delayed by 3F * Move cannot be delayed * 6 chip damage on block * Forces tech back roll on hit * Alternate input:(RFS.u+4),4 </div>"
+      "notes": "Balcony Break · Tornado · Combo from 3rd hit with 3F delay · Input can be delayed by 3F · Move cannot be delayed · 6 chip damage on block · Forces tech back roll on hit · Alternate input:(RFS.u+4),4"
     },
     {
       "id": "Hwoarang-RFS.uf+3",
@@ -2867,7 +2867,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 6 chip damage on block in heat </div>"
+      "notes": "6 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-RFS.uf+4",
@@ -2883,7 +2883,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to RFF * 6 chip damage on block in heat </div>"
+      "notes": "Tornado · Transition to RFF · 6 chip damage on block in heat"
     },
     {
       "id": "Hwoarang-Right throw",
@@ -2899,7 +2899,7 @@
       "damage": "44",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: 2 * Opponent recovery on hit: FDFT off-axis to the right * Also possible during RFF </div>"
+      "notes": "Break: 2 · Opponent recovery on hit: FDFT off-axis to the right · Also possible during RFF"
     },
     {
       "id": "Hwoarang-SS.3",
@@ -2931,7 +2931,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit * +34a (+27) on 1st CH * Transition to LFS </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit · +34a (+27) on 1st CH · Transition to LFS"
     },
     {
       "id": "Hwoarang-SS.4",
@@ -2947,7 +2947,7 @@
       "damage": "18",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to RFF </div>"
+      "notes": "Transition to RFF"
     },
     {
       "id": "Hwoarang-u+2",
@@ -2963,7 +2963,7 @@
       "damage": "18",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Also possible during RFF * Sidesteps to the left * Wall splats </div>"
+      "notes": "Balcony Break · Homing · Also possible during RFF · Sidesteps to the left · Wall splats"
     },
     {
       "id": "Hwoarang-u+3",
@@ -2979,7 +2979,7 @@
       "damage": "25",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF * Transition to LFS </div>"
+      "notes": "Also possible during RFF · Transition to LFS"
     },
     {
       "id": "Hwoarang-u+3+4",
@@ -2995,7 +2995,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-u+4",
@@ -3011,7 +3011,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF * Transition to RFS </div>"
+      "notes": "Also possible during RFF · Transition to RFS"
     },
     {
       "id": "Hwoarang-ub+4",
@@ -3027,7 +3027,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Opponent recovers non-guarding on hit (situational guaranteed follow-up) * Also possible during RFF </div>"
+      "notes": "Opponent recovers non-guarding on hit (situational guaranteed follow-up) · Also possible during RFF"
     },
     {
       "id": "Hwoarang-uf+1+2",
@@ -3043,7 +3043,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Break: 1+2 * Opponent recovery on hit: FUFA * Also possible during RFF </div>"
+      "notes": "Break: 1+2 · Opponent recovery on hit: FUFA · Also possible during RFF"
     },
     {
       "id": "Hwoarang-uf+2",
@@ -3059,7 +3059,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-uf+3",
@@ -3075,7 +3075,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-uf+3+4",
@@ -3091,7 +3091,7 @@
       "damage": "10,8",
       "guard": "m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Also possible during RFF * Transition to LFS with F (-2/+9) </div>"
+      "notes": "Jail from 1st block · Also possible during RFF · Transition to LFS with F (-2/+9)"
     },
     {
       "id": "Hwoarang-uf+3,4",
@@ -3107,7 +3107,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Available on hit or block only * Jail from 1st block * Combo from 1st hit * Also possible during RFF * Transition to RFS </div>"
+      "notes": "Available on hit or block only · Jail from 1st block · Combo from 1st hit · Also possible during RFF · Transition to RFS"
     },
     {
       "id": "Hwoarang-uf+3,4,3",
@@ -3123,7 +3123,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Also possible during RFF </div>"
+      "notes": "Combo from 1st hit · Also possible during RFF"
     },
     {
       "id": "Hwoarang-uf+3+4,4",
@@ -3139,7 +3139,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Also possible during RFF * Transition to RFF </div>"
+      "notes": "Combo from 1st hit · Also possible during RFF · Transition to RFF"
     },
     {
       "id": "Hwoarang-uf+4",
@@ -3155,7 +3155,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF * Transition to RFS </div>"
+      "notes": "Also possible during RFF · Transition to RFS"
     },
     {
       "id": "Hwoarang-uf+4,4",
@@ -3171,7 +3171,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Also possible during RFF * Transition to RFS </div>"
+      "notes": "Combo from 1st hit · Also possible during RFF · Transition to RFS"
     },
     {
       "id": "Hwoarang-uf+4,4,4",
@@ -3187,7 +3187,7 @@
       "damage": ",12",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Also possible during RFF * Transition to RFS * Third hit is not low parryable if the first two hits connect. Parryable if the first two hits whiff. </div>"
+      "notes": "Combo from 2nd CH · Also possible during RFF · Transition to RFS · Third hit is not low parryable if the first two hits connect. Parryable if the first two hits whiff."
     },
     {
       "id": "Hwoarang-uf,n,4",
@@ -3203,7 +3203,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Also possible during RFF </div>"
+      "notes": "Also possible during RFF"
     },
     {
       "id": "Hwoarang-ws1",
@@ -3235,7 +3235,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Transition to RFS </div>"
+      "notes": "Combo from 1st hit · Transition to RFS"
     },
     {
       "id": "Hwoarang-ws2",
@@ -3267,7 +3267,7 @@
       "damage": ",10 (15)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit ** +72a (+56) from 1st hit ** <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> from 1st hit * Transition to LFS </div>"
+      "notes": "Tornado · Combo from 1st hit ** +72a (+56) from 1st hit ** Balcony Break · from 1st hit · Transition to LFS"
     },
     {
       "id": "Hwoarang-ws3",
@@ -3299,7 +3299,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Alternate input: f,n,d,df+3+4 (CD.3+4) * Transition to BT </div>"
+      "notes": "Alternate input: f,n,d,df+3+4 (CD.3+4) · Transition to BT"
     },
     {
       "id": "Hwoarang-ws3+4,3",
@@ -3315,7 +3315,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Input can be delayed by 7F * Move cannot be delayed </div>"
+      "notes": "Combo from 1st hit with 7F delay · Input can be delayed by 7F · Move cannot be delayed"
     },
     {
       "id": "Hwoarang-ws4",
@@ -3347,7 +3347,7 @@
       "damage": ",13",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit * Recovers 3 frames faster on hit (r21 t52) * Transition to RFF </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit · Recovers 3 frames faster on hit (r21 t52) · Transition to RFF"
     }
   ]
 }

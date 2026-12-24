@@ -35,7 +35,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * -7 frame advantage and 10 chip damage on block after absorbing an attack in power crush state</div>"
+      "notes": "Balcony Break · -7 frame advantage and 10 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Leo-1,2",
@@ -51,7 +51,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit * Enter KNK r28 with b (-9/+2)</div>"
+      "notes": "Jail from 1st block · Combo from 1st hit · Enter KNK r28 with b (-9/+2)"
     },
     {
       "id": "Leo-1,2,1",
@@ -67,7 +67,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 9F delay * Interrupt with i1 from 1st block * Move can be delayed by 9F * Input can be delayed by 10F </div>"
+      "notes": "Combo from 2nd CH with 9F delay · Interrupt with i1 from 1st block · Move can be delayed by 9F · Input can be delayed by 10F"
     },
     {
       "id": "Leo-1,2,1,1",
@@ -83,7 +83,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 2nd CH or 3rd hit * Move cannot be interrupted * Move is delayed 1F * Move cannot be delayed * Input cannot be delayed</div>"
+      "notes": "Balcony Break · Elbow · Combo from 2nd CH or 3rd hit · Move cannot be interrupted · Move is delayed 1F · Move cannot be delayed · Input cannot be delayed"
     },
     {
       "id": "Leo-1,2,1,4",
@@ -99,7 +99,7 @@
       "damage": ",30",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH or 3rd hit * Interrupt with i2 from 3rd block</div>"
+      "notes": "Balcony Break · Combo from 2nd CH or 3rd hit · Interrupt with i2 from 3rd block"
     },
     {
       "id": "Leo-1+2+3+4",
@@ -131,7 +131,7 @@
       "damage": ",15",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH with 6F delay * Interrupt with i4 from 1st block * Move can be delayed by 11F </div>"
+      "notes": "Combo from 2nd CH with 6F delay · Interrupt with i4 from 1st block · Move can be delayed by 11F"
     },
     {
       "id": "Leo-1+3",
@@ -147,7 +147,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 </div>"
+      "notes": "Homing · Throw break 1 or 2"
     },
     {
       "id": "Leo-1,4",
@@ -163,7 +163,7 @@
       "damage": ",17",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Jail from 1st block * Combo from 1st hit * Can be punished with an i14 mid or i16 high crush mid (when Heat Burst is not activated)</div>"
+      "notes": "Knee · Jail from 1st block · Combo from 1st hit · Can be punished with an i14 mid or i16 high crush mid (when Heat Burst is not activated)"
     },
     {
       "id": "Leo-2",
@@ -195,7 +195,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit"
     },
     {
       "id": "Leo-2,2",
@@ -211,7 +211,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit * Interrupt with i2 from 1st block</div>"
+      "notes": "Elbow · Combo from 1st hit · Interrupt with i2 from 1st block"
     },
     {
       "id": "Leo-2+3",
@@ -227,7 +227,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Leo-2+4",
@@ -243,7 +243,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Side switch on hit * Deals 4 more damage at the wall</div>"
+      "notes": "Homing · Throw break 1 or 2 · Side switch on hit · Deals 4 more damage at the wall"
     },
     {
       "id": "Leo-3",
@@ -275,7 +275,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Move cannot be interrupted * Enter BOK -6 +5 with d</div>"
+      "notes": "Combo from 1st hit · Move cannot be interrupted · Enter BOK -6 +5 with d"
     },
     {
       "id": "Leo-3,2,3",
@@ -291,7 +291,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH * Interrupt with i3 from 2nd block * Cancel to -15 -4 with B</div>"
+      "notes": "Tornado · Balcony Break · Combo from 2nd CH · Interrupt with i3 from 2nd block · Cancel to -15 -4 with B"
     },
     {
       "id": "Leo-3,2,4",
@@ -307,7 +307,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 2nd CH * Interrupt with i4 from 2nd block</div>"
+      "notes": "Knee · Combo from 2nd CH · Interrupt with i4 from 2nd block"
     },
     {
       "id": "Leo-4",
@@ -339,7 +339,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Elbow"
     },
     {
       "id": "Leo-b+1,1+2",
@@ -355,7 +355,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 1st hit with 2F delay * Combo from 1st CH with 10F delay * Interrupt with i3 from 1st block * Transition to BOK r28? with d (-10/+11) * Move can be delayed by 16F * Input can be delayed by 18F</div>"
+      "notes": "Shoulder · Combo from 1st hit with 2F delay · Combo from 1st CH with 10F delay · Interrupt with i3 from 1st block · Transition to BOK r28? with d (-10/+11) · Move can be delayed by 16F · Input can be delayed by 18F"
     },
     {
       "id": "Leo-b+1+2",
@@ -371,7 +371,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div>"
+      "notes": "Elbow"
     },
     {
       "id": "Leo-b+1+2,1+2",
@@ -387,7 +387,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 1st hit * Jail from 1st block with ?F delay</div>"
+      "notes": "Shoulder · Combo from 1st hit · Jail from 1st block with ?F delay"
     },
     {
       "id": "Leo-b+1+2,1+2,2",
@@ -403,7 +403,7 @@
       "damage": ",25 (30)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 2nd CH * Power up with motion input d,df,f+2 * Interrupt with i2 from 1st block * 12 chip damage on block with motion input * Deals 25 damage without motion input</div>"
+      "notes": "Combo from 2nd CH · Power up with motion input d,df,f+2 · Interrupt with i2 from 1st block · 12 chip damage on block with motion input · Deals 25 damage without motion input"
     },
     {
       "id": "Leo-b+1+3",
@@ -419,7 +419,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries high and mid punches and kicks</div>"
+      "notes": "Parries high and mid punches and kicks"
     },
     {
       "id": "Leo-b+1+3,P.2",
@@ -435,7 +435,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from parry * Gain LTG on hit * +9a on hit during LTG</div>"
+      "notes": "Balcony Break · Combo from parry · Gain LTG on hit · +9a on hit during LTG"
     },
     {
       "id": "Leo-b+1+4",
@@ -467,7 +467,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st CH * Interrupt with i5 from 1st block * Whiffs vs SSL from 1st block</div>"
+      "notes": "Knee · Combo from 1st CH · Interrupt with i5 from 1st block · Whiffs vs SSL from 1st block"
     },
     {
       "id": "Leo-b+2",
@@ -499,7 +499,7 @@
       "damage": ",11",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Move cannot be interrupted </div>"
+      "notes": "Combo from 1st hit · Move cannot be interrupted"
     },
     {
       "id": "Leo-b+2,1+2",
@@ -515,7 +515,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * Combo from 1st hit * Interrupt with i5 from 1st block</div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Combo from 1st hit · Interrupt with i5 from 1st block"
     },
     {
       "id": "Leo-b+2+3",
@@ -531,7 +531,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries high and mid punches * Hit after parry is the same as on CH</div>"
+      "notes": "Parries high and mid punches · Hit after parry is the same as on CH"
     },
     {
       "id": "Leo-b+2+4",
@@ -547,7 +547,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Parries high and mid punches and kicks * Side switch on punch parry (+5) * 25 damage on kick parry (+1d), does not Balcony Break</div>"
+      "notes": "Balcony Break · Parries high and mid punches and kicks · Side switch on punch parry (+5) · 25 damage on kick parry (+1d), does not Balcony Break"
     },
     {
       "id": "Leo-b+3",
@@ -579,7 +579,7 @@
       "damage": ",13",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit * Interrupt with i1 from 1st block * Enter BOK -8 +3 with d * Enter KNK -10 +1 with b</div>"
+      "notes": "Spike · Combo from 1st hit · Interrupt with i1 from 1st block · Enter BOK -8 +3 with d · Enter KNK -10 +1 with b"
     },
     {
       "id": "Leo-b+3,1,LTG.2",
@@ -595,7 +595,7 @@
       "damage": ",17 (25)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * +10a on 2nd whiff and 3rd hit * 42 damage from 1st hit with scaling * Interrupt with i1 from 1st block * 10 chip damage on block * Consumes 210F of heat timer during heat </div>"
+      "notes": "Balcony Break · Combo from 1st hit · +10a on 2nd whiff and 3rd hit · 42 damage from 1st hit with scaling · Interrupt with i1 from 1st block · 10 chip damage on block · Consumes 210F of heat timer during heat"
     },
     {
       "id": "Leo-b+3+4",
@@ -643,7 +643,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 1st hit * Interrupt with i5 from 1st block * Cancel to FC -16 -3 with D</div>"
+      "notes": "Balcony Break · Shoulder · Combo from 1st hit · Interrupt with i5 from 1st block · Cancel to FC -16 -3 with D"
     },
     {
       "id": "Leo-b+4,1~4",
@@ -659,7 +659,7 @@
       "damage": ",14",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st hit * Interrupt with i17 from 1st block * Whiffs vs SS, SW from 1st block * Enter CD -5 +1 +5 with df</div>"
+      "notes": "Knee · Combo from 1st hit · Interrupt with i17 from 1st block · Whiffs vs SS, SW from 1st block · Enter CD -5 +1 +5 with df"
     },
     {
       "id": "Leo-Back throw",
@@ -675,7 +675,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Deals 10 more damage at the wall</div>"
+      "notes": "Deals 10 more damage at the wall"
     },
     {
       "id": "Leo-BOK.1",
@@ -707,7 +707,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div></div>"
+      "notes": "Heat Engager · Heat Dash +43d (+35) · Balcony Break · Spike"
     },
     {
       "id": "Leo-BOK.1,2",
@@ -723,7 +723,7 @@
       "damage": ",20 (14)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Jail from 1st block * Airborne combo from 1st hit (+72a (+56)) * Transition to LTG r47 on hit with 1+2 (+56a (+40)/+57a (+41))</div>"
+      "notes": "Tornado · Jail from 1st block · Airborne combo from 1st hit (+72a (+56)) · Transition to LTG r47 on hit with 1+2 (+56a (+40)/+57a (+41))"
     },
     {
       "id": "Leo-BOK.2",
@@ -755,7 +755,7 @@
       "damage": "30",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block</div>"
+      "notes": "Homing · Balcony Break · 9 chip damage on block"
     },
     {
       "id": "Leo-BOK.3+4",
@@ -787,7 +787,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Stance moves may be delayed by 11F * 4f timestop on CH * Enter CD r24 with df (-5/+1/+5) </div>"
+      "notes": "Stance moves may be delayed by 11F · 4f timestop on CH · Enter CD r24 with df (-5/+1/+5)"
     },
     {
       "id": "Leo-BT.1+2",
@@ -803,7 +803,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> </div>"
+      "notes": "Balcony Break · Elbow"
     },
     {
       "id": "Leo-CD.1",
@@ -835,7 +835,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to KNK r28 with b (-9/+9)</div>"
+      "notes": "Transition to KNK r28 with b (-9/+9)"
     },
     {
       "id": "Leo-CD.2,1",
@@ -851,7 +851,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush on hit +22cg~23cg; 3 chip damage </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit with 8F delay * Interrupt with i2 from 1st block * Move can be delayed by 4F * Input can be delayed by 8F </div>"
+      "notes": "Wall Crush on hit +22cg~23cg; 3 chip damage · Elbow · Combo from 1st hit with 8F delay · Interrupt with i2 from 1st block · Move can be delayed by 4F · Input can be delayed by 8F"
     },
     {
       "id": "Leo-CD.2,4",
@@ -867,7 +867,7 @@
       "damage": ",26",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8F delay * Interrupt with i9 from 1st block * Whiffs vs SS and SW from 1st block * Move can be delayed by 4F * Input can be delayed by 8F * 7 chip damage on block</div>"
+      "notes": "Balcony Break · Combo from 1st hit with 8F delay · Interrupt with i9 from 1st block · Whiffs vs SS and SW from 1st block · Move can be delayed by 4F · Input can be delayed by 8F · 7 chip damage on block"
     },
     {
       "id": "Leo-CD.3+4",
@@ -883,7 +883,7 @@
       "damage": "6,20",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div></div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Leo-d+1",
@@ -899,7 +899,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Enter FC with d</div>"
+      "notes": "Spike · Enter FC with d"
     },
     {
       "id": "Leo-d+1+2",
@@ -915,7 +915,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Stance moves may be delayed by 8F * Transtiion to FC r34 with no input * Can buffer FC moves from frame 29 * Cannot block in stance * i35 standing block (i37 from certain stance transitions) </div>"
+      "notes": "Stance moves may be delayed by 8F · Transtiion to FC r34 with no input · Can buffer FC moves from frame 29 · Cannot block in stance · i35 standing block (i37 from certain stance transitions)"
     },
     {
       "id": "Leo-d+2",
@@ -931,7 +931,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 4 chip damage on block </div>"
+      "notes": "Spike · 4 chip damage on block"
     },
     {
       "id": "Leo-d+3",
@@ -995,7 +995,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i7 from 1st block * Whiffs vs SSR, SWR from 1st block * Gain LTG -11d -1d on hit with 1+2</div>"
+      "notes": "Combo from 1st CH · Interrupt with i7 from 1st block · Whiffs vs SSR, SWR from 1st block · Gain LTG -11d -1d on hit with 1+2"
     },
     {
       "id": "Leo-db+1",
@@ -1027,7 +1027,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter BOK -12 +4 with d</div>"
+      "notes": "Enter BOK -12 +4 with d"
     },
     {
       "id": "Leo-db+1+2,1",
@@ -1043,7 +1043,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with delay * Interrupt with i4 from 1st block</div>"
+      "notes": "Balcony Break · Combo from 1st hit with delay · Interrupt with i4 from 1st block"
     },
     {
       "id": "Leo-db+2",
@@ -1075,7 +1075,7 @@
       "damage": ",24",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +62a (+42) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 14F delay * Interrupt with i1 from 1st block</div>"
+      "notes": "Heat Engager · Heat Dash +5, +62a (+42) · Balcony Break · Combo from 1st hit with 14F delay · Interrupt with i1 from 1st block"
     },
     {
       "id": "Leo-db+3",
@@ -1107,7 +1107,7 @@
       "damage": "11",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Clean hit +2 * Staggers on block * Causes float on hit if db+4,1 is input</div>"
+      "notes": "Clean hit +2 · Staggers on block · Causes float on hit if db+4,1 is input"
     },
     {
       "id": "Leo-db+4,1",
@@ -1123,7 +1123,7 @@
       "damage": ",27",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit ** +14a (+7)</div>"
+      "notes": "Balcony Break · Combo from 1st hit ** +14a (+7)"
     },
     {
       "id": "Leo-db+4,1,LTG.1+2",
@@ -1139,7 +1139,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 1st hit ** +27a (+17) * Jail from 2nd block with ?F delay * 8 chip damage on block * Partially consumes remaining heat time during heat </div>"
+      "notes": "Balcony Break · Shoulder · Combo from 1st hit ** +27a (+17) · Jail from 2nd block with ?F delay · 8 chip damage on block · Partially consumes remaining heat time during heat"
     },
     {
       "id": "Leo-d,df,f",
@@ -1155,7 +1155,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cancel to SS with U * Stance moves can be delayed by 22F * Cannot be buffered * Stance moves can be buffered out of heat dash * Cannot block in stance * Transition to r6? hFC with alternate input d,DF ** cs1~20 ** Cannot access stance moves </div>"
+      "notes": "Cancel to SS with U · Stance moves can be delayed by 22F · Cannot be buffered · Stance moves can be buffered out of heat dash · Cannot block in stance · Transition to r6? hFC with alternate input d,DF ** cs1~20 ** Cannot access stance moves"
     },
     {
       "id": "Leo-df+1",
@@ -1187,7 +1187,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 8F delay * Interrupt with i3 from 1st block * Move can be delayed 4F * Input can be delayed 8F </div>"
+      "notes": "Tornado · Balcony Break · Combo from 1st CH with 8F delay · Interrupt with i3 from 1st block · Move can be delayed 4F · Input can be delayed 8F"
     },
     {
       "id": "Leo-df+2",
@@ -1219,7 +1219,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 4F faster on hit (t48 r26) * 2nd active frame is inactive when blocked on 1st active frame * Recovers 1F slower on block (t52 r31) </div>"
+      "notes": "Recovers 4F faster on hit (t48 r26) · 2nd active frame is inactive when blocked on 1st active frame · Recovers 1F slower on block (t52 r31)"
     },
     {
       "id": "Leo-df+3",
@@ -1235,7 +1235,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div></div>"
+      "notes": "Homing · Balcony Break"
     },
     {
       "id": "Leo-df+4",
@@ -1267,7 +1267,7 @@
       "damage": "24",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> </div>"
+      "notes": "Balcony Break · Shoulder"
     },
     {
       "id": "Leo-f+2",
@@ -1299,7 +1299,7 @@
       "damage": ",21",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 6F delay * Move cannot be interrupted * Move can be delayed by 10F * Input can be delayed by 12F </div>"
+      "notes": "Combo from 1st hit with 6F delay · Move cannot be interrupted · Move can be delayed by 10F · Input can be delayed by 12F"
     },
     {
       "id": "Leo-f+2+3",
@@ -1315,7 +1315,7 @@
       "damage": "21",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Sidesteps to the right </div>"
+      "notes": "Balcony Break · Sidesteps to the right"
     },
     {
       "id": "Leo-f+2,4",
@@ -1331,7 +1331,7 @@
       "damage": ",16",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 7F delay * Jail from 1st block with no delay * Enter r20 CD -1 +7 with df * Move can be delayed by 10F * Input can be delayed by 12F</div>"
+      "notes": "Combo from 1st hit with 7F delay · Jail from 1st block with no delay · Enter r20 CD -1 +7 with df · Move can be delayed by 10F · Input can be delayed by 12F"
     },
     {
       "id": "Leo-f+2,4,LTG.3",
@@ -1347,7 +1347,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st hit * Jail from 1st block with ?F delay * Transition to BOK with D (±0c~?/+19d~+22d * 8 chip damage on block * Consumes 240F of heat timer during heat </div>"
+      "notes": "Balcony Break · Spike · Combo from 1st hit · Jail from 1st block with ?F delay · Transition to BOK with D (±0c~?/+19d~+22d · 8 chip damage on block · Consumes 240F of heat timer during heat"
     },
     {
       "id": "Leo-f+3",
@@ -1363,7 +1363,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter BOK +2 +6 +29a with d</div>"
+      "notes": "Enter BOK +2 +6 +29a with d"
     },
     {
       "id": "Leo-f+3+4",
@@ -1379,7 +1379,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 7 chip damage on block </div>"
+      "notes": "Tornado · Balcony Break · 7 chip damage on block"
     },
     {
       "id": "Leo-f+4",
@@ -1395,7 +1395,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Stance moves may be delayed by 11F * 4f timestop on CH * Enter CD r23 with df (-5/+1/+5)</div>"
+      "notes": "Knee · Stance moves may be delayed by 11F · 4f timestop on CH · Enter CD r23 with df (-5/+1/+5)"
     },
     {
       "id": "Leo-FC.df+3",
@@ -1427,7 +1427,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Gain LTG -9a on hit with 1+2 * 5 chip damage on block </div>"
+      "notes": "Balcony Break · Gain LTG -9a on hit with 1+2 · 5 chip damage on block"
     },
     {
       "id": "Leo-f,F+3",
@@ -1443,7 +1443,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter BOK +0 +10d with d</div>"
+      "notes": "Enter BOK +0 +10d with d"
     },
     {
       "id": "Leo-f,F+4",
@@ -1475,7 +1475,7 @@
       "damage": ",23",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> <div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * Combo from 1st hit +28a (+21)</div></div>"
+      "notes": "Balcony Break · Jail from 1st block · Combo from 1st hit +28a (+21)"
     },
     {
       "id": "Leo-f,F+4,3,4",
@@ -1491,7 +1491,7 @@
       "damage": ",17",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Leo-f,f,F+3",
@@ -1507,7 +1507,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block * Alternate input wr3 * Transition to BOK with D (+6/+17a (+7))</div>"
+      "notes": "Balcony Break · 9 chip damage on block · Alternate input wr3 · Transition to BOK with D (+6/+17a (+7))"
     },
     {
       "id": "Leo-H.2+3",
@@ -1523,7 +1523,7 @@
       "damage": "14,13,23 (50)",
       "guard": "m,m,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to attack throw on 1st hit * +8a(-1) on hit on first whiff * Enter CD +16g with df on block * 7 chip damage on block</div>"
+      "notes": "Heat Smash · Balcony Break · Transition to attack throw on 1st hit · +8a(-1) on hit on first whiff · Enter CD +16g with df on block · 7 chip damage on block"
     },
     {
       "id": "Leo-hFC.1",
@@ -1539,7 +1539,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Leo-hFC.1",
@@ -1555,7 +1555,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to standing r24 cs1~25 with f at frame 25 * +6c on crouching hit</div>"
+      "notes": "Transition to standing r24 cs1~25 with f at frame 25 · +6c on crouching hit"
     },
     {
       "id": "Leo-hFC.2",
@@ -1619,7 +1619,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to BOK r25 with D (-7/+4)</div>"
+      "notes": "Transition to BOK r25 with D (-7/+4)"
     },
     {
       "id": "Leo-KNK.1+2",
@@ -1635,7 +1635,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> ** On non-CH grounded connect * Opponent recovers crouching * 6 chip damage on block</div>"
+      "notes": "Tornado · Balcony Break · On non-CH grounded connect · Opponent recovers crouching · 6 chip damage on block"
     },
     {
       "id": "Leo-KNK.1,2",
@@ -1651,7 +1651,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 11F delay * Move cannot be interrupted * Move can be delayed by 10F * Input can be delayed by 11F</div>"
+      "notes": "Heat Engager · Heat Dash +36a (+26) · Balcony Break · Combo from 1st hit with 11F delay · Move cannot be interrupted · Move can be delayed by 10F · Input can be delayed by 11F"
     },
     {
       "id": "Leo-KNK.1,4",
@@ -1667,7 +1667,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 7F delay * Interrupt with i4 from 1st block * Transition to BOK r32 with D (+8/+32a (+6)) * 4 chip damage on block * Move can be delayed by 10F * Input can be delayed by 11F</div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Combo from 1st hit with 7F delay · Interrupt with i4 from 1st block · Transition to BOK r32 with D (+8/+32a (+6)) · 4 chip damage on block · Move can be delayed by 10F · Input can be delayed by 11F"
     },
     {
       "id": "Leo-KNK.2",
@@ -1683,7 +1683,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div></div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Leo-KNK.3",
@@ -1731,7 +1731,7 @@
       "damage": ",18 (16)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Jail from 1st block * Airborne combo from 1st hit (+80a (+64)) * Recovers 2F faster on hit (t67 r30) </div>"
+      "notes": "Tornado · Jail from 1st block · Airborne combo from 1st hit (+80a (+64)) · Recovers 2F faster on hit (t67 r30)"
     },
     {
       "id": "Leo-KNK.4",
@@ -1747,7 +1747,7 @@
       "damage": "18",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Transition to CD r28 with df (-10/+6c/+19d) ** CD SS cancel is -12 </div>"
+      "notes": "Spike · Transition to CD r28 with df (-10/+6c/+19d) ** CD SS cancel is -12"
     },
     {
       "id": "Leo-KNK.4,LTG.1+2",
@@ -1763,7 +1763,7 @@
       "damage": "13,14 (20)",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 35 damage with scaling from 1st hit * Combo from 1st hit * +15a (-2) on 2nd whiff and 3rd hit * Consumes 450F of heat timer during heat </div>"
+      "notes": "Balcony Break · 35 damage with scaling from 1st hit · Combo from 1st hit · +15a (-2) on 2nd whiff and 3rd hit · Consumes 450F of heat timer during heat"
     },
     {
       "id": "Leo-KNK.DF",
@@ -1795,7 +1795,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1 * Side switch on hit * Deals 4 more damage at the wall</div>"
+      "notes": "Throw break 1 · Side switch on hit · Deals 4 more damage at the wall"
     },
     {
       "id": "Leo-OTG.d+3+4",
@@ -1811,7 +1811,7 @@
       "damage": "22",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * -2d (-10) on grounded hit</div>"
+      "notes": "Spike · -2d (-10) on grounded hit"
     },
     {
       "id": "Leo-R.df+1+2",
@@ -1827,7 +1827,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Leo-R.df+1+2",
@@ -1843,7 +1843,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation and on hit * Restores recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation and on hit · Restores recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Leo-Right throw",
@@ -1859,7 +1859,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * Side switch on hit</div>"
+      "notes": "Throw break 2 · Side switch on hit"
     },
     {
       "id": "Leo-SS.1+2",
@@ -1875,7 +1875,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Crumple stun on CH</div>"
+      "notes": "Balcony Break · Crumple stun on CH"
     },
     {
       "id": "Leo-u+1",
@@ -1891,7 +1891,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> ** CH only ** Doesn't Balcony Break on airborne</div>"
+      "notes": "Tornado · Balcony Break · CH only ** Doesn't Balcony Break on airborne"
     },
     {
       "id": "Leo-ub+1",
@@ -1907,7 +1907,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Parries high and mid kicks</div>"
+      "notes": "Parries high and mid kicks"
     },
     {
       "id": "Leo-ub+1+2",
@@ -1939,7 +1939,7 @@
       "damage": "30",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from parry</div>"
+      "notes": "Combo from parry"
     },
     {
       "id": "Leo-ub+3",
@@ -1971,7 +1971,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Same move as uf+4 </div>"
+      "notes": "Balcony Break · Same move as uf+4"
     },
     {
       "id": "Leo-uf+1",
@@ -2003,7 +2003,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> ** CH only ** Doesn't Balcony Break on airborne * Interrupt with i4 from 1st block</div>"
+      "notes": "Tornado · Balcony Break · CH only ** Doesn't Balcony Break on airborne · Interrupt with i4 from 1st block"
     },
     {
       "id": "Leo-uf+1+2",
@@ -2019,7 +2019,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Throw break 1+2 * Side switch * KNK.uf+1+2: i15~17 (t42)</div>"
+      "notes": "Balcony Break · Throw break 1+2 · Side switch · KNK.uf+1+2: i15~17 (t42)"
     },
     {
       "id": "Leo-uf+1,2",
@@ -2035,7 +2035,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit * Gain LTG +22g on hit with 1+2 * Interrupt with i2 from 1st block</div>"
+      "notes": "Balcony Break · Combo from 1st hit · Gain LTG +22g on hit with 1+2 · Interrupt with i2 from 1st block"
     },
     {
       "id": "Leo-uf+2",
@@ -2051,7 +2051,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter BOK -11 +21a (+14) with d</div>"
+      "notes": "Enter BOK -11 +21a (+14) with d"
     },
     {
       "id": "Leo-uf+2,1",
@@ -2067,7 +2067,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit ** +23a (+16) * Interrupt with i11 from 1st block * Whiffs vs SSR from 1st block</div>"
+      "notes": "Combo from 1st hit ** +23a (+16) · Interrupt with i11 from 1st block · Whiffs vs SSR from 1st block"
     },
     {
       "id": "Leo-uf+3",
@@ -2083,7 +2083,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Can input with u+3 ** Less forward movement and deals 20 damage</div>"
+      "notes": "Balcony Break · Can input with u+3 ** Less forward movement and deals 20 damage"
     },
     {
       "id": "Leo-uf+4",
@@ -2099,7 +2099,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can input with u+4 ** Less forward movement</div>"
+      "notes": "Can input with u+4 ** Less forward movement"
     },
     {
       "id": "Leo-uf,n,4",
@@ -2147,7 +2147,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Gain LTG +3 on hit with 1+2 * Alternate input CD.1+2</div>"
+      "notes": "Shoulder · Gain LTG +3 on hit with 1+2 · Alternate input CD.1+2"
     },
     {
       "id": "Leo-ws1,4",
@@ -2163,7 +2163,7 @@
       "damage": ",12",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH * Interrupt with i1 from 1st block </div>"
+      "notes": "Combo from 1st CH · Interrupt with i1 from 1st block"
     },
     {
       "id": "Leo-ws1,4,1",
@@ -2179,7 +2179,7 @@
       "damage": ",24",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 2nd CH * Interrupt with i3 from 1st block</div>"
+      "notes": "Balcony Break · Elbow · Combo from 2nd CH · Interrupt with i3 from 1st block"
     },
     {
       "id": "Leo-ws2",
@@ -2211,7 +2211,7 @@
       "damage": "9",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Alternate input CD.3</div>"
+      "notes": "Knee · Alternate input CD.3"
     },
     {
       "id": "Leo-ws3,1",
@@ -2227,7 +2227,7 @@
       "damage": ",9",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st hit * Interrupt with i3 from 1st block * Enter BOK -4 +9 with d * Alternate input CD.3,1</div>"
+      "notes": "Elbow · Combo from 1st hit · Interrupt with i3 from 1st block · Enter BOK -4 +9 with d · Alternate input CD.3,1"
     },
     {
       "id": "Leo-ws3,1,2",
@@ -2243,7 +2243,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Combo from 1st CH or 2nd CH * Interrupt with i4 from 2nd block * Alternate input CD.3,1,2</div>"
+      "notes": "Elbow · Combo from 1st CH or 2nd CH · Interrupt with i4 from 2nd block · Alternate input CD.3,1,2"
     },
     {
       "id": "Leo-ws4",
@@ -2275,7 +2275,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> * Combo from 1st hit * Interrupt with i5 from 1st block * Alternate input CD.4,1+2</div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Shoulder · Combo from 1st hit · Interrupt with i5 from 1st block · Alternate input CD.4,1+2"
     }
   ]
 }

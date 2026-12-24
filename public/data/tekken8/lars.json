@@ -35,7 +35,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 3f delay * Jail from 1st block</div>"
+      "notes": "Combo from 1st CH with 3f delay · Jail from 1st block"
     },
     {
       "id": "Lars-1,1,1",
@@ -51,7 +51,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Combo from 1st CH or 2nd hit with 4f delay * Interrupt with i2 from 1st block * Move can be delayed 4f</div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Spike · Combo from 1st CH or 2nd hit with 4f delay · Interrupt with i2 from 1st block · Move can be delayed 4f"
     },
     {
       "id": "Lars-1+2",
@@ -67,7 +67,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * -7 on block and chip damage on successful attack absorption</div>"
+      "notes": "Spike · -7 on block and chip damage on successful attack absorption"
     },
     {
       "id": "Lars-1,2",
@@ -83,7 +83,7 @@
       "damage": ",9",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st attack with 4f delay * Move can be delayed 4f</div>"
+      "notes": "Jail from 1st attack with 4f delay · Move can be delayed 4f"
     },
     {
       "id": "Lars-1+2+3+4",
@@ -99,7 +99,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Lars-1+3",
@@ -115,7 +115,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent status on hit: FUFA </div>"
+      "notes": "Spike · Homing · Throw break: 1 or 2 · Opponent status on hit: FUFA"
     },
     {
       "id": "Lars-1,4",
@@ -131,7 +131,7 @@
       "damage": ",10",
       "guard": ",L",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st CH with 2f delay * Interrupt with i3 from 1st block * Move can be delayed 2f * Transition to LEN -12 +3 r32 with D</div>"
+      "notes": "Combo from 1st CH with 2f delay · Interrupt with i3 from 1st block · Move can be delayed 2f · Transition to LEN -12 +3 r32 with D"
     },
     {
       "id": "Lars-2",
@@ -163,7 +163,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 3f delay * Interrupt with i3 from 1st block * Input can be delayed 3f * Move cannot be delayed</div>"
+      "notes": "Combo from 1st hit with 3f delay · Interrupt with i3 from 1st block · Input can be delayed 3f · Move cannot be delayed"
     },
     {
       "id": "Lars-2+3",
@@ -179,7 +179,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * 46f timestop at frame 14 of activation (t92) * Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery * 20f timestop on block or hit * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · 46f timestop at frame 14 of activation (t92) · Cancel to r87 with b,b on frame 42 (frame 28 of timestop) ** t41 r27 effective recovery · 20f timestop on block or hit · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Lars-2+4",
@@ -195,7 +195,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break: 1 or 2 * Opponent status on hit: FDFT perpendicular * Side switch on hit </div>"
+      "notes": "Homing · Throw break: 1 or 2 · Opponent status on hit: FDFT perpendicular · Side switch on hit"
     },
     {
       "id": "Lars-3",
@@ -211,7 +211,7 @@
       "damage": "16",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LEN -11 +6 r34 with D * cs31~ on LEN transition</div>"
+      "notes": "Transition to LEN -11 +6 r34 with D · cs31~ on LEN transition"
     },
     {
       "id": "Lars-3+4",
@@ -227,7 +227,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +36a (+26) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Forces tech backroll on hit * Hit vs BT +14d</div>"
+      "notes": "Heat Engager · Heat Dash +5, +36a (+26) · Balcony Break · Forces tech backroll on hit · Hit vs BT +14d"
     },
     {
       "id": "Lars-4",
@@ -243,7 +243,7 @@
       "damage": "27",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Lars-(airborne).DEN.2+4",
@@ -275,7 +275,7 @@
       "damage": "31 (21)",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: none * Opponent status on hit: FUFT </div>"
+      "notes": "Throw break: none · Opponent status on hit: FUFT"
     },
     {
       "id": "Lars-b+1",
@@ -291,7 +291,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on CH </div>"
+      "notes": "Homing · Balcony Break · on CH"
     },
     {
       "id": "Lars-b+1+2",
@@ -307,7 +307,7 @@
       "damage": "4,20",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Can evade jabs from range </div>"
+      "notes": "Balcony Break · Homing · Can evade jabs from range"
     },
     {
       "id": "Lars-b+2",
@@ -339,7 +339,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 15F delay * Jail from 1st block with ?F delay * Move can be delayed by 10F * Input can be delayed by 15F </div>"
+      "notes": "Combo from 1st hit with 15F delay · Jail from 1st block with ?F delay · Move can be delayed by 10F · Input can be delayed by 15F"
     },
     {
       "id": "Lars-b+2,3",
@@ -355,7 +355,7 @@
       "damage": ",21",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Combo from 1st hit with 5F delay * Interrupt with i1 from 1st block * Move cannot be delayed * Input can be delayed by 5F </div>"
+      "notes": "Balcony Break · Tornado · Combo from 1st hit with 5F delay · Interrupt with i1 from 1st block · Move cannot be delayed · Input can be delayed by 5F"
     },
     {
       "id": "Lars-b+3",
@@ -371,7 +371,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN with input F (-5/+11) </div>"
+      "notes": "Transition to SEN with input F (-5/+11)"
     },
     {
       "id": "Lars-b+3,4",
@@ -387,7 +387,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with ?F delay * Interrupt with i3 from 1st block </div>"
+      "notes": "Balcony Break · Combo from 1st hit with ?F delay · Interrupt with i3 from 1st block"
     },
     {
       "id": "Lars-b+4",
@@ -403,7 +403,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div>"
+      "notes": "Knee"
     },
     {
       "id": "Lars-b+4,1+2",
@@ -419,7 +419,7 @@
       "damage": ",15",
       "guard": ",th",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Available on b+4 frontal standing hit </div>"
+      "notes": "Available on b+4 frontal standing hit"
     },
     {
       "id": "Lars-Back throw",
@@ -435,7 +435,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: none * Opponent status on hit: FDFT </div>"
+      "notes": "Throw break: none · Opponent status on hit: FDFT"
     },
     {
       "id": "Lars-(back to wall).b,b,ub",
@@ -451,7 +451,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Bryan * Fahkumram * Heihachi * Kazuya * Lars * Law * Forces tech back roll on hit </div>"
+      "notes": "Balcony Break · Bryan · Fahkumram · Heihachi · Kazuya · Lars · Law · Forces tech back roll on hit"
     },
     {
       "id": "Lars-d+1+2",
@@ -483,7 +483,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Transition to FC with input D </div>"
+      "notes": "Spike · Elbow · Transition to FC with input D"
     },
     {
       "id": "Lars-d+3",
@@ -515,7 +515,7 @@
       "damage": ",4,10",
       "guard": ",h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit CH </div>"
+      "notes": "Combo from 1st hit CH"
     },
     {
       "id": "Lars-d+3,1 (wall stun)",
@@ -531,7 +531,7 @@
       "damage": ",27",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div>? </div>"
+      "notes": "Spike · ?"
     },
     {
       "id": "Lars-db+1",
@@ -563,7 +563,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DEN with input D (-6/+11) * Backsway </div>"
+      "notes": "Transition to DEN with input D (-6/+11) · Backsway"
     },
     {
       "id": "Lars-db+1,3",
@@ -579,7 +579,7 @@
       "damage": ",10",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * -31 on 1st block * Transition to LEN with input D (-31/-12/+3) </div>"
+      "notes": "Combo from 1st hit · -31 on 1st block · Transition to LEN with input D (-31/-12/+3)"
     },
     {
       "id": "Lars-db+2",
@@ -595,7 +595,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN with input F (-5/+6) </div>"
+      "notes": "Transition to SEN with input F (-5/+6)"
     },
     {
       "id": "Lars-db+2,1",
@@ -611,7 +611,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with ?F delay </div>"
+      "notes": "Jail from 1st block with ?F delay"
     },
     {
       "id": "Lars-db+2,3",
@@ -627,7 +627,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green wall-crush\" >Wall Crush +20g on hit </div> * Input can be held to power up and deal more chip damage on block * Input can be delayed by 5F? from 1st? * Interrupt with i4 from 1st block </div>"
+      "notes": "Tornado · Wall Crush +20g on hit · Input can be held to power up and deal more chip damage on block · Input can be delayed by 5F? from 1st? · Interrupt with i4 from 1st block"
     },
     {
       "id": "Lars-db+2,3*",
@@ -643,7 +643,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Input can be partially held from i? to i? * Interrupt with i36 from 1st block * Interrupt with i25 from 1st hit * Whiffs vs SSL, SW from 1st block * Whiffs vs SS, SW from 1st hit * 10 chip damage on block </div>"
+      "notes": "Tornado · Balcony Break · Input can be partially held from i? to i? · Interrupt with i36 from 1st block · Interrupt with i25 from 1st hit · Whiffs vs SSL, SW from 1st block · Whiffs vs SS, SW from 1st hit · 10 chip damage on block"
     },
     {
       "id": "Lars-db+4",
@@ -675,7 +675,7 @@
       "damage": "14",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Transition to SEN with input F (-3/+4) </div>"
+      "notes": "Elbow · Transition to SEN with input F (-3/+4)"
     },
     {
       "id": "Lars-DEN.1+2",
@@ -691,7 +691,7 @@
       "damage": "24",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block </div>"
+      "notes": "Tornado · Balcony Break · 4 chip damage on block"
     },
     {
       "id": "Lars-DEN.1,2",
@@ -707,7 +707,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Jail from 1st block * Combo from 1st hit with 6F delay? * Move cannot be delayed * Input can be delayed by 6F * Forces tech backroll on hit </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Jail from 1st block · Combo from 1st hit with 6F delay? · Move cannot be delayed · Input can be delayed by 6F · Forces tech backroll on hit"
     },
     {
       "id": "Lars-DEN.2",
@@ -723,7 +723,7 @@
       "damage": "17",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to Avalanche Flip on hit or CH with input UF (+9/+64a) * Jab evasion </div>"
+      "notes": "Transition to Avalanche Flip on hit or CH with input UF (+9/+64a) · Jab evasion"
     },
     {
       "id": "Lars-DEN.2+4",
@@ -755,7 +755,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Transition to SEN (cannot cancel, does not transition when using Heat Dash) * 9 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Homing · Transition to SEN (cannot cancel, does not transition when using Heat Dash) · 9 chip damage on block"
     },
     {
       "id": "Lars-DEN.3+4",
@@ -771,7 +771,7 @@
       "damage": "21",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN with input F (-7/+4/+12c) </div>"
+      "notes": "Transition to SEN with input F (-7/+4/+12c)"
     },
     {
       "id": "Lars-DEN.4",
@@ -787,7 +787,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LEN with input D (-12/+3) </div>"
+      "notes": "Transition to LEN with input D (-12/+3)"
     },
     {
       "id": "Lars-DEN.B",
@@ -803,7 +803,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DEN * Can only performed on first DEN transition starting with frame 17 * Stance moves can be delayed by 19F </div>"
+      "notes": "Transition to DEN · Can only performed on first DEN transition starting with frame 17 · Stance moves can be delayed by 19F"
     },
     {
       "id": "Lars-DEN.n,F",
@@ -819,7 +819,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN * Stance moves can be delayed by 20F </div>"
+      "notes": "Transition to SEN · Stance moves can be delayed by 20F"
     },
     {
       "id": "Lars-df+1",
@@ -851,7 +851,7 @@
       "damage": ",12",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 1F delay * Interrupt with i2 from 1st block * Transition to DEN r25 with D (-2/+10) * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Combo from 1st hit with 1F delay · Interrupt with i2 from 1st block · Transition to DEN r25 with D (-2/+10) · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Lars-df+1,1,3",
@@ -867,7 +867,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd CH with 10F delay * Interrupt with i5 from 1st block * Move can be delayed by 10F * Input can be delayed by 14F * Forces tech back roll on hit </div>"
+      "notes": "Balcony Break · Combo from 2nd CH with 10F delay · Interrupt with i5 from 1st block · Move can be delayed by 10F · Input can be delayed by 14F · Forces tech back roll on hit"
     },
     {
       "id": "Lars-df+1+2",
@@ -883,7 +883,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action * Freezes match timer on hit by 15F * 114F timestop on activation * 20F timestop on block * r24 opponent blockstun (r44 effective blockstun w/ timestop) * Restores 13 recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation equal to (total frame idle recovery - 5F) or 57F when canceled by any action · Freezes match timer on hit by 15F · 114F timestop on activation · 20F timestop on block · r24 opponent blockstun (r44 effective blockstun w/ timestop) · Restores 13 recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Lars-df+1,3",
@@ -899,7 +899,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st CH with 1F delay * Interrupt with i5 from 1st block * Move cannot be delayed * Input can be delayed by 1F </div>"
+      "notes": "Balcony Break · Combo from 1st CH with 1F delay · Interrupt with i5 from 1st block · Move cannot be delayed · Input can be delayed by 1F"
     },
     {
       "id": "Lars-df+2",
@@ -915,7 +915,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Transition to SEN * Transition to standing r34 with B (-11/+1/+5c) </div>"
+      "notes": "Elbow · Transition to SEN · Transition to standing r34 with B (-11/+1/+5c)"
     },
     {
       "id": "Lars-df+3",
@@ -931,7 +931,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DEN with D (-4/+15) ** Only +11 guaranteed on hit </div>"
+      "notes": "Transition to DEN with D (-4/+15) ** Only +11 guaranteed on hit"
     },
     {
       "id": "Lars-df+3,3",
@@ -947,7 +947,7 @@
       "damage": ",24 (16)",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 2F delay * 16 damage with scaling from 1st hit * Interrupt with i4 from 1st block * Input can be delayed by 2F * Move cannot be delayed </div>"
+      "notes": "Combo from 1st hit with 2F delay · 16 damage with scaling from 1st hit · Interrupt with i4 from 1st block · Input can be delayed by 2F · Move cannot be delayed"
     },
     {
       "id": "Lars-df+4",
@@ -1011,7 +1011,7 @@
       "damage": ",11",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN * Combo from 1st hit with 1F delay * Input can be delayed by 1F * Jails from 1st block * Transition to standing with B (-8/+3) </div>"
+      "notes": "Transition to SEN · Combo from 1st hit with 1F delay · Input can be delayed by 1F · Jails from 1st block · Transition to standing with B (-8/+3)"
     },
     {
       "id": "Lars-f+1,2,3",
@@ -1027,7 +1027,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 2nd hit CH * Interrupt with i4 from 1st block * Transition to DEN * Cancel DEN and transition to standing with input B (-12/+41d (-17)/+42a) * Forces tech backroll on hit ** Opponent recovers crouching </div>"
+      "notes": "Balcony Break · Combo from 2nd hit CH · Interrupt with i4 from 1st block · Transition to DEN · Cancel DEN and transition to standing with input B (-12/+41d (-17)/+42a) · Forces tech backroll on hit ** Opponent recovers crouching"
     },
     {
       "id": "Lars-f+1+4",
@@ -1043,7 +1043,7 @@
       "damage": "28",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Shoulder</div> </div>"
+      "notes": "Balcony Break · Shoulder"
     },
     {
       "id": "Lars-f+2",
@@ -1075,7 +1075,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Jails * Transition to SEN * Cancel SEN and transition to standing with input B (-6/+5) </div>"
+      "notes": "Combo from 1st hit · Jails · Transition to SEN · Cancel SEN and transition to standing with input B (-6/+5)"
     },
     {
       "id": "Lars-f+2,4",
@@ -1091,7 +1091,7 @@
       "damage": ",22",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Balcony Break"
     },
     {
       "id": "Lars-f+3",
@@ -1107,7 +1107,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DEN * Stance moves can be delayed by 19F </div>"
+      "notes": "Transition to DEN · Stance moves can be delayed by 19F"
     },
     {
       "id": "Lars-f+4",
@@ -1123,7 +1123,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> </div>"
+      "notes": "Knee"
     },
     {
       "id": "Lars-f+4,1",
@@ -1139,7 +1139,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with ?F delay * Combo from 1st CH </div>"
+      "notes": "Jail from 1st block with ?F delay · Combo from 1st CH"
     },
     {
       "id": "Lars-f+4,1,2",
@@ -1155,7 +1155,7 @@
       "damage": ",8",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with ?F delay * Combo from 2nd hit </div>"
+      "notes": "Jail from 1st block with ?F delay · Combo from 2nd hit"
     },
     {
       "id": "Lars-f+4,1,2,1",
@@ -1171,7 +1171,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 3rd CH * Interrupt with i5 from 1st block </div>"
+      "notes": "Balcony Break · Combo from 3rd CH · Interrupt with i5 from 1st block"
     },
     {
       "id": "Lars-FC.df+2",
@@ -1187,7 +1187,7 @@
       "damage": "19",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Lars-f,F+1+2",
@@ -1203,7 +1203,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 4 chip damage on block </div>"
+      "notes": "Elbow · Balcony Break · 4 chip damage on block"
     },
     {
       "id": "Lars-f,F+2",
@@ -1219,7 +1219,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to SEN on hit with input F (+37a) ** Switches sides </div>"
+      "notes": "Tornado · Transition to SEN on hit with input F (+37a) ** Switches sides"
     },
     {
       "id": "Lars-f,F+3+4",
@@ -1267,7 +1267,7 @@
       "damage": ",15",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Cannot cancel DEN transition (cannot block i36 moves?) * Combo from 1st hit </div>"
+      "notes": "Cannot cancel DEN transition (cannot block i36 moves?) · Combo from 1st hit"
     },
     {
       "id": "Lars-f,F+4,3",
@@ -1299,7 +1299,7 @@
       "damage": "23",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block * Transition to t51? r33? standing with B (+2/+34a) * Effectively homing? * Unparryable (bug?) </div>"
+      "notes": "Balcony Break · 9 chip damage on block · Transition to t51? r33? standing with B (+2/+34a) · Effectively homing? · Unparryable (bug?)"
     },
     {
       "id": "Lars-f,f,F+2+4",
@@ -1315,7 +1315,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Opponent status on hit: FDFA </div>"
+      "notes": "Throw break: 1+2 · Opponent status on hit: FDFA"
     },
     {
       "id": "Lars-f,f,F+3",
@@ -1331,7 +1331,7 @@
       "damage": "30",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 9 chip damage on block </div>"
+      "notes": "Balcony Break · 9 chip damage on block"
     },
     {
       "id": "Lars-f,n,b+2",
@@ -1363,7 +1363,7 @@
       "damage": ",10",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block with ?F delay * Combo from 1st hit with ?F delay </div>"
+      "notes": "Jail from 1st block with ?F delay · Combo from 1st hit with ?F delay"
     },
     {
       "id": "Lars-H.2+3",
@@ -1379,7 +1379,7 @@
       "damage": "55",
       "guard": "m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Transition to 30dmg attack throw on 1st hit * 2nd hit +81a 25dmg on 1st block or whiff * Transition to r35 DEN (+12c/+81a) * Transition to r37 standing with B (+10c/+79a) * 7 chip damage on block * Opponent recovers FDFA </div>"
+      "notes": "Heat Smash · Floor Break · Transition to 30dmg attack throw on 1st hit · 2nd hit +81a 25dmg on 1st block or whiff · Transition to r35 DEN (+12c/+81a) · Transition to r37 standing with B (+10c/+79a) · 7 chip damage on block · Opponent recovers FDFA"
     },
     {
       "id": "Lars-H.DEN.3+4",
@@ -1395,7 +1395,7 @@
       "damage": "11,5",
       "guard": "L,SM",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Available only on 1st hit * Transition to r19 SEN with input F (-7/+34d) * Consumes 600F of remaining heat time </div>"
+      "notes": "Available only on 1st hit · Transition to r19 SEN with input F (-7/+34d) · Consumes 600F of remaining heat time"
     },
     {
       "id": "Lars-H.f+3+4",
@@ -1411,7 +1411,7 @@
       "damage": "5",
       "guard": "sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to SEN * Consumes 300F of remaining heat time * Only deals recoverable damage </div>"
+      "notes": "Transition to SEN · Consumes 300F of remaining heat time · Only deals recoverable damage"
     },
     {
       "id": "Lars-hFC.1+2",
@@ -1427,7 +1427,7 @@
       "damage": "9,15",
       "guard": "l,l",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LEN on hit with input n,D (+3c) * Can be done from Crouch Level 1 </div>"
+      "notes": "Transition to LEN on hit with input n,D (+3c) · Can be done from Crouch Level 1"
     },
     {
       "id": "Lars-H.LEN.1",
@@ -1443,7 +1443,7 @@
       "damage": "20,10",
       "guard": "L,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Consumes 600F of remaining Heat time * Side switch and recover standing on hit throw * Opponent is left FUFA </div>"
+      "notes": "Consumes 600F of remaining Heat time · Side switch and recover standing on hit throw · Opponent is left FUFA"
     },
     {
       "id": "Lars-H.LEN.2",
@@ -1459,7 +1459,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Consumes 240F of remaining Heat time * 10 chip damage on block </div>"
+      "notes": "Tornado · Elbow · Consumes 240F of remaining Heat time · 10 chip damage on block"
     },
     {
       "id": "Lars-H.SS.2",
@@ -1475,7 +1475,7 @@
       "damage": "20,10",
       "guard": "m,SM",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 6 chip damage on block * Consumes 270F of remaining heat time </div>"
+      "notes": "6 chip damage on block · Consumes 270F of remaining heat time"
     },
     {
       "id": "Lars-Left throw",
@@ -1491,7 +1491,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1 * Opponent status on hit: FUFT </div>"
+      "notes": "Throw break: 1 · Opponent status on hit: FUFT"
     },
     {
       "id": "Lars-LEN.1",
@@ -1523,7 +1523,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * 8 chip damage on block * Powers up during Heat (Uses Heat Time, Tornado launches on hit) </div>"
+      "notes": "Tornado · Elbow · 8 chip damage on block · Powers up during Heat (Uses Heat Time, Tornado launches on hit)"
     },
     {
       "id": "Lars-Right throw",
@@ -1539,7 +1539,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 2 * Opponent status on hit: FUFA </div>"
+      "notes": "Throw break: 2 · Opponent status on hit: FUFA"
     },
     {
       "id": "Lars-SEN.1",
@@ -1555,7 +1555,7 @@
       "damage": "26",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break"
     },
     {
       "id": "Lars-SEN.1+2",
@@ -1571,7 +1571,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Recovers 7F? faster on hit (t44 r28?) * -7 and 8 chip damage on block after attack absorption </div>"
+      "notes": "Tornado · Recovers 7F? faster on hit (t44 r28?) · -7 and 8 chip damage on block after attack absorption"
     },
     {
       "id": "Lars-SEN.2",
@@ -1587,7 +1587,7 @@
       "damage": "23",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Lars-SEN.3",
@@ -1603,7 +1603,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Recovers 3F faster on hit (t45 r29) </div>"
+      "notes": "Recovers 3F faster on hit (t45 r29)"
     },
     {
       "id": "Lars-SEN.3+4",
@@ -1619,7 +1619,7 @@
       "damage": "6,16 (23)",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * Jail from 1st block * 6 chip damage on block * +17d and balcony break on 2nd hit </div>"
+      "notes": "Floor Break · Jail from 1st block · 6 chip damage on block · +17d and balcony break on 2nd hit"
     },
     {
       "id": "Lars-SEN.4",
@@ -1635,7 +1635,7 @@
       "damage": "19",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 7 chip damage on block </div>"
+      "notes": "Strong Aerial Tailspin · Homing · Balcony Break · 7 chip damage on block"
     },
     {
       "id": "Lars-SEN.B",
@@ -1651,7 +1651,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DEN (backwards movement) </div>"
+      "notes": "Transition to DEN (backwards movement)"
     },
     {
       "id": "Lars-SEN.D",
@@ -1667,7 +1667,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LEN * Perform WS moves immediately with f_b+1_2_3_4 * Transition to r1 FC with no input </div>"
+      "notes": "Transition to LEN · Perform WS moves immediately with f_b+1_2_3_4 · Transition to r1 FC with no input"
     },
     {
       "id": "Lars-SS.2",
@@ -1683,7 +1683,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 4 chip damage on block </div>"
+      "notes": "4 chip damage on block"
     },
     {
       "id": "Lars-ub+1+2",
@@ -1715,7 +1715,7 @@
       "damage": "10,20",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Cancel 2nd hit to r35? with B (-12/-5) at frame 16 * Transition to LEN r29 on hit with D (+3) * Interrupt with i2 from 1st block * Has good right sidestep tracking </div>"
+      "notes": "Combo from 1st hit · Cancel 2nd hit to r35? with B (-12/-5) at frame 16 · Transition to LEN r29 on hit with D (+3) · Interrupt with i2 from 1st block · Has good right sidestep tracking"
     },
     {
       "id": "Lars-uf+1+2",
@@ -1731,7 +1731,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * Opponent status on hit: FUFT </div>"
+      "notes": "Throw break: 1+2 · Opponent status on hit: FUFT"
     },
     {
       "id": "Lars-uf+2",
@@ -1747,7 +1747,7 @@
       "damage": "17",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Normal hit offsets opponent slightly to the left of the axis and rotates them. * Counter hit pushes the opponent on axis like most moves and does not rotate the opponent. </div>"
+      "notes": "Normal hit offsets opponent slightly to the left of the axis and rotates them. · Counter hit pushes the opponent on axis like most moves and does not rotate the opponent."
     },
     {
       "id": "Lars-uf+3",
@@ -1763,7 +1763,7 @@
       "damage": "12,14 (20)",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Second hit available on 1st hit (t75 r38, js12~61, fs62~64) * Transition to FC on hit </div>"
+      "notes": "Knee · Second hit available on 1st hit (t75 r38, js12~61, fs62~64) · Transition to FC on hit"
     },
     {
       "id": "Lars-uf+3+4",
@@ -1779,7 +1779,7 @@
       "damage": null,
       "guard": "sp",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Lars-uf+3+4,1+2",
@@ -1795,7 +1795,7 @@
       "damage": "40",
       "guard": ",t(h)",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break: 1+2 * i29~31 effective startup (uf+3+4 takes i20) * Side switch on break </div>"
+      "notes": "Throw break: 1+2 · i29~31 effective startup (uf+3+4 takes i20) · Side switch on break"
     },
     {
       "id": "Lars-uf+3+4,4",
@@ -1811,7 +1811,7 @@
       "damage": "20,20",
       "guard": ",m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Shift to attack throw on front hit * +8c on BT hit * i37~38 effective startup (uf+3+4 takes i20) </div>"
+      "notes": "Shift to attack throw on front hit · +8c on BT hit · i37~38 effective startup (uf+3+4 takes i20)"
     },
     {
       "id": "Lars-uf+4",
@@ -1827,7 +1827,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Has high and mid evasive frames from frames 4? to 10? * Increased evasion when performed from crouching state or LEN </div>"
+      "notes": "Has high and mid evasive frames from frames 4? to 10? · Increased evasion when performed from crouching state or LEN"
     },
     {
       "id": "Lars-uf,n,4",
@@ -1859,7 +1859,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Transition to SEN r32 with F on hit (+36a) ** Switches sides </div>"
+      "notes": "Tornado · Transition to SEN r32 with F on hit (+36a) ** Switches sides"
     },
     {
       "id": "Lars-ws2",
@@ -1875,7 +1875,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to DEN r30 with D (-12/-1) ** Retreats during stance transition * Transition to SEN r23 with F (-5/+6) * Jab evasion (from frames 1 to 11?) </div>"
+      "notes": "Transition to DEN r30 with D (-12/-1) ** Retreats during stance transition · Transition to SEN r23 with F (-5/+6) · Jab evasion (from frames 1 to 11?)"
     },
     {
       "id": "Lars-ws2,1",
@@ -1891,7 +1891,7 @@
       "damage": ",17",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Interrupt with i4 </div>"
+      "notes": "Combo from 1st hit · Interrupt with i4"
     },
     {
       "id": "Lars-ws2,3",
@@ -1907,7 +1907,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit with 6F delay * Interrupt with i7 * Move cannot be delayed * Transition to LEN r34 with D (-11/+6) </div>"
+      "notes": "Combo from 1st hit with 6F delay · Interrupt with i7 · Move cannot be delayed · Transition to LEN r34 with D (-11/+6)"
     },
     {
       "id": "Lars-ws3",
@@ -1923,7 +1923,7 @@
       "damage": "30",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to LEN r34 with input D (+4/+26a (+20)) </div>"
+      "notes": "Transition to LEN r34 with input D (+4/+26a (+20))"
     },
     {
       "id": "Lars-ws4",
@@ -1939,7 +1939,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     }
   ]
 }

@@ -35,7 +35,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Jail from 1st block * Combo from 1st hit * Enter PHX -3 +6 r23 with F or 4 on hit or block at frame 25 </div>"
+      "notes": "Jail from 1st block · Combo from 1st hit · Enter PHX -3 +6 r23 with F or 4 on hit or block at frame 25"
     },
     {
       "id": "Clive-1+2",
@@ -51,7 +51,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35d) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * On hit regain 5 additional recoverable health </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35d) · Balcony Break (airborne) · Weapon · On hit regain 5 additional recoverable health"
     },
     {
       "id": "Clive-1,2",
@@ -67,7 +67,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 2f delay * Increases ZAN gauge by 0.40 on hit * Increases ZAN gauge by 0.14 on block * Only deals recoverable damage * +11d on BT hit * +14c on side hit; forces tech backroll </div>"
+      "notes": "Floor Break · Weapon · Combo from 1st hit with 2f delay · Increases ZAN gauge by 0.40 on hit · Increases ZAN gauge by 0.14 on block · Only deals recoverable damage · +11d on BT hit · +14c on side hit; forces tech backroll"
     },
     {
       "id": "Clive-1+2+3+4",
@@ -83,7 +83,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Can't block for 5 seconds * CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' * 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' * Attacks taken will be CH for 5 seconds </div>"
+      "notes": "Can't block for 5 seconds · CH state on your next attack for 5 seconds ''(Tekken 7 and prior games)'' · 10% damage increase on the next attack for 5 seconds ''(Tekken 8 season 2 patch onward)'' · Attacks taken will be CH for 5 seconds"
     },
     {
       "id": "Clive-1+3",
@@ -99,7 +99,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Can be done from FC * Opponent recovers in FUFA state </div>"
+      "notes": "Homing · Throw break 1 or 2 · Can be done from FC · Opponent recovers in FUFA state"
     },
     {
       "id": "Clive-1+4",
@@ -115,7 +115,7 @@
       "damage": "10-75",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red \" >Removes Recoverable Health (ZAN5 only)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Increases ZAN gauge by 0.20 on ZAN1 hit * Increases ZAN gauge by 0.10 on ZAN1 block * Transitions to attack throw on hit with ZAN2-5 * Resets ZAN gauge on hit with ZAN2-5 * Damage increases with ZAN gauge level: * ZAN1: 10 * ZAN2: 45 * ZAN3: 48 * ZAN4: 58 * ZAN5: 75 </div>"
+      "notes": "Removes Recoverable Health (ZAN5 only) · Weapon · Increases ZAN gauge by 0.20 on ZAN1 hit · Increases ZAN gauge by 0.10 on ZAN1 block · Transitions to attack throw on hit with ZAN2-5 · Resets ZAN gauge on hit with ZAN2-5 · Damage increases with ZAN gauge level: · ZAN1: 10 · ZAN2: 45 · ZAN3: 48 · ZAN4: 58 · ZAN5: 75"
     },
     {
       "id": "Clive-1,f+2",
@@ -131,7 +131,7 @@
       "damage": ",22",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Input can be delayed 2f * 6 chip damage on block * +20a (+11) on BT hit </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st CH · Input can be delayed 2f · 6 chip damage on block · +20a (+11) on BT hit"
     },
     {
       "id": "Clive-2",
@@ -147,7 +147,7 @@
       "damage": "11",
       "guard": "High",
       "cancel": null,
-      "notes": "<div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div>"
+      "notes": "Weapon"
     },
     {
       "id": "Clive-2,1",
@@ -163,7 +163,7 @@
       "damage": ",20",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Jail from 1st block * Combo from 1st hit * Input 1 during the 1st hit animation on frames 10~12 to add +3 damage </div>"
+      "notes": "Balcony Break · Weapon · Jail from 1st block · Combo from 1st hit · Input 1 during the 1st hit animation on frames 10~12 to add +3 damage"
     },
     {
       "id": "Clive-2,2",
@@ -179,7 +179,7 @@
       "damage": ",9",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (airborne)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Jail from 1st block * Enter PHX -1 +6 r25 with F or 4 on hit or block </div>"
+      "notes": "Balcony Break (airborne) · Weapon · Combo from 1st hit · Jail from 1st block · Enter PHX -1 +6 r25 with F or 4 on hit or block"
     },
     {
       "id": "Clive-2,2,1",
@@ -195,7 +195,7 @@
       "damage": ",18",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Combo from 2nd CH with 10f? delay * Jail from 1st block with 1F delay * Input 1 during the 2nd hit animation on frames 21~23 to add +3 damage</div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st CH · Combo from 2nd CH with 10f? delay · Jail from 1st block with 1F delay · Input 1 during the 2nd hit animation on frames 21~23 to add +3 damage"
     },
     {
       "id": "Clive-2,2,1+2",
@@ -211,7 +211,7 @@
       "damage": ",10,18",
       "guard": ",m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Increases ZAN gauge by 0.70 on hit (0.30 + 0.40) * Increases ZAN gauge by 0.24 on block (0.10 + 0.14) * Increases ZAN gauge by 0.40 on hit if only the final hit connects * Increases ZAN gauge by 0.14 on block if only the final hit connects * Only deals recoverable damage * Hit vs BT -4d * Input can be delayed 8f * Move cannot be delayed </div>"
+      "notes": "Balcony Break · Spike · Weapon · Increases ZAN gauge by 0.70 on hit (0.30 + 0.40) · Increases ZAN gauge by 0.24 on block (0.10 + 0.14) · Increases ZAN gauge by 0.40 on hit if only the final hit connects · Increases ZAN gauge by 0.14 on block if only the final hit connects · Only deals recoverable damage · Hit vs BT -4d · Input can be delayed 8f · Move cannot be delayed"
     },
     {
       "id": "Clive-2,2,2",
@@ -227,7 +227,7 @@
       "damage": ",15,20 (24)",
       "guard": ",M,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Power up in Heat (24 damage) * Input can be delayed 6f * Move cannot be delayed * Transition to PHX on hit only * Cancel PHX transition with B </div>"
+      "notes": "Tornado · Balcony Break · Weapon · Power up in Heat (24 damage) · Input can be delayed 6f · Move cannot be delayed · Transition to PHX on hit only · Cancel PHX transition with B"
     },
     {
       "id": "Clive-2+3",
@@ -243,7 +243,7 @@
       "damage": "[12;12]",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Burst</div> * Cancel to r45 with b,b on frame 42 * 2 chip damage on block * 12 chip damage on hit * Only deals recoverable damage * Cannot cause a K.O. </div>"
+      "notes": "Heat Burst · Cancel to r45 with b,b on frame 42 · 2 chip damage on block · 12 chip damage on hit · Only deals recoverable damage · Cannot cause a K.O."
     },
     {
       "id": "Clive-2+4",
@@ -259,7 +259,7 @@
       "damage": "35",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * Throw break 1 or 2 * Can be done from FC * Side switch on hit and on throw break * Opponent recovers in FUFT </div>"
+      "notes": "Homing · Throw break 1 or 2 · Can be done from FC · Side switch on hit and on throw break · Opponent recovers in FUFT"
     },
     {
       "id": "Clive-3",
@@ -275,7 +275,7 @@
       "damage": "16",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Clive-3,2",
@@ -291,7 +291,7 @@
       "damage": ",15,15 (20)",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Jail from 2nd block * 3rd hit never combos on standing hit * 3rd hit available only on hit or block * Interrupt with i4 from 1st block * +23a (+13) on BT hit * Power up in Heat (15,20dmg) </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st CH · Jail from 2nd block · 3rd hit never combos on standing hit · 3rd hit available only on hit or block · Interrupt with i4 from 1st block · +23a (+13) on BT hit · Power up in Heat (15,20dmg)"
     },
     {
       "id": "Clive-3,3",
@@ -307,7 +307,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Input can be delayed 1f </div>"
+      "notes": "Tornado · Balcony Break · Input can be delayed 1f"
     },
     {
       "id": "Clive-3+4",
@@ -323,7 +323,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Strong low parry effect (active while moving) * Move backward/forward with b_f * Cancel to r53 with db_d_df </div>"
+      "notes": "Strong low parry effect (active while moving) · Move backward/forward with b_f · Cancel to r53 with db_d_df"
     },
     {
       "id": "Clive-3+4,P",
@@ -339,7 +339,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> </div>"
+      "notes": "Tornado"
     },
     {
       "id": "Clive-4",
@@ -355,7 +355,7 @@
       "damage": "8",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Clive-4,2",
@@ -371,7 +371,7 @@
       "damage": ",17",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Input can be delayed 3f </div>"
+      "notes": "Weapon · Combo from 1st hit · Input can be delayed 3f"
     },
     {
       "id": "Clive-4,4",
@@ -387,7 +387,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Combo from 1st hit * Input can be delayed 3f * Enter PHX +6 +14 r21 with F or 4 on hit or block </div>"
+      "notes": "Combo from 1st hit · Input can be delayed 3f · Enter PHX +6 +14 r21 with F or 4 on hit or block"
     },
     {
       "id": "Clive-b+1",
@@ -403,7 +403,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Homing · Balcony Break · Weapon"
     },
     {
       "id": "Clive-b+1+2",
@@ -419,7 +419,7 @@
       "damage": "25",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue \" >Reversal Break (after attack absorb)</div> * 34 in total damage after absorbing an attack in power crush state * Damage taken during power crush state is recoverable * -7 frame advantage and 12 chip damage on block after absorbing an attack in power crush state </div>"
+      "notes": "Balcony Break · Weapon · Reversal Break (after attack absorb) · 34 in total damage after absorbing an attack in power crush state · Damage taken during power crush state is recoverable · -7 frame advantage and 12 chip damage on block after absorbing an attack in power crush state"
     },
     {
       "id": "Clive-b+2",
@@ -435,7 +435,7 @@
       "damage": "20",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Enter PHX +4 +23 r24 with F or 4 on block or hit * Hit vs BT +15a (+6) * Effectively homing? </div>"
+      "notes": "Strong Aerial Tailspin · Balcony Break · Weapon · Enter PHX +4 +23 r24 with F or 4 on block or hit · Hit vs BT +15a (+6) · Effectively homing?"
     },
     {
       "id": "Clive-b+3",
@@ -451,7 +451,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Strong parry effect: parries all highs or mids, except throws, unblockables and charge moves </div>"
+      "notes": "Strong parry effect: parries all highs or mids, except throws, unblockables and charge moves"
     },
     {
       "id": "Clive-b+3,P",
@@ -467,7 +467,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 13f timestop * Earliest cancel to parry attacks r23 (r36?) </div>"
+      "notes": "13f timestop · Earliest cancel to parry attacks r23 (r36?)"
     },
     {
       "id": "Clive-b+3,P,1+2",
@@ -483,7 +483,7 @@
       "damage": "35",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Increases ZAN gauge by 0.72 on hit * Increases ZAN gauge by 0.10 on block * Move can be delayed by 20F * Transition to attack throw on hit * Side switch on hit </div>"
+      "notes": "Reversal Break · Weapon · Increases ZAN gauge by 0.72 on hit · Increases ZAN gauge by 0.10 on block · Move can be delayed by 20F · Transition to attack throw on hit · Side switch on hit"
     },
     {
       "id": "Clive-b+3,P,2",
@@ -499,7 +499,7 @@
       "damage": "35",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Move can be delayed by 20F </div>"
+      "notes": "Reversal Break · Balcony Break · Weapon · Move can be delayed by 20F"
     },
     {
       "id": "Clive-b+4",
@@ -515,7 +515,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Steel pedal, opponent recovers in FUFT * Opponent recovers crouching on standing hit </div>"
+      "notes": "Balcony Break · Steel pedal, opponent recovers in FUFT · Opponent recovers crouching on standing hit"
     },
     {
       "id": "Clive-Back throw",
@@ -531,7 +531,7 @@
       "damage": "50",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Unbreakable * Opponent recovers in FUFA </div>"
+      "notes": "Unbreakable · Opponent recovers in FUFA"
     },
     {
       "id": "Clive-b,B+1+4",
@@ -547,7 +547,7 @@
       "damage": "40",
       "guard": "m!",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Hitstop on frame 80 for 20f </div>"
+      "notes": "Hitstop on frame 80 for 20f"
     },
     {
       "id": "Clive-CH.f,F+1+2",
@@ -563,7 +563,7 @@
       "damage": "50",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Throw from front hit * Opponent recovers FUFA </div>"
+      "notes": "Weapon · Throw from front hit · Opponent recovers FUFA"
     },
     {
       "id": "Clive-d+1",
@@ -579,7 +579,7 @@
       "damage": "14",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Clive-d+1+2",
@@ -595,7 +595,7 @@
       "damage": "23",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block </div>"
+      "notes": "Tornado · Balcony Break · Weapon · 6 chip damage on block"
     },
     {
       "id": "Clive-d+2",
@@ -627,7 +627,7 @@
       "damage": "10",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -6c on crouching hit </div>"
+      "notes": "-6c on crouching hit"
     },
     {
       "id": "Clive-d+4",
@@ -643,7 +643,7 @@
       "damage": "6",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * -4c on crouching hit </div>"
+      "notes": "-4c on crouching hit"
     },
     {
       "id": "Clive-db+1",
@@ -659,7 +659,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * 5 chip damage on block </div>"
+      "notes": "Homing · 5 chip damage on block"
     },
     {
       "id": "Clive-db+1,1",
@@ -675,7 +675,7 @@
       "damage": ",7,20",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Available only as combo from 1st hit * Input 1 during the 2nd hit animation on frames 18~21 to add +5 damage </div>"
+      "notes": "Tornado · Homing · Balcony Break · Available only as combo from 1st hit · Input 1 during the 2nd hit animation on frames 18~21 to add +5 damage"
     },
     {
       "id": "Clive-db+1+2",
@@ -691,7 +691,7 @@
       "damage": "12,10",
       "guard": "M,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block </div>"
+      "notes": "Weapon · 6 chip damage on block"
     },
     {
       "id": "Clive-db+1+2,1",
@@ -707,7 +707,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green \" >Balcony Break (BT)</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 2nd CH * Transition to +41a (+23) GAR on airborne hit * Cancel GAR transition with B * 6 chip damage on block </div>"
+      "notes": "Balcony Break (BT) · Weapon · Combo from 2nd CH · Transition to +41a (+23) GAR on airborne hit · Cancel GAR transition with B · 6 chip damage on block"
     },
     {
       "id": "Clive-db+2",
@@ -723,7 +723,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Clive-db+2,1",
@@ -739,7 +739,7 @@
       "damage": ",23",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit </div>"
+      "notes": "Tornado · Weapon · Combo from 1st hit"
     },
     {
       "id": "Clive-db+2,1*",
@@ -755,7 +755,7 @@
       "damage": ",27",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 10 chip damage on block </div>"
+      "notes": "Tornado · Weapon · 10 chip damage on block"
     },
     {
       "id": "Clive-db+4",
@@ -771,7 +771,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Effectively homing? </div>"
+      "notes": "Effectively homing?"
     },
     {
       "id": "Clive-df+1",
@@ -787,7 +787,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Clive-df+1,2",
@@ -803,7 +803,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange sat\" >Strong Aerial Tailspin</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Enter PHX +6 +14 r21 with F or 4 on hit or block </div>"
+      "notes": "Strong Aerial Tailspin · Weapon · Combo from 1st hit · Enter PHX +6 +14 r21 with F or 4 on hit or block"
     },
     {
       "id": "Clive-df+1,2,1",
@@ -819,7 +819,7 @@
       "damage": ",15",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Input 1 during the 2nd hit animation on frames 21~23 to add +3 damage </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit · Input 1 during the 2nd hit animation on frames 21~23 to add +3 damage"
     },
     {
       "id": "Clive-df+1,4",
@@ -835,7 +835,7 @@
       "damage": ",12",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Knee</div> * Combo from 1st hit </div>"
+      "notes": "Knee · Combo from 1st hit"
     },
     {
       "id": "Clive-df+1,4,3",
@@ -851,7 +851,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Move can be delayed by 9f </div>"
+      "notes": "Tornado · Balcony Break · Move can be delayed by 9f"
     },
     {
       "id": "Clive-df+1,H.1",
@@ -867,7 +867,7 @@
       "damage": ",13,15",
       "guard": ",M,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 2nd hit * Combo from 1st hit with 1F delay * Input can be delayed by 1F * Move cannot be delayed by 2F * Move is delayed by 2F * Interrupt with i4 from 1st block * Consumes 150F of remaining Heat time * Transition to r15 PHX with F or 4 on hit or block (-1/+14c) * 5 chip damage on block </div>"
+      "notes": "Weapon · 2nd hit · Combo from 1st hit with 1F delay · Input can be delayed by 1F · Move cannot be delayed by 2F · Move is delayed by 2F · Interrupt with i4 from 1st block · Consumes 150F of remaining Heat time · Transition to r15 PHX with F or 4 on hit or block (-1/+14c) · 5 chip damage on block"
     },
     {
       "id": "Clive-df+1,H.1,1",
@@ -883,7 +883,7 @@
       "damage": ",17,22",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 2nd hit * Move cannot be delayed * Input can be delayed by 25F * Interrupt with i3 from 3rd block * 7 chip damage on block </div>"
+      "notes": "Balcony Break · Weapon · 2nd hit · Move cannot be delayed · Input can be delayed by 25F · Interrupt with i3 from 3rd block · 7 chip damage on block"
     },
     {
       "id": "Clive-df+1,H.1,2",
@@ -899,7 +899,7 @@
       "damage": ",10,12",
       "guard": ",h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 1st hit * Jail from 3rd normal hit * Interrupt with i1 * Transition to r15 PHX with F or 4 on hit or block (-3/+14) * 4 chip damage on block </div>"
+      "notes": "Weapon · 1st hit · Jail from 3rd normal hit · Interrupt with i1 · Transition to r15 PHX with F or 4 on hit or block (-3/+14) · 4 chip damage on block"
     },
     {
       "id": "Clive-df+1,H.1,2,1",
@@ -915,7 +915,7 @@
       "damage": ",10,16",
       "guard": ",M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 2nd hit * Combo from 5th hit with 17F delay * Move cannot be interrupted * Move cannot be delayed * Input can be delayed by 17F * 5 chip damage on block * Tornado launching steel pedal </div>"
+      "notes": "Tornado · Balcony Break · Weapon · 2nd hit · Combo from 5th hit with 17F delay · Move cannot be interrupted · Move cannot be delayed · Input can be delayed by 17F · 5 chip damage on block · Tornado launching steel pedal"
     },
     {
       "id": "Clive-df+2",
@@ -931,7 +931,7 @@
       "damage": "5,10",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 2nd hit available only on hit or block </div>"
+      "notes": "Weapon · 2nd hit available only on hit or block"
     },
     {
       "id": "Clive-df+2,2",
@@ -947,7 +947,7 @@
       "damage": ",20",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Available only as combo from 2nd hit * Available on standing hit only </div>"
+      "notes": "Weapon · Available only as combo from 2nd hit · Available on standing hit only"
     },
     {
       "id": "Clive-df+2,2,2",
@@ -963,7 +963,7 @@
       "damage": ",6,25",
       "guard": ",m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Available only as combo from 3rd hit * Available on standing hit only </div>"
+      "notes": "Tornado · Weapon · Available only as combo from 3rd hit · Available on standing hit only"
     },
     {
       "id": "Clive-df+3",
@@ -979,7 +979,7 @@
       "damage": "20",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> </div>"
+      "notes": "Homing"
     },
     {
       "id": "Clive-df+3,1",
@@ -995,7 +995,7 @@
       "damage": ",18,20",
       "guard": ",M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Available only as combo from 1st hit * 38 damage in total for the full string with scaling * Input 1 during the 1st hit animation on frames 25~28 to add +4 damage </div>"
+      "notes": "Available only as combo from 1st hit · 38 damage in total for the full string with scaling · Input 1 during the 1st hit animation on frames 25~28 to add +4 damage"
     },
     {
       "id": "Clive-df+4",
@@ -1011,7 +1011,7 @@
       "damage": "13",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Clive-f+1+2",
@@ -1027,7 +1027,7 @@
       "damage": "10,18",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 5 chip damage on block </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Weapon · 5 chip damage on block"
     },
     {
       "id": "Clive-f+2",
@@ -1043,7 +1043,7 @@
       "damage": "10",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Clive-f+2,1",
@@ -1059,7 +1059,7 @@
       "damage": ",13",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit </div>"
+      "notes": "Balcony Break · Combo from 1st hit"
     },
     {
       "id": "Clive-f+2,2",
@@ -1075,7 +1075,7 @@
       "damage": ",7",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Jail from 1st block * Enter PHX -5 +6 r30 with F or 4 on hit or block </div>"
+      "notes": "Weapon · Combo from 1st CH · Jail from 1st block · Enter PHX -5 +6 r30 with F or 4 on hit or block"
     },
     {
       "id": "Clive-f+2,2,1+2",
@@ -1091,7 +1091,7 @@
       "damage": ",18",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Combo from 2nd hit * Interrupt with i8 from 2nd block * Increases ZAN gauge by 0.70 on hit * Increases ZAN gauge by 0.30 on block * Only deals recoverable damage * Input can be delayed by 8F * Move cannot be delayed </div>"
+      "notes": "Balcony Break · Spike · Weapon · Combo from 1st CH · Combo from 2nd hit · Interrupt with i8 from 2nd block · Increases ZAN gauge by 0.70 on hit · Increases ZAN gauge by 0.30 on block · Only deals recoverable damage · Input can be delayed by 8F · Move cannot be delayed"
     },
     {
       "id": "Clive-f+2,2,2",
@@ -1107,7 +1107,7 @@
       "damage": ",20",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +67a {+50) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st CH * Combo from 2nd hit * Interrupt with i8 from 2nd block * Input can be delayed by 8F * Move cannot be delayed </div>"
+      "notes": "Heat Engager · Heat Dash +5, +67a {+50) · Balcony Break · Spike · Weapon · Combo from 1st CH · Combo from 2nd hit · Interrupt with i8 from 2nd block · Input can be delayed by 8F · Move cannot be delayed"
     },
     {
       "id": "Clive-f+2,2,H.1",
@@ -1123,7 +1123,7 @@
       "damage": ",25",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 8F delay * Interrupt with i7 * Move cannot be delayed * Input can be delayed by 8F * Consumes 150F of remaining Heat time * Forces tech backroll on hit * 5 chip damage on block </div>"
+      "notes": "Balcony Break · Combo from 1st hit with 8F delay · Interrupt with i7 · Move cannot be delayed · Input can be delayed by 8F · Consumes 150F of remaining Heat time · Forces tech backroll on hit · 5 chip damage on block"
     },
     {
       "id": "Clive-f+2,2,H.1*",
@@ -1139,7 +1139,7 @@
       "damage": ",30",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue guard-break\" >Guard Break</div> * Consumes 150F of remaining Heat time * Interrupt with i23 from 2nd block * Interrupt with i12 from 2nd hit * Whiffs vs SSL, SW from 2nd block * Whiffs vs SSR, SWR from 2nd hit * 12 chip damage on block </div>"
+      "notes": "Guard Break · Consumes 150F of remaining Heat time · Interrupt with i23 from 2nd block · Interrupt with i12 from 2nd hit · Whiffs vs SSL, SW from 2nd block · Whiffs vs SSR, SWR from 2nd hit · 12 chip damage on block"
     },
     {
       "id": "Clive-f+3",
@@ -1155,7 +1155,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 3 chip damage on block </div>"
+      "notes": "Spike · 3 chip damage on block"
     },
     {
       "id": "Clive-f+4",
@@ -1171,7 +1171,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Actionable after 15f * Stance moves can be delayed by 9F * Block at frame 35 (i35 standing guard) </div>"
+      "notes": "Actionable after 15f · Stance moves can be delayed by 9F · Block at frame 35 (i35 standing guard)"
     },
     {
       "id": "Clive-FC.1",
@@ -1187,7 +1187,7 @@
       "damage": "5",
       "guard": "sl",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Transition to r24 with f * +6c on crouching hit</div>"
+      "notes": "Transition to r24 with f · +6c on crouching hit"
     },
     {
       "id": "Clive-FC.df+2",
@@ -1203,7 +1203,7 @@
       "damage": "18",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Clive-f,F+1+2",
@@ -1219,7 +1219,7 @@
       "damage": "22",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 2 chip damage on block </div>"
+      "notes": "Spike · Weapon · 2 chip damage on block"
     },
     {
       "id": "Clive-f,F+2",
@@ -1235,7 +1235,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Increases ZAN gauge by 0.50 on hit * Increases ZAN gauge by 0.14 on block * Only deals recoverable damage </div>"
+      "notes": "Balcony Break · Spike · Weapon · Increases ZAN gauge by 0.50 on hit · Increases ZAN gauge by 0.14 on block · Only deals recoverable damage"
     },
     {
       "id": "Clive-f,f,F+2",
@@ -1251,7 +1251,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Enter PHX +8 +43d (+22) r26 with F or 4 on hit or block * 4 chip damage on block </div>"
+      "notes": "Balcony Break · Weapon · Enter PHX +8 +43d (+22) r26 with F or 4 on hit or block · 4 chip damage on block"
     },
     {
       "id": "Clive-GAR.1",
@@ -1267,7 +1267,7 @@
       "damage": "18",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * 21 damage with delayed input * Jump takes 17f, effective minimum startup i32~34 * 3 (4) chip damage on block * -12 on block, +3c on hit, 15 damage, 18 delayed input damage, 3 chip damage with ub+1 </div>"
+      "notes": "Balcony Break · Spike · 21 damage with delayed input · Jump takes 17f, effective minimum startup i32~34 · 3 (4) chip damage on block · -12 on block, +3c on hit, 15 damage, 18 delayed input damage, 3 chip damage with ub+1"
     },
     {
       "id": "Clive-GAR.2",
@@ -1283,7 +1283,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 24 damage with delayed input * -16 on block, -14 on hit, 12 damage, 15 delayed input damage with ub+2 * Jump takes 17f, effective minimum startup i35~36 * js1~48 with u+2 </div>"
+      "notes": "Weapon · 24 damage with delayed input · -16 on block, -14 on hit, 12 damage, 15 delayed input damage with ub+2 · Jump takes 17f, effective minimum startup i35~36 · js1~48 with u+2"
     },
     {
       "id": "Clive-GAR.2,2",
@@ -1299,7 +1299,7 @@
       "damage": ",6,25",
       "guard": ",m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit </div>"
+      "notes": "Tornado · Weapon · Combo from 1st hit"
     },
     {
       "id": "Clive-GAR.3",
@@ -1315,7 +1315,7 @@
       "damage": "12",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 15 damage with delayed input * +6 on hit with ub+3 * Jump takes 17f, effective minimum startup i29 </div>"
+      "notes": "Balcony Break · 15 damage with delayed input · +6 on hit with ub+3 · Jump takes 17f, effective minimum startup i29"
     },
     {
       "id": "Clive-GAR.4",
@@ -1331,7 +1331,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 13 damage with delayed input * 8 damage, 11 delayed input damage with ub+4 * Jump takes 17f, effective minimum startup i27 * js1~27 fs28~30 with ub+4 and u+4 </div>"
+      "notes": "Balcony Break · 13 damage with delayed input · 8 damage, 11 delayed input damage with ub+4 · Jump takes 17f, effective minimum startup i27 · js1~27 fs28~30 with ub+4 and u+4"
     },
     {
       "id": "Clive-H.2+3",
@@ -1347,7 +1347,7 @@
       "damage": "55",
       "guard": "m,t,m,m,m,m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Transition to attack throw on 1st hit * 45 damage Balcony Break on 1st whiff * Recover 27-45 recoverable health on hit: * Regain 18?-19? additional recoverable health on hit * Recover 19 recoverable health on 1st whiff and 2nd hit: * Regain 12? additional recoverable health on 1st whiff and 2nd hit * 10 chip damage on block </div>"
+      "notes": "Heat Smash · Balcony Break · Transition to attack throw on 1st hit · 45 damage Balcony Break on 1st whiff · Recover 27-45 recoverable health on hit: · Regain 18?-19? additional recoverable health on hit · Recover 19 recoverable health on 1st whiff and 2nd hit: · Regain 12? additional recoverable health on 1st whiff and 2nd hit · 10 chip damage on block"
     },
     {
       "id": "Clive-H.PHX.2+3",
@@ -1363,7 +1363,7 @@
       "damage": "42",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Smash</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow floor-break\" >Floor Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Increases ZAN gauge by 1.16 on hit * Increases ZAN gauge by 0.66 on block * Transition to throw on hit * Opponent recovers in FDFA state * Only deals recoverable damage * (32) damage balcony break on 1st whiff * 6 chip damage on block </div>"
+      "notes": "Heat Smash · Floor Break · Weapon · Increases ZAN gauge by 1.16 on hit · Increases ZAN gauge by 0.66 on block · Transition to throw on hit · Opponent recovers in FDFA state · Only deals recoverable damage · (32) damage balcony break on 1st whiff · 6 chip damage on block"
     },
     {
       "id": "Clive-H.u+1+2",
@@ -1379,7 +1379,7 @@
       "damage": "18,21",
       "guard": "M,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 2nd hit * Consumes 150F of remaining Heat time * Transition to r15 PHX with F or 4 on hit or block (-1/+14c) * 7 chip damage on block </div>"
+      "notes": "Weapon · 2nd hit · Consumes 150F of remaining Heat time · Transition to r15 PHX with F or 4 on hit or block (-1/+14c) · 7 chip damage on block"
     },
     {
       "id": "Clive-H.u+1+2,1",
@@ -1395,7 +1395,7 @@
       "damage": ",17,22",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 2nd hit * Move cannot be delayed * Input can be delayed by 25F * Interrupt with i3 from 2nd block * 7 chip damage on block * Same move as (df+1,H.1),1 </div>"
+      "notes": "Balcony Break · Weapon · 2nd hit · Move cannot be delayed · Input can be delayed by 25F · Interrupt with i3 from 2nd block · 7 chip damage on block · Same move as (df+1,H.1),1"
     },
     {
       "id": "Clive-H.u+1+2,2",
@@ -1411,7 +1411,7 @@
       "damage": ",10,12",
       "guard": ",h,h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 1st hit * Jail from 2nd normal hit * 4 chip damage on block * Transition to r15 PHX with F or 4 on hit or block (-3/+14) * Same move as (df+1,H.1),2 </div>"
+      "notes": "Weapon · 1st hit · Jail from 2nd normal hit · 4 chip damage on block · Transition to r15 PHX with F or 4 on hit or block (-3/+14) · Same move as (df+1,H.1),2"
     },
     {
       "id": "Clive-H.u+1+2,2,1",
@@ -1427,7 +1427,7 @@
       "damage": ",10,16",
       "guard": ",M,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> 2nd hit * Combo from 4th hit with 17F delay * Move cannot be delayed * Input can be delayed by 17F * 5 chip damage on block * Same move as (df+1,H.1,2),1 * Tornado launching steel pedal </div>"
+      "notes": "Tornado · Balcony Break · Weapon · 2nd hit · Combo from 4th hit with 17F delay · Move cannot be delayed · Input can be delayed by 17F · 5 chip damage on block · Same move as (df+1,H.1,2),1 · Tornado launching steel pedal"
     },
     {
       "id": "Clive-Left throw",
@@ -1443,7 +1443,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1 * Opponent recovers in FUFA </div>"
+      "notes": "Throw break 1 · Opponent recovers in FUFA"
     },
     {
       "id": "Clive-PHX.1",
@@ -1459,7 +1459,7 @@
       "damage": "16,15,10",
       "guard": "M,m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to attack throw on front standing hit * -9 frame advantage and 6 chip damage on block after absorbing an attack in power crush state * On 1st hit regain 5 additional recoverable health * +4d on side or BT hit </div>"
+      "notes": "Weapon · Transition to attack throw on front standing hit · -9 frame advantage and 6 chip damage on block after absorbing an attack in power crush state · On 1st hit regain 5 additional recoverable health · +4d on side or BT hit"
     },
     {
       "id": "Clive-PHX.1+2",
@@ -1475,7 +1475,7 @@
       "damage": "10,23",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +43d (+35) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block * On hit regain 3 additional recoverable health </div>"
+      "notes": "Heat Engager · Heat Dash +5, +43d (+35) · Balcony Break · Weapon · 6 chip damage on block · On hit regain 3 additional recoverable health"
     },
     {
       "id": "Clive-PHX.1+4",
@@ -1491,7 +1491,7 @@
       "damage": "8-63",
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Increases ZAN gauge by 0.20 on ZAN1 hit * Increases ZAN gauge by 0.10 on ZAN1 block * Transitions to attack throw on hit with ZAN2-5 * Resets ZAN gauge on hit with ZAN2-5 * Damage increases with ZAN gauge level: * ZAN1: 8 * ZAN2: 33 * ZAN3: 38 * ZAN4: 48 * ZAN5: 63 </div>"
+      "notes": "Increases ZAN gauge by 0.20 on ZAN1 hit · Increases ZAN gauge by 0.10 on ZAN1 block · Transitions to attack throw on hit with ZAN2-5 · Resets ZAN gauge on hit with ZAN2-5 · Damage increases with ZAN gauge level: · ZAN1: 8 · ZAN2: 33 · ZAN3: 38 · ZAN4: 48 · ZAN5: 63"
     },
     {
       "id": "Clive-PHX.2",
@@ -1507,7 +1507,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> on CH * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 3 chip damage on block </div>"
+      "notes": "Balcony Break · on CH · Weapon · 3 chip damage on block"
     },
     {
       "id": "Clive-PHX.2,1",
@@ -1523,7 +1523,7 @@
       "damage": ",23",
       "guard": ",M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * On hit regain 5 additional recoverable health * Combo from 1st hit with 9f delay * Airborne combo from 1st CH with 12F delay ** Grounded combo with more than 12F delay * Interrupt with i9 from 1st block * Input can be delayed 16f * Move can be delayed 10f </div>"
+      "notes": "Tornado · Weapon · On hit regain 5 additional recoverable health · Combo from 1st hit with 9f delay · Airborne combo from 1st CH with 12F delay ** Grounded combo with more than 12F delay · Interrupt with i9 from 1st block · Input can be delayed 16f · Move can be delayed 10f"
     },
     {
       "id": "Clive-PHX.2,2",
@@ -1539,7 +1539,7 @@
       "damage": ",8,18",
       "guard": ",m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 6F delay * Interrupt with i4 from 1st block * Transition to attack throw on hit * Cancel throw transition with B * Increases ZAN gauge by 0.72 on hit * Increases ZAN gauge by 0.40 on hit without throw * Increases ZAN gauge by 0.10 on block * Side switch on hit * Move cannot be delayed * Input can be delayed by 6F </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit with 6F delay · Interrupt with i4 from 1st block · Transition to attack throw on hit · Cancel throw transition with B · Increases ZAN gauge by 0.72 on hit · Increases ZAN gauge by 0.40 on hit without throw · Increases ZAN gauge by 0.10 on block · Side switch on hit · Move cannot be delayed · Input can be delayed by 6F"
     },
     {
       "id": "Clive-PHX.2,H.1+2",
@@ -1555,7 +1555,7 @@
       "damage": ",32",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit * Interrupt with i7 from 1st block * 6 chip damage on block * Consumes 150F of remaining Heat time </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit · Interrupt with i7 from 1st block · 6 chip damage on block · Consumes 150F of remaining Heat time"
     },
     {
       "id": "Clive-PHX.3",
@@ -1571,7 +1571,7 @@
       "damage": "8",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Stagger on block </div>"
+      "notes": "Stagger on block"
     },
     {
       "id": "Clive-PHX.3,1+2",
@@ -1587,7 +1587,7 @@
       "damage": ",12 (8),20 (10)",
       "guard": ",m,M",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * Available only as combo from 1st hit * Increases ZAN gauge by 0.70 on hit (0.30 + 0.40) * Increases ZAN gauge by 0.24 on block (0.10 + 0.14) * 30 damage in total for the full string with scaling * Only deals recoverable damage * -13c on 2nd block (impossible?) </div>"
+      "notes": "Spike · Available only as combo from 1st hit · Increases ZAN gauge by 0.70 on hit (0.30 + 0.40) · Increases ZAN gauge by 0.24 on block (0.10 + 0.14) · 30 damage in total for the full string with scaling · Only deals recoverable damage · -13c on 2nd block (impossible?)"
     },
     {
       "id": "Clive-PHX.3,2",
@@ -1603,7 +1603,7 @@
       "damage": ",18 (12),20/36 (10/18)",
       "guard": ",m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Power up in Heat * Available only as combo from 1st hit * 30 (38 in heat) damage in total for the full string with scaling * 20f timestop on hit during Heat * -20 on 2nd block (impossible?) </div>"
+      "notes": "Balcony Break · Power up in Heat · Available only as combo from 1st hit · 30 (38 in heat) damage in total for the full string with scaling · 20f timestop on hit during Heat · -20 on 2nd block (impossible?)"
     },
     {
       "id": "Clive-PHX.3+4",
@@ -1619,7 +1619,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * 6 chip damage on block </div>"
+      "notes": "Homing · Balcony Break · 6 chip damage on block"
     },
     {
       "id": "Clive-PHX.4",
@@ -1635,7 +1635,7 @@
       "damage": "15",
       "guard": "Low",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> </div>"
+      "notes": null
     },
     {
       "id": "Clive-qcf+1",
@@ -1651,7 +1651,7 @@
       "damage": "5",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Hold to power up * 1 chip damage on block * Cancel to r15 PHX with 4 or F from frames 10-16 * Transitions to unbreakable throw from i23-31 5,10 +3 * Throw deals recoverable damage only * Forces tech backroll on hit </div>"
+      "notes": "Balcony Break · Weapon · Hold to power up · 1 chip damage on block · Cancel to r15 PHX with 4 or F from frames 10-16 · Transitions to unbreakable throw from i23-31 5,10 +3 · Throw deals recoverable damage only · Forces tech backroll on hit"
     },
     {
       "id": "Clive-qcf+1*",
@@ -1667,7 +1667,7 @@
       "damage": "10",
       "guard": "High",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 2 chip damage on block * Cancel to r25 PHX with 4 or F from frames 10-16 * Transitions to unbreakable throw from i33-41 10,15 +3 * Throw deals recoverable damage only </div>"
+      "notes": "Balcony Break · Weapon · 2 chip damage on block · Cancel to r25 PHX with 4 or F from frames 10-16 · Transitions to unbreakable throw from i33-41 10,15 +3 · Throw deals recoverable damage only"
     },
     {
       "id": "Clive-R.df+1+2",
@@ -1683,7 +1683,7 @@
       "damage": "55+",
       "guard": "m,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red rage-art\" >Rage Art</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-red recoverable-gauge\" >Removes Recoverable Health</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue reversal-break\" >Reversal Break</div> * Damage increases with lower health, maximum 82 * Freezes match timer on activation and on hit * Restores recoverable health on hit * Transition to attack throw on hit * Consumes Rage</div>"
+      "notes": "Rage Art · Removes Recoverable Health · Reversal Break · Damage increases with lower health, maximum 82 · Freezes match timer on activation and on hit · Restores recoverable health on hit · Transition to attack throw on hit · Consumes Rage"
     },
     {
       "id": "Clive-Right throw",
@@ -1699,7 +1699,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 2 * Side switch on hit * Opponent recovers in FUFT </div>"
+      "notes": "Throw break 2 · Side switch on hit · Opponent recovers in FUFT"
     },
     {
       "id": "Clive-SS.1+2",
@@ -1715,7 +1715,7 @@
       "damage": "21",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-yellow spike\" >Spike</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * 6 chip damage on block * Transition to FC with D * Side step takes 9f, effective startup i34~35 </div>"
+      "notes": "Spike · Weapon · 6 chip damage on block · Transition to FC with D · Side step takes 9f, effective startup i34~35"
     },
     {
       "id": "Clive-SS.2",
@@ -1731,7 +1731,7 @@
       "damage": "12",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Side step takes 9f, effective startup i26 </div>"
+      "notes": "Weapon · Side step takes 9f, effective startup i26"
     },
     {
       "id": "Clive-SS.2,1",
@@ -1747,7 +1747,7 @@
       "damage": ",23",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Engager </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-purple heat\" >Heat Dash +5, +45a (+35a) </div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Input 1 during the 1st hit animation on frames 16~18 to add +3 damage * Combo from 1st hit with 11f delay * Jail from 1st block with 5F delay * Input can be delayed 11f * Move can be delayed 10f * Force tech backroll on hit </div>"
+      "notes": "Heat Engager · Heat Dash +5, +45a (+35a) · Balcony Break · Weapon · Input 1 during the 1st hit animation on frames 16~18 to add +3 damage · Combo from 1st hit with 11f delay · Jail from 1st block with 5F delay · Input can be delayed 11f · Move can be delayed 10f · Force tech backroll on hit"
     },
     {
       "id": "Clive-uf",
@@ -1779,7 +1779,7 @@
       "damage": "40",
       "guard": "Throw",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Throw break 1+2 * PHX.uf+1+2: i15~17 startup * Can be done from FC * Opponent recovers in FDFA </div>"
+      "notes": "Throw break 1+2 · PHX.uf+1+2: i15~17 startup · Can be done from FC · Opponent recovers in FDFA"
     },
     {
       "id": "Clive-uf+2",
@@ -1795,7 +1795,7 @@
       "damage": "10,12 (8),12 (6)",
       "guard": "m,m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * 3 chip damage on block * 24 damage in total with scaling </div>"
+      "notes": "3 chip damage on block · 24 damage in total with scaling"
     },
     {
       "id": "Clive-uf+2,2",
@@ -1811,7 +1811,7 @@
       "damage": ",30 (12)",
       "guard": ",h",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Combo from 1st hit with 14F delay * Move cannot be delayed * +11a (+1) from 4th hit * 3 chip damage on block * 36 damage in total with scaling * Last hit available on hit or block only </div>"
+      "notes": "Balcony Break · Combo from 1st hit with 14F delay · Move cannot be delayed · +11a (+1) from 4th hit · 3 chip damage on block · 36 damage in total with scaling · Last hit available on hit or block only"
     },
     {
       "id": "Clive-WOL.1",
@@ -1827,7 +1827,7 @@
       "damage": "23",
       "guard": "sm",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to PHX r15 on hit </div>"
+      "notes": "Weapon · Transition to PHX r15 on hit"
     },
     {
       "id": "Clive-WOL.2",
@@ -1843,7 +1843,7 @@
       "damage": "30,70",
       "guard": "sm,t",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Transition to attack throw on airborne hit * 56 damage in total with attack throw and scaling * Forces tech backroll on hit </div>"
+      "notes": "Weapon · Transition to attack throw on airborne hit · 56 damage in total with attack throw and scaling · Forces tech backroll on hit"
     },
     {
       "id": "Clive-WOL.3",
@@ -1859,7 +1859,7 @@
       "damage": "20",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-orange tornado\" >Tornado</div> * Instant tornado </div>"
+      "notes": "Tornado · Instant tornado"
     },
     {
       "id": "Clive-WOL.4",
@@ -1875,7 +1875,7 @@
       "damage": null,
       "guard": null,
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Actionable after 15f * Stance moves can be delayed by 9F * Block at frame 35 (i35 standing guard) </div>"
+      "notes": "Actionable after 15f · Stance moves can be delayed by 9F · Block at frame 35 (i35 standing guard)"
     },
     {
       "id": "Clive-ws1",
@@ -1891,7 +1891,7 @@
       "damage": "11",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Elbow</div> * Enter PHX -1 +6 +11 r23 with F or 4 on hit or block </div>"
+      "notes": "Elbow · Enter PHX -1 +6 +11 r23 with F or 4 on hit or block"
     },
     {
       "id": "Clive-ws1,2",
@@ -1907,7 +1907,7 @@
       "damage": ",19",
       "guard": ",m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> * Combo from 1st hit with 3f delay * Combo from 1st CH with 8f delay * Interrupt with i3 from 1st block * Input can be delayed 8f * Increases ZAN gauge by 0.50 on hit * Increases ZAN gauge by 0.14 on block </div>"
+      "notes": "Balcony Break · Weapon · Combo from 1st hit with 3f delay · Combo from 1st CH with 8f delay · Interrupt with i3 from 1st block · Input can be delayed 8f · Increases ZAN gauge by 0.50 on hit · Increases ZAN gauge by 0.14 on block"
     },
     {
       "id": "Clive-ws2",
@@ -1923,7 +1923,7 @@
       "damage": "15",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-teal tip\" >Weapon</div> </div>"
+      "notes": "Weapon"
     },
     {
       "id": "Clive-ws3",
@@ -1939,7 +1939,7 @@
       "damage": "20,15(20)",
       "guard": "m,m",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-blue homing\" >Homing</div> * <div style=\"display: block; border-width: 0 0 0 0.5em; padding-left: 0.2em; border-style: solid;\" class=\"movedata-icon border-green balcony-break\" >Balcony Break</div> * Power up in Heat: 20 damage and +20a(+10a) on hit * Jail from 1st block </div>"
+      "notes": "Homing · Balcony Break · Power up in Heat: 20 damage and +20a(+10a) on hit · Jail from 1st block"
     },
     {
       "id": "Clive-ws4",
@@ -1955,7 +1955,7 @@
       "damage": "14",
       "guard": "Mid",
       "cancel": null,
-      "notes": "<div class=\"plainlist\"> * Enter PHX -5 +6 r23 with F or 4 on hit or block </div>"
+      "notes": "Enter PHX -5 +6 r23 with F or 4 on hit or block"
     }
   ]
 }

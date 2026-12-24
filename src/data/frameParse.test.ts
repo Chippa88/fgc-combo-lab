@@ -146,53 +146,59 @@ describe('honest frame parser', () => {
     expect(projectileTotal.recoveryDerived).toBe(false)
   })
 
-  it('reads Tekken 8 active frames from iN and iN~M startup when active is unlisted', () => {
+  it('does not fabricate Tekken 8 active frames from iN or iN~M startup ranges', () => {
     const jab = loadMove('tekken8', 'jin', (m) => m.notation === '1')
     const jabParsed = parseMoveFrames(jab, 'tekken8')
     expect(jab.active).toBeNull()
     expect(jab.startup).toBe('i10')
     expect(jabParsed.startupListed).toBe(10)
     expect(jabParsed.startupCells).toBe(9)
-    expect(jabParsed.activeCells).toBe(1)
-    expect(jabParsed.unknownActive).toBe(false)
-    expect(jabParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(1)
-    expect(jabParsed.cells.find((c) => c.kind === 'active')?.tooltip).toMatch(/from iN~M/)
+    expect(jabParsed.activeCells).toBeNull()
+    expect(jabParsed.unknownActive).toBe(true)
+    expect(jabParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(0)
+    const jabUnknown = jabParsed.cells.filter((c) => c.kind === 'unknown' && c.hatched)
+    expect(jabUnknown.length).toBeGreaterThan(0)
+    expect(jabUnknown.every((c) => c.label === '?')).toBe(true)
+    expect(jabUnknown[0]?.tooltip).toMatch(/Active frames not listed in wiki/i)
 
     const electric = loadMove('tekken8', 'jin', (m) => m.startup === 'i16~17' && m.active == null)
     const electricParsed = parseMoveFrames(electric, 'tekken8')
     expect(electricParsed.startupListed).toBe(16)
-    expect(electricParsed.activeCells).toBe(2)
-    expect(electricParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(2)
+    expect(electricParsed.activeCells).toBeNull()
+    expect(electricParsed.unknownActive).toBe(true)
+    expect(electricParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(0)
+    expect(electricParsed.cells.some((c) => c.kind === 'unknown' && c.hatched && c.label === '?')).toBe(true)
     expect(electricParsed.cells.some((c) => c.kind === 'startup' && c.hatched)).toBe(false)
 
     const ranged = loadMove('tekken8', 'shaheen', (m) => m.startup === 'i18~20' && m.active == null)
     const rangedParsed = parseMoveFrames(ranged, 'tekken8')
     expect(rangedParsed.startupListed).toBe(18)
-    expect(rangedParsed.activeCells).toBe(3)
+    expect(rangedParsed.activeCells).toBeNull()
+    expect(rangedParsed.unknownActive).toBe(true)
 
     const missing = parseMoveFrames(stub({ startup: null, active: null, recovery: 'r19' }), 'tekken8')
     expect(missing.unknownActive).toBe(true)
-    expect(missing.cells.some((c) => c.kind === 'unknown' && c.hatched)).toBe(true)
+    expect(missing.cells.some((c) => c.kind === 'unknown' && c.hatched && c.label === '?')).toBe(true)
   })
 
-  it('shows derived Tekken 8 active counts in the ACTIVE header so they match the pink cells', () => {
+  it('shows ? in the ACTIVE header when Tekken 8 wiki data omits active frames', () => {
     const jab = loadMove('tekken8', 'law', (m) => m.notation === '1')
     const jabParsed = parseMoveFrames(jab, 'tekken8')
     expect(jab.name).toBe('Jab')
     expect(jab.active).toBeNull()
     expect(jab.startup).toBe('i10')
-    expect(jabParsed.activeCells).toBe(1)
-    expect(jabParsed.cells.filter((c) => c.kind === 'active')).toHaveLength(1)
+    expect(jabParsed.activeCells).toBeNull()
+    expect(jabParsed.unknownActive).toBe(true)
     const jabHeader = activeHeaderDisplay(jab, jabParsed)
-    expect(jabHeader.label).toBe('1')
-    expect(jabHeader.tooltip).toBe('Derived from i10')
+    expect(jabHeader.label).toBe('?')
+    expect(jabHeader.tooltip).toMatch(/Active frames not listed in wiki/i)
 
     const electric = loadMove('tekken8', 'jin', (m) => m.startup === 'i16~17' && m.active == null)
     const electricParsed = parseMoveFrames(electric, 'tekken8')
     const electricHeader = activeHeaderDisplay(electric, electricParsed)
-    expect(electricParsed.activeCells).toBe(2)
-    expect(electricHeader.label).toBe('2')
-    expect(electricHeader.tooltip).toBe('Derived from i16~17')
+    expect(electricParsed.activeCells).toBeNull()
+    expect(electricHeader.label).toBe('?')
+    expect(electricHeader.tooltip).toMatch(/Active frames not listed in wiki/i)
 
     const listed = loadMove('sf6', 'ryu', (m) => m.notation === '2LP')
     const listedParsed = parseMoveFrames(listed, 'sf6')
@@ -215,7 +221,10 @@ describe('honest frame parser', () => {
     )
     expect(bbcf.onHitLabel).toBe('-2')
     expect(bbcf.onHitDerived).toBe(true)
-    expect(bbcf.onHitTooltip).toBe('derived from Attack Level')
+    expect(bbcf.onHitRaw).toBeNull()
+    expect(bbcf.onHitTooltip).toMatch(/Attack Level/)
+    expect(bbcf.onHitTooltip).toMatch(/On Block/)
+    expect(bbcf.onHitTooltip).toMatch(/wiki On Hit/i)
 
     const dbfz = parseMoveFrames(
       stub({
@@ -224,16 +233,19 @@ describe('honest frame parser', () => {
         recovery: '13',
         onHit: null,
         onBlock: '-4',
-        notes: 'Lv 0',
+        notes: 'Attack Level Lv 0',
       }),
       'dbfz',
     )
     expect(dbfz.onHitLabel).toBe('-1')
     expect(dbfz.onHitDerived).toBe(true)
-    expect(dbfz.onHitTooltip).toBe('derived from Attack Level')
+    expect(dbfz.onHitRaw).toBeNull()
+    expect(dbfz.onHitTooltip).toMatch(/Attack Level/)
+    expect(dbfz.onHitTooltip).toMatch(/On Block/)
+    expect(dbfz.onHitTooltip).toMatch(/wiki On Hit/i)
 
     const dbfzLv4 = parseMoveFrames(
-      stub({ startup: '12', active: '4', recovery: '17', onHit: null, onBlock: '-5', notes: 'Lv 4' }),
+      stub({ startup: '12', active: '4', recovery: '17', onHit: null, onBlock: '-5', notes: 'Attack Level Lv 4' }),
       'dbfz',
     )
     expect(dbfzLv4.onHitLabel).toBe('+2')
@@ -248,7 +260,31 @@ describe('honest frame parser', () => {
       expect(move.onHit).toBeNull()
       expect(parsed.onHitLabel).toBe('—')
       expect(parsed.onHitDerived).toBe(false)
+      expect(parsed.onHitRaw).toBeNull()
     }
+
+    const listed = parseMoveFrames(
+      stub({ startup: '4', active: '2', recovery: '9', onHit: '+4', onBlock: '-1' }),
+      'sf6',
+    )
+    expect(listed.onHitDerived).toBe(false)
+    expect(listed.onHitRaw).toBe('+4')
+    expect(listed.onHitLabel).toBe('+4')
+
+    const chargeLevelName = parseMoveFrames(
+      stub({
+        name: '2D Lv1',
+        startup: '13',
+        active: '7',
+        recovery: '29',
+        onHit: null,
+        onBlock: '-12',
+        notes: 'Hold button for more hits',
+      }),
+      'bbcf',
+    )
+    expect(chargeLevelName.onHitDerived).toBe(false)
+    expect(chargeLevelName.onHitLabel).toBe('—')
   })
 
   it('keeps cancel tags separate from the trainer input window', () => {
@@ -279,8 +315,7 @@ describe('honest frame parser', () => {
       const parsed = parseMoveFrames(move, fixture.game)
       expect(parsed.cells.length).toBeGreaterThan(0)
       if (move.onHit == null && !parsed.onHitDerived) expect(parsed.onHitLabel).toBe('—')
-      if (move.active == null && fixture.game !== 'tekken8') expect(parsed.unknownActive).toBe(true)
-      if (fixture.game === 'tekken8' && move.startup) expect(parsed.unknownActive).toBe(false)
+      if (move.active == null) expect(parsed.unknownActive).toBe(true)
       const listedStartup = parsed.startupListed
       if (listedStartup !== null) {
         expect(parsed.startupCells).toBe(Math.max(0, listedStartup - 1))
