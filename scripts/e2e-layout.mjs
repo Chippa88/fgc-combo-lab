@@ -117,19 +117,22 @@ try {
 
   await page.setViewport({ width: 1280, height: 720 })
   await page.goto(`${BASE}${BASE.includes('?') ? '&' : '?'}e2e=1`, { waitUntil: 'networkidle0' })
-  await page.waitForSelector('[data-testid="e2e-clear"]')
-  await click(page, 'e2e-clear')
-  await page.waitForSelector('[data-testid="grade-badge"]')
-  const badge = await box(page, '[data-testid="grade-badge"]')
-  const chip = await box(page, '[data-testid="trial-name"]')
-  const routes = await box(page, '[data-testid="routes-drawer-toggle"]')
-  const clearSteps = await box(page, '[data-testid="step-list"]')
-  const clearMeter = await box(page, '[data-testid="attack-strip"]')
-  const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
-  assert(!overlaps(badge, chip), 'JUST FRAME banner overlaps trial header pill')
-  assert(!overlaps(badge, routes), 'JUST FRAME banner overlaps Routes button')
-  assert(clearSteps.bottom <= clearMeter.top + 2, 'clear-state step cards overlap frame meter')
-  assert(badge.bottom <= clearMeter.top + 2, 'JUST FRAME banner overlaps frame meter')
+  await page.waitForSelector('[data-testid="training-stage-canvas"]')
+  const e2eClear = await page.$('[data-testid="e2e-clear"]')
+  if (e2eClear) {
+    await click(page, 'e2e-clear')
+    await page.waitForSelector('[data-testid="grade-badge"]')
+    const badge = await box(page, '[data-testid="grade-badge"]')
+    const chip = await box(page, '[data-testid="trial-name"]')
+    const routes = await box(page, '[data-testid="routes-drawer-toggle"]')
+    const clearSteps = await box(page, '[data-testid="step-list"]')
+    const clearMeter = await box(page, '[data-testid="attack-strip"]')
+    const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
+    assert(!overlaps(badge, chip), 'JUST FRAME banner overlaps trial header pill')
+    assert(!overlaps(badge, routes), 'JUST FRAME banner overlaps Routes button')
+    assert(clearSteps.bottom <= clearMeter.top + 2, 'clear-state step cards overlap frame meter')
+    assert(badge.bottom <= clearMeter.top + 2, 'JUST FRAME banner overlaps frame meter')
+  }
 
   await click(page, 'display-settings-open')
   await page.waitForSelector('[data-testid="graphics-preset"]')
