@@ -7,6 +7,7 @@ import { InputHistory } from './InputHistory'
 import { NotationChips } from './NotationChips'
 import { ProLabBar } from './ProLabBar'
 import { useLiveHud } from './useLiveHud'
+import type { VisualizerLayout } from '../storage/visualizer'
 
 export function LiveComboRail({
   trial,
@@ -116,12 +117,14 @@ export function LiveController({
   stealth,
   showCancel,
   compact = false,
+  layout = 'hitbox',
 }: {
   game: GameDef
   trial: TrialDef | null
   stealth: boolean
   showCancel: boolean
   compact?: boolean
+  layout?: VisualizerLayout
 }) {
   const { snap } = useLiveHud()
   if (!snap) return null
@@ -149,6 +152,7 @@ export function LiveController({
       airborne={snap.airborne}
       showCancel={showCancel}
       compact={compact}
+      layout={layout}
     />
   )
 }
@@ -226,7 +230,7 @@ export function LiveHealthBars({
   return (
     <div className="hud-health" data-testid="hud-health">
       <div className="health-side p1">
-        <span>{stealth ? 'A' : `${p1} // KICKBOXER OC`}</span>
+        <span>{stealth ? 'A' : `${p1} // FIGHTER`}</span>
         <div className="health-meta">
           <b>{stealth ? 'FORM' : `${gameLabel ?? 'SF6'} · ${stanceLabel ?? 'FOOTSIES'}`}</b>
           <b>STREAK {String(streak ?? 0).padStart(2, '0')}</b>
@@ -237,7 +241,7 @@ export function LiveHealthBars({
       </div>
       <div className={`health-timer${timerPaused ? ' paused' : ''}`}>{stealth ? '99' : timerLabel ?? '∞'}</div>
       <div className="health-side dummy">
-        <span>{stealth ? 'Target' : 'P2 // HEAVY BAG'}</span>
+        <span>{stealth ? 'Target' : 'PARTNER // BAG'}</span>
         <div className="health-meta">
           <b>
             {hits} HITS · {damage.toLocaleString()} DMG

@@ -573,7 +573,7 @@ export class TrainerEngine {
 }
 
 export function startFixedLoop(
-  onFrame: (now: number) => void,
+  onFrame: (now: number, frame: number) => void,
 ): () => void {
   let raf = 0
   let last = performance.now()
@@ -581,7 +581,8 @@ export function startFixedLoop(
   const loop = (now: number) => {
     const steps = clock.advance(now - last)
     last = now
-    for (let i = 0; i < steps; i += 1) onFrame(now)
+    const first = clock.frame - steps + 1
+    for (let i = 0; i < steps; i += 1) onFrame(now, first + i)
     raf = requestAnimationFrame(loop)
   }
   raf = requestAnimationFrame(loop)

@@ -21,6 +21,9 @@ export default defineConfig({
         'pwa-192.png',
         'pwa-512.png',
         'assets/**/*.webp',
+        'fonts/*.woff2',
+        'fonts/OFL.txt',
+        'hud/*.svg',
       ],
       manifest: {
         name: 'FGC Combo Lab',
@@ -54,9 +57,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,ico,woff,woff2}'],
-        globIgnores: ['**/data/**'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,ico,woff,woff2,json,txt}'],
         navigateFallback: 'index.html',
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         runtimeCaching: [
           {
             urlPattern: ({ url, sameOrigin }) =>
@@ -70,18 +73,6 @@ export default defineConfig({
               },
               cacheableResponse: {
                 statuses: [0, 200],
-              },
-            },
-          },
-          {
-            urlPattern: ({ url }) =>
-              url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com',
-            handler: 'StaleWhileRevalidate',
-            options: {
-              cacheName: 'fgc-fonts',
-              expiration: {
-                maxEntries: 16,
-                maxAgeSeconds: 60 * 60 * 24 * 365,
               },
             },
           },

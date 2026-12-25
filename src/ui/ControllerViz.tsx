@@ -1,5 +1,6 @@
 import { chargeAvailable } from '../engine/charge'
 import type { ChargeState, Dir, GameDef } from '../engine/types'
+import type { VisualizerLayout } from '../storage/visualizer'
 
 interface Props {
   dir: Dir
@@ -15,6 +16,7 @@ interface Props {
   airborne?: boolean
   showCancel?: boolean
   compact?: boolean
+  layout?: VisualizerLayout
 }
 
 const DIRS: { dir: Dir; label: string; cls: string }[] = [
@@ -43,6 +45,7 @@ export function ControllerViz({
   airborne,
   showCancel = true,
   compact = false,
+  layout = 'hitbox',
 }: Props) {
   const back = chargeAvailable(charge, 'back')
   const down = chargeAvailable(charge, 'down')
@@ -53,7 +56,7 @@ export function ControllerViz({
     cancelElapsed === null ? 0 : Math.min(100, (cancelElapsed / Math.max(1, cancelMax)) * 100)
 
   return (
-    <section className={`viz ${compact ? 'compact' : ''}`} data-testid="controller-viz">
+    <section className={`viz ${compact ? 'compact' : ''} layout-${layout}`} data-testid="controller-viz" data-layout={layout}>
       <div className="pad">
         <div className="dirs">
           {DIRS.map((d) => (

@@ -1,0 +1,194 @@
+{
+  "designSize": [
+    1280,
+    720
+  ],
+  "referenceFloorY": 480,
+  "camera": {
+    "plate": "assets/stage/rose-hall.webp",
+    "drawAt": [
+      0,
+      0,
+      1280,
+      576
+    ],
+    "bottomFill": "#080F1C",
+    "titleCenter": [
+      640,
+      308
+    ],
+    "titleScale": 1,
+    "titleSize": [
+      941,
+      199
+    ],
+    "topRailPx": 80,
+    "practiceFloorPx": 432,
+    "lowerRailPx": 208
+  },
+  "drawRule": "Place the anchor at the stage point. Scale both axes uniformly. Mirror around the stage point when changing sides. All actors stand on the floor. Screen positions below are art samples only.",
+  "poses": {
+    "idle_stance": {
+      "label": "Guard",
+      "path": "assets/oc/sprites/idle_stance.webp",
+      "width": 219,
+      "height": 329,
+      "anchorPx": [
+        110,
+        326
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        476,
+        480
+      ],
+      "scale": 1.1793313069908815,
+      "contactPx": null
+    },
+    "stand_jab": {
+      "label": "Jab",
+      "path": "assets/oc/sprites/stand_jab.webp",
+      "width": 307,
+      "height": 307,
+      "anchorPx": [
+        144,
+        305
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        614,
+        480
+      ],
+      "scale": 1.1793313069908815,
+      "contactPx": [
+        293,
+        73
+      ]
+    },
+    "crouch_kick": {
+      "label": "Low kick",
+      "path": "assets/oc/sprites/crouch_kick.webp",
+      "width": 396,
+      "height": 198,
+      "anchorPx": [
+        116,
+        197
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        480,
+        480
+      ],
+      "scale": 1.1793313069908815,
+      "contactPx": [
+        390,
+        190
+      ]
+    },
+    "knee_strike": {
+      "label": "Chamber",
+      "path": "assets/oc/sprites/knee_strike.webp",
+      "width": 223,
+      "height": 334,
+      "anchorPx": [
+        100,
+        329
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        449,
+        480
+      ],
+      "scale": 1.1793313069908815,
+      "contactPx": null
+    },
+    "high_kick": {
+      "label": "Side kick",
+      "path": "assets/oc/sprites/high_kick.webp",
+      "width": 529,
+      "height": 298,
+      "anchorPx": [
+        166,
+        297
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        469,
+        480
+      ],
+      "scale": 1.1793313069908815,
+      "contactPx": [
+        457,
+        107
+      ]
+    },
+    "hitstun": {
+      "label": "Hit reaction",
+      "path": "assets/oc/sprites/hitstun.webp",
+      "width": 220,
+      "height": 330,
+      "anchorPx": [
+        108,
+        324
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        476,
+        480
+      ],
+      "scale": 1.1793313069908815,
+      "contactPx": null
+    },
+    "idle": {
+      "label": "Rest",
+      "path": "assets/dummy/mascot/idle.webp",
+      "width": 212,
+      "height": 318,
+      "anchorPx": [
+        94,
+        314
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        848,
+        480
+      ],
+      "scale": 1.2452830188679245,
+      "contactPx": null
+    },
+    "hit_heavy": {
+      "label": "Recoil",
+      "path": "assets/dummy/mascot/hit_heavy.webp",
+      "width": 212,
+      "height": 318,
+      "anchorPx": [
+        93,
+        313
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        848,
+        480
+      ],
+      "scale": 1.2452830188679245,
+      "contactPx": null
+    },
+    "wink": {
+      "label": "Wink",
+      "path": "assets/dummy/mascot/wink.webp",
+      "width": 212,
+      "height": 318,
+      "anchorPx": [
+        94,
+        314
+      ],
+      "anchorType": "floor",
+      "examplePositionPx": [
+        848,
+        480
+      ],
+      "scale": 1.2452830188679245,
+      "contactPx": null
+    }
+  }
+}

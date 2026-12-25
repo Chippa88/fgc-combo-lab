@@ -8,7 +8,7 @@
   --accent-rose: #f43f5e;
   --accent-gold: #fbbf24;
   --accent-emerald: #10b981;
-  --display: "Chakra Petch", "Rajdhani", "Orbitron", "Barlow Condensed", sans-serif;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
   --chamfer: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
 }

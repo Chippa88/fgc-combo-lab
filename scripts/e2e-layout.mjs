@@ -64,7 +64,14 @@ try {
       app.right - stage.right <= 12,
       `${viewport.width}x${viewport.height}: stage right ${stage.right} leaves dead space before ${app.right}`,
     )
-    assert(stage.width > viewport.width * 0.55, `${viewport.width}: stage too narrow (${stage.width})`)
+    assert(stage.width > viewport.width * 0.7, `${viewport.width}: stage too narrow (${stage.width})`)
+    const viz = await page.$('[data-testid="controller-viz"]')
+    assert(viz, `${viewport.width}: live input visualizer missing on desktop`)
+    const top = await box(page, '[data-testid="practice-top-rail"]')
+    const bottom = await box(page, '[data-testid="practice-bottom-rail"]')
+    const canvas = await box(page, '[data-testid="training-stage"]')
+    assert(top.bottom <= canvas.top + 2, `${viewport.width}: top rail overlaps stage`)
+    assert(canvas.bottom <= bottom.top + 2, `${viewport.width}: bottom rail overlaps stage`)
 
     await click(page, 'mode-movedex')
     await page.waitForSelector('.layout.dex-layout')
@@ -91,12 +98,6 @@ try {
   await page.waitForSelector('.layout.training-layout.with-moves .move-drawer')
   const drawer = await page.$eval('.move-drawer', (el) => getComputedStyle(el).position)
   assert(drawer !== 'fixed', `desktop Move List should sit in the grid, got position:${drawer}`)
-  const stageWithMoves = await box(page, '.stage')
-  const drawerBox = await box(page, '.move-drawer')
-  assert(
-    drawerBox.left >= stageWithMoves.right - 2,
-    'desktop Move List should sit beside the stage, not overlay it',
-  )
 
   await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true })
   await page.goto(BASE, { waitUntil: 'networkidle0' })

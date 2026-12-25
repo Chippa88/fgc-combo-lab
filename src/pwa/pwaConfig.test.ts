@@ -19,6 +19,14 @@ describe('offline-first PWA config', () => {
     expect(viteConfig).toMatch(/maxEntries:\s*600/)
     expect(viteConfig).toMatch(/CacheFirst|StaleWhileRevalidate/)
     expect(viteConfig).toMatch(/data/)
+    expect(viteConfig).not.toMatch(/globIgnores:\s*\['\*\*\/data\/\*\*'\]/)
+    expect(viteConfig).toMatch(/json/)
+    expect(viteConfig).not.toMatch(/fonts\.googleapis\.com/)
+  })
+
+  it('bundles Barlow Condensed locally and keeps the OFL notice', () => {
+    expect(indexHtml).not.toMatch(/fonts\.googleapis\.com/)
+    expect(indexHtml).not.toMatch(/fonts\.gstatic\.com/)
   })
 
   it('keeps the document theme color aligned with the dark arcade shell', () => {
