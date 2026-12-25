@@ -24,11 +24,16 @@ import { presentationVfx } from './stageVfx'
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 
 describe('V2 asset pack privacy and completeness', () => {
-  it('ships 40 WebP files and a rig manifest with no EXIF or personal names', () => {
+  it('ships the legacy pack plus R1 runtime WebPs with no EXIF or personal names', () => {
     const files = readdirSync(resolve(ROOT, 'public/assets'), { recursive: true })
       .map(String)
       .filter((name) => name.endsWith('.webp'))
-    expect(files).toHaveLength(40)
+    expect(files.length).toBeGreaterThanOrEqual(40)
+    expect(files).toEqual(expect.arrayContaining([
+      'stage/rose-hall.webp',
+      'oc/sprites/idle_stance.webp',
+      'dummy/mascot/wink.webp',
+    ]))
     expect(stageAssetUrls()).toHaveLength(40)
     expect(OC_PART_IDS).toHaveLength(12)
     expect(files.some((name) => name.endsWith('oc-parts-atlas.webp'))).toBe(true)

@@ -68,4 +68,29 @@ describe('stealth RAF cancellation', () => {
     expect(loop.isRunning()).toBe(true)
     loop.stop()
   })
+
+  it('skips redundant idle draws while the display loop keeps ticking', async () => {
+    let draws = 0
+    let idle = false
+    const pending: Array<(now: number) => void> = []
+    const loop = createStageRafLoop({
+      requestFrame: (cb) => {
+        pending.push(cb)
+        return pending.length
+      },
+      cancelFrame: () => undefined,
+      draw: () => {
+        draws += 1
+      },
+      isIdle: () => idle,
+    })
+    loop.start()
+    pending.shift()?.(16)
+    expect(draws).toBe(1)
+    idle = true
+    pending.shift()?.(32)
+    pending.shift()?.(48)
+    expect(draws).toBe(1)
+    loop.stop()
+  })
 })

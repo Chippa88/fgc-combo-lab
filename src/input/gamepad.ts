@@ -1,5 +1,6 @@
 import type { DirSlot, GamepadBinds, PadSource } from './presets'
 import type { RawInput } from '../engine/trainer'
+import type { EdgeCapture } from './edgeCapture'
 
 export interface PadInfo {
   id: string
@@ -21,6 +22,8 @@ export class GamepadState {
   lastAxes: number[] = []
   info: PadInfo | null = null
   live: PadLive = { name: null, pressed: [] }
+  edges: EdgeCapture | null = null
+  now: () => number = () => (typeof performance !== 'undefined' ? performance.now() : Date.now())
   private pressedScratch: boolean[] = []
   private axesScratch: number[] = []
   private liveSig = ''
@@ -89,13 +92,15 @@ export class GamepadState {
       if (index >= 0 && pressed[index]) buttons.push(id)
     }
 
-    return {
+    const raw = {
       left: sourceActive(this.binds.dirs.left, pressed, axes, this.binds.deadzone),
       right: sourceActive(this.binds.dirs.right, pressed, axes, this.binds.deadzone),
       up: sourceActive(this.binds.dirs.up, pressed, axes, this.binds.deadzone),
       down: sourceActive(this.binds.dirs.down, pressed, axes, this.binds.deadzone),
       buttons,
     }
+    this.edges?.recordRaw(this.now(), this.info?.id ?? 'gamepad', raw)
+    return raw
   }
 }
 

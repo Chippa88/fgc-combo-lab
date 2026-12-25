@@ -1,0 +1,371 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/BarlowCondensed_700Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/BarlowCondensed_700Bold_Italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+.app.training-lock .top {
+  padding: 6px 12px;
+}
+
+.app.training-lock .train-subnav {
+  padding: 4px 10px;
+}
+
+.app.training-lock .layout.training-layout,
+.app.training-lock.has-train-subnav .layout.training-layout {
+  grid-template-columns: minmax(0, 1fr);
+  height: calc(100vh - 84px);
+}
+
+.app.training-lock .layout.training-layout .side {
+  display: none;
+}
+
+.app.training-lock .layout.training-layout.routes-open .side {
+  display: flex;
+  position: absolute;
+  z-index: 8;
+  inset: 48px auto 0 0;
+  width: min(320px, 86vw);
+  background: #080f1c;
+}
+
+.practice-shell {
+  display: grid;
+  grid-template-rows: 64px minmax(0, 1fr) minmax(316px, 46%);
+  height: 100%;
+  min-height: 0;
+  background: #080f1c;
+}
+
+.practice-top-rail,
+.practice-bottom-rail {
+  position: relative;
+  z-index: 3;
+  background: #080f1c;
+  pointer-events: auto;
+}
+
+.practice-top-rail {
+  display: block;
+  padding: 6px 12px 4px;
+  border-bottom: 1px solid rgba(45, 212, 191, 0.28);
+}
+
+.practice-top-rail .hud-health {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.practice-top-rail .rail-side {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.practice-top-rail .rail-side.p2 {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.practice-top-rail .rail-kicker {
+  font-family: var(--display);
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.practice-top-rail .rail-kicker b {
+  color: #5eead4;
+}
+
+.practice-top-rail .rail-side.p2 .rail-kicker b {
+  color: #fb7185;
+}
+
+.practice-top-rail .rail-meta {
+  color: #cbd5e1;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.practice-top-rail .rail-track {
+  height: 8px;
+  background: #122033;
+  overflow: hidden;
+}
+
+.practice-top-rail .rail-track i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #2dd4bf, #5eead4);
+}
+
+.practice-top-rail .rail-side.p2 .rail-track i {
+  margin-left: auto;
+  background: linear-gradient(90deg, #fb7185, #f472b6);
+}
+
+.practice-top-rail .rail-center {
+  font-family: var(--display);
+  font-size: 32px;
+  color: #f8fafc;
+}
+
+.practice-stage-band {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: #080f1c;
+}
+
+.practice-stage-band .training-stage {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+
+.practice-trial-chip {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  z-index: 2;
+  padding: 6px 10px;
+  background: rgba(8, 15, 28, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  font-family: var(--display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.practice-bottom-rail {
+  display: grid;
+  grid-template-rows: minmax(156px, 1fr) auto;
+  gap: 6px;
+  padding: 6px 10px 8px;
+  border-top: 1px solid rgba(244, 114, 182, 0.28);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.practice-meter-row .frame-data-bar {
+  padding: 3px 8px;
+}
+
+.practice-meter-row .meter-cell {
+  height: 10px;
+}
+
+.practice-meter-row .frame-data-cells b,
+.practice-meter-row .meter-cell {
+  font-size: 11px;
+}
+
+.practice-command-dock h2 {
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.practice-command-dock .coach {
+  margin: 2px 0 4px;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.practice-command-dock .status-line {
+  margin: 0;
+}
+
+.practice-command-dock .steps {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  min-height: 84px;
+}
+
+.practice-command-dock .steps li {
+  flex: 1 1 140px;
+  min-width: 120px;
+  min-height: 80px;
+  padding: 6px 8px;
+  overflow: visible;
+}
+
+.practice-command-dock .grade-badge {
+  margin: 4px 0 0;
+  padding: 4px 8px;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.practice-command-dock .grade-badge span {
+  font-size: 11px;
+}
+
+.practice-command-dock .pro-lab,
+.practice-command-dock .summary {
+  display: none;
+}
+
+.practice-command-dock .status-line {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.practice-bottom-main {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr) minmax(140px, 200px);
+  gap: 10px;
+  min-height: 0;
+}
+
+.practice-input-dock,
+.practice-command-dock,
+.practice-history-dock {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: rgba(10, 16, 28, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  padding: 6px 8px;
+}
+
+.practice-input-dock .viz.compact .pad {
+  transform: scale(0.86);
+  transform-origin: top left;
+}
+
+.practice-input-dock .viz-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.practice-input-dock .viz-switch button {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  background: #122033;
+  border: 1px solid #334155;
+}
+
+.practice-input-dock .viz-switch button.on {
+  border-color: #5eead4;
+  color: #5eead4;
+}
+
+.practice-command-dock h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.practice-meter-row {
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.practice-meter-row .frame-data-bar {
+  position: relative;
+}
+
+.practice-routes-toggle {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 3;
+}
+
+.viz.layout-wasd .dirs,
+.viz.layout-fightstick .dirs,
+.viz.layout-pad .dirs {
+  transform-origin: left center;
+}
+
+@media (max-height: 960px) {
+  .practice-meter-row .frame-data-cells,
+  .practice-meter-row .charge-micro,
+  .practice-history-dock {
+    display: none;
+  }
+
+  .practice-bottom-main {
+    grid-template-columns: minmax(200px, 260px) minmax(0, 1fr);
+  }
+
+  .practice-command-dock h2 {
+    font-size: 22px;
+  }
+
+  .practice-command-dock .steps {
+    min-height: 72px;
+  }
+
+  .practice-command-dock .steps li {
+    min-height: 68px;
+  }
+}
+
+@media (min-width: 901px) and (min-height: 961px) {
+  .practice-shell {
+    grid-template-rows: 72px minmax(0, 1fr) minmax(360px, 40%);
+  }
+}
+
+@media (max-width: 900px) {
+  .practice-shell {
+    grid-template-rows: 64px minmax(200px, 1fr) auto;
+  }
+
+  .practice-bottom-main {
+    grid-template-columns: 1fr;
+  }
+
+  .practice-top-rail .rail-kicker {
+    font-size: 20px;
+  }
+
+  .practice-command-dock h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  .app.training-lock .layout.training-layout {
+    height: auto;
+    min-height: calc(100vh - 120px);
+  }
+
+  .practice-shell {
+    min-height: 640px;
+  }
+}

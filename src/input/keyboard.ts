@@ -1,11 +1,14 @@
 import type { KeyboardBinds } from './presets'
 import type { RawInput } from '../engine/trainer'
+import type { EdgeCapture } from './edgeCapture'
 
 export class KeyboardState {
   down = new Set<string>()
   binds: KeyboardBinds
   capture: ((code: string) => void) | null = null
   cancelCapture: (() => void) | null = null
+  edges: EdgeCapture | null = null
+  now: () => number = () => (typeof performance !== 'undefined' ? performance.now() : Date.now())
 
   constructor(binds: KeyboardBinds) {
     this.binds = binds
@@ -52,16 +55,34 @@ export class KeyboardState {
       return
     }
     if (this.isBound(e.code)) e.preventDefault()
+    if (this.down.has(e.code)) return
     this.down.add(e.code)
+    this.recordMapped(e.code, true, e.timeStamp || this.now())
   }
 
   private onUp = (e: KeyboardEvent) => {
     if (this.isTypingTarget(e) && !this.capture) return
+    if (!this.down.has(e.code)) return
     this.down.delete(e.code)
+    this.recordMapped(e.code, false, e.timeStamp || this.now())
   }
 
   private onBlur = () => {
+    const stamp = this.now()
+    for (const code of [...this.down]) this.recordMapped(code, false, stamp)
     this.down.clear()
+  }
+
+  private recordMapped(code: string, pressed: boolean, tMs: number) {
+    if (!this.edges) return
+    const b = this.binds
+    if (code === b.left) this.edges.record(tMs, 'keyboard', 'left', pressed)
+    if (code === b.right) this.edges.record(tMs, 'keyboard', 'right', pressed)
+    if (code === b.down) this.edges.record(tMs, 'keyboard', 'down', pressed)
+    if (code === b.up || (b.upAlt !== '' && code === b.upAlt)) this.edges.record(tMs, 'keyboard', 'up', pressed)
+    for (const [id, bound] of Object.entries(b.buttons)) {
+      if (bound && bound === code) this.edges.record(tMs, 'keyboard', id, pressed)
+    }
   }
 
   private isBound(code: string): boolean {

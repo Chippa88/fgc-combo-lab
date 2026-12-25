@@ -3,15 +3,24 @@ import {
   DEFAULT_DISPLAY,
   type DisplaySettings,
 } from '../storage/display'
+import {
+  GRAPHICS_PRESETS,
+  type ComfortSettings,
+  type GraphicsSettings,
+} from '../storage/graphics'
 
 interface Props {
   open: boolean
   settings: DisplaySettings
   stealth: boolean
   mascotEnabled: boolean
+  graphics: GraphicsSettings
+  comfort: ComfortSettings
   onToggleOpen: () => void
   onChange: (next: DisplaySettings) => void
   onMascotChange: (enabled: boolean) => void
+  onGraphicsChange: (next: GraphicsSettings) => void
+  onComfortChange: (next: ComfortSettings) => void
 }
 
 export function DisplaySettingsPanel({
@@ -19,9 +28,13 @@ export function DisplaySettingsPanel({
   settings,
   stealth,
   mascotEnabled,
+  graphics,
+  comfort,
   onToggleOpen,
   onChange,
   onMascotChange,
+  onGraphicsChange,
+  onComfortChange,
 }: Props) {
   return (
     <div className="display-wrap">
@@ -73,6 +86,46 @@ export function DisplaySettingsPanel({
               Coach Mascot
             </label>
           )}
+          <div className="seg" style={{ marginTop: 8 }} data-testid="graphics-preset">
+            {GRAPHICS_PRESETS.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                data-testid={`graphics-${item.id}`}
+                className={graphics.preset === item.id ? 'on' : ''}
+                onClick={() => onGraphicsChange({ preset: item.id })}
+              >
+                {stealth ? item.stealth : item.label}
+              </button>
+            ))}
+          </div>
+          <label className="check-row">
+            <input
+              type="checkbox"
+              data-testid="comfort-skip-intro"
+              checked={comfort.skipIntro}
+              onChange={(e) => onComfortChange({ ...comfort, skipIntro: e.target.checked })}
+            />
+            {stealth ? 'Skip boot' : 'Skip intro'}
+          </label>
+          <label className="check-row">
+            <input
+              type="checkbox"
+              data-testid="comfort-reduced-motion"
+              checked={comfort.reducedMotion}
+              onChange={(e) => onComfortChange({ ...comfort, reducedMotion: e.target.checked })}
+            />
+            {stealth ? 'Quiet motion' : 'Reduced motion'}
+          </label>
+          <label className="check-row">
+            <input
+              type="checkbox"
+              data-testid="comfort-mute"
+              checked={comfort.mute}
+              onChange={(e) => onComfortChange({ ...comfort, mute: e.target.checked })}
+            />
+            {stealth ? 'Silent' : 'Mute'}
+          </label>
           <div className="seg" style={{ marginTop: 8 }} data-testid="cutin-mode">
             <button
               type="button"
