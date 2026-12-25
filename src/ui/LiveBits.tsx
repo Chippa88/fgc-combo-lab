@@ -116,43 +116,34 @@ export function LiveStatus({
 
 export function LiveController({
   game,
-  trial,
   stealth,
-  showCancel,
-  compact = false,
+  layout = 'leverless',
+  scale = 'm',
+  opacity = 85,
+  binds,
 }: {
   game: GameDef
   trial: TrialDef | null
   stealth: boolean
   showCancel: boolean
   compact?: boolean
+  layout?: import('../storage/visualizer').VisualizerLayout
+  scale?: import('../storage/visualizer').VisualizerScale
+  opacity?: number
+  binds?: import('../input/presets').KeyboardBinds
 }) {
   const { snap } = useLiveHud()
   if (!snap) return null
-  const step = trial?.steps[snap.trial.stepIndex]
-  const chargeNeed = trial?.steps.find((s) => s.chargeFrames)
-    ? {
-        dir: (step?.chargeDir ?? trial.steps.find((s) => s.chargeDir)?.chargeDir ?? 'back') as
-          | 'back'
-          | 'down',
-        frames: step?.chargeFrames ?? trial.steps.find((s) => s.chargeFrames)?.chargeFrames ?? 50,
-      }
-    : undefined
   return (
     <ControllerViz
       dir={snap.dir}
       held={snap.held}
       game={game}
-      charge={snap.charge}
-      chargeNeed={chargeNeed}
-      cancelElapsed={snap.cancelElapsed}
-      cancelMax={snap.cancelMax}
       stealth={stealth}
-      socdX={snap.socdX}
-      socdY={snap.socdY}
-      airborne={snap.airborne}
-      showCancel={showCancel}
-      compact={compact}
+      layout={layout}
+      scale={scale}
+      opacity={opacity}
+      binds={binds}
     />
   )
 }

@@ -1304,7 +1304,7 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 .health-side.dummy { align-items: flex-end; }
 .health-track {
   position: relative;
-  height: 22px;
+  height: 20px;
   width: 100%;
   background: #0E121A;
   border: 1px solid #3A4356;
@@ -1433,6 +1433,7 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 }
 .hud-bottom .coach {
   min-height: 0;
+  margin-top: 8px;
   padding: 6px 10px;
   font-size: 12px;
   white-space: nowrap;
@@ -1759,22 +1760,145 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 }
 .health-segs i:last-child { border-right: 0; }
 .health-timer {
-  width: 56px;
-  height: 56px;
-  min-width: 56px;
-  min-height: 56px;
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  min-height: 52px;
 }
 .hud-left .history,
 .hud-input-history {
-  max-width: 156px;
-  width: 152px;
+  max-width: 144px;
+  width: 136px;
 }
 .training-viewport-shell.pad-open .hud-left { width: 236px; }
 .training-viewport-shell.pad-open .hud-bottom { left: 252px; }
 .hud-bottom .steps li {
-  flex: 0 1 220px;
-  max-width: 240px;
-  min-width: 148px;
+  flex: 0 1 auto;
+  max-width: 280px;
+  min-width: 0;
+  padding: 8px 10px;
+}
+.hud-bottom .steps li b {
+  white-space: nowrap;
+}
+.trial-switch b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12px;
+  min-width: 0;
+}
+.trial-switch [data-testid="quick-jump"] {
+  padding: 2px 6px;
+  font-size: 11px;
+  flex: 0 0 auto;
+}
+.hud-header-strip .coach {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.mobile-trial-meta { display: none; }
+.controls-wrap { position: relative; }
+.controls-pop {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 30;
+  width: min(360px, 86vw);
+  padding: 10px;
+  background: #0d1220;
+  border: 1px solid var(--border-cel, #05070c);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.controls-pop header,
+.controls-pop-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.controls-pop .seg { flex-wrap: wrap; }
+.hud-left .viz {
+  max-width: 300px;
+  max-height: 112px;
+  overflow: hidden;
+  background: rgba(7, 9, 15, 0.72);
+}
+.viz-scale-s { transform: scale(0.86); transform-origin: bottom left; }
+.viz-scale-l { transform: scale(1.12); transform-origin: bottom left; }
+.leverless-dirs {
+  display: grid;
+  grid-template-columns: repeat(3, 22px);
+  grid-template-rows: 22px 28px;
+  gap: 3px;
+}
+.leverless-dirs .jump { grid-column: 2; width: 28px; height: 28px; }
+.stick-gate {
+  width: 54px;
+  height: 54px;
+  border: 1px solid #64748b;
+  border-radius: 50%;
+  position: relative;
+  background: #0b1220;
+}
+.stick-ball {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  left: 19px;
+  top: 19px;
+}
+.stick-gate.dir-4 .stick-ball,
+.stick-gate.dir-1 .stick-ball,
+.stick-gate.dir-7 .stick-ball { left: 6px; }
+.stick-gate.dir-6 .stick-ball,
+.stick-gate.dir-3 .stick-ball,
+.stick-gate.dir-9 .stick-ball { left: 32px; }
+.stick-gate.dir-8 .stick-ball,
+.stick-gate.dir-7 .stick-ball,
+.stick-gate.dir-9 .stick-ball { top: 6px; }
+.stick-gate.dir-2 .stick-ball,
+.stick-gate.dir-1 .stick-ball,
+.stick-gate.dir-3 .stick-ball { top: 32px; }
+.dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 18px);
+  grid-template-rows: repeat(3, 18px);
+}
+.dpad .up { grid-column: 2; }
+.dpad .left { grid-column: 1; grid-row: 2; }
+.dpad .right { grid-column: 3; grid-row: 2; }
+.dpad .down { grid-column: 2; grid-row: 3; }
+.pad-shoulders { display: flex; gap: 3px; margin-bottom: 3px; }
+.pad-shoulders span, .wasd span, .viz-mini span {
+  border: 1px solid #334155;
+  padding: 1px 4px;
+  font-size: 9px;
+}
+.wasd {
+  display: grid;
+  grid-template-columns: repeat(3, 22px);
+  gap: 2px;
+}
+.wasd span:first-child { grid-column: 2; }
+.viz .cell.on, .viz .atk.on, .wasd .on, .viz-mini .on {
+  background: #22d3ee;
+  color: #05070c;
+}
+@media (min-width: 1101px) {
+  .training-viewport-shell.viz-stage .hud-left {
+    top: 108px;
+    bottom: auto;
+  }
+}
+.health-track {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 .charge-micro-inline {
   width: 100%;
@@ -1909,11 +2033,11 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
   }
   .hud-p1-avatar { display: none; }
   .health-timer {
-    width: 36px;
-    height: 36px;
-    min-width: 36px;
-    min-height: 36px;
-    font-size: 16px;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+    font-size: 15px;
   }
   .hud-left .history,
   .hud-input-history {
@@ -1925,6 +2049,52 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
     top: 48px;
     right: 10px;
     bottom: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .top {
+    flex-wrap: nowrap;
+    min-height: 40px;
+    height: 40px;
+    padding: 4px 6px;
+  }
+  .top-right,
+  .quick-pills {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+  }
+  .top-right button, .quick-pill {
+    flex: 0 0 auto;
+  }
+  .account-cluster, .bgm-ready, .hotkey-badge { display: none; }
+  .train-subnav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  .mobile-trial-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    order: 2;
+    padding: 4px 2px;
+    font-size: 12px;
+  }
+  .mobile-trial-meta b,
+  .mobile-trial-meta span:last-child {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .training-viewport-shell .hud-left {
+    order: 4;
+    position: static;
+  }
+  .hud-left .viz {
+    max-width: none;
+    max-height: none;
   }
 }
 

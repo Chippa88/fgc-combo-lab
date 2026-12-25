@@ -196,8 +196,8 @@ try {
       if (viewport.width >= 1100 && floorY > 0) {
         const feet = canvas.top + floorY
         assert(
-          coachBox.top >= feet - 2,
-          `${viewport.width}x${viewport.height}: Trial is armed overlaps P1 feet (coach ${coachBox.top} feet ${feet})`,
+          coachBox.top >= feet + 26,
+          `${viewport.width}x${viewport.height}: Trial is armed overlaps floor ticks (coach ${coachBox.top} feet ${feet})`,
         )
       }
     }

@@ -209,7 +209,7 @@ body { font-variant-numeric: tabular-nums; }
 }
 
 .health-track {
-  height: 22px;
+  height: 20px;
   background:
     repeating-linear-gradient(90deg, transparent 0 24.5%, rgba(5, 7, 12, 0.85) 24.5% 25%),
     #0b1220;
@@ -230,7 +230,7 @@ body { font-variant-numeric: tabular-nums; }
 
 .health-timer {
   width: 56px;
-  height: 56px;
+  height: 52px;
   display: grid;
   place-items: center;
   clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
@@ -379,11 +379,11 @@ body { font-variant-numeric: tabular-nums; }
   }
   .health-side.p1 .health-meta b:first-child { display: none; }
   .health-meta b { font-size: 9px; }
-  .health-track { height: 8px; transform: none; }
+  .health-track { height: 15px; transform: none; }
   .health-timer {
-    width: 36px;
-    height: 36px;
-    font-size: 16px;
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
   }
   .primary-tabs button { transform: none; }
   .hud-left { top: auto; }

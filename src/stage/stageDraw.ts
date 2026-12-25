@@ -55,17 +55,11 @@ export function drawDropShadow(
 ) {
   const metrics = dropShadowMetrics(height)
   const grounded = height <= 0.5
+  const rx = Math.max(22, metrics.rx * (scale / 1.45) * (grounded ? 1.28 : 1))
+  const ry = Math.max(3.4, metrics.ry * (scale / 3.4) * (grounded ? 0.62 : 1))
   ctx.fillStyle = `rgba(0,0,0,${metrics.alpha})`
   ctx.beginPath()
-  ctx.ellipse(
-    x,
-    groundY,
-    Math.max(18, metrics.rx * (scale / 1.55) * (grounded ? 1.18 : 1)),
-    Math.max(3.2, metrics.ry * (scale / 3.1) * (grounded ? 0.72 : 1)),
-    0,
-    0,
-    Math.PI * 2,
-  )
+  ctx.ellipse(x, groundY + ry * 0.15, rx, ry, 0, 0, Math.PI * 2)
   ctx.fill()
 }
 

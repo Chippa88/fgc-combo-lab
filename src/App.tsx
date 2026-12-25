@@ -146,6 +146,8 @@ import {
 import { AccountModal } from './ui/AccountModal'
 import { CharacterPicker } from './ui/CharacterPicker'
 import { CoachMascot } from './ui/CoachMascot'
+import { ControlsPopover } from './ui/ControlsPopover'
+import { loadVisualizer, saveVisualizer, type VisualizerSettings } from './storage/visualizer'
 import { CommandPalette } from './ui/CommandPalette'
 import { DisplaySettingsPanel } from './ui/DisplaySettings'
 import {
@@ -201,17 +203,9 @@ export default function App() {
     const loaded = loadSettings()
     return { ...loaded, preset: loadPreset(loaded.gameId, loaded.preset) }
   })
-  const [display, setDisplay] = useState<DisplaySettings>(() => {
-    const loaded = loadDisplay()
-    if (
-      typeof window !== 'undefined' &&
-      !window.localStorage.getItem('combo-lab-display-v3') &&
-      window.matchMedia('(pointer: coarse)').matches
-    ) {
-      return { ...loaded, controller: true }
-    }
-    return loaded
-  })
+  const [display, setDisplay] = useState<DisplaySettings>(() => loadDisplay())
+  const [visualizer, setVisualizer] = useState<VisualizerSettings>(() => loadVisualizer())
+  const [controlsOpen, setControlsOpen] = useState(false)
   const [audioMode, setAudioModeState] = useState<AudioMode>(() => getSfxEngineState().mode)
   const [displayOpen, setDisplayOpen] = useState(false)
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress())
@@ -383,6 +377,10 @@ export default function App() {
   useEffect(() => {
     saveMascotEnabled(mascotEnabled)
   }, [mascotEnabled])
+
+  useEffect(() => {
+    saveVisualizer(visualizer)
+  }, [visualizer])
 
   useEffect(() => {
     if (isTrainMode(settings.mode)) lastTrainMode.current = settings.mode
@@ -1290,15 +1288,27 @@ export default function App() {
             {stealth ? 'Studio view' : 'Stealth'}
             {!stealth && <kbd className="hotkey-badge">F2</kbd>}
           </button>
+          <div className="controls-wrap">
           <button
             type="button"
             data-testid="settings-open"
-            className={display.controller ? 'on' : ''}
-            aria-pressed={display.controller}
-            onClick={() => setDisplay((d) => ({ ...d, controller: !d.controller }))}
+            className={controlsOpen ? 'on' : ''}
+            aria-expanded={controlsOpen}
+            onClick={() => setControlsOpen((open) => !open)}
           >
             {stealth ? 'Pad' : 'Controls'}
           </button>
+          <ControlsPopover
+            open={controlsOpen}
+            stealth={stealth}
+            settings={visualizer}
+            onChange={setVisualizer}
+            onOpenMap={() => {
+              setControlsOpen(false)
+              setConfigOpen(true)
+            }}
+          />
+          </div>
         </div>
       </header>
 
@@ -1631,7 +1641,10 @@ export default function App() {
             </>
           )}
           {(settings.mode !== 'boss' || (rush && !rush.finished)) && (
-          <div className={`training-viewport-shell${display.controller ? ' pad-open' : ''}`} data-testid="training-viewport">
+          <div
+            className={`training-viewport-shell viz-${visualizer.placement}${visualizer.layout !== 'hidden' && !stealth ? ' pad-open' : ''}`}
+            data-testid="training-viewport"
+          >
           <TrainingStageCanvas
             enabled={display.trainingStage}
             stealth={stealth}
@@ -1656,6 +1669,17 @@ export default function App() {
             stealth={stealth}
             onActiveChange={setSuperFreeze}
           />
+          {activeTrial && (
+            <div className="mobile-trial-meta" data-testid="mobile-trial-meta">
+              {!stealth && (
+                <span className="difficulty-tier-pill">
+                  {difficultyTierLabel(activeTrial.difficulty, activeTrial.tier, activeTrial.role)}
+                </span>
+              )}
+              <b>{stealth ? 'Next' : activeTrial.steps[0]?.name}</b>
+              {activeTrial.steps[1] && <span>{stealth ? 'Then' : activeTrial.steps[1].name}</span>}
+            </div>
+          )}
           <div className="hud-layer hud-top">
             <LiveHealthBars
               stealth={stealth}
@@ -1728,25 +1752,40 @@ export default function App() {
               leverless={display.notationStyle === 'leverless'}
             />
           )}
-          {display.controller && (
+          {visualizer.layout !== 'hidden' && !stealth && visualizer.placement === 'stage' && (
             <LiveController
               game={game}
               trial={activeTrial}
               stealth={stealth}
               showCancel={display.cancelBar}
-              compact
+              layout={visualizer.layout}
+              scale={visualizer.scale}
+              opacity={visualizer.opacity}
+              binds={keyboard}
             />
           )}
           </div>
           <div className="hud-layer hud-bottom">
           <LiveCoach stealth={stealth} enabled={display.coaching} />
+          {visualizer.layout !== 'hidden' && !stealth && visualizer.placement === 'dock' && (
+            <LiveController
+              game={game}
+              trial={activeTrial}
+              stealth={stealth}
+              showCancel={display.cancelBar}
+              layout={visualizer.layout}
+              scale={visualizer.scale}
+              opacity={visualizer.opacity}
+              binds={keyboard}
+            />
+          )}
           <LiveComboRail
             trial={activeTrial}
             game={game}
             stealth={stealth}
             leverless={display.notationStyle === 'leverless'}
             cancelSlot={
-              display.cancelBar || display.controller ? (
+              display.cancelBar ? (
                 <LiveChargeCancel trial={activeTrial} stealth={stealth} showCancel={display.cancelBar} />
               ) : null
             }

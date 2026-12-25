@@ -414,7 +414,7 @@ export function TrainingStageCanvas({
       const leftBox = hudLeft?.getBoundingClientRect()
       const overlayReserve =
         hudBox && hudBottom && getComputedStyle(hudBottom).position !== 'static'
-          ? Math.max(0, canvasBox.bottom - hudBox.top + 10)
+          ? Math.max(0, canvasBox.bottom - hudBox.top + 56)
           : 0
       const topReserve =
         topBox && hudTop && getComputedStyle(hudTop).position !== 'static'
@@ -511,7 +511,7 @@ export function TrainingStageCanvas({
       const p1Half = dummyHeight * (212 / 329) * 0.52
       const p2Half = dummyHeight * (175 / 318) * 0.52
       const p1Home = narrow
-        ? Math.max(p1Half + 28, W * 0.28)
+        ? Math.max(p1Half + 42, W * 0.32)
         : Math.max(W * 0.34, leftReserve + halfBody)
       const p2Home = narrow
         ? Math.min(W - p2Half - 16, W * 0.74)
@@ -555,7 +555,7 @@ export function TrainingStageCanvas({
         reducedMotion: reduced,
       })
 
-      drawDropShadow(ctx, attackerX + juice.offsetX, groundY, juice.lift, spriteScale * 1.15)
+      drawDropShadow(ctx, attackerX + juice.offsetX, groundY, juice.airborne ? juice.lift : 0, spriteScale * 1.15)
       drawDropShadow(ctx, dummyDrawX, groundY, dummyLift, dummyScale * 1.2)
 
       const drawActor = (

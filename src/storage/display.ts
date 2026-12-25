@@ -18,7 +18,7 @@ export const DEFAULT_DISPLAY: DisplaySettings = {
   frameMeter: true,
   attackStrip: true,
   inputHistory: true,
-  controller: false,
+  controller: true,
   cancelBar: true,
   coaching: true,
   moveList: false,

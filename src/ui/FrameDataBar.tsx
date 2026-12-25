@@ -216,26 +216,6 @@ export function FrameDataBar({
       )}
       {showMeter && (
         <div className="frame-meter compact" data-testid="frame-meter">
-          <div className="meter-toolbar">
-            <div className="seg meter-preview" data-testid="meter-preview-toggle">
-              <button
-                type="button"
-                data-testid="meter-preview-hit"
-                className={preview === 'hit' ? 'on' : ''}
-                onClick={() => setPreview('hit')}
-              >
-                {stealth ? 'Hit' : 'Hit'}
-              </button>
-              <button
-                type="button"
-                data-testid="meter-preview-block"
-                className={preview === 'block' ? 'on' : ''}
-                onClick={() => setPreview('block')}
-              >
-                {stealth ? 'Block' : 'Block'}
-              </button>
-            </div>
-          </div>
           <div className="meter-rows" data-testid="frame-meter-bar">
             <div className="meter-row">
               <span className="meter-side">{p1Label}</span>
@@ -312,6 +292,24 @@ export function FrameDataBar({
                 <i className="swatch unknown" /> {stealth ? '?' : 'Active ?'}
               </span>
             )}
+            <div className="seg meter-preview" data-testid="meter-preview-toggle">
+              <button
+                type="button"
+                data-testid="meter-preview-hit"
+                className={preview === 'hit' ? 'on' : ''}
+                onClick={() => setPreview('hit')}
+              >
+                Hit
+              </button>
+              <button
+                type="button"
+                data-testid="meter-preview-block"
+                className={preview === 'block' ? 'on' : ''}
+                onClick={() => setPreview('block')}
+              >
+                Block
+              </button>
+            </div>
             <span className="meter-adv-pill">
               <b data-testid="frame-adv-hit" className={blockClass(parsed.onHitLabel)} title={parsed.onHitTooltip ?? undefined}>
                 {advantagePillLabel('hit', parsed.onHitLabel, stealth)}
