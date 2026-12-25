@@ -7,14 +7,20 @@ import { getMoveVisualSpec } from './moveVisualMapper'
 import {
   bagAnchorOffset,
   bagBodyHeight,
+  dummyContactY,
+  dummyHitzoneCenter,
+  dummyRenderedHeight,
+  mascotHorizontalReach,
+  mascotPixelScale,
   mascotPivot,
+  mascotScaleMatchingP1,
+  p1StandingHeight,
   pendulumAmplitude,
   selectMascotState,
 } from './dummyMascot'
 import { assembleOcRig, createHairSpring, OC_ALL_PART_IDS, OC_ATLAS, OC_PART_IDS } from './ocRig'
 import { selectOcSwaps } from './ocSwap'
 import { sampleFighterPose } from '../ui/fighterRig'
-import { mascotPixelScale } from './dummyMascot'
 import { stageAssetUrls } from './assetCatalog'
 import { cutInBanner, cutInDuration, cutInLevelForLabel, cutInLevelForSpec, cutInStageAt } from './superCutIn'
 import { eventSprite, hitSpriteForProfile } from './vfxSprites'
@@ -57,6 +63,16 @@ describe('P2 heavy-bag mascot frame truth', () => {
     expect(mascotPivot('juggle', false).mode).toBe('center')
     expect(mascotPivot('knockdown', true).mode).toBe('floor')
     expect(mascotPixelScale(2)).toBeCloseTo(164 / 318, 5)
+    expect(dummyRenderedHeight(1.5)).toBeCloseTo(p1StandingHeight(1.5), 5)
+    expect(dummyRenderedHeight(1.5) / p1StandingHeight(1.5)).toBeGreaterThanOrEqual(0.95)
+    expect(dummyRenderedHeight(1.5) / p1StandingHeight(1.5)).toBeLessThanOrEqual(1.05)
+    expect(mascotPixelScale(mascotScaleMatchingP1(1.5)) * 318).toBeCloseTo(p1StandingHeight(1.5), 5)
+    expect(dummyHitzoneCenter('low')).toBeLessThan(dummyHitzoneCenter('mid'))
+    expect(dummyHitzoneCenter('mid')).toBeLessThan(dummyHitzoneCenter('high'))
+    expect(dummyContactY(300, 0, 200, 'low')).toBeCloseTo(300 - 200 * 0.22, 5)
+    expect(dummyContactY(300, 40, 200, 'high')).toBeCloseTo(300 - 40 - 200 * 0.76, 5)
+    expect(mascotHorizontalReach('knockdown', 318)).toBeGreaterThan(mascotHorizontalReach('idle', 318))
+    expect(mascotHorizontalReach('juggle', 270)).toBeGreaterThan(120)
   })
 
   it('selects idle, hit, block, juggle, knockdown, perfect, and whiff states', () => {
