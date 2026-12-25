@@ -47,8 +47,52 @@ export function bagAnchorOffset(state: MascotState): { x: number; y: number } {
   }
 }
 
+export const LEGACY_DUMMY_HEIGHT = 82
+export const P1_STANDING_HEIGHT_UNIT = 168
+export const DUMMY_HEIGHT_RATIO = 1
+
 export function mascotPixelScale(stageScale: number): number {
-  return (82 * stageScale) / MASCOT_SPRITES.idle.height
+  return (LEGACY_DUMMY_HEIGHT * stageScale) / MASCOT_SPRITES.idle.height
+}
+
+export function p1StandingHeight(spriteScale: number): number {
+  return P1_STANDING_HEIGHT_UNIT * spriteScale
+}
+
+export function dummyRenderedHeight(spriteScale: number, ratio = DUMMY_HEIGHT_RATIO): number {
+  return p1StandingHeight(spriteScale) * ratio
+}
+
+export function mascotScaleMatchingP1(spriteScale: number, ratio = DUMMY_HEIGHT_RATIO): number {
+  return dummyRenderedHeight(spriteScale, ratio) / LEGACY_DUMMY_HEIGHT
+}
+
+export type DummyHitzone = 'high' | 'mid' | 'low' | 'throw'
+
+export function dummyHitzoneCenter(zone: DummyHitzone): number {
+  if (zone === 'high') return 0.76
+  if (zone === 'low') return 0.22
+  if (zone === 'throw') return 0.56
+  return 0.5
+}
+
+export function dummyContactY(
+  groundY: number,
+  dummyLift: number,
+  dummyHeight: number,
+  zone: DummyHitzone | null,
+): number {
+  const frac = zone ? dummyHitzoneCenter(zone) : 0.5
+  return groundY - dummyLift - dummyHeight * frac
+}
+
+export function mascotHorizontalReach(state: MascotState, dummyHeight: number): number {
+  const sprite = mascotSprite(state)
+  const scale = dummyHeight / MASCOT_SPRITES.idle.height
+  const left = sprite.anchorBottomCenter[0] * sprite.width * scale
+  const right = (1 - sprite.anchorBottomCenter[0]) * sprite.width * scale
+  const pad = state === 'juggle' ? dummyHeight * 0.12 : dummyHeight * 0.04
+  return Math.max(left, right) + pad
 }
 
 export function selectMascotState(input: {

@@ -1,3 +1,4 @@
+import { dummyHitzoneCenter, type DummyHitzone } from './dummyMascot'
 import type { Hitzone } from './moveVisualMapper'
 import { dropShadowMetrics, STAGE_METER_PX } from './stagePhysics'
 import type { VfxStyle } from './stageVfx'
@@ -53,9 +54,12 @@ export function drawDropShadow(
   scale: number,
 ) {
   const metrics = dropShadowMetrics(height)
+  const grounded = height <= 0.5
+  const rx = Math.max(22, metrics.rx * (scale / 1.45) * (grounded ? 1.28 : 1))
+  const ry = Math.max(3.4, metrics.ry * (scale / 3.4) * (grounded ? 0.62 : 1))
   ctx.fillStyle = `rgba(0,0,0,${metrics.alpha})`
   ctx.beginPath()
-  ctx.ellipse(x, groundY + 5, metrics.rx * (scale / 2.05), metrics.ry * (scale / 2.6), 0, 0, Math.PI * 2)
+  ctx.ellipse(x, groundY + ry * 0.15, rx, ry, 0, 0, Math.PI * 2)
   ctx.fill()
 }
 
@@ -70,34 +74,30 @@ export function drawHitzoneFlash(
   ctx: CanvasRenderingContext2D,
   x: number,
   groundY: number,
+  dummyLift: number,
   dummyHeight: number,
-  scale: number,
   zone: Hitzone,
   quiet: boolean,
 ) {
   const color = HITZONE_COLOR[zone]
-  const bands: Record<Hitzone, { y: number; h: number }> = {
-    high: { y: -78, h: 8 },
-    mid: { y: -50, h: 8 },
-    low: { y: -20, h: 8 },
-    throw: { y: -58, h: 22 },
-  }
-  const band = bands[zone]
+  const center = dummyHeight * dummyHitzoneCenter(zone as DummyHitzone)
+  const bandH = Math.max(8, dummyHeight * (zone === 'throw' ? 0.12 : 0.05))
+  const bandW = Math.max(36, dummyHeight * 0.28)
+  const top = -center - bandH / 2
   ctx.save()
-  ctx.translate(x, groundY - dummyHeight)
-  ctx.scale(scale, scale)
+  ctx.translate(x, groundY - dummyLift)
   ctx.globalAlpha = quiet ? 0.7 : 0.92
   ctx.fillStyle = color
   ctx.globalAlpha = quiet ? 0.28 : 0.38
-  ctx.fillRect(-18, band.y, 36, band.h)
+  ctx.fillRect(-bandW / 2, top, bandW, bandH)
   ctx.globalAlpha = quiet ? 0.75 : 0.95
   ctx.strokeStyle = color
-  ctx.lineWidth = 1.6
-  ctx.strokeRect(-18, band.y, 36, band.h)
+  ctx.lineWidth = Math.max(1.6, dummyHeight * 0.008)
+  ctx.strokeRect(-bandW / 2, top, bandW, bandH)
   ctx.fillStyle = '#F8FAFC'
-  ctx.font = '9px sans-serif'
+  ctx.font = `${Math.max(9, Math.round(dummyHeight * 0.055))}px sans-serif`
   ctx.textAlign = 'center'
-  ctx.fillText(zone.toUpperCase(), 0, band.y - 4)
+  ctx.fillText(zone.toUpperCase(), 0, top - 4)
   ctx.restore()
 }
 
@@ -178,10 +178,10 @@ export function drawRosePetals(
   if (remaining <= 0) return
   ctx.save()
   for (let i = 0; i < remaining; i += 1) {
-    const a = (Math.PI * 2 * i) / 12 + remaining * 0.08
-    const r = 10 + (12 - remaining) * 1.6 + (i % 3) * 2
+    const a = (Math.PI * 2 * i) / 24 + remaining * 0.08
+    const r = 10 + (24 - remaining) * 1.1 + (i % 3) * 2
     const px = x + Math.cos(a) * r
-    const py = y + Math.sin(a) * r * 0.7 - (12 - remaining)
+    const py = y + Math.sin(a) * r * 0.7 - (24 - remaining) * 0.5
     ctx.fillStyle = i % 2 === 0 ? 'rgba(251, 113, 133, 0.9)' : 'rgba(253, 164, 175, 0.85)'
     ctx.beginPath()
     ctx.ellipse(px, py, 3.2, 1.8, a, 0, Math.PI * 2)

@@ -393,7 +393,7 @@ export function createStagePhysics(): StagePhysics {
       if (vfx.flashesEnabled) {
         sparkLife = input.outcome === 'block' ? 8 : 12
         state.spark = { style: vfx.style, remaining: sparkLife }
-        state.petalCount = vfx.petalsEnabled ? 12 : 0
+        state.petalCount = vfx.petalsEnabled ? 24 : 0
       } else {
         sparkLife = 0
         state.spark = null

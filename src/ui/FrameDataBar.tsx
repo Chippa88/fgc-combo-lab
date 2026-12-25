@@ -34,6 +34,11 @@ function blockClass(value: string | null | undefined): string {
   return ''
 }
 
+function padMeterCells(cells: FrameCell[], span: number): FrameCell[] {
+  if (cells.length >= span) return cells
+  return [...cells, ...Array.from({ length: span - cells.length }, () => ({ kind: 'empty' as const, hatched: false }))]
+}
+
 function cellClass(cell: FrameCell, stealth: boolean): string {
   if (stealth) return `meter-cell hatch-neutral${cell.hatched ? ' hatched' : ''}`
   return `meter-cell ${cell.kind}${cell.hatched ? ' hatched' : ''}`
@@ -76,6 +81,7 @@ export function FrameDataBar({
   const { meterPlayhead, sawInput, snap } = useLiveHud()
   const [tip, setTip] = useState<FrameField | null>(null)
   const [linksOpen, setLinksOpen] = useState(false)
+  const [preview, setPreview] = useState<'hit' | 'block'>('hit')
   const liveMove = useMemo(
     () =>
       executingMove(
@@ -95,11 +101,16 @@ export function FrameDataBar({
   const activeHeader = activeHeaderDisplay(liveMove, parsed)
   const wiki = characterWikiUrl(gameId, characterName)
   const clips = liveMove ? moveClipSearchUrl(gameName, characterName, liveMove.name) : null
-  const total = parsed.totalCells
   const playhead = meterPlayhead
   const p1Label = snap?.side === 'p2' ? 'P2' : 'P1'
   const p2Label = snap?.side === 'p2' ? 'P1' : 'P2'
-  const outcome = snap?.hitFlash === 'block' ? 'block' : 'hit'
+  const outcome = snap?.hitFlash === 'block' || preview === 'block' ? 'block' : 'hit'
+  const meterSpan = Math.max(60, parsed.cells.length, parsed.stunCells.length)
+  const p1Cells = padMeterCells(parsed.cells, meterSpan)
+  const p2Cells = padMeterCells(
+    parsed.stunCells.length === 0 ? parsed.cells.map(() => ({ kind: 'empty' as const, hatched: false })) : parsed.stunCells,
+    meterSpan,
+  )
 
   return (
     <section className={`frame-data-bar ${overlay ? 'overlay' : ''}`} data-testid="attack-strip">
@@ -169,13 +180,19 @@ export function FrameDataBar({
           {parsed.cancelLabel && (
             <div>
               <span>{stealth ? 'Chain' : 'Cancel'}</span>
-              <b data-testid="strip-cancel">{stealth ? 'Chain' : parsed.cancelLabel}</b>
+              <b
+                data-testid="strip-cancel"
+                title={stealth ? undefined : 'SS Special, Sp Super, SA Super Art'}
+              >
+                {stealth ? 'Chain' : parsed.cancelLabel}
+              </b>
             </div>
           )}
           {!stealth && (
             <div className="link-pop">
               <button
                 type="button"
+                className="wiki-badge-compact"
                 data-testid="wiki-badge"
                 onClick={() => setLinksOpen((v) => !v)}
               >
@@ -202,8 +219,8 @@ export function FrameDataBar({
           <div className="meter-rows" data-testid="frame-meter-bar">
             <div className="meter-row">
               <span className="meter-side">{p1Label}</span>
-              <div className={`meter-cells ${stealth ? 'neutral' : ''}`}>
-                {parsed.cells.map((c, i) => (
+              <div className={`meter-cells fixed-span ${stealth ? 'neutral' : ''}`} style={{ ['--meter-span' as string]: meterSpan }}>
+                {p1Cells.map((c, i) => (
                   <i
                     key={`p1-${i}`}
                     className={`${cellClass(c, stealth)}${i === parsed.cells.length - 1 && c.kind === 'recovery' ? ' rec-end' : ''}`}
@@ -217,32 +234,44 @@ export function FrameDataBar({
                   <b
                     className="playhead"
                     data-testid="frame-meter-playhead"
-                    style={{ left: `${Math.min(100, Math.max(0, ((playhead + 0.5) / total) * 100))}%` }}
+                    style={{ left: `${Math.min(100, Math.max(0, ((playhead + 0.5) / meterSpan) * 100))}%` }}
                   />
                 )}
               </div>
             </div>
             <div className="meter-row stun">
               <span className="meter-side">{p2Label}</span>
-              <div className={`meter-cells stun-row ${stealth ? 'neutral' : ''}`}>
-                {parsed.stunCells.length === 0
-                  ? parsed.cells.map((_, i) => (
-                      <i key={`p2-${i}`} className="meter-cell empty" title={parsed.onHitLabel === '—' ? 'On Hit not listed' : undefined}>
-                        {i === parsed.firstActiveIndex && parsed.onHitLabel === '—' ? '—' : ''}
-                      </i>
-                    ))
-                  : parsed.stunCells.map((c, i) => (
-                      <i
-                        key={`p2-${i}`}
-                        className={cellClass(
-                          outcome === 'block' && c.kind === 'stun-hit'
-                            ? { ...c, kind: 'stun-block', hatched: true }
-                            : c,
-                          stealth,
-                        )}
-                      />
-                    ))}
+              <div className={`meter-cells stun-row fixed-span ${stealth ? 'neutral' : ''}`} style={{ ['--meter-span' as string]: meterSpan }}>
+                {p2Cells.map((c, i) => (
+                  <i
+                    key={`p2-${i}`}
+                    className={
+                      parsed.stunCells.length === 0
+                        ? 'meter-cell empty'
+                        : cellClass(
+                            outcome === 'block' && c.kind === 'stun-hit'
+                              ? { ...c, kind: 'stun-block', hatched: true }
+                              : c,
+                            stealth,
+                          )
+                    }
+                    title={parsed.stunCells.length === 0 && parsed.onHitLabel === '—' ? 'On Hit not listed' : undefined}
+                  >
+                    {parsed.stunCells.length === 0 && i === parsed.firstActiveIndex && parsed.onHitLabel === '—' ? '—' : ''}
+                  </i>
+                ))}
               </div>
+            </div>
+            <div className="meter-ruler" data-testid="frame-meter-ruler" aria-hidden="true">
+              {Array.from({ length: meterSpan }, (_, i) => {
+                const frame = i + 1
+                const mark = frame === 1 || frame % 5 === 0
+                return (
+                  <span key={frame} className={mark ? 'mark' : ''}>
+                    {mark ? frame : ''}
+                  </span>
+                )
+              })}
             </div>
           </div>
           <div className="meter-adv">
@@ -263,6 +292,24 @@ export function FrameDataBar({
                 <i className="swatch unknown" /> {stealth ? '?' : 'Active ?'}
               </span>
             )}
+            <div className="seg meter-preview" data-testid="meter-preview-toggle">
+              <button
+                type="button"
+                data-testid="meter-preview-hit"
+                className={preview === 'hit' ? 'on' : ''}
+                onClick={() => setPreview('hit')}
+              >
+                Hit
+              </button>
+              <button
+                type="button"
+                data-testid="meter-preview-block"
+                className={preview === 'block' ? 'on' : ''}
+                onClick={() => setPreview('block')}
+              >
+                Block
+              </button>
+            </div>
             <span className="meter-adv-pill">
               <b data-testid="frame-adv-hit" className={blockClass(parsed.onHitLabel)} title={parsed.onHitTooltip ?? undefined}>
                 {advantagePillLabel('hit', parsed.onHitLabel, stealth)}

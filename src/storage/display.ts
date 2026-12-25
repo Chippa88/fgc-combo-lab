@@ -30,7 +30,7 @@ export const DEFAULT_DISPLAY: DisplaySettings = {
   cutInMode: 'full',
 }
 
-const KEY = 'combo-lab-display-v2'
+const KEY = 'combo-lab-display-v3'
 
 export function loadDisplay(): DisplaySettings {
   try {

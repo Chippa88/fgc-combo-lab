@@ -2,6 +2,7 @@ import type { CharacterDef, GameDef, TrialDef, TrialStep } from '../engine/types
 import type { MoveData } from './frameData'
 import { parseMoveStep } from './notation'
 import { isFlagshipGame } from './gameTier'
+import { formatCharacterDisplayName } from './characterName'
 
 function stepFromMove(game: GameDef, move: MoveData, id: string): TrialStep {
   return { ...parseMoveStep(game, move.notation, move.name), id }
@@ -139,16 +140,20 @@ export function mergeRoster(
     const existing = tunedMap.get(entry.id)
     out.push({
       id: entry.id,
-      name: existing?.name ?? entry.name,
+      name: formatCharacterDisplayName(existing?.name ?? entry.name),
       trials: keepTrials && existing?.trials?.length ? existing.trials : [],
     })
   }
 
   for (const extra of tuned) {
     if (!seen.has(extra.id)) {
-      out.push(keepTrials ? extra : { ...extra, trials: [] })
+      out.push(
+        keepTrials
+          ? { ...extra, name: formatCharacterDisplayName(extra.name) }
+          : { ...extra, name: formatCharacterDisplayName(extra.name), trials: [] },
+      )
     }
   }
 
-  return out.length ? out : tuned
+  return (out.length ? out : tuned).map((c) => ({ ...c, name: formatCharacterDisplayName(c.name) }))
 }

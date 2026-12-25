@@ -24,4 +24,15 @@ describe('offline-first PWA config', () => {
   it('keeps the document theme color aligned with the dark arcade shell', () => {
     expect(indexHtml).toMatch(/theme-color" content="#0B0C10"/)
   })
+
+  it('self-hosts latin HUD fonts and caches woff2 without Google Fonts CDN calls', () => {
+    const main = readFileSync(resolve(ROOT, 'src/main.tsx'), 'utf8')
+    expect(indexHtml).not.toMatch(/fonts\.googleapis\.com|fonts\.gstatic\.com/)
+    expect(viteConfig).not.toMatch(/fonts\.googleapis\.com|fonts\.gstatic\.com/)
+    expect(viteConfig).toMatch(/woff2/)
+    expect(main).toMatch(/@fontsource\/chakra-petch\/latin-600\.css/)
+    expect(main).toMatch(/@fontsource\/chakra-petch\/latin-700\.css/)
+    expect(main).toMatch(/@fontsource\/jetbrains-mono\/latin-500\.css/)
+    expect(main).toMatch(/@fontsource\/jetbrains-mono\/latin-700\.css/)
+  })
 })

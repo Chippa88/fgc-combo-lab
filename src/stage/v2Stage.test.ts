@@ -7,15 +7,22 @@ import { getMoveVisualSpec } from './moveVisualMapper'
 import {
   bagAnchorOffset,
   bagBodyHeight,
+  dummyContactY,
+  dummyHitzoneCenter,
+  dummyRenderedHeight,
+  mascotHorizontalReach,
+  mascotPixelScale,
   mascotPivot,
+  mascotScaleMatchingP1,
+  p1StandingHeight,
   pendulumAmplitude,
   selectMascotState,
 } from './dummyMascot'
 import { assembleOcRig, createHairSpring, OC_ALL_PART_IDS, OC_ATLAS, OC_PART_IDS } from './ocRig'
 import { selectOcSwaps } from './ocSwap'
 import { sampleFighterPose } from '../ui/fighterRig'
-import { mascotPixelScale } from './dummyMascot'
 import { stageAssetUrls } from './assetCatalog'
+import { trainingRoomCoverRect } from './stageArt'
 import { cutInBanner, cutInDuration, cutInLevelForLabel, cutInLevelForSpec, cutInStageAt } from './superCutIn'
 import { eventSprite, hitSpriteForProfile } from './vfxSprites'
 import { getVisualProfile } from './moveVisualMapper'
@@ -24,12 +31,14 @@ import { presentationVfx } from './stageVfx'
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 
 describe('V2 asset pack privacy and completeness', () => {
-  it('ships 40 WebP files and a rig manifest with no EXIF or personal names', () => {
+  it('ships 67 WebP files and a rig manifest with no EXIF or personal names', () => {
     const files = readdirSync(resolve(ROOT, 'public/assets'), { recursive: true })
       .map(String)
       .filter((name) => name.endsWith('.webp'))
-    expect(files).toHaveLength(40)
-    expect(stageAssetUrls()).toHaveLength(40)
+    expect(files).toHaveLength(67)
+    expect(stageAssetUrls()).toHaveLength(67)
+    expect(files.some((name) => name.endsWith('oc/sprites/idle_stance.webp') || name.endsWith('sprites/idle_stance.webp'))).toBe(true)
+    expect(files.some((name) => name.includes('hud/p1-avatar.webp') || name.endsWith('p1-avatar.webp'))).toBe(true)
     expect(OC_PART_IDS).toHaveLength(12)
     expect(files.some((name) => name.endsWith('oc-parts-atlas.webp'))).toBe(true)
     for (const rel of files) {
@@ -55,6 +64,26 @@ describe('P2 heavy-bag mascot frame truth', () => {
     expect(mascotPivot('juggle', false).mode).toBe('center')
     expect(mascotPivot('knockdown', true).mode).toBe('floor')
     expect(mascotPixelScale(2)).toBeCloseTo(164 / 318, 5)
+    expect(dummyRenderedHeight(1.5)).toBeCloseTo(p1StandingHeight(1.5), 5)
+    expect(dummyRenderedHeight(1.5) / p1StandingHeight(1.5)).toBeGreaterThanOrEqual(0.95)
+    expect(dummyRenderedHeight(1.5) / p1StandingHeight(1.5)).toBeLessThanOrEqual(1.05)
+    expect(mascotPixelScale(mascotScaleMatchingP1(1.5)) * 318).toBeCloseTo(p1StandingHeight(1.5), 5)
+    expect(dummyHitzoneCenter('low')).toBeLessThan(dummyHitzoneCenter('mid'))
+    expect(dummyHitzoneCenter('mid')).toBeLessThan(dummyHitzoneCenter('high'))
+    expect(dummyContactY(300, 0, 200, 'low')).toBeCloseTo(300 - 200 * 0.22, 5)
+    expect(dummyContactY(300, 40, 200, 'high')).toBeCloseTo(300 - 40 - 200 * 0.76, 5)
+    expect(mascotHorizontalReach('knockdown', 318)).toBeGreaterThan(mascotHorizontalReach('idle', 318))
+    expect(mascotHorizontalReach('juggle', 270)).toBeGreaterThan(120)
+  })
+
+  it('covers the stage with a bottom-center training-room crop and no top gap', () => {
+    const wide = trainingRoomCoverRect(2100, 900, 1000, 400)
+    expect(wide.dy + wide.dh).toBeCloseTo(400, 5)
+    expect(wide.dy).toBeLessThanOrEqual(0)
+    expect(wide.dx).toBeLessThanOrEqual(0)
+    const tall = trainingRoomCoverRect(2100, 900, 374, 420)
+    expect(tall.dy + tall.dh).toBeCloseTo(420, 5)
+    expect(tall.dy).toBeLessThanOrEqual(0)
   })
 
   it('selects idle, hit, block, juggle, knockdown, perfect, and whiff states', () => {
