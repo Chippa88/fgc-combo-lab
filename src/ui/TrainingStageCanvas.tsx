@@ -7,7 +7,7 @@ import type { GameId, TrialDef } from '../engine/types'
 import { formatMoveVisualDebug, getMoveVisualSpec, getVisualProfile } from '../stage/moveVisualMapper'
 import { mascotUrl, ocSpriteUrl, trainingRoomUrl, vfxUrl, cutInUrl } from '../stage/assetCatalog'
 import { dummyContactY, dummyRenderedHeight, mascotHorizontalReach, mascotScaleMatchingP1, MASCOT_STATES } from '../stage/dummyMascot'
-import { OC_SPRITE_IDS, selectOcSprite, spriteJuice, stageFloorY } from '../stage/ocSprites'
+import { OC_SPRITE_IDS, selectOcSprite, spriteJuice } from '../stage/ocSprites'
 import { drawHeavyBag, drawOcSprite, drawTrainingRoom, drawVfxSprite, type LoadedArt } from '../stage/stageArt'
 import { eventSprite, slashSpriteForStyle } from '../stage/vfxSprites'
 import { VFX_SPRITE_IDS } from '../stage/vfxSprites'
@@ -31,6 +31,7 @@ import {
   type VerletNode,
 } from './fighterRig'
 import { copyStageScalars, createStageClock, type StageClock } from './stageClock'
+import { practiceCamera } from '../stage/practiceCamera'
 import { createStageRafLoop } from './stageRaf'
 
 interface Props {
@@ -405,26 +406,9 @@ export function TrainingStageCanvas({
       const W = cssW
       const H = cssH
       const shortView = H <= 740
-      const hudBottom = wrap.parentElement?.querySelector('.hud-bottom') as HTMLElement | null
-      const hudTop = wrap.parentElement?.querySelector('.hud-top') as HTMLElement | null
-      const hudLeft = wrap.parentElement?.querySelector('.hud-left') as HTMLElement | null
-      const canvasBox = canvas.getBoundingClientRect()
-      const hudBox = hudBottom?.getBoundingClientRect()
-      const topBox = hudTop?.getBoundingClientRect()
-      const leftBox = hudLeft?.getBoundingClientRect()
-      const overlayReserve =
-        hudBox && hudBottom && getComputedStyle(hudBottom).position !== 'static'
-          ? Math.max(0, canvasBox.bottom - hudBox.top + 56)
-          : 0
-      const topReserve =
-        topBox && hudTop && getComputedStyle(hudTop).position !== 'static'
-          ? Math.max(0, topBox.bottom - canvasBox.top + 8)
-          : 8
-      const leftReserve =
-        leftBox && hudLeft && getComputedStyle(hudLeft).position !== 'static'
-          ? Math.max(0, leftBox.right - canvasBox.left + 12)
-          : 0
-      const groundY = stageFloorY(H, overlayReserve)
+      const inset = W <= 650 || W >= 900 ? 0 : wrap.parentElement?.querySelector<HTMLElement>('.hud-left')?.offsetWidth ?? 0
+      const camera = practiceCamera(W, H, inset)
+      const groundY = camera.floor
       const side = snap?.side ?? 'p1'
       const facing = facingSign(side)
       const frozen = physics.state.poseFrozen
@@ -497,28 +481,12 @@ export function TrainingStageCanvas({
         ? Math.max(1.72, Math.min(2.15, H / 250))
         : Math.max(2.15, Math.min(3.05, H / 188))
       const scale = Math.min(rawScale, Math.max(1.15, (groundY - 10) / 86))
-      const fitHeight = Math.max(72, groundY - topReserve - 6)
-      const narrow = W < 560
-      const cameraScale = narrow ? 0.76 : 1
-      let spriteScale = Math.max(0.42, Math.min(scale, fitHeight / 168, (groundY - 12) / 168) * cameraScale)
-      const pairWidth = dummyRenderedHeight(spriteScale) * (212 / 329 + 175 / 318) + 18
-      if (pairWidth > W - 10) {
-        spriteScale = Math.max(0.42, spriteScale * ((W - 10) / pairWidth))
-      }
+      const { spriteScale, left: p1Home, right: p2Home } = camera
       const dummyScale = mascotScaleMatchingP1(spriteScale)
       const dummyHeight = dummyRenderedHeight(spriteScale)
-      const halfBody = Math.max(56, dummyHeight * 0.38)
-      const p1Half = dummyHeight * (212 / 329) * 0.52
-      const p2Half = dummyHeight * (175 / 318) * 0.52
-      const p1Home = narrow
-        ? Math.max(p1Half + 42, W * 0.32)
-        : Math.max(W * 0.34, leftReserve + halfBody)
-      const p2Home = narrow
-        ? Math.min(W - p2Half - 16, W * 0.74)
-        : Math.min(W * 0.68, W - halfBody - 10)
       const attackerX = side === 'p2' ? p2Home : p1Home
       const dummyX = side === 'p2' ? p1Home : p2Home
-      drawStageFloor(ctx, W, H, groundY, attackerX, facing)
+      drawStageFloor(ctx, W, H, groundY, camera.center, facing, camera.meter)
       const dummyShift = facing * dummy.x + physics.state.p2ShakeX
       const dummyReach = mascotHorizontalReach(physics.state.mascotState, dummyHeight)
       const dummyDrawX = Math.min(W - dummyReach - 2, Math.max(dummyReach + 2, dummyX + dummyShift))
@@ -555,8 +523,8 @@ export function TrainingStageCanvas({
         reducedMotion: reduced,
       })
 
-      drawDropShadow(ctx, attackerX + juice.offsetX, groundY, juice.airborne ? juice.lift : 0, spriteScale * 1.15)
-      drawDropShadow(ctx, dummyDrawX, groundY, dummyLift, dummyScale * 1.2)
+      drawDropShadow(ctx, attackerX + juice.offsetX, groundY, juice.airborne ? juice.lift : 0, spriteScale * 1.6)
+      drawDropShadow(ctx, dummyDrawX, groundY, dummyLift, spriteScale * 1.28)
 
       const drawActor = (
         x: number,
@@ -677,6 +645,8 @@ export function TrainingStageCanvas({
       canvas.dataset.dummyGrounded = dummy.grounded ? '1' : '0'
       canvas.dataset.mascotSway = physics.state.mascotSwayDeg.toFixed(2)
       canvas.dataset.ocSprite = ocSprite
+      canvas.dataset.standingHeight = camera.standing.toFixed(1)
+      canvas.dataset.leftFighterEdge = (camera.left - camera.standing * 0.33).toFixed(1)
       canvas.dataset.floorY = groundY.toFixed(1)
     }
 

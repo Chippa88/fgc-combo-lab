@@ -12,6 +12,7 @@ const DESKTOPS = [
   { width: 2520, height: 1080 },
 ]
 const REQUIRED = [
+  { width: 1280, height: 720 },
   { width: 1366, height: 768 },
   { width: 1920, height: 1080 },
   { width: 2520, height: 1080 },
@@ -132,6 +133,9 @@ try {
 
   await page.setViewport({ width: 1440, height: 900 })
   await page.goto(BASE, { waitUntil: 'domcontentloaded' })
+  // Returning from Profile starts with trial 1. Use the two-step cancel as the fixture.
+  await click(page, 'trial-chun-2')
+  await page.waitForSelector('[data-testid="step-1"]')
   await page.waitForSelector('[data-testid="move-list-toggle"]')
   await click(page, 'move-list-toggle')
   await page.waitForSelector('.layout.training-layout.with-moves .move-drawer')
@@ -143,6 +147,8 @@ try {
     drawerBox.left >= stageWithMoves.right - 2,
     'desktop Move List should sit beside the stage, not overlay it',
   )
+  await click(page, 'move-list-toggle')
+  await page.waitForSelector('.layout.training-layout:not(.with-moves)')
 
   await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true })
   await page.goto(BASE, { waitUntil: 'domcontentloaded' })
@@ -186,32 +192,80 @@ try {
         `${viewport.width}x${viewport.height}: trial card rail overlaps stage (${steps.top} < ${stage.bottom})`,
       )
     }
-    const coach = await page.$('[data-testid="coaching"]')
-    if (coach) {
-      const coachBox = await box(page, '[data-testid="coaching"]')
-      const canvas = await box(page, '[data-testid="training-stage-canvas"]')
-      const floorY = await page.$eval('[data-testid="training-stage-canvas"]', (el) =>
-        Number.parseFloat(el.dataset.floorY || '0'),
-      )
-      if (viewport.width >= 1100 && floorY > 0) {
-        const feet = canvas.top + floorY
-        assert(
-          coachBox.top >= feet + 26,
-          `${viewport.width}x${viewport.height}: Trial is armed overlaps floor ticks (coach ${coachBox.top} feet ${feet})`,
-        )
-      }
+    await page.waitForSelector('[data-testid="controller-viz"]')
+    await page.evaluate(() => document.fonts.ready)
+    const canvas = await box(page, '[data-testid="training-stage-canvas"]')
+    const header = await box(page, '.hud-header-strip')
+    const coaching = await box(page, '[data-testid="coaching"]')
+    const history = await box(page, '[data-testid="input-history"]')
+    const pad = await box(page, '[data-testid="controller-viz"]')
+    const deck = await box(page, '.hud-bottom')
+    const label = viewport.width + 'x' + viewport.height
+    assert(header.bottom <= canvas.top + 1 && coaching.bottom <= canvas.top + 1, label + ': cue obscures art')
+    assert(!overlaps(header, history) && !overlaps(pad, history), label + ': input HUD collision')
+    assert(deck.top >= canvas.bottom - 1, label + ': controls cover floor')
+    const caps = await page.$$eval('.viz-leverless .cell, .viz-leverless .atk', nodes =>
+      nodes.map(node => [node.textContent, node.clientWidth, node.clientHeight]))
+    assert(caps.map(cap => cap[0]).join(' ') === '← ↓ → ↑ LP MP HP LK MK HK', label + ': wrong default inputs')
+    assert(caps.every(([,w,h]) => w >= 22 && h >= 22), label + ': illegible caps')
+    if (viewport.width >= 1100) {
+      const geometry = await page.$eval('[data-testid="training-stage-canvas"]', el => ({...el.dataset}))
+      assert(canvas.height >= viewport.height * 0.5, label + ': floor below half the screen')
+      assert(Number(geometry.standingHeight) >= 240, label + ': actors too small')
+      assert(Math.abs(pad.bottom - canvas.bottom + 8) <= 1 && Math.abs(pad.left - canvas.left - 8) <= 1, label + ': pad off anchor')
+      assert(pad.right < canvas.left + Number(geometry.leftFighterEdge), label + ': pad touches fighter')
+      assert(steps.height <= 72 && deck.bottom <= viewport.height + 1, label + ': oversized dock ' + JSON.stringify({steps, deck}))
     }
+    const meterFits = await page.$eval('.meter-rows', el => el.scrollWidth <= el.clientWidth + 1)
+    assert(meterFits, label + ': ruler cropped')
     const rail = await page.$('[data-testid="hud-control-rail"]')
     assert(rail, `${viewport.width}: missing hud-control-rail`)
     const wrap = await page.$eval('[data-testid="hud-control-rail"]', (el) => getComputedStyle(el).flexWrap)
     assert(wrap === 'wrap', `${viewport.width}: control rail flex-wrap is ${wrap}`)
   }
 
+  await page.click('.tools-toggle')
+  await click(page, 'settings-open')
+  await click(page, 'viz-macros')
+  await page.waitForSelector('.viz .macros')
+  await click(page, 'viz-place-dock')
+  await page.waitForSelector('.command-deck .viz')
+  await page.reload({ waitUntil: 'domcontentloaded' })
+  await page.waitForSelector('.command-deck .viz .macros')
+  await page.click('.tools-toggle')
+  await click(page, 'settings-open')
+  await click(page, 'viz-macros')
+  await click(page, 'viz-place-stage')
+  await page.click('.tools-toggle')
+  await page.waitForSelector('.tools-toggle[aria-expanded="false"]')
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await page.waitForSelector('.hud-left .viz-leverless')
+  await page.waitForFunction(() => {
+    const el = document.querySelector('[data-testid="next-route"]')
+    const b = el.getBoundingClientRect()
+    return el.contains(document.elementFromPoint(b.left + b.width/2, b.top + b.height/2))
+  })
+  await page.waitForSelector('[data-testid="step-1"]')
+  await click(page, 'next-route')
+  await page.waitForSelector('.has-charge')
+  await click(page, 'prev-route')
+  await page.waitForFunction(() => document.querySelectorAll('.meter-cell.stun-hit').length === 19)
+  await click(page, 'meter-preview-block')
+  await page.waitForFunction(() => document.querySelectorAll('.meter-cell.stun-block').length === 15)
+  await click(page, 'side-p2')
+  await page.waitForSelector('[data-testid="step-1"] [aria-label="direction 1"]')
+  await page.keyboard.down('a')
+  await page.waitForSelector('.leverless-dirs .cell:first-child.on')
+  await page.keyboard.up('a')
+  await page.waitForSelector('.leverless-dirs .cell:first-child:not(.on)')
+  await assertNoHorizontalOverflow(page, 'mobile after changing sides')
+
   const noisy = errors.filter((e) => !e.includes('net::ERR_') && !e.includes('favicon'))
   assert(noisy.length === 0, `Console errors: ${noisy.join(' | ')}`)
   console.log('Layout E2E passed')
 } catch (err) {
   console.error(err)
+  console.error(await page.evaluate(() => [document.querySelector("h1")?.innerText, document.querySelector(".route-picker")?.innerText, window.scrollY, document.querySelector(".steps")?.innerText]))
   process.exitCode = 1
 } finally {
   await browser.close()

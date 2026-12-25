@@ -97,14 +97,15 @@ export function FrameDataBar({
   if (!showMeter && !showStrip) return null
   if (!overlay && !sawInput) return null
 
-  const parsed = parseMoveFrames(liveMove, gameId)
+  const liveOutcome = snap?.trial.stepIndex ? snap.hitFlash : null
+  const outcome = liveOutcome ?? preview
+  const parsed = parseMoveFrames(liveMove, gameId, outcome)
   const activeHeader = activeHeaderDisplay(liveMove, parsed)
   const wiki = characterWikiUrl(gameId, characterName)
   const clips = liveMove ? moveClipSearchUrl(gameName, characterName, liveMove.name) : null
   const playhead = meterPlayhead
   const p1Label = snap?.side === 'p2' ? 'P2' : 'P1'
   const p2Label = snap?.side === 'p2' ? 'P1' : 'P2'
-  const outcome = snap?.hitFlash === 'block' || preview === 'block' ? 'block' : 'hit'
   const meterSpan = Math.max(60, parsed.cells.length, parsed.stunCells.length)
   const p1Cells = padMeterCells(parsed.cells, meterSpan)
   const p2Cells = padMeterCells(
@@ -128,7 +129,7 @@ export function FrameDataBar({
                 stealth ? (
                   'Input'
                 ) : (
-                  <NotationChips game={game} notation={liveMove.notation} leverless={leverless} />
+                  <NotationChips game={game} notation={liveMove.notation} leverless={leverless} side={snap?.side} />
                 )
               ) : (
                 '—'
@@ -216,7 +217,7 @@ export function FrameDataBar({
       )}
       {showMeter && (
         <div className="frame-meter compact" data-testid="frame-meter">
-          <div className="meter-rows" data-testid="frame-meter-bar">
+          <div className="meter-rows" data-testid="frame-meter-bar" style={{ ['--meter-span' as string]: meterSpan }}>
             <div className="meter-row">
               <span className="meter-side">{p1Label}</span>
               <div className={`meter-cells fixed-span ${stealth ? 'neutral' : ''}`} style={{ ['--meter-span' as string]: meterSpan }}>
@@ -245,19 +246,10 @@ export function FrameDataBar({
                 {p2Cells.map((c, i) => (
                   <i
                     key={`p2-${i}`}
-                    className={
-                      parsed.stunCells.length === 0
-                        ? 'meter-cell empty'
-                        : cellClass(
-                            outcome === 'block' && c.kind === 'stun-hit'
-                              ? { ...c, kind: 'stun-block', hatched: true }
-                              : c,
-                            stealth,
-                          )
-                    }
-                    title={parsed.stunCells.length === 0 && parsed.onHitLabel === '—' ? 'On Hit not listed' : undefined}
+                    className={cellClass(c, stealth)}
+                    title={!parsed.stunCells.length ? 'Stun duration unavailable' : undefined}
                   >
-                    {parsed.stunCells.length === 0 && i === parsed.firstActiveIndex && parsed.onHitLabel === '—' ? '—' : ''}
+                    {!parsed.stunCells.length && i === parsed.firstActiveIndex ? '—' : ''}
                   </i>
                 ))}
               </div>
@@ -296,7 +288,8 @@ export function FrameDataBar({
               <button
                 type="button"
                 data-testid="meter-preview-hit"
-                className={preview === 'hit' ? 'on' : ''}
+                className={outcome === 'hit' ? 'on' : ''}
+                disabled={Boolean(liveOutcome)}
                 onClick={() => setPreview('hit')}
               >
                 Hit
@@ -304,7 +297,8 @@ export function FrameDataBar({
               <button
                 type="button"
                 data-testid="meter-preview-block"
-                className={preview === 'block' ? 'on' : ''}
+                className={outcome === 'block' ? 'on' : ''}
+                disabled={Boolean(liveOutcome)}
                 onClick={() => setPreview('block')}
               >
                 Block

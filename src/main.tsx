@@ -7,6 +7,7 @@ import '@fontsource/jetbrains-mono/latin-700.css'
 import './index.css'
 import './styles/hud-theme.css'
 import './ui/hudChrome.css'
+import './styles/practice.css'
 import App from './App.tsx'
 
 createRoot(document.getElementById('root')!).render(

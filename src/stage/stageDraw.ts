@@ -10,6 +10,7 @@ export function drawStageFloor(
   groundY: number,
   originX: number,
   facing: number,
+  meterPx = STAGE_METER_PX,
 ) {
   const vanishX = width * 0.5
   const vanishY = groundY - Math.max(36, height * 0.16)
@@ -34,9 +35,9 @@ export function drawStageFloor(
 
   ctx.font = '10px sans-serif'
   ctx.textAlign = 'center'
-  const maxMeters = Math.ceil(width / STAGE_METER_PX) + 1
+  const maxMeters = Math.ceil(width / meterPx) + 1
   for (let meter = -maxMeters; meter <= maxMeters; meter += 1) {
-    const x = originX + facing * meter * STAGE_METER_PX
+    const x = originX + facing * meter * meterPx
     if (x < 6 || x > width - 6) continue
     ctx.fillStyle = meter === 0 ? 'rgba(248, 250, 252, 0.92)' : 'rgba(186, 198, 214, 0.8)'
     ctx.fillRect(x, groundY + 1, meter === 0 ? 2 : 1.5, meter % 2 === 0 ? 11 : 7)

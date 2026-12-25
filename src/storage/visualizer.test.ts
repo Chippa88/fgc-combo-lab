@@ -8,6 +8,7 @@ describe('input visualizer settings', () => {
       scale: 'm',
       opacity: 85,
       placement: 'stage',
+      showMacros: false,
     })
     expect(loadVisualizer().layout).toBe('leverless')
   })

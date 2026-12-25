@@ -334,3 +334,17 @@ describe('honest frame parser', () => {
     expect(parsed.startupCells).toBeGreaterThan(0)
   })
 })
+
+describe('defender preview', () => {
+  const move = stub({ startup: '7', active: '3', recovery: '19', onHit: '-2', onBlock: '-6' })
+  it('changes the duration as well as the pattern on block', () => {
+    const hit = parseMoveFrames(move, 'sf6', 'hit')
+    const block = parseMoveFrames(move, 'sf6', 'block')
+    expect(hit.stunCells.filter(c => c.kind === 'stun-hit')).toHaveLength(19)
+    expect(block.stunCells.filter(c => c.kind === 'stun-block')).toHaveLength(15)
+    expect(block.cells).toEqual(hit.cells)
+  })
+  it('does not borrow a missing block value from hit', () => {
+    expect(parseMoveFrames({ ...move, onBlock: null }, 'sf6', 'block').stunCells).toEqual([])
+  })
+})

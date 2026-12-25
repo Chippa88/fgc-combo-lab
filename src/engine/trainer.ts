@@ -8,6 +8,7 @@ import {
   type GradeResult,
   type GradeTelemetry,
 } from './grading'
+import { physicalDirection } from './sides'
 import { pushHistory } from './history'
 import { emptyIntegrity, measureIntegrity, type IntegrityTelemetry } from './integrity'
 import { LENIENCY } from './leniency'
@@ -231,7 +232,9 @@ export class TrainerEngine {
     )
     this.tickAir(dir)
 
-    const hist = pushHistory(this.history, snap, this.historyId)
+    // Store the actual input so switching sides never rewrites previous entries.
+    const recorded = this.side === 'p2' ? { ...snap, dir: physicalDirection(snap.dir, this.side) } : snap
+    const hist = pushHistory(this.history, recorded, this.historyId)
     this.history = hist.entries
     this.historyId = hist.nextId
 

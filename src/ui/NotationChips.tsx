@@ -1,4 +1,5 @@
 import { parseNotationChips, HITBOX_DIR, LEVERLESS_DIR } from '../data/notationChips'
+import { physicalDirection, type PlayerSide } from '../engine/sides'
 import type { GameDef } from '../engine/types'
 
 interface Props {
@@ -6,9 +7,10 @@ interface Props {
   notation: string
   stealth?: boolean
   leverless?: boolean
+  side?: PlayerSide
 }
 
-export function NotationChips({ game, notation, stealth, leverless }: Props) {
+export function NotationChips({ game, notation, stealth, leverless, side = 'p1' }: Props) {
   const chips = parseNotationChips(game, notation)
   if (chips.length === 0) {
     return <span className="note-fallback">{notation}</span>
@@ -17,10 +19,11 @@ export function NotationChips({ game, notation, stealth, leverless }: Props) {
     <span className="note-chips" data-testid="notation-chips">
       {chips.map((chip, i) => {
         if (chip.kind === 'dir') {
+          const direction = physicalDirection(chip.dir, side)
           if (leverless) {
             return (
               <span key={`${chip.token}-${i}`} className="dir-cluster">
-                {LEVERLESS_DIR[chip.dir].map((label) => (
+                {LEVERLESS_DIR[direction].map((label) => (
                   <i key={label} className="dir-btn">
                     {label}
                   </i>
@@ -29,8 +32,8 @@ export function NotationChips({ game, notation, stealth, leverless }: Props) {
             )
           }
           return (
-            <i key={`${chip.token}-${i}`} className="dir-arrow" aria-label={`direction ${chip.dir}`}>
-              {HITBOX_DIR[chip.dir]}
+            <i key={`${chip.token}-${i}`} className="dir-arrow" aria-label={`direction ${direction}`}>
+              {HITBOX_DIR[direction]}{'\uFE0E'}
             </i>
           )
         }

@@ -35,3 +35,16 @@ describe('training loop polish', () => {
     expect(engine.lastTimingDelta).toBeNull()
   })
 })
+
+it('records physical directions across a side switch while grading relative to facing', () => {
+  const engine = new TrainerEngine(getGame('sf6'))
+  const keys = { left: true, right: false, up: false, down: false, buttons: ['LP'] }
+  engine.side = 'p2'
+  engine.armTrial({ ...trial, steps: [{ ...trial.steps[0], dirNeed: 'forward' }] })
+  engine.tick(keys, 0)
+  expect(engine.trial.status).toBe('success')
+  expect(engine.history[0].dir).toBe(4)
+  engine.side = 'p1'
+  engine.tick({ ...keys, left: false, right: true }, 16)
+  expect(engine.history.map(entry => entry.dir)).toEqual([6, 4])
+})

@@ -1,4 +1,4 @@
-import type { DirNeed, MotionId, TrialDef, TrialStep } from './types'
+import type { Dir, DirNeed, MotionId, TrialDef, TrialStep } from './types'
 
 export type PlayerSide = 'p1' | 'p2'
 
@@ -48,6 +48,10 @@ const DIR_MIRROR: Record<DirNeed, DirNeed> = {
 
 export function mirrorNumpad(dir: number): number {
   return NUMPAD_MIRROR[dir] ?? dir
+}
+
+export function physicalDirection(dir: Dir, side: PlayerSide): Dir {
+  return side === 'p2' ? mirrorNumpad(dir) as Dir : dir
 }
 
 export function mirrorMotion(motion: MotionId): MotionId {

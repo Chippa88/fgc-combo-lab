@@ -71,6 +71,10 @@ export function parseNotationChips(game: GameDef, notation: string): NotationChi
       chips.push({ kind: 'text', token: '★' })
       continue
     }
+    if (/^\d+f$/i.test(piece)) {
+      chips.push({ kind: 'text', token: piece })
+      continue
+    }
     const upper = piece.toUpperCase()
     const exactBtn = byToken.get(upper)
     if (exactBtn) {

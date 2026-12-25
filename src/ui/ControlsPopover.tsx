@@ -66,6 +66,13 @@ export function ControlsPopover({ open, stealth, settings, onChange, onOpenMap }
           ))}
         </div>
       </div>
+      {settings.layout === 'leverless' && (
+        <label className="controls-pop-row">
+          Show macro buttons
+          <input type="checkbox" data-testid="viz-macros" checked={settings.showMacros}
+            onChange={event => onChange({ ...settings, showMacros: event.target.checked })} />
+        </label>
+      )}
       <div className="controls-pop-row">
         <span>{stealth ? 'Place' : 'Placement'}</span>
         <div className="seg">

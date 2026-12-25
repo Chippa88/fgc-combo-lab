@@ -53,7 +53,13 @@ try {
   await click(page, 'speed-100')
   await click(page, 'retry-trial')
   await click(page, 'hit-confirm-toggle')
+  // A confirm drill must not telegraph the outcome before cr.MK connects.
+  assert(!(await page.$('[data-testid="hit-confirm-flash"]')), 'Confirm revealed before starter')
+  await page.keyboard.down('s')
+  await page.keyboard.down('Numpad6')
   await page.waitForSelector('[data-testid="hit-confirm-flash"]')
+  await page.keyboard.up('Numpad6')
+  await page.keyboard.up('s')
   const flash = await text(page, 'hit-confirm-flash')
   assert(flash === 'HIT' || flash === 'BLOCK', `Unexpected hit flash: ${flash}`)
 

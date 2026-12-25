@@ -7,6 +7,7 @@ export interface VisualizerSettings {
   layout: VisualizerLayout
   scale: VisualizerScale
   opacity: VisualizerOpacity
+  showMacros: boolean
   placement: VisualizerPlacement
 }
 
@@ -14,6 +15,7 @@ export const DEFAULT_VISUALIZER: VisualizerSettings = {
   layout: 'leverless',
   scale: 'm',
   opacity: 85,
+  showMacros: false,
   placement: 'stage',
 }
 
@@ -37,6 +39,7 @@ export function loadVisualizer(): VisualizerSettings {
       layout: VISUALIZER_LAYOUTS.some((item) => item.id === parsed.layout) ? parsed.layout! : DEFAULT_VISUALIZER.layout,
       scale: parsed.scale === 's' || parsed.scale === 'l' || parsed.scale === 'm' ? parsed.scale : DEFAULT_VISUALIZER.scale,
       opacity: parsed.opacity === 60 || parsed.opacity === 100 || parsed.opacity === 85 ? parsed.opacity : DEFAULT_VISUALIZER.opacity,
+      showMacros: parsed.showMacros === true,
       placement: parsed.placement === 'dock' ? 'dock' : 'stage',
     }
   } catch {

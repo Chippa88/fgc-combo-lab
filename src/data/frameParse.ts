@@ -403,22 +403,18 @@ function buildStunCells(
   parsedStartupLen: number,
   recoveryExact: number | null,
   activeExact: number | null,
-  onHit: string | null,
-  onBlock: string | null,
+  advantage: string,
+  outcome: 'hit' | 'block',
 ): FrameCell[] {
-  if (onHit == null && onBlock == null) return []
-  const hitAdv = advantageNumber(onHit)
-  const blockAdv = advantageNumber(onBlock)
-  if (hitAdv === null && blockAdv === null) return []
-  if (activeExact === null || recoveryExact === null) return []
-  const useBlock = hitAdv === null && blockAdv !== null
-  const adv = useBlock ? blockAdv! : hitAdv!
+  const adv = advantageNumber(advantage)
+  if (adv === null || activeExact === null || recoveryExact === null) return []
+  const useBlock = outcome === 'block'
   const stun = Math.max(0, Math.max(0, activeExact - 1) + recoveryExact + adv)
   const kind: FrameCellKind = useBlock ? 'stun-block' : 'stun-hit'
   return [...repeat(parsedStartupLen, 'empty'), ...repeat(stun, kind, useBlock)]
 }
 
-export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedMoveFrames {
+export function parseMoveFrames(move: MoveData | null, gameId?: GameId, outcome: 'hit' | 'block' = 'hit'): ParsedMoveFrames {
   if (!move) {
     return {
       startupListed: null,
@@ -455,16 +451,13 @@ export function parseMoveFrames(move: MoveData | null, gameId?: GameId): ParsedM
   const derivedHit = deriveOnHit(move, gameId)
   const onHitLabel = derivedHit.label
   const onBlockLabel = listedAdvantage(move.onBlock)
-  const stunCells =
-    onHitLabel === '—'
-      ? []
-      : buildStunCells(
-          firstActiveIndex,
-          recovery.exact,
-          active.exact,
-          onHitLabel,
-          move.onBlock,
-        )
+  const stunCells = buildStunCells(
+    firstActiveIndex,
+    recovery.exact,
+    active.exact,
+    outcome === 'hit' ? onHitLabel : onBlockLabel,
+    outcome,
+  )
 
   return {
     startupListed: startup.listed,

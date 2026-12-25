@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
+import { physicalDirection } from '../engine/sides'
 import { chargeAvailable } from '../engine/charge'
 import { formatTimingDeltaChip } from '../engine/timingDelta'
 import type { GameDef, TrialDef } from '../engine/types'
@@ -23,8 +24,19 @@ export function LiveComboRail({
   cancelSlot?: ReactNode
 }) {
   const { snap } = useLiveHud()
+  const rail = useRef<HTMLOListElement>(null)
+  const current = snap?.trial.stepIndex ?? 0
+  useEffect(() => {
+    const track = rail.current
+    const card = track?.children[current] as HTMLElement | undefined
+    if (!track || !card) return
+    if (!current) track.scrollLeft = 0
+    else if (card.offsetLeft < track.scrollLeft || card.offsetLeft + card.offsetWidth > track.scrollLeft + track.clientWidth) {
+      track.scrollLeft = Math.max(0, card.offsetLeft - 24)
+    }
+  }, [current, trial?.id])
   return (
-    <ol className="steps" data-testid="step-list">
+    <ol ref={rail} className="steps" data-testid="step-list">
       {trial?.steps.map((st, i) => {
         const idx = snap?.trial.stepIndex ?? 0
         const failed = snap?.trial.status === 'fail' && i === idx
@@ -37,8 +49,9 @@ export function LiveComboRail({
             className={`${state}${failed ? ' drop' : ''}${snap?.trial.coach?.kind === 'electric' && i === idx - 1 ? ' just' : ''}`}
             data-testid={`step-${i}`}
           >
-            <b>{stealth ? `Step ${i + 1}` : st.name}</b>
-            {stealth ? <span>Input {i + 1}</span> : <NotationChips game={game} notation={st.notation} leverless={leverless} />}
+            <span className="step-index" aria-hidden="true">{state === 'done' ? '✓' : String(i + 1).padStart(2, '0')}</span>
+            <b title={stealth ? undefined : st.name}>{stealth ? `Step ${i + 1}` : st.name}</b>
+            {stealth ? <span>Input {i + 1}</span> : <NotationChips game={game} notation={st.notation} leverless={leverless} side={snap?.side} />}
             {failed && delta && (
               <em
                 className={`delta-chip ${delta.kind}`}
@@ -58,15 +71,14 @@ export function LiveComboRail({
   )
 }
 
-export function LiveCoach({ stealth, enabled }: { stealth: boolean; enabled: boolean }) {
+export function LiveCoach({ stealth, enabled, trial }: { stealth: boolean; enabled: boolean; trial: TrialDef | null }) {
   const { snap } = useLiveHud()
-  if (!enabled) return null
+  if (!enabled || !trial) return null
+  const cue = stealth ? 'Perform the listed sequence.' : trial.summary || 'Start with the highlighted input.'
+  const message = snap?.trial.coach?.text ?? cue
   return (
-    <div className={`coach ${snap?.trial.coach?.kind ?? 'info'}`} data-testid="coaching">
-      {snap?.trial.coach?.text ??
-        (stealth
-          ? 'Perform the listed sequence. Timing is measured in frames.'
-          : 'Trial is armed. Hit the first step — cancel windows are live.')}
+    <div className={`coach ${snap?.trial.coach?.kind ?? 'info'}`} data-testid="coaching" role="status" title={message}>
+      {message}
     </div>
   )
 }
@@ -74,6 +86,7 @@ export function LiveCoach({ stealth, enabled }: { stealth: boolean; enabled: boo
 export function LiveStatus({
   trial,
   e2e,
+  retryKey,
   onRetry,
   onClear,
   onSloppy,
@@ -81,6 +94,7 @@ export function LiveStatus({
 }: {
   trial: TrialDef | null
   e2e: boolean
+  retryKey: string
   onRetry: () => void
   onClear: () => void
   onSloppy: () => void
@@ -91,11 +105,10 @@ export function LiveStatus({
     <div className="status-line">
       <span data-testid="trial-status">{snap?.trial.status ?? 'idle'}</span>
       <span data-testid="current-step">
-        Step {(snap?.trial.stepIndex ?? 0) + (snap?.trial.status === 'success' ? 0 : 1)} /{' '}
-        {trial?.steps.length ?? 0}
+        {trial ? `Step ${Math.min(trial.steps.length, (snap?.trial.stepIndex ?? 0) + (snap?.trial.status === 'success' ? 0 : 1))} / ${trial.steps.length}` : 'No steps'}
       </span>
       <button type="button" data-testid="retry-trial" onClick={onRetry}>
-        Retry
+        Retry <kbd className="hotkey-badge">{retryKey}</kbd>
       </button>
       {e2e && (
         <>
@@ -120,6 +133,7 @@ export function LiveController({
   layout = 'leverless',
   scale = 'm',
   opacity = 85,
+  showMacros,
   binds,
 }: {
   game: GameDef
@@ -130,19 +144,21 @@ export function LiveController({
   layout?: import('../storage/visualizer').VisualizerLayout
   scale?: import('../storage/visualizer').VisualizerScale
   opacity?: number
+  showMacros?: boolean
   binds?: import('../input/presets').KeyboardBinds
 }) {
   const { snap } = useLiveHud()
   if (!snap) return null
   return (
     <ControllerViz
-      dir={snap.dir}
+      dir={physicalDirection(snap.dir, snap.side)}
       held={snap.held}
       game={game}
       stealth={stealth}
       layout={layout}
       scale={scale}
       opacity={opacity}
+      showMacros={showMacros}
       binds={binds}
     />
   )
@@ -166,58 +182,24 @@ export function LiveHealthBars({
   stealth,
   gameLabel,
   stanceLabel,
-  streak,
+  playerName,
+  stepCount,
   timerLabel,
   timerPaused,
 }: {
   stealth: boolean
   gameLabel?: string
   stanceLabel?: string
-  streak?: number
+  playerName: string
+  stepCount: number
   timerLabel?: string
   timerPaused?: boolean
 }) {
   const { snap } = useLiveHud()
-  const [health, setHealth] = useState(100)
-  const [trail, setTrail] = useState(100)
-  const lastStep = useRef(0)
-  const lastStatus = useRef('idle')
-  const trailHold = useRef(0)
-
-  useEffect(() => {
-    if (!snap) return
-    if (snap.trial.status === 'running' && lastStatus.current !== 'running') {
-      setHealth(100)
-      setTrail(100)
-    }
-    if (snap.trial.stepIndex > lastStep.current && snap.trial.lastSuccessFrame !== null) {
-      if (snap.hitFlash !== 'block') {
-        setHealth((h) => Math.max(0, h - 8))
-        trailHold.current = 18
-      }
-    }
-    lastStep.current = snap.trial.stepIndex
-    lastStatus.current = snap.trial.status
-  }, [snap])
-
-  useEffect(() => {
-    if (trail <= health) {
-      setTrail(health)
-      return
-    }
-    const id = window.setTimeout(() => {
-      if (trailHold.current > 0) {
-        trailHold.current -= 1
-        return
-      }
-      setTrail((t) => Math.max(health, t - 100 / 18))
-    }, 1000 / 60)
-    return () => window.clearTimeout(id)
-  }, [trail, health])
-
   const p1 = snap?.side === 'p2' ? 'P2' : 'P1'
-  const hits = Math.max(0, snap?.trial.stepIndex ?? 0)
-  const damage = Math.round((100 - health) * 24.5)
+  const completed = Math.min(stepCount, snap?.trial.stepIndex ?? 0)
+  const remaining = stepCount ? 100 * (1 - completed / stepCount) : 100
+  const infinity = timerLabel === '∞' && !stealth
   return (
     <div className="hud-chamfer hud-chamfer--cyan hud-health" data-testid="hud-health">
       <div className="hud-chamfer-inner hud-health-inner hud-skew-row">
@@ -230,41 +212,40 @@ export function LiveHealthBars({
         />
       )}
       <div className="health-side p1">
-        <span>{stealth ? 'A' : `${p1} // KICKBOXER OC`}</span>
+        <span>{stealth ? 'A' : `${p1}  /  ${playerName}`}</span>
         <div className="health-meta">
           <b>{stealth ? 'FORM' : `${gameLabel ?? 'SF6'} · ${stanceLabel ?? 'FOOTSIES'}`}</b>
-          <b>STREAK {String(streak ?? 0).padStart(2, '0')}</b>
         </div>
         <div className="health-track hud-skew">
           <i className="health-fill full hud-unskew" />
           <span className="health-segs" aria-hidden="true">
-            <i /><i /><i /><i /><i />
+            <i /><i /><i /><i />
           </span>
         </div>
       </div>
       <div className={`health-timer${timerPaused ? ' paused' : ''}`}>
-        {!stealth && (
+        {infinity && (
           <img
             className="hud-timer-hex hud-decorative-asset"
             data-testid="hud-timer-hex"
             src={hudAssetUrl(HUD_ASSET_FILES.timerHex)}
-            alt=""
+            alt="∞"
           />
         )}
-        <span className="hud-mono">{stealth ? '99' : timerLabel ?? '∞'}</span>
+        {!infinity && <span className="hud-mono">{stealth ? '99' : timerLabel}</span>}
       </div>
       <div className="health-side dummy">
-        <span>{stealth ? 'Target' : 'P2 // HEAVY BAG'}</span>
+        <span>{stealth ? 'Target' : `${p1 === 'P1' ? 'P2' : 'P1'}  /  Heavy bag`}</span>
         <div className="health-meta">
           <b>
-            {hits} HITS · {damage.toLocaleString()} DMG
+            {stepCount ? `${completed} / ${stepCount} ${stealth ? 'EVENTS' : 'STEPS'}` : 'FREE'}
           </b>
         </div>
         <div className="health-track hud-skew">
-          <i className="health-trail hud-gauge-trail" style={{ width: `${trail}%` }} />
-          <i className="health-fill" style={{ width: `${health}%` }} />
+          <i className="health-trail hud-gauge-trail" style={{ width: `${remaining}%` }} />
+          <i className="health-fill" style={{ width: `${remaining}%` }} />
           <span className="health-segs" aria-hidden="true">
-            <i /><i /><i /><i /><i />
+            <i /><i /><i /><i />
           </span>
         </div>
       </div>
@@ -299,9 +280,10 @@ export function LiveChargeCancel({
   const cancelPct =
     snap.cancelElapsed === null ? 0 : Math.min(100, (snap.cancelElapsed / Math.max(1, snap.cancelMax)) * 100)
   return (
-    <div className="charge-micro charge-micro-inline" data-testid="charge-micro">
+    <div className={`charge-micro charge-micro-inline${chargeNeed ? ' has-charge' : ''}`} data-testid="charge-micro">
+      {chargeNeed && <>
       <label>
-        {stealth ? 'Hold' : chargeNeed?.dir === 'down' ? 'Charge ↓' : 'Charge ←'}
+        {stealth ? 'Hold' : chargeNeed?.dir === 'down' ? 'Charge ↓' : snap.side === 'p2' ? 'Charge →' : 'Charge ←'}
         <b data-testid="charge-frames">
           {live}/{need}f
         </b>
@@ -309,10 +291,11 @@ export function LiveChargeCancel({
       <div className="bar" data-testid="charge-bar">
         <i style={{ width: `${pct}%` }} className={live >= need ? 'ready' : ''} />
       </div>
+      </>}
       {showCancel && (
         <>
           <label>
-            {stealth ? 'Window' : '[★★] Cancel'}
+            {stealth ? 'Window' : 'Cancel'}
             <b>{snap.cancelElapsed === null ? '—' : `${snap.cancelElapsed}f / ${snap.cancelMax}f`}</b>
           </label>
           <div className="bar window" data-testid="cancel-bar">
@@ -322,7 +305,7 @@ export function LiveChargeCancel({
               data-testid="cancel-needle"
               style={{ left: `${cancelPct}%` }}
             />
-            <em className="cancel-hz">60 Hz</em>
+
           </div>
         </>
       )}
@@ -335,7 +318,7 @@ export function LiveProLab(props: Omit<Parameters<typeof ProLabBar>[0], 'hitFlas
   return (
     <ProLabBar
       {...props}
-      hitFlash={snap?.hitFlash ?? null}
+      hitFlash={snap?.trial.stepIndex ? snap.hitFlash : null}
       timingDeltaLabel={snap?.timingDelta ? formatTimingDeltaChip(snap.timingDelta) : snap?.timingDeltaLabel ?? null}
     />
   )

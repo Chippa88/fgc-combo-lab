@@ -183,7 +183,24 @@ export function drawHeavyBag(
   } else if (pivot.mode === 'center') {
     ctx.rotate((juggleRotationDeg(vy) * Math.PI) / 180)
   }
-  ctx.drawImage(image, -anchor.x, -anchor.y, sprite.width, sprite.height)
+  if (state === 'idle') {
+    // The atlas has a detached link at x=156 and a clipped chain above y=50.
+    // Sample just the leather and brass ring, then attach a short chain at the ring.
+    ctx.translate(-anchor.x, -anchor.y)
+    ctx.drawImage(image, 0, 50, 148, 268, 0, 50, 148, 268)
+    for (let i = 0; i < 4; i++) {
+      ctx.beginPath()
+      ctx.ellipse(113, 54 - i * 12, i % 2 ? 3 : 6, 8, 0, 0, 2 * Math.PI)
+      ctx.lineWidth = 5
+      ctx.strokeStyle = '#15181f'
+      ctx.stroke()
+      ctx.lineWidth = 2.5
+      ctx.strokeStyle = i % 2 ? '#aeb9c3' : '#77838e'
+      ctx.stroke()
+    }
+  } else {
+    ctx.drawImage(image, -anchor.x, -anchor.y, sprite.width, sprite.height)
+  }
   ctx.restore()
 }
 

@@ -10,6 +10,12 @@ describe('FGC notation chips', () => {
     expect(chips.at(-1)).toMatchObject({ kind: 'btn', id: 'MK', short: 'MK' })
   })
 
+  it('keeps charge duration separate from forward inputs', () => {
+    const chips = parseNotationChips(getGame('sf6'), '[← 50f] → + P')
+    expect(chips[1]).toEqual({ kind: 'text', token: '50f' })
+    expect(chips.filter(c => c.kind === 'dir').map(c => c.dir)).toEqual([4, 6])
+  })
+
   it('keeps Tekken attack digits as buttons rather than directions', () => {
     const chips = parseNotationChips(getGame('tekken8'), '↓ + 2')
     expect(chips).toEqual(

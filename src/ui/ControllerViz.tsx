@@ -11,6 +11,7 @@ interface Props {
   layout?: VisualizerLayout
   scale?: VisualizerScale
   opacity?: number
+  showMacros?: boolean
   binds?: KeyboardBinds
 }
 
@@ -51,6 +52,7 @@ export function ControllerViz({
   layout = 'leverless',
   scale = 'm',
   opacity = 85,
+  showMacros = false,
   binds,
 }: Props) {
   const [touchDir, setTouchDir] = useState<Dir | null>(null)
@@ -164,7 +166,7 @@ export function ControllerViz({
                 </span>
               ))}
             </div>
-            {layout !== 'keyboard' && macros.length > 0 && (
+            {layout !== 'keyboard' && (layout !== 'leverless' || showMacros) && macros.length > 0 && (
               <div className="row macros">
                 {macros.slice(0, 4).map((b) => (
                   <span
