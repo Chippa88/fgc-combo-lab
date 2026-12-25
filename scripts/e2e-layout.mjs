@@ -72,6 +72,30 @@ try {
     const canvas = await box(page, '[data-testid="training-stage"]')
     assert(top.bottom <= canvas.top + 2, `${viewport.width}: top rail overlaps stage`)
     assert(canvas.bottom <= bottom.top + 2, `${viewport.width}: bottom rail overlaps stage`)
+    const health = await box(page, '[data-testid="hud-health"]')
+    assert(
+      health.width >= top.width * 0.9,
+      `${viewport.width}: top status strip width ${health.width} vs rail ${top.width}`,
+    )
+    const steps = await page.$('[data-testid="step-list"]')
+    const meter = await page.$('[data-testid="attack-strip"]')
+    if (steps && meter) {
+      const stepBox = await box(page, '[data-testid="step-list"]')
+      const meterBox = await box(page, '[data-testid="attack-strip"]')
+      assert(
+        stepBox.bottom <= meterBox.top + 2,
+        `${viewport.width}: step cards overlap frame meter (${stepBox.bottom} > ${meterBox.top})`,
+      )
+      const stepItems = await page.$$('[data-testid="step-list"] li')
+      for (const item of stepItems) {
+        const itemBox = await item.boundingBox()
+        assert(itemBox, `${viewport.width}: missing step card box`)
+        assert(
+          itemBox.y + itemBox.height <= meterBox.top + 2,
+          `${viewport.width}: combo step card overlaps frame meter`,
+        )
+      }
+    }
 
     await click(page, 'mode-movedex')
     await page.waitForSelector('.layout.dex-layout')
@@ -90,6 +114,52 @@ try {
     await click(page, 'nav-train')
     await page.waitForSelector('.layout.training-layout')
   }
+
+  await page.setViewport({ width: 1280, height: 720 })
+  await page.goto(`${BASE}${BASE.includes('?') ? '&' : '?'}e2e=1`, { waitUntil: 'networkidle0' })
+  await page.waitForSelector('[data-testid="e2e-clear"]')
+  await click(page, 'e2e-clear')
+  await page.waitForSelector('[data-testid="grade-badge"]')
+  const badge = await box(page, '[data-testid="grade-badge"]')
+  const chip = await box(page, '[data-testid="trial-name"]')
+  const routes = await box(page, '[data-testid="routes-drawer-toggle"]')
+  const clearSteps = await box(page, '[data-testid="step-list"]')
+  const clearMeter = await box(page, '[data-testid="attack-strip"]')
+  const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top
+  assert(!overlaps(badge, chip), 'JUST FRAME banner overlaps trial header pill')
+  assert(!overlaps(badge, routes), 'JUST FRAME banner overlaps Routes button')
+  assert(clearSteps.bottom <= clearMeter.top + 2, 'clear-state step cards overlap frame meter')
+  assert(badge.bottom <= clearMeter.top + 2, 'JUST FRAME banner overlaps frame meter')
+
+  await click(page, 'display-settings-open')
+  await page.waitForSelector('[data-testid="graphics-preset"]')
+  await click(page, 'graphics-lite')
+  await page.waitForFunction(() => {
+    const canvas = document.querySelector('[data-testid="training-stage-canvas"]')
+    return canvas && canvas.width <= 960 && canvas.height <= 540
+  })
+  const liteDpr = await page.$eval('[data-testid="training-stage-canvas"]', (el) => Number(el.dataset.stageDpr))
+  const liteCanvas = await page.$eval('[data-testid="training-stage-canvas"]', (el) => ({
+    w: el.width,
+    h: el.height,
+  }))
+  assert(liteCanvas.w <= 960 && liteCanvas.h <= 540, `Lite backing store ${liteCanvas.w}x${liteCanvas.h} exceeds 960x540`)
+  await click(page, 'graphics-enhanced')
+  await page.waitForFunction(() => {
+    const canvas = document.querySelector('[data-testid="training-stage-canvas"]')
+    return canvas && Number(canvas.dataset.stageDpr) >= 1
+  })
+  const enhancedDpr = await page.$eval('[data-testid="training-stage-canvas"]', (el) => Number(el.dataset.stageDpr))
+  assert(enhancedDpr >= liteDpr, `Enhanced DPR ${enhancedDpr} should be at least Lite DPR ${liteDpr}`)
+  await click(page, 'comfort-reduced-motion')
+  const reduceClass = await page.$eval('[data-testid="app-root"]', (el) => el.classList.contains('reduce-motion'))
+  assert(reduceClass, 'reduced motion class missing after toggle')
+  const stored = await page.evaluate(() => ({
+    graphics: localStorage.getItem('combo-lab-graphics-v1'),
+    comfort: localStorage.getItem('combo-lab-comfort-v1'),
+  }))
+  assert(stored.graphics?.includes('enhanced'), 'graphics preset was not persisted')
+  assert(stored.comfort?.includes('reducedMotion'), 'reduced motion was not persisted independently')
 
   await page.setViewport({ width: 1440, height: 900 })
   await page.goto(BASE, { waitUntil: 'networkidle0' })

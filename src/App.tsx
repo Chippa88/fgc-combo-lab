@@ -62,6 +62,14 @@ import {
   type VisualizerSettings,
 } from './storage/visualizer'
 import {
+  loadComfort,
+  loadGraphics,
+  saveComfort,
+  saveGraphics,
+  type ComfortSettings,
+  type GraphicsSettings,
+} from './storage/graphics'
+import {
   defaultGamepad,
   defaultKeyboard,
   type DirSlot,
@@ -206,6 +214,8 @@ export default function App() {
   })
   const [display, setDisplay] = useState<DisplaySettings>(() => loadDisplay())
   const [visualizer, setVisualizer] = useState<VisualizerSettings>(() => loadVisualizer())
+  const [graphics, setGraphics] = useState<GraphicsSettings>(() => loadGraphics())
+  const [comfort, setComfort] = useState<ComfortSettings>(() => loadComfort())
   const [routeDrawerOpen, setRouteDrawerOpen] = useState(false)
   const [audioMode, setAudioModeState] = useState<AudioMode>(() => getSfxEngineState().mode)
   const [displayOpen, setDisplayOpen] = useState(false)
@@ -374,6 +384,23 @@ export default function App() {
   useEffect(() => {
     saveVisualizer(visualizer)
   }, [visualizer])
+
+  useEffect(() => {
+    saveGraphics(graphics)
+  }, [graphics])
+
+  const comfortMuteRef = useRef(comfort.mute)
+  useEffect(() => {
+    saveComfort(comfort)
+    if (comfort.mute) {
+      setAudioMode('mute')
+      setAudioModeState('mute')
+    } else if (comfortMuteRef.current) {
+      setAudioMode('sfx')
+      setAudioModeState('sfx')
+    }
+    comfortMuteRef.current = comfort.mute
+  }, [comfort])
 
   useEffect(() => {
     saveMascotEnabled(mascotEnabled)
@@ -1151,7 +1178,7 @@ export default function App() {
 
   return (
     <div
-      className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''} ${isTrainMode(settings.mode) ? 'has-train-subnav' : ''}`}
+      className={`app ${stealth ? 'is-stealth' : ''} ${trainingLive ? 'training-lock' : ''} ${isTrainMode(settings.mode) ? 'has-train-subnav' : ''} ${comfort.reducedMotion ? 'reduce-motion' : ''}`}
       data-testid="app-root"
       data-game={settings.gameId}
       style={{ ['--game-accent' as string]: stealth ? '#6a6a6a' : gameAccent(settings.gameId) }}
@@ -1274,9 +1301,13 @@ export default function App() {
             settings={display}
             stealth={stealth}
             mascotEnabled={mascotEnabled}
+            graphics={graphics}
+            comfort={comfort}
             onToggleOpen={() => setDisplayOpen((open) => !open)}
             onChange={setDisplay}
             onMascotChange={setMascotEnabled}
+            onGraphicsChange={setGraphics}
+            onComfortChange={setComfort}
           />
           <button
             type="button"
@@ -1648,6 +1679,8 @@ export default function App() {
             moves={characterMoves}
             trial={activeTrial}
             fallbackMove={hudMove}
+            graphicsPreset={graphics.preset}
+            reducedMotion={comfort.reducedMotion}
           />
           <div className="practice-trial-chip" data-testid="trial-name">
             {stealth ? 'SCRIPT' : 'TRIAL'} {String((activeTrial?.steps.length ? 1 : 0)).padStart(2, '0')} / {String(activeTrial?.steps.length ?? 0).padStart(2, '0')}
@@ -1679,7 +1712,6 @@ export default function App() {
           {settings.mode === 'rehearsal' && (
             <RehearsalTracker stats={rehearsalStats} stealth={stealth} />
           )}
-          <GradeBadge grade={lastGrade} stealth={stealth} hitspark={display.hitspark} />
           {activeTrial?.trackKind === 'legendary' && (
             <LegendaryMeta trial={activeTrial} stealth={stealth} />
           )}
@@ -1726,7 +1758,11 @@ export default function App() {
               {stats.attempts > 0 ? ` · ${masteryRateLabel}` : ''}
               {ewgfPct !== null ? ` · ${ewgfPct}%` : ''}
             </p>
-            <LiveCoach stealth={stealth} enabled={display.coaching} />
+            {lastGrade ? (
+              <GradeBadge grade={lastGrade} stealth={stealth} hitspark={display.hitspark} />
+            ) : (
+              <LiveCoach stealth={stealth} enabled={display.coaching} />
+            )}
             <LiveComboRail
               trial={activeTrial}
               game={game}

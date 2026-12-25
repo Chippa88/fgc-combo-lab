@@ -20,6 +20,7 @@ import {
 } from '../stage/r1Pack'
 import { copyStageScalars, createStageClock, type StageClock } from './stageClock'
 import { createStageRafLoop } from './stageRaf'
+import { stageRasterForPreset, type GraphicsPreset } from '../storage/graphics'
 
 interface Props {
   enabled: boolean
@@ -29,6 +30,8 @@ interface Props {
   moves: MoveData[]
   trial: TrialDef | null
   fallbackMove: MoveData | null
+  graphicsPreset?: GraphicsPreset
+  reducedMotion?: boolean
 }
 
 interface StageView {
@@ -38,6 +41,8 @@ interface StageView {
   trial: TrialDef | null
   fallbackMove: MoveData | null
   stealth: boolean
+  graphicsPreset: GraphicsPreset
+  reducedMotion: boolean
 }
 
 interface R1Art {
@@ -45,8 +50,6 @@ interface R1Art {
   fighter: Partial<Record<R1FighterPose, HTMLImageElement>>
   partner: Partial<Record<R1PartnerState, HTMLImageElement>>
 }
-
-const STAGE_DPR_CAP = 1.5
 
 function loadImage(src: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
@@ -96,11 +99,31 @@ export function TrainingStageCanvas({
   moves,
   trial,
   fallbackMove,
+  graphicsPreset = 'standard',
+  reducedMotion = false,
 }: Props) {
   const wrapRef = useRef<HTMLDivElement | null>(null)
   const canvasRef = useRef<HTMLCanvasElement | null>(null)
-  const viewRef = useRef<StageView>({ gameId, accent: _accent, moves, trial, fallbackMove, stealth })
-  viewRef.current = { gameId, accent: _accent, moves, trial, fallbackMove, stealth }
+  const viewRef = useRef<StageView>({
+    gameId,
+    accent: _accent,
+    moves,
+    trial,
+    fallbackMove,
+    stealth,
+    graphicsPreset,
+    reducedMotion,
+  })
+  viewRef.current = {
+    gameId,
+    accent: _accent,
+    moves,
+    trial,
+    fallbackMove,
+    stealth,
+    graphicsPreset,
+    reducedMotion,
+  }
 
   const clockRef = useRef<StageClock>(createStageClock())
   const lastStepRef = useRef(0)
@@ -196,14 +219,13 @@ export function TrainingStageCanvas({
       const live = getLiveHud()
       const snap = live.snap
       const view = viewRef.current
-      const dpr = Math.min(STAGE_DPR_CAP, window.devicePixelRatio || 1)
       const cssW = wrap.clientWidth || 640
       const cssH = wrap.clientHeight || 220
-      const backingW = Math.floor(cssW * dpr)
-      const backingH = Math.floor(cssH * dpr)
-      if (canvas.width !== backingW || canvas.height !== backingH) {
-        canvas.width = backingW
-        canvas.height = backingH
+      const raster = stageRasterForPreset(view.graphicsPreset, cssW, cssH, window.devicePixelRatio || 1)
+      const dpr = raster.drawScale
+      if (canvas.width !== raster.backingW || canvas.height !== raster.backingH) {
+        canvas.width = raster.backingW
+        canvas.height = raster.backingH
         canvas.style.width = `${cssW}px`
         canvas.style.height = `${cssH}px`
         plateCache.current = null
@@ -285,6 +307,8 @@ export function TrainingStageCanvas({
           wrap.clientWidth,
           wrap.clientHeight,
           artRef.current.plate ? 1 : 0,
+          viewRef.current.graphicsPreset,
+          viewRef.current.reducedMotion ? 1 : 0,
         ].join(':')
         if (lastDrawKey.current === key) return true
         lastDrawKey.current = key
@@ -306,7 +330,7 @@ export function TrainingStageCanvas({
       loop.stop()
       window.removeEventListener('resize', onResize)
     }
-  }, [enabled, stealth])
+  }, [enabled, stealth, graphicsPreset, reducedMotion])
 
   useLayoutEffect(() => {
     const wrap = wrapRef.current

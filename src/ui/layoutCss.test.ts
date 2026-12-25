@@ -61,7 +61,7 @@ describe('desktop training grid', () => {
     const training = lastMatching('.layout.training-layout')
     expect(training, 'missing .layout.training-layout rule').toBeTruthy()
     const practice = readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), './practiceHud.css'), 'utf8')
-    expect(practice).toMatch(/grid-template-rows:\s*64px\s+minmax\(0,\s*1fr\)\s+minmax\(228px,\s*34%\)/)
+    expect(practice).toMatch(/grid-template-rows:\s*64px\s+minmax\(0,\s*1fr\)\s+minmax\(316px,\s*46%\)/)
     expect(practice).toMatch(/grid-template-columns:\s*minmax\(0,\s*1fr\)/)
   })
 

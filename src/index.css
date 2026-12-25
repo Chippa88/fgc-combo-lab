@@ -1150,6 +1150,11 @@ html, body, #root { max-width: 100%; overflow-x: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .grade-badge.hitspark, .grade-badge.sweep, .steps li.just, .steps li.drop, .electric-burst { animation: none; }
 }
+.app.reduce-motion .grade-badge.hitspark,
+.app.reduce-motion .grade-badge.sweep,
+.app.reduce-motion .steps li.just,
+.app.reduce-motion .steps li.drop,
+.app.reduce-motion .electric-burst { animation: none; }
 .app.is-stealth .grade-badge.hitspark,
 .app.is-stealth .grade-badge.sweep,
 .app.is-stealth .steps li.just,

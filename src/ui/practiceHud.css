@@ -47,7 +47,7 @@
 
 .practice-shell {
   display: grid;
-  grid-template-rows: 64px minmax(0, 1fr) minmax(228px, 34%);
+  grid-template-rows: 64px minmax(0, 1fr) minmax(316px, 46%);
   height: 100%;
   min-height: 0;
   background: #080f1c;
@@ -62,12 +62,14 @@
 }
 
 .practice-top-rail {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center;
-  gap: 12px;
-  padding: 8px 16px 6px;
+  display: block;
+  padding: 6px 12px 4px;
   border-bottom: 1px solid rgba(45, 212, 191, 0.28);
+}
+
+.practice-top-rail .hud-health {
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .practice-top-rail .rail-side {
@@ -156,8 +158,8 @@
 
 .practice-bottom-rail {
   display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
-  gap: 4px;
+  grid-template-rows: minmax(156px, 1fr) auto;
+  gap: 6px;
   padding: 6px 10px 8px;
   border-top: 1px solid rgba(244, 114, 182, 0.28);
   min-height: 0;
@@ -165,7 +167,11 @@
 }
 
 .practice-meter-row .frame-data-bar {
-  padding: 4px 8px;
+  padding: 3px 8px;
+}
+
+.practice-meter-row .meter-cell {
+  height: 10px;
 }
 
 .practice-meter-row .frame-data-cells b,
@@ -173,10 +179,54 @@
   font-size: 11px;
 }
 
+.practice-command-dock h2 {
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.practice-command-dock .coach {
+  margin: 2px 0 4px;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.practice-command-dock .status-line {
+  margin: 0;
+}
+
 .practice-command-dock .steps {
   display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   gap: 6px;
-  overflow: auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+  min-height: 84px;
+}
+
+.practice-command-dock .steps li {
+  flex: 1 1 140px;
+  min-width: 120px;
+  min-height: 80px;
+  padding: 6px 8px;
+  overflow: visible;
+}
+
+.practice-command-dock .grade-badge {
+  margin: 4px 0 0;
+  padding: 4px 8px;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.practice-command-dock .grade-badge span {
+  font-size: 11px;
+}
+
+.practice-command-dock .pro-lab,
+.practice-command-dock .summary {
+  display: none;
 }
 
 .practice-command-dock .status-line {
@@ -198,7 +248,7 @@
 .practice-history-dock {
   min-width: 0;
   min-height: 0;
-  overflow: auto;
+  overflow: hidden;
   background: rgba(10, 16, 28, 0.92);
   border: 1px solid rgba(148, 163, 184, 0.18);
   padding: 6px 8px;
@@ -233,18 +283,19 @@
 .practice-command-dock h2 {
   margin: 0;
   font-family: var(--display);
-  font-size: 28px;
+  font-size: 22px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
-.practice-command-dock .coach {
-  margin: 2px 0 6px;
-  font-size: 16px;
-}
-
 .practice-meter-row {
   min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.practice-meter-row .frame-data-bar {
+  position: relative;
 }
 
 .practice-routes-toggle {
@@ -260,7 +311,7 @@
   transform-origin: left center;
 }
 
-@media (max-height: 800px) {
+@media (max-height: 960px) {
   .practice-meter-row .frame-data-cells,
   .practice-meter-row .charge-micro,
   .practice-history-dock {
@@ -269,6 +320,24 @@
 
   .practice-bottom-main {
     grid-template-columns: minmax(200px, 260px) minmax(0, 1fr);
+  }
+
+  .practice-command-dock h2 {
+    font-size: 22px;
+  }
+
+  .practice-command-dock .steps {
+    min-height: 72px;
+  }
+
+  .practice-command-dock .steps li {
+    min-height: 68px;
+  }
+}
+
+@media (min-width: 901px) and (min-height: 961px) {
+  .practice-shell {
+    grid-template-rows: 72px minmax(0, 1fr) minmax(360px, 40%);
   }
 }
 
