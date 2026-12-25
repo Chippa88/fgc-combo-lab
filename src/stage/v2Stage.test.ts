@@ -22,6 +22,7 @@ import { assembleOcRig, createHairSpring, OC_ALL_PART_IDS, OC_ATLAS, OC_PART_IDS
 import { selectOcSwaps } from './ocSwap'
 import { sampleFighterPose } from '../ui/fighterRig'
 import { stageAssetUrls } from './assetCatalog'
+import { trainingRoomCoverRect } from './stageArt'
 import { cutInBanner, cutInDuration, cutInLevelForLabel, cutInLevelForSpec, cutInStageAt } from './superCutIn'
 import { eventSprite, hitSpriteForProfile } from './vfxSprites'
 import { getVisualProfile } from './moveVisualMapper'
@@ -73,6 +74,16 @@ describe('P2 heavy-bag mascot frame truth', () => {
     expect(dummyContactY(300, 40, 200, 'high')).toBeCloseTo(300 - 40 - 200 * 0.76, 5)
     expect(mascotHorizontalReach('knockdown', 318)).toBeGreaterThan(mascotHorizontalReach('idle', 318))
     expect(mascotHorizontalReach('juggle', 270)).toBeGreaterThan(120)
+  })
+
+  it('covers the stage with a bottom-center training-room crop and no top gap', () => {
+    const wide = trainingRoomCoverRect(2100, 900, 1000, 400)
+    expect(wide.dy + wide.dh).toBeCloseTo(400, 5)
+    expect(wide.dy).toBeLessThanOrEqual(0)
+    expect(wide.dx).toBeLessThanOrEqual(0)
+    const tall = trainingRoomCoverRect(2100, 900, 374, 420)
+    expect(tall.dy + tall.dh).toBeCloseTo(420, 5)
+    expect(tall.dy).toBeLessThanOrEqual(0)
   })
 
   it('selects idle, hit, block, juggle, knockdown, perfect, and whiff states', () => {

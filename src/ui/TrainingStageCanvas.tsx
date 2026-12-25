@@ -498,7 +498,9 @@ export function TrainingStageCanvas({
         : Math.max(2.15, Math.min(3.05, H / 188))
       const scale = Math.min(rawScale, Math.max(1.15, (groundY - 10) / 86))
       const fitHeight = Math.max(72, groundY - topReserve - 6)
-      let spriteScale = Math.max(0.42, Math.min(scale, fitHeight / 168, (groundY - 12) / 168))
+      const narrow = W < 560
+      const cameraScale = narrow ? 0.76 : 1
+      let spriteScale = Math.max(0.42, Math.min(scale, fitHeight / 168, (groundY - 12) / 168) * cameraScale)
       const pairWidth = dummyRenderedHeight(spriteScale) * (212 / 329 + 175 / 318) + 18
       if (pairWidth > W - 10) {
         spriteScale = Math.max(0.42, spriteScale * ((W - 10) / pairWidth))
@@ -506,14 +508,13 @@ export function TrainingStageCanvas({
       const dummyScale = mascotScaleMatchingP1(spriteScale)
       const dummyHeight = dummyRenderedHeight(spriteScale)
       const halfBody = Math.max(56, dummyHeight * 0.38)
-      const narrow = W < 560
       const p1Half = dummyHeight * (212 / 329) * 0.52
       const p2Half = dummyHeight * (175 / 318) * 0.52
       const p1Home = narrow
-        ? p1Half + 6
+        ? Math.max(p1Half + 28, W * 0.28)
         : Math.max(W * 0.34, leftReserve + halfBody)
       const p2Home = narrow
-        ? W - p2Half - 6
+        ? Math.min(W - p2Half - 16, W * 0.74)
         : Math.min(W * 0.68, W - halfBody - 10)
       const attackerX = side === 'p2' ? p2Home : p1Home
       const dummyX = side === 'p2' ? p1Home : p2Home
@@ -554,8 +555,8 @@ export function TrainingStageCanvas({
         reducedMotion: reduced,
       })
 
-      drawDropShadow(ctx, attackerX + juice.offsetX, groundY, juice.lift, scale)
-      drawDropShadow(ctx, dummyDrawX, groundY, dummyLift, dummyScale)
+      drawDropShadow(ctx, attackerX + juice.offsetX, groundY, juice.lift, spriteScale * 1.15)
+      drawDropShadow(ctx, dummyDrawX, groundY, dummyLift, dummyScale * 1.2)
 
       const drawActor = (
         x: number,

@@ -12,6 +12,7 @@ interface Props {
   onToggleOpen: () => void
   onChange: (next: DisplaySettings) => void
   onMascotChange: (enabled: boolean) => void
+  onOpenConfig?: () => void
 }
 
 export function DisplaySettingsPanel({
@@ -22,6 +23,7 @@ export function DisplaySettingsPanel({
   onToggleOpen,
   onChange,
   onMascotChange,
+  onOpenConfig,
 }: Props) {
   return (
     <div className="display-wrap">
@@ -99,6 +101,16 @@ export function DisplaySettingsPanel({
               {stealth ? 'No portrait' : 'Stealth Mode'}
             </button>
           </div>
+          {onOpenConfig && (
+            <button
+              type="button"
+              data-testid="display-open-config"
+              onClick={onOpenConfig}
+              style={{ marginTop: 8 }}
+            >
+              {stealth ? 'Input map' : 'Controller & Input Map'}
+            </button>
+          )}
           <div className="seg" style={{ marginTop: 8 }}>
             <button
               type="button"

@@ -1,6 +1,6 @@
 import puppeteer from 'puppeteer-core'
 
-const BASE = process.env.E2E_URL ?? 'http://127.0.0.1:5173/?e2e=1'
+const BASE = process.env.E2E_URL ?? 'http://127.0.0.1:5173/?debug=1'
 const chrome = process.env.CHROME_PATH ?? '/usr/bin/google-chrome-stable'
 
 function assert(cond, message) {

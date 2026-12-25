@@ -33,23 +33,33 @@ export interface LoadedArt {
   cutin3: HTMLImageElement | null
 }
 
-export const TRAINING_ROOM_FLOOR = 0.66
+export function trainingRoomCoverRect(
+  imageWidth: number,
+  imageHeight: number,
+  width: number,
+  height: number,
+): { dx: number; dy: number; dw: number; dh: number } {
+  const scale = Math.max(width / imageWidth, height / imageHeight)
+  const dw = imageWidth * scale
+  const dh = imageHeight * scale
+  return {
+    dx: (width - dw) / 2,
+    dy: height - dh,
+    dw,
+    dh,
+  }
+}
 
 export function drawTrainingRoom(
   ctx: CanvasRenderingContext2D,
   image: HTMLImageElement | null,
   width: number,
   height: number,
-  groundY: number,
+  _groundY: number,
 ) {
   if (!image) return
-  const scale = Math.max(width / image.width, height / image.height)
-  const dw = image.width * scale
-  const dh = image.height * scale
-  const floorInImage = dh * TRAINING_ROOM_FLOOR
-  const dx = (width - dw) / 2
-  const dy = groundY - floorInImage
-  ctx.drawImage(image, dx, dy, dw, dh)
+  const rect = trainingRoomCoverRect(image.width, image.height, width, height)
+  ctx.drawImage(image, rect.dx, rect.dy, rect.dw, rect.dh)
 }
 
 export function drawOcRig(

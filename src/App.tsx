@@ -43,6 +43,7 @@ import { modeAfterCharacterSwitch, modeAfterGameSwitch } from './engine/modePres
 import { shouldShowE2eControls } from './engine/e2eFlag'
 import { startFixedLoop, TrainerEngine } from './engine/trainer'
 import { gameAccent } from './data/gameAccent'
+import { difficultyTierLabel, formatCharacterDisplayName } from './data/characterName'
 import { type CharacterDef, type GameId, type LegendaryTier, type TrialDef } from './engine/types'
 import type { MoveDexEntry } from './data/movedex'
 import { GamepadState, mergeInputs } from './input/gamepad'
@@ -200,7 +201,17 @@ export default function App() {
     const loaded = loadSettings()
     return { ...loaded, preset: loadPreset(loaded.gameId, loaded.preset) }
   })
-  const [display, setDisplay] = useState<DisplaySettings>(() => loadDisplay())
+  const [display, setDisplay] = useState<DisplaySettings>(() => {
+    const loaded = loadDisplay()
+    if (
+      typeof window !== 'undefined' &&
+      !window.localStorage.getItem('combo-lab-display-v3') &&
+      window.matchMedia('(pointer: coarse)').matches
+    ) {
+      return { ...loaded, controller: true }
+    }
+    return loaded
+  })
   const [audioMode, setAudioModeState] = useState<AudioMode>(() => getSfxEngineState().mode)
   const [displayOpen, setDisplayOpen] = useState(false)
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress())
@@ -263,7 +274,7 @@ export default function App() {
   const character =
     roster.find((c) => c.id === settings.characterId) ??
     roster[0] ??
-    tuned[0] ?? { id: '', name: '', trials: [] }
+    (tuned[0] ? { ...tuned[0], name: formatCharacterDisplayName(tuned[0].name) } : { id: '', name: '', trials: [] })
   const lab = useMemo(() => motionLabTrials(settings.gameId), [settings.gameId])
   const characterMoves = movesById[character?.id ?? ''] ?? []
   const gameTrackMoves = useMemo(() => {
@@ -491,7 +502,7 @@ export default function App() {
     setActiveMove(null)
     loadRoster(settings.gameId).then((file) => {
       if (cancelled || !file) return
-      setRemoteRoster(file.characters.map((c) => ({ id: c.id, name: c.name })))
+      setRemoteRoster(file.characters.map((c) => ({ id: c.id, name: formatCharacterDisplayName(c.name) })))
       setMoveSource(file.source)
       setSettings((s) => {
         if (file.characters.some((c) => c.id === s.characterId)) return s
@@ -1181,6 +1192,7 @@ export default function App() {
           </div>
         </div>
         <div className="tools top-right">
+          <div className="account-cluster">
           <div className="account-menu desk-only">
             <button
               type="button"
@@ -1216,6 +1228,7 @@ export default function App() {
               Coach
             </button>
           )}
+          </div>
           <div className="quick-pills" data-testid="quick-pills">
             <button
               type="button"
@@ -1229,7 +1242,13 @@ export default function App() {
               }}
             >
               {audioModeLabel(stealth ? 'mute' : audioMode, stealth)}
+              {!stealth && <kbd className="hotkey-badge">M</kbd>}
             </button>
+            {!stealth && (
+              <span className="quick-pill bgm-ready" data-testid="bgm-ready-pill" title="BGM tracks stay ready once picked">
+                BGM
+              </span>
+            )}
             <button
               type="button"
               className={`quick-pill${display.cutInMode === 'full' ? ' on' : ''}`}
@@ -1260,6 +1279,7 @@ export default function App() {
             onToggleOpen={() => setDisplayOpen((open) => !open)}
             onChange={setDisplay}
             onMascotChange={setMascotEnabled}
+            onOpenConfig={() => setConfigOpen(true)}
           />
           <button
             type="button"
@@ -1268,17 +1288,17 @@ export default function App() {
             onClick={() => setSettings((s) => ({ ...s, stealth: !s.stealth }))}
           >
             {stealth ? 'Studio view' : 'Stealth'}
+            {!stealth && <kbd className="hotkey-badge">F2</kbd>}
           </button>
-          {display.inputConfig && (
-            <button
-              type="button"
-              data-testid="settings-open"
-              className={configOpen ? 'on' : ''}
-              onClick={() => setConfigOpen((open) => !open)}
-            >
-              {stealth ? 'Map' : 'Controls'}
-            </button>
-          )}
+          <button
+            type="button"
+            data-testid="settings-open"
+            className={display.controller ? 'on' : ''}
+            aria-pressed={display.controller}
+            onClick={() => setDisplay((d) => ({ ...d, controller: !d.controller }))}
+          >
+            {stealth ? 'Pad' : 'Controls'}
+          </button>
         </div>
       </header>
 
@@ -1420,7 +1440,7 @@ export default function App() {
               {stealth ? 'Pick' : `${game.shortName} › ${character.name}`}
             </b>
             <button type="button" data-testid="quick-jump" onClick={() => setPaletteOpen(true)}>
-              /
+              Jump
             </button>
           </div>
           {(settings.mode === 'trials' || settings.mode === 'moves') && (
@@ -1611,7 +1631,7 @@ export default function App() {
             </>
           )}
           {(settings.mode !== 'boss' || (rush && !rush.finished)) && (
-          <div className="training-viewport-shell" data-testid="training-viewport">
+          <div className={`training-viewport-shell${display.controller ? ' pad-open' : ''}`} data-testid="training-viewport">
           <TrainingStageCanvas
             enabled={display.trainingStage}
             stealth={stealth}
@@ -1661,6 +1681,11 @@ export default function App() {
                       }`}
                 </p>
                 <h1 data-testid="trial-name">{activeTrial?.name ?? 'No trial selected'}</h1>
+                {activeTrial && !stealth && (
+                  <span className="difficulty-tier-pill" data-testid="difficulty-tier-pill">
+                    {difficultyTierLabel(activeTrial.difficulty, activeTrial.tier, activeTrial.role)}
+                  </span>
+                )}
                 <p className="summary">{activeTrial?.summary}</p>
               </div>
               <div className="statbox" data-testid="stats">
@@ -1720,6 +1745,11 @@ export default function App() {
             game={game}
             stealth={stealth}
             leverless={display.notationStyle === 'leverless'}
+            cancelSlot={
+              display.cancelBar || display.controller ? (
+                <LiveChargeCancel trial={activeTrial} stealth={stealth} showCancel={display.cancelBar} />
+              ) : null
+            }
           />
           <div className="hud-control-rail" data-testid="hud-control-rail">
             <LiveProLab
@@ -1768,15 +1798,10 @@ export default function App() {
             showMeter={display.frameMeter}
             showStrip={display.attackStrip}
             overlay
-            chargeSlot={
-              display.cancelBar || display.controller ? (
-                <LiveChargeCancel trial={activeTrial} stealth={stealth} showCancel={display.cancelBar} />
-              ) : null
-            }
           />
           </div>
-          {mascotVisible({ enabled: mascotEnabled, stealth }) && (
-            <CoachMascot src={coachMascotSrc()} cleared={Boolean(lastGrade)} />
+          {mascotVisible({ enabled: mascotEnabled, stealth }) && lastGrade && (
+            <CoachMascot src={coachMascotSrc()} cleared />
           )}
           </div>
           )}

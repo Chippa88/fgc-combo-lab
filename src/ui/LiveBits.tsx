@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { chargeAvailable } from '../engine/charge'
 import { formatTimingDeltaChip } from '../engine/timingDelta'
 import type { GameDef, TrialDef } from '../engine/types'
@@ -14,11 +14,13 @@ export function LiveComboRail({
   game,
   stealth,
   leverless,
+  cancelSlot,
 }: {
   trial: TrialDef | null
   game: GameDef
   stealth: boolean
   leverless: boolean
+  cancelSlot?: ReactNode
 }) {
   const { snap } = useLiveHud()
   return (
@@ -48,6 +50,7 @@ export function LiveComboRail({
             {state === 'now' && snap?.timingDeltaLabel && !failed && (
               <em data-testid="step-timing-delta">{snap.timingDeltaLabel}</em>
             )}
+            {state === 'now' && cancelSlot}
           </li>
         )
       })}
@@ -243,6 +246,9 @@ export function LiveHealthBars({
         </div>
         <div className="health-track hud-skew">
           <i className="health-fill full hud-unskew" />
+          <span className="health-segs" aria-hidden="true">
+            <i /><i /><i /><i /><i />
+          </span>
         </div>
       </div>
       <div className={`health-timer${timerPaused ? ' paused' : ''}`}>
@@ -266,6 +272,9 @@ export function LiveHealthBars({
         <div className="health-track hud-skew">
           <i className="health-trail hud-gauge-trail" style={{ width: `${trail}%` }} />
           <i className="health-fill" style={{ width: `${health}%` }} />
+          <span className="health-segs" aria-hidden="true">
+            <i /><i /><i /><i /><i />
+          </span>
         </div>
       </div>
       </div>
@@ -299,7 +308,7 @@ export function LiveChargeCancel({
   const cancelPct =
     snap.cancelElapsed === null ? 0 : Math.min(100, (snap.cancelElapsed / Math.max(1, snap.cancelMax)) * 100)
   return (
-    <div className="charge-micro" data-testid="charge-micro">
+    <div className="charge-micro charge-micro-inline" data-testid="charge-micro">
       <label>
         {stealth ? 'Hold' : chargeNeed?.dir === 'down' ? 'Charge ↓' : 'Charge ←'}
         <b data-testid="charge-frames">
@@ -312,7 +321,7 @@ export function LiveChargeCancel({
       {showCancel && (
         <>
           <label>
-            {stealth ? 'Window' : 'Cancel'}
+            {stealth ? 'Window' : '[★★] Cancel'}
             <b>{snap.cancelElapsed === null ? '—' : `${snap.cancelElapsed}f / ${snap.cancelMax}f`}</b>
           </label>
           <div className="bar window" data-testid="cancel-bar">
@@ -322,6 +331,7 @@ export function LiveChargeCancel({
               data-testid="cancel-needle"
               style={{ left: `${cancelPct}%` }}
             />
+            <em className="cancel-hz">60 Hz</em>
           </div>
         </>
       )}

@@ -209,7 +209,7 @@ body { font-variant-numeric: tabular-nums; }
 }
 
 .health-track {
-  height: 14px;
+  height: 22px;
   background:
     repeating-linear-gradient(90deg, transparent 0 24.5%, rgba(5, 7, 12, 0.85) 24.5% 25%),
     #0b1220;
@@ -229,8 +229,8 @@ body { font-variant-numeric: tabular-nums; }
 }
 
 .health-timer {
-  width: 54px;
-  height: 42px;
+  width: 56px;
+  height: 56px;
   display: grid;
   place-items: center;
   clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
@@ -365,12 +365,26 @@ body { font-variant-numeric: tabular-nums; }
 
 @media (max-width: 768px) {
   .hud-health-inner {
-    min-height: 44px;
-    grid-template-columns: auto minmax(0, 1fr) 42px minmax(0, 1fr);
+    min-height: 36px;
+    max-height: 40px;
+    padding: 3px 6px;
+    gap: 6px;
+    grid-template-columns: minmax(0, 1fr) 36px minmax(0, 1fr);
   }
-  .health-side span { font-size: 10px; letter-spacing: 0.04em; }
-  .health-meta { display: none; }
+  .health-side span { font-size: 9px; letter-spacing: 0.04em; }
+  .health-meta {
+    display: flex;
+    font-size: 8px;
+    gap: 4px;
+  }
+  .health-side.p1 .health-meta b:first-child { display: none; }
+  .health-meta b { font-size: 9px; }
+  .health-track { height: 8px; transform: none; }
+  .health-timer {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
   .primary-tabs button { transform: none; }
-  .health-track { transform: none; }
   .hud-left { top: auto; }
 }
